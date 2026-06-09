@@ -7,9 +7,10 @@ import { Copy, Download } from "lucide-react";
 interface ReportViewerProps {
   report: string;
   isGenerating: boolean;
+  extractionStats?: { sources: number; words: number; time: number } | null;
 }
 
-export default function ReportViewer({ report, isGenerating }: ReportViewerProps) {
+export default function ReportViewer({ report, isGenerating, extractionStats }: ReportViewerProps) {
   const handleCopy = () => {
     navigator.clipboard.writeText(report);
   };
@@ -55,6 +56,13 @@ export default function ReportViewer({ report, isGenerating }: ReportViewerProps
     <div className="flex flex-col h-full border rounded-lg bg-white shadow-sm">
       <div className="flex justify-between items-center p-4 border-b">
         <h3 className="font-semibold text-lg">Research Report</h3>
+        {extractionStats && (
+          <div className="hidden lg:flex items-center space-x-4 text-sm font-medium text-gray-600 bg-gray-50 px-3 py-1 rounded-full border">
+            <span>📄 {extractionStats.sources} sources read</span>
+            <span>📝 {extractionStats.words.toLocaleString()} words analyzed</span>
+            <span>⏱ {extractionStats.time}s extraction time</span>
+          </div>
+        )}
         <div className="space-x-2">
           <Button variant="outline" size="sm" onClick={handleCopy}>
             <Copy className="w-4 h-4 mr-2" />

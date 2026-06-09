@@ -6,7 +6,13 @@ interface ProgressTrackerProps {
 }
 
 export default function ProgressTracker({ events }: ProgressTrackerProps) {
-  const agents = ["planner", "search", "analyst", "writer"];
+  const agents = [
+    { id: "planner", label: "Planner (Gemini)" },
+    { id: "search", label: "Search (Tavily)" },
+    { id: "extractor", label: "Extractor (Trafilatura)" },
+    { id: "analyst", label: "Analyst (Gemini)" },
+    { id: "writer", label: "Writer (Gemini)" }
+  ];
   
   const getAgentStatus = (agent: string) => {
     const agentEvents = events.filter(e => e.agent === agent && (e.type === "progress" || e.type === "error"));
@@ -28,14 +34,14 @@ export default function ProgressTracker({ events }: ProgressTrackerProps) {
     <div className="flex flex-col space-y-4 p-4 border rounded-lg bg-white shadow-sm">
       <h3 className="font-semibold text-lg">Pipeline Status</h3>
       <div className="space-y-3">
-        {agents.map(agent => {
+        {agents.map(({ id: agent, label }) => {
           const { status, message } = getAgentStatus(agent);
           return (
             <div key={agent} className="flex flex-col space-y-1">
               <div className="flex items-center space-x-3">
                 {getIcon(status)}
-                <span className={`capitalize font-medium w-24 ${status === 'error' ? 'text-red-600' : ''}`}>
-                  {status === "error" ? `${agent} Failed` : agent}
+                <span className={`font-medium w-48 ${status === 'error' ? 'text-red-600' : ''}`}>
+                  {status === "error" ? `${label} Failed` : label}
                 </span>
                 {status !== "error" && <span className="text-gray-600 text-sm">{message}</span>}
               </div>

@@ -27,12 +27,16 @@ def save_sessions(sessions: list[SessionRecord]):
 @router.post("/api/research/stream")
 async def stream_research(request: ResearchRequest, req: Request):
     event_queue = asyncio.Queue()
+    import uuid
+    session_id = str(uuid.uuid4())
     
     async def run_workflow():
         state = {
+            "session_id": session_id,
             "query": request.query,
             "plan": {},
             "sources": {},
+            "extraction": {},
             "analysis": {},
             "report": "",
             "progress": [],

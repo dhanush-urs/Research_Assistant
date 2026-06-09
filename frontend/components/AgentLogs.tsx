@@ -21,6 +21,7 @@ export default function AgentLogs({ logs }: AgentLogsProps) {
     switch (agent.toLowerCase()) {
       case "planner": return "text-purple-600";
       case "search": return "text-blue-600";
+      case "extractor": return "text-teal-600";
       case "analyst": return "text-orange-600";
       case "writer": return "text-green-600";
       case "system": return "text-red-600";
@@ -44,11 +45,18 @@ export default function AgentLogs({ logs }: AgentLogsProps) {
               const date = new Date(timestamp);
               const timeStr = date.toLocaleTimeString([], { hour12: false });
               
+              let msgColor = "";
+              if (agent === "extractor") {
+                if (message.includes("Extracted ") && !message.includes("Processing")) msgColor = "text-green-600";
+                else if (message.includes("✗") || message.includes("Failed")) msgColor = "text-red-600";
+                else if (message.includes("Processing URL")) msgColor = "text-gray-500";
+              }
+              
               return (
                 <div key={index} className="text-sm font-mono break-words">
                   <span className="text-gray-400">[{timeStr}]</span>{" "}
                   <span className={`font-semibold capitalize ${getAgentColor(agent)}`}>{agent}</span>:{" "}
-                  <span>{message}</span>
+                  <span className={msgColor}>{message}</span>
                 </div>
               );
             })}

@@ -1,6 +1,6 @@
 from langchain_core.messages import HumanMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
-from models.schemas import PlannerOutput, SearchOutput, AnalystOutput
+from models.schemas import PlannerOutput, ExtractorOutput, AnalystOutput
 from config import settings
 
 llm = ChatGoogleGenerativeAI(
@@ -9,17 +9,23 @@ llm = ChatGoogleGenerativeAI(
     temperature=0.4
 )
 
-async def run_writer(planner: PlannerOutput, search: SearchOutput, analyst: AnalystOutput) -> str:
-    sources_text = "\n".join([f"- [{s.title}]({s.url}): {s.summary}" for s in search.sources])
+async def run_writer(planner: PlannerOutput, extractor: ExtractorOutput, analyst: AnalystOutput) -> str:
+    sources_text = "\n".join([f"- [{doc.title}]({doc.url}) — {doc.publication_date} — {doc.source_type}" for doc in extractor.documents if doc.extraction_status == "success"])
     insights_text = "\n".join([f"- {i}" for i in analyst.insights])
     themes_text = "\n".join([f"- {t}" for t in analyst.themes])
-    players_text = "\n".join([f"- {p}" for p in analyst.key_players])
+    observations_text = "\n".join([f"- {o}" for o in analyst.observations])
     
-    prompt = f"""You are a senior research writer. Write a comprehensive, structured research report based on the provided research goal, sources, and analysis.
-Your output must be a markdown string with the exact following sections:
+    prompt = f"""You are a research report writer. You have access to extracted content from real webpages and a structured analysis. Write a comprehensive research report.
+Rules:
+- Every major claim must cite a source using format: (Source: Title)
+- Use only information present in the extracted content or analysis
+- Do not invent statistics or facts
+- Be specific — use exact numbers and quotes from the content when available
+
+Your report must contain these exact sections:
 ## Executive Summary
 ## Key Findings
-## Detailed Analysis
+## Analysis
 ## Recommendations
 ## Sources
 
@@ -28,8 +34,8 @@ Research Goal: {planner.research_goal}
 Themes:
 {themes_text}
 
-Key Players:
-{players_text}
+Observations:
+{observations_text}
 
 Insights:
 {insights_text}

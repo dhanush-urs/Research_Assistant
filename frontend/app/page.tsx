@@ -15,6 +15,7 @@ export default function Home() {
   const [events, setEvents] = useState<ProgressEvent[]>([]);
   const [logs, setLogs] = useState<string[]>([]);
   const [report, setReport] = useState("");
+  const [extractionStats, setExtractionStats] = useState<{ sources: number; words: number; time: number } | null>(null);
 
   const handleResearch = () => {
     if (!query.trim() || query.length < 3) return;
@@ -23,12 +24,24 @@ export default function Home() {
     setEvents([]);
     setLogs([]);
     setReport("");
+    setExtractionStats(null);
     
     streamResearch(
       query,
       (event) => {
         if (event.type === "progress" || event.type === "error") {
           setEvents(prev => [...prev, event]);
+          
+          if (event.agent === "extractor" && event.status === "complete") {
+            const match = event.message.match(/— (\d+)\/\d+ pages successful, ([\d,]+) words extracted, (\d+)s time/);
+            if (match) {
+              setExtractionStats({
+                sources: parseInt(match[1]),
+                words: parseInt(match[2].replace(/,/g, "")),
+                time: parseInt(match[3])
+              });
+            }
+          }
         }
         if (event.type === "log" || event.type === "progress" || event.type === "error") {
           setLogs(prev => [...prev, `[${event.timestamp}] ${event.agent}: ${event.message}`]);
@@ -78,7 +91,7 @@ export default function Home() {
             <AgentLogs logs={logs} />
           </div>
           <div className="xl:col-span-8 h-full">
-            <ReportViewer report={report} isGenerating={isGenerating} />
+            <ReportViewer report={report} isGenerating={isGenerating} extractionStats={extractionStats} />
           </div>
         </div>
       </div>

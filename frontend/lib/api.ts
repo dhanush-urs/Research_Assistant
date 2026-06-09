@@ -8,9 +8,11 @@ export interface SessionRecord {
 export interface ProgressEvent {
   type: "progress" | "log" | "report" | "error";
   agent: string;
-  status: "running" | "complete" | "error";
+  status: "running" | "complete" | "error" | "success" | "info" | "waiting";
   message: string;
   timestamp: string;
+  current?: number;
+  total?: number;
 }
 
 export function streamResearch(query: string, onEvent: (event: ProgressEvent) => void, onComplete: () => void) {

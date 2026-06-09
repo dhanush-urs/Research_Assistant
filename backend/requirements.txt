@@ -6,3 +6,8 @@ pydantic>=2.0
 pydantic-settings
 python-dotenv
 sse-starlette
+httpx
+beautifulsoup4
+lxml
+tavily-python
+trafilatura
