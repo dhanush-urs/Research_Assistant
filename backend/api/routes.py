@@ -1,0 +1,88 @@
+from fastapi import APIRouter, HTTPException, Request
+from sse_starlette.sse import EventSourceResponse
+from models.schemas import ResearchRequest, SessionRecord
+from graph.workflow import app_graph
+import asyncio
+import json
+import os
+from config import settings
+
+router = APIRouter()
+
+def load_sessions() -> list[SessionRecord]:
+    if not os.path.exists(settings.storage_path):
+        return []
+    try:
+        with open(settings.storage_path, "r") as f:
+            data = json.load(f)
+            return [SessionRecord(**item) for item in data]
+    except Exception:
+        return []
+
+def save_sessions(sessions: list[SessionRecord]):
+    os.makedirs(os.path.dirname(settings.storage_path), exist_ok=True)
+    with open(settings.storage_path, "w") as f:
+        json.dump([s.model_dump() for s in sessions], f)
+
+@router.post("/api/research/stream")
+async def stream_research(request: ResearchRequest, req: Request):
+    event_queue = asyncio.Queue()
+    
+    async def run_workflow():
+        state = {
+            "query": request.query,
+            "plan": {},
+            "sources": {},
+            "analysis": {},
+            "report": "",
+            "progress": [],
+            "logs": [],
+            "event_queue": event_queue
+        }
+        try:
+            final_state = await app_graph.ainvoke(state)
+            record = SessionRecord(
+                query=request.query,
+                report=final_state["report"]
+            )
+            sessions = load_sessions()
+            sessions.append(record)
+            save_sessions(sessions)
+            await event_queue.put(None)
+        except Exception as e:
+            await event_queue.put({"type": "error", "agent": "system", "status": "error", "message": str(e)})
+            await event_queue.put(None)
+
+    asyncio.create_task(run_workflow())
+
+    async def event_generator():
+        while True:
+            if await req.is_disconnected():
+                break
+            event = await event_queue.get()
+            if event is None:
+                break
+            yield json.dumps(event)
+    
+    return EventSourceResponse(event_generator())
+
+@router.get("/api/sessions")
+async def get_sessions():
+    return load_sessions()
+
+@router.get("/api/sessions/{session_id}")
+async def get_session(session_id: str):
+    sessions = load_sessions()
+    for s in sessions:
+        if s.id == session_id:
+            return s
+    raise HTTPException(status_code=404, detail="Session not found")
+
+@router.delete("/api/sessions/{session_id}")
+async def delete_session(session_id: str):
+    sessions = load_sessions()
+    new_sessions = [s for s in sessions if s.id != session_id]
+    if len(sessions) == len(new_sessions):
+        raise HTTPException(status_code=404, detail="Session not found")
+    save_sessions(new_sessions)
+    return {"message": "Session deleted"}

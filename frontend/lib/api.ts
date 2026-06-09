@@ -1,0 +1,67 @@
+export interface SessionRecord {
+  id: string;
+  query: string;
+  created_at: string;
+  report: string;
+}
+
+export interface ProgressEvent {
+  type: "progress" | "log" | "report" | "error";
+  agent: string;
+  status: "running" | "complete" | "error";
+  message: string;
+  timestamp: string;
+}
+
+export function streamResearch(query: string, onEvent: (event: ProgressEvent) => void, onComplete: () => void) {
+  fetch("http://localhost:8000/api/research/stream", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ query }),
+  }).then(async (response) => {
+    if (!response.body) return;
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    
+    let buffer = "";
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      const lines = buffer.split("\n");
+      buffer = lines.pop() || "";
+      
+      for (const line of lines) {
+        if (line.startsWith("data: ")) {
+          const data = line.slice(6);
+          try {
+            const event: ProgressEvent = JSON.parse(data);
+            onEvent(event);
+          } catch (e) {
+            console.error("Failed to parse event", data, e);
+          }
+        }
+      }
+    }
+    onComplete();
+  }).catch(e => {
+    console.error("Stream failed", e);
+    onComplete();
+  });
+}
+
+export async function getSessions(): Promise<SessionRecord[]> {
+  const res = await fetch("http://localhost:8000/api/sessions");
+  return res.json();
+}
+
+export async function getSession(id: string): Promise<SessionRecord> {
+  const res = await fetch(`http://localhost:8000/api/sessions/${id}`);
+  return res.json();
+}
+
+export async function deleteSession(id: string): Promise<void> {
+  await fetch(`http://localhost:8000/api/sessions/${id}`, { method: "DELETE" });
+}

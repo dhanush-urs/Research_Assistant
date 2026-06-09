@@ -1,0 +1,54 @@
+import { ProgressEvent } from "@/lib/api";
+import { CheckCircle2, Circle, Loader2, XCircle } from "lucide-react";
+
+interface ProgressTrackerProps {
+  events: ProgressEvent[];
+}
+
+export default function ProgressTracker({ events }: ProgressTrackerProps) {
+  const agents = ["planner", "search", "analyst", "writer"];
+  
+  const getAgentStatus = (agent: string) => {
+    const agentEvents = events.filter(e => e.agent === agent && (e.type === "progress" || e.type === "error"));
+    if (agentEvents.length === 0) return { status: "waiting", message: "Waiting" };
+    
+    const latestEvent = agentEvents[agentEvents.length - 1];
+    return { status: latestEvent.status, message: latestEvent.message };
+  };
+
+  const getIcon = (status: string) => {
+    if (status === "waiting") return <Circle className="w-5 h-5 text-gray-300" />;
+    if (status === "running") return <Loader2 className="w-5 h-5 text-blue-500 animate-spin" />;
+    if (status === "complete") return <CheckCircle2 className="w-5 h-5 text-green-500" />;
+    if (status === "error") return <XCircle className="w-5 h-5 text-red-500" />;
+    return <Circle className="w-5 h-5 text-gray-300" />;
+  };
+
+  return (
+    <div className="flex flex-col space-y-4 p-4 border rounded-lg bg-white shadow-sm">
+      <h3 className="font-semibold text-lg">Pipeline Status</h3>
+      <div className="space-y-3">
+        {agents.map(agent => {
+          const { status, message } = getAgentStatus(agent);
+          return (
+            <div key={agent} className="flex flex-col space-y-1">
+              <div className="flex items-center space-x-3">
+                {getIcon(status)}
+                <span className={`capitalize font-medium w-24 ${status === 'error' ? 'text-red-600' : ''}`}>
+                  {status === "error" ? `${agent} Failed` : agent}
+                </span>
+                {status !== "error" && <span className="text-gray-600 text-sm">{message}</span>}
+              </div>
+              {status === "error" && (
+                <div className="ml-8 text-sm text-red-600 bg-red-50 p-2 rounded-md mt-1 border border-red-100">
+                  <span className="font-semibold block mb-1">Reason:</span>
+                  {message.replace("Error: ", "")}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
