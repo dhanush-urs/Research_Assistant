@@ -1,0 +1,149 @@
+{
+  "sources": [
+    {
+      "title": "CNN - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CNN",
+      "snippet": "Cable News Network, Inc. ... (CNN) is an American multinational news media company and the flagship namesake property of CNN Worldwide, a division of Warner Bros."
+    },
+    {
+      "title": "CNN - YouTube",
+      "url": "https://www.youtube.com/cnn/videos",
+      "snippet": "CNN is the world leader in news and information and seeks to inform, engage and empower the world. Staffed 24 hours, seven days a week by a dedicated team"
+    },
+    {
+      "title": "CNN: Live & Breaking News - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.cnn.mobile.android.phone&hl=en_US",
+      "snippet": "# CNN: Live & Breaking News. ## About this app. The CNN app is your destination for unrivaled, fact-based reporting. Download the CNN app to start making sense of the world today. START STREAMING THE CNN EXPERIENCE TODAY. See it for yourself with CNN\u2019s live video or be in the know quickly with CNN Shorts. From travel and style news to the latest in entertainment, discover feel-good stories and get a daily dose of positivity. Listen to top headlines anywhere you go with live audio from CNN, CNN en Espa\u00f1ol, CNN International and HLN. Your App Store account will automatically be charged at the same price for renewal within 24 hours prior to the end of your current subscription period. Location, App activity, and Device or other IDs. This app may collect these data types. I paid for a basic subscription. I bought the Reuters app and will continue to use it after CNN basic expires."
+    },
+    {
+      "title": "CNN (@cnn) \u2022 Instagram photos and videos",
+      "url": "https://www.instagram.com/cnn",
+      "snippet": "23M followers \u00b7 328 following \u00b7 26548 posts \u00b7 @cnn: \u201cAsking the hard questions and bringing unique perspective from across the globe. This is CNN.\u201d"
+    },
+    {
+      "title": "Breaking News, Latest News and Videos | CNN",
+      "url": "https://www.cnn.com",
+      "snippet": "(Photo by Buda Mendes/Getty Images)](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1443327634-20260609091038558.jpg?c=16x9&q=h_270,w_480,c_fill) Buda Mendes/Getty Images](https://www.cnn.com/2026/06/09/sport/world-cup-best-group-stage-matches)[Wondering which games to watch at the World Cup? (Laura Oliverio/CNN)](https://media.cnn.com/api/v1/images/stellar/prod/251208-lo-wellness-psilocybintraumarelief-photo-229547-0003.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Laura Oliverio/CNN](https://www.cnn.com/2026/03/28/travel/psilocybin-retreats-united-states-wellness)[For Subscribers She tried therapy and medication, but this grandmother says psilocybin is what changed her life. This anniversary procession across the iconic bridge has been a tradition for decades.](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2269679977.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Spencer Platt/Getty Images](https://www.cnn.com/2026/05/16/us/religion-america-rededicate-250)[For Subscribers Religion is \u2018back in fashion\u2019 in America. *   [![Image 84: President Donald Trump talks to reporters about his proposed White House ballroom next to the worksite on May 19, 2026 in Washington, DC.](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2277123894.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Chip Somodevilla/Getty Images](https://www.cnn.com/2026/05/20/politics/trump-ballroom-judgment-fund-taxpayer-money-analysis)[For Subscribers Who will pay for Trump\u2019s pet projects? *   [![Image 87: rendering](https://media.cnn.com/api/v1/images/stellar/prod/flight-1-20260519171653302.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Pan Am](https://www.cnn.com/travel/pan-am-returns-golden-age-aviation)[For Subscribers Can you bring a legendary airline back to life? ](https://media.cnn.com/api/v1/images/stellar/prod/1899winefr-julieglassberg033.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Julie Glassberg/Redux for CNN](https://www.cnn.com/2026/02/06/style/domaine-de-la-romanee-conti-127-years-wine-opened-hnk-intl-dst)[For Subscribers He bought a 127-year-old bottle of wine. *   [![Image 157: 1Courtesy-Vidr-Photography.jpg](https://media.cnn.com/api/v1/images/stellar/prod/1courtesy-vidr-photography.jpg?c=16x9&q=h_438,w_780,c_fill) \u2022 For Subscribers Vidr Photography](https://www.cnn.com/travel/airplane-emoji-text-chance-encounters)[For Subscribers They felt a deep connection on a plane."
+    },
+    {
+      "title": "Basics of CNN in Deep Learning - Analytics Vidhya",
+      "url": "https://www.analyticsvidhya.com/blog/2022/03/basics-of-cnn-in-deep-learning",
+      "snippet": "##### Introduction to CNN and Implementation. # Basics of CNN in Deep Learning. In this article, we will look into the fundamental principles and components that constitute the bedrock of CNNs. In this article, we unravel the intricate layers of neural networks shaping the future of artificial intelligence. Understanding the basics of CNN is not just a step; it\u2019s a leap into deep learning, where the transformative power of Convolutional Neural Networks (CNNs) takes center stage. Whether you\u2019re a novice eager to grasp the essentials or a seasoned practitioner looking to deepen your knowledge, this exploration of the Basics of CNN in Deep Learning promises to enlighten and inspire. A convolutional neural network is a type of artificial neural network used in deep learning to evaluate visual information. *****Convolutional Neural Networks***** (CNNs) have an input layer, an output layer, numerous hidden layers, and millions of parameters, allowing them to **learn complicated objects** and patterns. The input image is convoluted with the application of filters in CNNs, resulting in a Feature map."
+    },
+    {
+      "title": "A Comprehensive Guide to CNNs Part-1: The Fundamentals - Medium",
+      "url": "https://medium.com/@datafreakai/a-comprehensive-guide-to-cnns-part-1-the-fundamentals-f056a9accbbb",
+      "snippet": "A Convolutional Neural Network or CNN is a special type of neural network dealing with image or video data."
+    },
+    {
+      "title": "CNN Fundamentals | CodeSignal Learn",
+      "url": "https://codesignal.com/learn/courses/introduction-to-drawing-recognition-and-cnn-fundamentals/lessons/cnn-fundamentals",
+      "snippet": "In this lesson, you will learn about the basic components of a CNN, including convolutional layers, pooling layers, and fully connected layers."
+    },
+    {
+      "title": "Convolutional Neural Networks: A Comprehensive Guide - Medium",
+      "url": "https://medium.com/thedeephub/convolutional-neural-networks-a-comprehensive-guide-5cc0b5eae175",
+      "snippet": "1.- Neurons: The most basic unit in a neural network. \u00b7 2.- Input layer: Each neuron in the input layer corresponds to one of the input features."
+    },
+    {
+      "title": "Introduction to Convolution Neural Network - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/machine-learning/introduction-convolution-neural-network",
+      "snippet": "Convolutional Neural Networks (CNNs), are neural network architectures inspired by the human visual system, designed to process image data by capturing spatial relationships between pixels. A covnets is a sequence of layers and every layer transforms one volume to another through a differentiable function. Let\u2019s take an example by running a covnets on of image of dimension 32 x 32 x 3. The input layer receives the raw image data and passes it to the network for processing. The Convolutional Layer is responsible for extracting important features from the input data. It applies a set of learnable filters (kernels) that slide over the image and compute the dot product between the filter weights and corresponding image patches, producing feature maps. The Activation Layer introduces non-linearity into the network by applying an element-wise activation function to the output of the convolution layer. ****Example:**** Using 2 \u00d7 2 max pooling with stride 2 reduces the volume from 32 \u00d7 32 \u00d7 12 to 16 \u00d7 16 \u00d7 12."
+    },
+    {
+      "title": "(PDF) Applications of Convolutional Neural Networks - ResearchGate",
+      "url": "https://www.researchgate.net/publication/366578101_Applications_of_Convolutional_Neural_Networks",
+      "snippet": "CNNs are widely used in computer vision and natural language processing. In computer vision, it is mainly used for face recognition, scene labelling, image"
+    },
+    {
+      "title": "Applications of Convolutional Neural Networks(CNN)",
+      "url": "https://www.analyticsvidhya.com/blog/2021/10/applications-of-convolutional-neural-networkscnn",
+      "snippet": "They find applications in image recognition, object detection, facial recognition, medical image analysis, self-driving cars, and more."
+    },
+    {
+      "title": "Novel applications of Convolutional Neural Networks in the age of Transformers | Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-024-60709-z",
+      "snippet": "# Novel applications of Convolutional Neural Networks in the age of Transformers. Convolutional Neural Networks (CNNs) have been central to the Deep Learning revolution and played a key role in initiating the new age of Artificial Intelligence. Here we show that CNNs can recognise patterns in images with scattered pixels and can be used to analyse complex datasets by transforming them into pseudo images with minimal processing for any high dimensional dataset, representing a more general approach to the application of CNNs to datasets such as in molecular biology, text, and speech. We introduce a pipeline called *DeepMapper*, which allows analysis of very high dimensional datasets without intermediate filtering and dimension reduction, thus preserving the full texture of the data, enabling detection of small variations normally deemed \u2018noise\u2019. We demonstrate that *DeepMapper* can identify very small perturbations in large datasets with mostly random variables, and that it is superior in speed and on par in accuracy to prior work in processing large datasets with large numbers of features."
+    },
+    {
+      "title": "Top 7 Convolutional Neural Networks Applications that Automate Business Growth",
+      "url": "https://www.flatworldsolutions.com/data-science/articles/7-applications-of-convolutional-neural-networks.php",
+      "snippet": "Form  Chat Email Us  Call Us. 7 Transformative Ways Convolutional Neural Networks Applications Are Shaping the Future of Business. # 7 Transformative Ways Convolutional Neural Networks Applications Are Shaping the Future of Business. 3. Articles - 7 Transformative Applications of Convolutional Neural Networks. When you unlock your phone with a glance or scan a product and find it instantly on a shopping app, you are experiencing Convolutional Neural Networks (CNNs) in action. This article explores the top seven convolutional neural networks in AI applications and how they help businesses find new ways to scale, streamline, and innovate. Dive in to discover how C-suite executives, AI/ML Engineers, and product managers harness the power of CNN to boost their operational efficiency and competitive edge. First comes the convolutional layers that scan the input data and detect patterns. ## Top 7 Convolutional Neural Networks Applications Driving Innovation Across Industries. Image and video recognition are among the key convolutional neural networks applications."
+    },
+    {
+      "title": "Chapter 5 Convolutional neural networks and their applications in NLP | Modern Approaches in Natural Language Processing",
+      "url": "https://slds-lmu.github.io/seminar_nlp_ss20/convolutional-neural-networks-and-their-applications-in-nlp.html",
+      "snippet": "## 5.1 Introduction to Basic Architecture of CNN. This section presents a brief introduction of the Convolutional neural network (CNN) and its main elements, based on which it would be more effective for further exploration of the applications of a Convolutional neural network in the field of Natural language processing (NLP). FIGURE 5.1: Basic structure of CNN. As illustrated in Figure 5.1, a convolutional neural network includes successively an input layer, multiple hidden layers, and an output layer, the input layer will be dissimilar according to various applications. The hidden layers, which are the core block of a CNN architecture, consist of a series of **convolutional layers**, **pooling layers**, and finally export the output through the **fully-connected layer**. ### 5.1.1 Convolutional Layer. FIGURE 5.2: Basic operational structure of the convolutional layer. As mentioned before, there is a set of learnable filters in the convolutional layer and each filter can be considered as a matrix, which is similar to a neuron in a fully-connected layer."
+    },
+    {
+      "title": "CNN.com down? Current outages and problems - US - Downdetector",
+      "url": "https://downdetector.com/status/cnn",
+      "snippet": "Real-time outages for CNN. Is the website down? TV channel not working properly? Here you see what is going on."
+    },
+    {
+      "title": "Stelter: 3 big challenges for the press and public - YouTube",
+      "url": "https://www.youtube.com/watch?v=gdiaYdjGiZk",
+      "snippet": "CNN's Brian Stelter says that despite dark days in Washington ... Breaking News Today June 8, 2026. Estrellas y Acordes NRP. New. 6.7K"
+    },
+    {
+      "title": "Will Trump steamroll new challenges to his authority? - YouTube",
+      "url": "https://www.youtube.com/watch?v=M7GwLGmGA5I",
+      "snippet": "CNN's Manu Raju discusses with his \"Inside Politics\" panel: author and Wall Street Journal reporter Molly Ball, Bloomberg's Mario Parker and"
+    },
+    {
+      "title": "CNN Politics",
+      "url": "https://www.cnn.com/politics",
+      "snippet": "Politics at CNN has news, opinion and analysis of American and global politics Find news and video about elections, the White House, the U.N and much more."
+    },
+    {
+      "title": "CNN Premarket Stock Futures: Indicators and Market Trends",
+      "url": "https://www.bitget.com/wiki/cnn-premarket-stock-futures",
+      "snippet": "CNN Premarket Stock Futures: Indicators and Market Trends. A comprehensive guide to understanding CNN premarket stock futures, their role as leading indicators for global markets, and how they correlate with digital asset volatility. **CNN premarket stock futures** serve as a critical barometer for investors looking to gauge market sentiment before the official opening bell of the New York Stock Exchange (NYSE) and Nasdaq. Provided by CNN Business, this data tracks index futures\u2014specifically the S&P 500, Dow Jones Industrial Average, and Nasdaq 100\u2014offering a glimpse into how the market is expected to open based on overnight trading and early-morning economic news. While the U.S. stock market has set hours, the futures market operates almost 24 hours a day, capturing global reactions to geopolitical events and economic data. By tracking the \"Fair Value\" against current futures prices, CNN provides an \"Implied Open.\" If the futures are trading significantly higher than the previous day's close, it suggests a \"risk-on\" sentiment. One of the most recognizable features associated with CNN\u2019s market data is the **Fear & Greed Index**."
+    },
+    {
+      "title": "Cnn Dow Futures - Rice University",
+      "url": "https://dev-dining.rice.edu/info/cnn-dow-futures-5367065",
+      "snippet": "Cnn Dow Futures track expected future prices for the Dow Jones Industrial Average, giving investors a forward-looking gauge of corporate"
+    },
+    {
+      "title": "Prediction of index futures movement using TimeGAN and 3D-CNN",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1568494625000596",
+      "snippet": "In this study, we propose a robust and efficient algorithmic trading model designed for the futures market, which exhibits significant time-series volatility."
+    },
+    {
+      "title": "CNN Stock Forecast: Tools for Market Analysis and Predictions - Bitget",
+      "url": "https://www.bitget.com/wiki/cnn-stock-forecast",
+      "snippet": "4.2. 106 ratings. Bitget offers one-stop trading for cryptocurrencies, stocks, and gold. Trade now! A welcome pack worth 6200 USDT for new users!"
+    },
+    {
+      "title": "Pre-market Stock Trading - CNN",
+      "url": "https://www.cnn.com/markets/premarkets",
+      "snippet": "[Stock movers](#market-movers \"Stock movers\"). # Pre-markets. Pre-market stock trading coverage from CNN. Get the latest updates on pre-market movers, S&P 500, Nasdaq Composite and Dow Jones Industrial Average futures. ## Pre-market US stock movers. ## World markets. * [Alex Wroblewski/Bloomberg/Getty Images](/2026/06/08/economy/ny-fed-inflation-expectations) [Americans \u2018don\u2019t like the look of things\u2019 and are growing more worried about their job and their finances](/2026/06/08/economy/ny-fed-inflation-expectations). Justin Sullivan/Getty Images](/2026/06/06/business/video/wall-street-versus-main-street-divide-inflation-labor-market-disconnect-rana-foroohar-intv-nrtf) [Video CNN economic analyst breaks down the \u2018Wall Street versus Main Street divide\u2019 1:12](/2026/06/06/business/video/wall-street-versus-main-street-divide-inflation-labor-market-disconnect-rana-foroohar-intv-nrtf). * [David Ryder/Bloomberg/Getty Images](/2026/06/05/economy/us-jobs-may-final) [The US economy added 172,000 jobs last month, extending the labor market rebound](/2026/06/05/economy/us-jobs-may-final). * [Joe Raedle/Getty Images](/2026/06/04/economy/us-jobs-report-may-preview) [The labor market\u2019s next chapter is taking shape. * [Ben Hasty/MediaNews Group/Reading Eagle/Getty Images](/2026/06/02/economy/labor-market-healthcare-job-callout) [Did you switch to a healthcare job after struggling to find a job?](/2026/06/02/economy/labor-market-healthcare-job-callout). * [Al Drago/Getty Images](/2026/06/02/economy/jolts-job-openings-layoffs-hiring-april) [US job openings are at their highest level in nearly two years](/2026/06/02/economy/jolts-job-openings-layoffs-hiring-april). ### We are unable to subscribe you at this time, please try refreshing the page. ### We're unable to subscribe you at this time, please try later."
+    },
+    {
+      "title": "Top CNN International Alternatives, Competitors - CB Insights",
+      "url": "https://www.cbinsights.com/company/cnn-international/alternatives-competitors",
+      "snippet": "See how CNN International compares to similar products. CNN International's top competitors include The Economist, Intrigue, and News Corp Australia. The"
+    },
+    {
+      "title": "Top 7 cnn.com Alternatives & Competitors - Semrush",
+      "url": "https://www.semrush.com/website/cnn.com/competitors",
+      "snippet": "The closest competitor to cnn.com are bbc.com, nbcnews.com and npr.org. To understand more about cnn.com and its competitors, sign up for a free account to"
+    },
+    {
+      "title": "What's an alternative to CNN.com? - Reddit",
+      "url": "https://www.reddit.com/r/cnn/comments/1bkjuo8/whats_an_alternative_to_cnncom",
+      "snippet": "News Nation, BBC, MSN, NPR. Google \"News Media Bias Chart\" and you will see who is truthful and left or right leaning. Reddit is a good source of information."
+    },
+    {
+      "title": "Faster R-CNN Alternatives: A Guide - Roboflow",
+      "url": "https://roboflow.com/model-alternatives/faster-r-cnn",
+      "snippet": "Explore alternatives to the Faster R-CNNimage segmentation model. Deploy select models (ie YOLOv8, CLIP) using the Roboflow Hosted API, or your own hardware"
+    },
+    {
+      "title": "CNN Alternative - In My Humble Opinion",
+      "url": "https://boards.straightdope.com/t/cnn-alternative/1012227",
+      "snippet": "My current primary sites are: CNN (has to change), CNBC for business updates, The Economist for international deep dive coverage, and BBC for"
+    }
+  ]
+}

@@ -8,9 +8,10 @@ interface ReportViewerProps {
   report: string;
   isGenerating: boolean;
   extractionStats?: { sources: number; words: number; time: number } | null;
+  reportData?: { factCheck?: any; analysis?: any; evidence?: any; claims?: any; duration?: number } | null;
 }
 
-export default function ReportViewer({ report, isGenerating, extractionStats }: ReportViewerProps) {
+export default function ReportViewer({ report, isGenerating, extractionStats, reportData }: ReportViewerProps) {
   const handleCopy = () => {
     navigator.clipboard.writeText(report);
   };
@@ -56,7 +57,7 @@ export default function ReportViewer({ report, isGenerating, extractionStats }: 
     <div className="flex flex-col h-full border rounded-lg bg-white shadow-sm">
       <div className="flex justify-between items-center p-4 border-b">
         <h3 className="font-semibold text-lg">Research Report</h3>
-        {extractionStats && (
+        {!reportData && extractionStats && (
           <div className="hidden lg:flex items-center space-x-4 text-sm font-medium text-gray-600 bg-gray-50 px-3 py-1 rounded-full border">
             <span>📄 {extractionStats.sources} sources read</span>
             <span>📝 {extractionStats.words.toLocaleString()} words analyzed</span>
@@ -74,6 +75,22 @@ export default function ReportViewer({ report, isGenerating, extractionStats }: 
           </Button>
         </div>
       </div>
+      {reportData && (
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 p-4 border-b bg-gray-50 text-sm">
+          <div className="flex flex-col"><span className="text-gray-500">Sources Found</span><span className="font-semibold">{extractionStats?.sources || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Pages Extracted</span><span className="font-semibold">{extractionStats?.sources || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Words Compressed</span><span className="font-semibold">{reportData.evidence?.words_compressed?.toLocaleString() || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Duplicates Removed</span><span className="font-semibold">{reportData.factCheck?.duplicates_removed || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Claims Extracted</span><span className="font-semibold">{reportData.claims?.total_extracted || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Claims Verified</span><span className="font-semibold">{reportData.claims?.verified_claims?.length || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Claims Rejected</span><span className="font-semibold">{reportData.claims?.total_rejected || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Conflicts Found</span><span className="font-semibold">{reportData.claims?.conflicts?.length || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Findings Gen.</span><span className="font-semibold">{(reportData.analysis?.consensus_findings?.length || 0) + (reportData.analysis?.conflicting_findings?.length || 0)}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Avg Source Quality</span><span className="font-semibold">{reportData.factCheck?.average_quality_score ? Math.round(reportData.factCheck.average_quality_score) : 0}/100</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Avg Confidence</span><span className="font-semibold">{reportData.analysis?.average_confidence ? Math.round(reportData.analysis.average_confidence) : 0}%</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Verification Cov.</span><span className="font-semibold">{reportData.claims?.total_extracted ? Math.round((reportData.claims.verified_claims.length / reportData.claims.total_extracted) * 100) : 0}%</span></div>
+        </div>
+      )}
       <div className="p-6 overflow-y-auto prose prose-sm sm:prose-base max-w-none">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>
           {report}

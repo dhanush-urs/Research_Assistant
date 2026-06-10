@@ -1,0 +1,8 @@
+{
+  "resolved_topic": "knn",
+  "domain": "General",
+  "aliases": [
+    "knn"
+  ],
+  "scale": "medium"
+}

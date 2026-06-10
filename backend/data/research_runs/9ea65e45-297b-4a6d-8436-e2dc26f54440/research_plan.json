@@ -1,0 +1,10 @@
+{
+  "research_goal": "Understand the core principles, applications, and challenges of Retrieval Augmented Generation (RAG).",
+  "tasks": [
+    "Define Retrieval Augmented Generation (RAG) and its core components.",
+    "Identify the key benefits and use cases of RAG in natural language processing.",
+    "Explore common architectures and frameworks used for implementing RAG systems.",
+    "Investigate the main challenges and limitations associated with RAG.",
+    "Research recent advancements and future trends in RAG technology."
+  ]
+}

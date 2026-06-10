@@ -1,0 +1,424 @@
+{
+  "sources": [
+    {
+      "title": "CNN - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CNN",
+      "snippet": "Cable News Network, Inc. ... (CNN) is an American multinational news media company and the flagship namesake property of CNN Worldwide, a division of Warner Bros."
+    },
+    {
+      "title": "CNN - YouTube",
+      "url": "https://www.youtube.com/cnn/videos",
+      "snippet": "CNN is the world leader in news and information and seeks to inform, engage and empower the world. Staffed 24 hours, seven days a week by a dedicated team"
+    },
+    {
+      "title": "CNN: Live & Breaking News - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.cnn.mobile.android.phone&hl=en_US",
+      "snippet": "# CNN: Live & Breaking News. ## About this app. The CNN app is your destination for unrivaled, fact-based reporting. Download the CNN app to start making sense of the world today. START STREAMING THE CNN EXPERIENCE TODAY. See it for yourself with CNN\u2019s live video or be in the know quickly with CNN Shorts. From travel and style news to the latest in entertainment, discover feel-good stories and get a daily dose of positivity. Listen to top headlines anywhere you go with live audio from CNN, CNN en Espa\u00f1ol, CNN International and HLN. Your App Store account will automatically be charged at the same price for renewal within 24 hours prior to the end of your current subscription period. Location, App activity, and Device or other IDs. This app may collect these data types. I paid for a basic subscription. I bought the Reuters app and will continue to use it after CNN basic expires."
+    },
+    {
+      "title": "CNN (@cnn) \u2022 Instagram photos and videos",
+      "url": "https://www.instagram.com/cnn",
+      "snippet": "23M followers \u00b7 328 following \u00b7 26548 posts \u00b7 @cnn: \u201cAsking the hard questions and bringing unique perspective from across the globe. This is CNN.\u201d"
+    },
+    {
+      "title": "Breaking News, Latest News and Videos | CNN",
+      "url": "https://www.cnn.com",
+      "snippet": "(Photo by Buda Mendes/Getty Images)](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1443327634-20260609091038558.jpg?c=16x9&q=h_270,w_480,c_fill) Buda Mendes/Getty Images](https://www.cnn.com/2026/06/09/sport/world-cup-best-group-stage-matches)[Wondering which games to watch at the World Cup? (Laura Oliverio/CNN)](https://media.cnn.com/api/v1/images/stellar/prod/251208-lo-wellness-psilocybintraumarelief-photo-229547-0003.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Laura Oliverio/CNN](https://www.cnn.com/2026/03/28/travel/psilocybin-retreats-united-states-wellness)[For Subscribers She tried therapy and medication, but this grandmother says psilocybin is what changed her life. This anniversary procession across the iconic bridge has been a tradition for decades.](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2269679977.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Spencer Platt/Getty Images](https://www.cnn.com/2026/05/16/us/religion-america-rededicate-250)[For Subscribers Religion is \u2018back in fashion\u2019 in America. *   [![Image 84: President Donald Trump talks to reporters about his proposed White House ballroom next to the worksite on May 19, 2026 in Washington, DC.](https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2277123894.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Chip Somodevilla/Getty Images](https://www.cnn.com/2026/05/20/politics/trump-ballroom-judgment-fund-taxpayer-money-analysis)[For Subscribers Who will pay for Trump\u2019s pet projects? *   [![Image 87: rendering](https://media.cnn.com/api/v1/images/stellar/prod/flight-1-20260519171653302.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Pan Am](https://www.cnn.com/travel/pan-am-returns-golden-age-aviation)[For Subscribers Can you bring a legendary airline back to life? ](https://media.cnn.com/api/v1/images/stellar/prod/1899winefr-julieglassberg033.jpg?c=16x9&q=h_144,w_256,c_fill) \u2022 For Subscribers Julie Glassberg/Redux for CNN](https://www.cnn.com/2026/02/06/style/domaine-de-la-romanee-conti-127-years-wine-opened-hnk-intl-dst)[For Subscribers He bought a 127-year-old bottle of wine. *   [![Image 157: 1Courtesy-Vidr-Photography.jpg](https://media.cnn.com/api/v1/images/stellar/prod/1courtesy-vidr-photography.jpg?c=16x9&q=h_438,w_780,c_fill) \u2022 For Subscribers Vidr Photography](https://www.cnn.com/travel/airplane-emoji-text-chance-encounters)[For Subscribers They felt a deep connection on a plane."
+    },
+    {
+      "title": "Why are many CNN architectures trained with an aspect ratio of 1 ...",
+      "url": "https://www.quora.com/Why-are-many-CNN-architectures-trained-with-an-aspect-ratio-of-1-e-g-images-of-size-256x256-or-32x32",
+      "snippet": "The 1x1 filter is used to reduce the number of output features thus reducing the computational cost while keeping the spatial dimension"
+    },
+    {
+      "title": "[PDF] A Deep Convolutional Neural Network-based Model for Aspect and ...",
+      "url": "https://arxiv.org/pdf/2405.19575",
+      "snippet": "This paper presents a novel Deep Convolutional Neural. Network (CNN)-based model tailored for aspect and polarity classification in Hausa"
+    },
+    {
+      "title": "Imbalanced aspect ratio of input in CNN - python - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/64739669/imbalanced-aspect-ratio-of-input-in-cnn",
+      "snippet": "Here, an input shape with ratio of 1:5 is used. After L8 , there cannot be any more convolutional layers as one side is 1."
+    },
+    {
+      "title": "Convolutional neural network - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+      "snippet": "# Convolutional neural network. | Neural networks \"Neural network (machine learning)\")  * Autoencoder * Deep learning * Feedforward neural network * Recurrent neural network   + LSTM   + GRU   + ESN   + reservoir computing * Boltzmann machine   + Restricted * GAN * Diffusion model * SOM * Convolutional neural network   + U-Net   + LeNet   + AlexNet   + DeepDream * Neural field   + Neural radiance field   + Physics-informed neural networks * Transformer \"Transformer (deep learning architecture)\")   + Vision * Mamba \"Mamba (deep learning architecture)\") * Spiking neural network * Memtransistor * Electrochemical RAM (ECRAM) |. A **convolutional neural network** (**CNN**) is a type of feedforward neural network that learns features via filter (or kernel \"Kernel (image processing)\")) optimization. Feedforward neural networks are usually fully connected networks, that is, each neuron in one layer \"Layer (deep learning)\") is connected to all neurons in the next layer \"Layer (deep learning)\")."
+    },
+    {
+      "title": "Correcting aspect ratio distortion of natural images by convolutional ...",
+      "url": "https://ieeexplore.ieee.org/document/7992894",
+      "snippet": "We propose a method to correct the aspect ratio distortion of images using convolutional neural network (CNN). The \u201caspect ratio\u201d, which is focused on this"
+    },
+    {
+      "title": "Double Embeddings and CNN-based Sequence Labeling for Aspect ...",
+      "url": "https://aclanthology.org/P18-2094",
+      "snippet": "This paper proposes a novel and yet simple CNN model employing two types of pre-trained embeddings for aspect extraction: general-purpose embeddings and domain"
+    },
+    {
+      "title": "Short Text Aspect-Based Sentiment Analysis Based on CNN + BiGRU",
+      "url": "https://www.mdpi.com/2076-3417/12/5/2707",
+      "snippet": "This paper describes the construction a short-text aspect-based sentiment analysis method based on Convolutional Neural Network (CNN) and Bidirectional Gating"
+    },
+    {
+      "title": "How CNN Works | Deep Learning Tutorial | Simplilearn - YouTube",
+      "url": "https://www.youtube.com/watch?v=Jy9-aGMB_TE",
+      "snippet": "... aspects, and hands-on modeling to develop algorithms. Those who ... Introduction to CNN 2. What is a convolutional neural network? 3"
+    },
+    {
+      "title": "CNN - Image Resizing VS Padding (keeping aspect ratio or not?)",
+      "url": "https://stackoverflow.com/questions/47697622/cnn-image-resizing-vs-padding-keeping-aspect-ratio-or-not",
+      "snippet": "According to Jeremy Howard, padding a big piece of the image (64x160 pixels) will have the following effect: The CNN will have to learn that"
+    },
+    {
+      "title": "CNN - Image Resizing VS Padding (keeping aspect ratio or not?)",
+      "url": "https://www.reddit.com/r/cs231n/comments/7ih3sz/cnn_image_resizing_vs_padding_keeping_aspect",
+      "snippet": "One idea would be to pass the aspect distortion through to the dense layer above the convolutions. That way it would be aware of the distortion."
+    },
+    {
+      "title": "Accuracy-Preserving CNN Pruning Method under Limited Data ...",
+      "url": "https://arxiv.org/html/2511.10861v1",
+      "snippet": "Section 3 presents our proposed LRP-based CNN pruning method that dynamically adjusts pruning rates and order based on small data. Section 4"
+    },
+    {
+      "title": "CNN Debuts New Graphics Package - ADWEEK",
+      "url": "https://www.adweek.com/tvnewser/cnn-debuts-new-graphics-package",
+      "snippet": "On TV sets that do not have a 16:9 aspect ratio, CNN now uses letter-boxing at the top and bottom of the screen, much as Fox News Channel does."
+    },
+    {
+      "title": "Tri-CNN: A Three Branch Model for Hyperspectral Image Classification",
+      "url": "https://www.mdpi.com/2072-4292/15/2/316",
+      "snippet": "We propose an HSI classification approach named Tri-CNN which is based on a multi-scale 3D-CNN and three-branch feature fusion."
+    },
+    {
+      "title": "Ever wondered how a CNN actually understands an image? This 4 ...",
+      "url": "https://www.instagram.com/p/DZSAKBPlI8d",
+      "snippet": "This 4-part visual cheat sheet shows exactly how they see images from raw pixels to object recognition that makes CNNs finally click."
+    },
+    {
+      "title": "Reshaping images for a CNN - Kaggle",
+      "url": "https://www.kaggle.com/questions-and-answers/210569",
+      "snippet": "Channels are dependent on type of image i.e. 3 for RGB, 1 for Grayscale and 4 for RGBA. I would suggest to try different range of resizing and observe the"
+    },
+    {
+      "title": "The 5 Dumbest Aspects of CNN's Trump Town Hall - Arc Digital",
+      "url": "https://www.arcdigital.media/p/the-5-dumbest-aspects-of-cnns-trump",
+      "snippet": "Here are five of the worst aspects from last night. (1) CNN's decision to allow an overwhelmingly pro-Trump audience. The decision to fill the"
+    },
+    {
+      "title": "CNN 5 Things - Podcast on CNN Podcasts",
+      "url": "https://www.cnn.com/audio/podcasts/5-things",
+      "snippet": "# [CNN Podcasts](/audio). * [CNN 5 Cosas](/audio/podcasts/5-cosas/episodes/d603cbe8-629e-11f1-ba04-b77999da4984). * [CNN Inside Politics](/audio/podcasts/inside-politics/episodes/81708882-b8ee-11f0-999e-23b52d175650). [One Thing: Inside the Turmoil at 60 Minutes](/audio/podcasts/5-things/episodes/1d8bf908-af7c-11f0-9be7-5b044b43310b) [CNN 5 Things](/audio/podcasts/5-things). [5 Good Things: The Superfans are Ready for the NBA Finals](/audio/podcasts/5-things/episodes/01f993f8-af72-11f0-8a77-b72dbb791222) [CNN 5 Things](/audio/podcasts/5-things). [Iran-US Talks Impasse, Au Pair Affair Murder Sentencing, \u2018Buffy\u2019 Star Dies and more](/audio/podcasts/5-things/episodes/fea5c15a-b047-11f0-9606-eb5903446bcf) [CNN 5 Things](/audio/podcasts/5-things). [Lebanon\u2019s President Criticizes Iran, Strong Jobs Report, Anthropic's Eerie Warning and more](/audio/podcasts/5-things/episodes/44748932-b048-11f0-94cd-f3c5d4639e70) [CNN 5 Things](/audio/podcasts/5-things). [$215 Million For Women's Health, Bondi Blames Blanche, Bolton Plea Deal and more](/audio/podcasts/5-things/episodes/8ab62266-b048-11f0-a682-8b88ece7a75f) [CNN 5 Things](/audio/podcasts/5-things). [Bondi\u2019s Epstein Hearing Transcript, Lawmakers Target \u2018Anti-Weaponization' Fund, Trump\u2019s Coal Investment and more](/audio/podcasts/5-things/episodes/fd28fe28-b047-11f0-9606-7f984edd92bb) [CNN 5 Things](/audio/podcasts/5-things). [Fmr. Nat'l Security Advisor Plea Deal, New Epstein Orbit Allegations, Missing American in Japan and more](/audio/podcasts/5-things/episodes/4438692a-b048-11f0-94cd-8f1fbffc1310) [CNN 5 Things](/audio/podcasts/5-things). [Reflecting Pool Update, Hostage Standoff Over, House Rebukes Trump and more](/audio/podcasts/5-things/episodes/8af67816-b048-11f0-a682-c33f2e993e82) [CNN 5 Things](/audio/podcasts/5-things). [House Vote on Iran, Ballroom Funding Update, Missing Banana Artwork and more](/audio/podcasts/5-things/episodes/1e9b4e48-af7c-11f0-9be7-b3c3847c4860) [CNN 5 Things](/audio/podcasts/5-things). [CNN Inside Iran, CA Hostages Released, George Santos Scandal and more](/audio/podcasts/5-things/episodes/43fbbafc-b048-11f0-94cd-8bafad51c8cc) [CNN 5 Things](/audio/podcasts/5-things)."
+    },
+    {
+      "title": "CNN 5 Things - Podcast - Apple Podcasts",
+      "url": "https://podcasts.apple.com/cv/podcast/cnn-5-things/id1436719991",
+      "snippet": "We bring you 5 stories that will get you up to speed and on with your day. Plus, 5 Good Things and One Thing on the weekends. ### Trump Booed at Knicks Game, LA Mayor's Race Set, Apple's New AI and more. CNN projects Nithya Raman will face incumbent, Karen Bass, in the LA mayor's race as four more states vote in primaries today. President Trump promises that a deal with Iran is close, again. The San Antonio Spurs hold off the New York Knicks in game 3 of the NBA finals. ### NYC Preps for NBA Finals, H1-B Visa Fee Voided, Apple\u2019s New Siri and more. Hear how some Knicks fans feel about President Donald Trump showing up to Game 3 of the NBA Finals. Plus, Apple\u2019s new Siri is getting a big AI upgrade. ### Iran-Israel Standoff, Trump at NBA Finals, Toledo Festival Shooter Manhunt and more. CNN exclusively speaks with Lebanon's leader about the impact of the US and Israel\u2019s war with Iran on Lebanon."
+    },
+    {
+      "title": "January 6 committee probes security failures as GOP counter ... - CNN",
+      "url": "https://www.cnn.com/2022/03/23/politics/security-failures-january-6-committee-blue-team",
+      "snippet": "More than 80 officials from law enforcement and federal agencies have testified to the House committee investigating the Capitol"
+    },
+    {
+      "title": "Whitewashing January 6th | CNN",
+      "url": "https://www.cnn.com/2026/01/06/us/video/ac360-kth-whitwashing-january-6th",
+      "snippet": "The White House website is officially re-writing the history of the January 6th attack on the Capitol. Anderson is Keeping Them Honest."
+    },
+    {
+      "title": "Analysis: 7 big political questions about the war with Iran | CNN Politics",
+      "url": "https://www.cnn.com/2026/03/09/politics/top-political-questions-iran-war",
+      "snippet": "# 7 big political questions about the war with Iran. The war with Iran is now beginning its second full week, with no signs of de-escalation or conclusion on the horizon. But as the fighting has raged in the Middle East, the political lines have been drawn in the US. Here are some of the biggest political questions about the war and what happens next. The war with Iran is different, and it\u2019s not clear how long it will last. Trump on Friday suggested the conclusion to the war would not be negotiated; rather, it would end only with Iran\u2019s \u201cunconditional surrender.\u201d (Iran has likewise said it has no interest in diplomacy.). All of which sounds a lot like this could drag on for a while \u2014 at least, to the extent Trump sticks to his demands. This war, like the previous Iran strikes and the Venezuela operation, is not popular."
+    },
+    {
+      "title": "Mysterious dark matter: New aspect revealed by Hubble images | CNN",
+      "url": "https://www.cnn.com/2020/09/11/world/dark-matter-theories-hubble-scn-trnd",
+      "snippet": "Dark matter, the invisible matter that provides structure for the universe, reveals itself through gravitational influence in galaxies."
+    },
+    {
+      "title": "Physically explainable CNN for SAR image classification",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0924271622001472",
+      "snippet": "8 visualizes the annotated ground truth, the test results of CNN, PGN classes, High-density residential area and Airport."
+    },
+    {
+      "title": "Image Classification with Convolutional Neural Networks (CNNs)",
+      "url": "https://www.youtube.com/watch?v=HGwBXDKFk9I",
+      "snippet": "... CNN for short). In this StatQuest, we walk through how Convolutional ... Neural Networks Part 8: Image Classification with Convolutional Neural"
+    },
+    {
+      "title": "5 things to know for Jan. 8: Minneapolis ICE shooting, Oil tankers ...",
+      "url": "https://www.cnn.com/2026/01/08/us/5-things-to-know-for-jan-8-minneapolis-ice-shooting-oil-tankers-seized-venezuela-food-preservatives-dangers-of-ai",
+      "snippet": "Jan. 8: Minneapolis ICE shooting, Oil tankers seized, Venezuela, Food preservatives, Dangers of AI produced by CNN's Andrew Torgan."
+    },
+    {
+      "title": "[PDF] Lecture 9: CNN Architectures - CS231n",
+      "url": "https://cs231n.stanford.edu/2021/slides/2021/lecture_9.pdf",
+      "snippet": "Transfer learn to your dataset Deep learning frameworks provide a \u201cModel Zoo\u201d of pretrained models so you don\u2019t need to train your own TensorFlow: https://github.com/tensorflow/models PyTorch: https://github.com/pytorch/vision 65 Fei-Fei Li, Ranjay Krishna, Danfei Xu Lecture 9 -April 27, 2021 CNN Architectures 66 Fei-Fei Li, Ranjay Krishna, Danfei Xu Lecture 9 -April 27, 2021 67 Review: LeNet-5 [LeCun et al., 1998] Conv filters were 5x5, applied at stride 1 Subsampling (Pooling) layers were 2x2 applied at stride 2 i.e. architecture is [CONV-POOL-CONV-POOL-FC-FC] Fei-Fei Li, Ranjay Krishna, Danfei Xu Lecture 9 -April 27, 2021 Review: Convolution 68 32 32 3 32x32x3 image 3x3x3 filter Padding: Preserve input spatial dimensions in output activations Stride: Downsample output activations Fei-Fei Li, Ranjay Krishna, Danfei Xu Lecture 9 -April 27, 2021 Review: Convolution 69 32 32 3 Convolution Layer activation maps 6 32 32 Each conv filter outputs a \u201cslice\u201d in the activation Fei-Fei Li, Ranjay Krishna, Danfei Xu Lecture 9 -April 27, 2021 Review: Pooling 70 1 1 2 4 5 6 7 8 3 2 1 0 1 2 3 4 Single depth slice x y max pool with 2x2 filters and stride 2 6 8 3 4 Fei-Fei Li, Ranjay Krishna, Danfei Xu Lecture 9 -April 27, 2021 Today: CNN Architectures 71 Case Studies -AlexNet -VGG -GoogLeNet -ResNet -DenseNet -MobileNets -NASNet -EfficientNet Also...."
+    },
+    {
+      "title": "CNN 10: The big stories of the day, explained in 10 minutes | CNN",
+      "url": "https://www.cnn.com/videos/cnn10/2024/02/21/ten-0222orig.cnn",
+      "snippet": "Today on CNN10, we take a closer look at some lesser known aspects of US border security. We begin with how US Customs and Border Protection uses artificial"
+    },
+    {
+      "title": "CNN 10 - Podcast on CNN Podcasts",
+      "url": "https://www.cnn.com/audio/podcasts/cnn-10",
+      "snippet": "# CNN. # CNN Podcasts. ## Explaining global news to a global audience: This is the mission of CNN 10, a 10-minute educational news show that appears as a daily digital video and audio podcast. CNN 10 serves a growing audience interested in compact on-demand news broadcasts ideal for explanation seekers on the go or in the classroom."
+    },
+    {
+      "title": "CNN 10 - YouTube",
+      "url": "https://www.youtube.com/cnn10",
+      "snippet": "Explaining global news to a global audience: This is the mission of CNN10, a 10-minute educational news show that appears as a daily digital video."
+    },
+    {
+      "title": "Television - CNN International Commercial",
+      "url": "https://commercial.cnn.com/tech-spec/television",
+      "snippet": "HD Aspect Ratio, 1920\u00d71080 (preferred), 1440\u00d71080, 1280\u00d7720. SD Aspect Ratio, 720\u00d7576, 720\u00d7486. Pillar boxed when displayed on HD feed. Audio, All major formats"
+    },
+    {
+      "title": "Combating AI-generated content ahead of the US election - YouTube",
+      "url": "https://www.youtube.com/watch?v=wDtJY0cfj8E",
+      "snippet": "Today on CNN 10, we start with President Biden's efforts to keep artificially generated images and videos from spreading misinformation"
+    },
+    {
+      "title": "CNN10 - 11/07/18 | CNN",
+      "url": "https://www.cnn.com/videos/cnn10/2018/11/07/ten-1107.cnn",
+      "snippet": "The U.S. Midterm Elections are front and center today, as we cover several aspects of the vote. The rise, fall, and rise again of the Segway"
+    },
+    {
+      "title": "Double Embeddings and CNN-based Sequence Labeling for Aspect ...",
+      "url": "https://arxiv.org/abs/1805.04601",
+      "snippet": "This paper proposes a novel and yet simple CNN model employing two types of pre-trained embeddings for aspect extraction: general-purpose embeddings and domain"
+    },
+    {
+      "title": "(a) Default Faster R-CNN anchors with aspect ratios 1:1 (green), 1:2 ...",
+      "url": "https://www.researchgate.net/figure/a-Default-Faster-R-CNN-anchors-with-aspect-ratios-11-green-12-blue-and-21_fig4_335238163",
+      "snippet": "(a) Default Faster R-CNN anchors with aspect ratios 1:1 (green), 1:2 (blue), and 2:1 (red). (b) Base anchor used in our implementation with aspect ratio 1:1."
+    },
+    {
+      "title": "Aspect 12 \u2014 Fractal Design",
+      "url": "https://www.fractal-design.com/products/fans/aspect/aspect-12",
+      "snippet": "Start / Products / Fans / Aspect / Aspect 12. # Aspect 12. Building on the core functionality of market favorites like Dynamic and Prisma, the Aspect series brings an exciting new aesthetic to the Fractal range of fans. Notable features include aerodynamic stator struts for lower turbulence, Trip Wire technology for enhanced blade efficiency, rifle bearings and built-in chaining support to simplify cable management. ## The aesthetic Aspect. The aerodynamic stator struts decrease turbulence and noise caused by flowing air. The Aspect frame offers aesthetics without compromising on performance. ## Rifle bearings. More efficient than standard sleeve bearings. ### Minimalistic nozzle frame The Aspect frame offers aesthetics without compromising on performance. ### Trip Wire Technology Introducing a micro-turbulent layer for enhanced blade efficiency. Introducing a micro-turbulent layer for enhanced blade efficiency. ### Chain feature Simplify cable management by using the Aspect chain feature for multiple units. Simplify cable management by using the Aspect chain feature for multiple units."
+    },
+    {
+      "title": "Aspect 12 ARGB Review: Its the RGB fan in the Torrent PC Case",
+      "url": "https://www.youtube.com/watch?v=3hVMgbYvM8k",
+      "snippet": "Link: https://amzn.to/3O5crc8 This video has been sitting in que for quite sometime mean while the whole EK thing happened."
+    },
+    {
+      "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8010506",
+      "snippet": "doi: 10.3390/brainsci10020084 [[DOI](https://doi.org/10.3390/brainsci10020084)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7071616/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32033462/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Brain%20Sci&title=A%20deep%20siamese%20convolution%20neural%20network%20for%20multi-class%20classification%20of%20Alzheimer%20disease&author=Mehmood%20A&author=Maqsood%20M&author=Bashir%20M&author=Shuyuan%20Y&volume=10&issue=2&publication_year=2020&pages=84&pmid=32033462&doi=10.3390/brainsci10020084&)]. doi: 10.3390/jimaging6110121 [[DOI](https://doi.org/10.3390/jimaging6110121)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC8321208/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34460565/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Imaging&title=Deep%20learning%20in%20selected%20cancers%E2%80%99%20image%20analysis%E2%80%94a%20survey&author=Debelee%20TG&author=Kebede%20SR&author=Schwenker%20F&author=Shewarega%20ZM&volume=6&issue=11&publication_year=2020&pages=121&pmid=34460565&doi=10.3390/jimaging6110121&)]. doi: 10.1016/j.compmedimag.2018.11.003 [[DOI](https://doi.org/10.1016/j.compmedimag.2018.11.003)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30594745/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Comput%20Med%20Imaging%20Gr&title=Patch-based%20system%20for%20classification%20of%20breast%20histology%20images%20using%20deep%20learning&author=Roy%20K&author=Banik%20D&author=Bhattacharjee%20D&author=Nasipuri%20M&volume=71&publication_year=2019&pages=90-103&pmid=30594745&doi=10.1016/j.compmedimag.2018.11.003&)]. doi: 10.3390/s20164373 [[DOI](https://doi.org/10.3390/s20164373)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7472736/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32764398/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Sensors&title=Breast%20cancer%20histopathology%20image%20classification%20using%20an%20ensemble%20of%20deep%20learning%20models&author=Hameed%20Z&author=Zahia%20S&author=Garcia-Zapirain%20B&author=Javier%20Aguirre%20J&author=Mar%C3%ADa%20Vanegas%20A&volume=20&issue=16&publication_year=2020&pages=4373&pmid=32764398&doi=10.3390/s20164373&)]. doi: 10.1016/j.ijmedinf.2020.104284 [[DOI](https://doi.org/10.1016/j.ijmedinf.2020.104284)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7510591/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32992136/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Med%20Inform&title=Improving%20the%20performance%20of%20CNN%20to%20predict%20the%20likelihood%20of%20COVID-19%20using%20chest%20X-ray%20images%20with%20preprocessing%20algorithms&author=Heidari%20M&author=Mirniaharikandehei%20S&author=Khuzani%20AZ&author=Danala%20G&author=Qiu%20Y&volume=144&publication_year=2020&pages=104284&pmid=32992136&doi=10.1016/j.ijmedinf.2020.104284&)]. doi: 10.1016/j.asoc.2020.106580 [[DOI](https://doi.org/10.1016/j.asoc.2020.106580)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7385069/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32837453/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Appl%20Soft%20Comput&title=A%20novel%20medical%20diagnosis%20model%20for%20COVID-19%20infection%20detection%20based%20on%20deep%20features%20and%20Bayesian%20optimization&author=Nour%20M&author=C%C3%B6mert%20Z&author=Polat%20K&volume=97&publication_year=2020&pages=106580&pmid=32837453&doi=10.1016/j.asoc.2020.106580&)]. doi: 10.1109/TRPMS.2018.2890359 [[DOI](https://doi.org/10.1109/TRPMS.2018.2890359)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC8553020/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34722958/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=IEEE%20Trans%20Radiat%20Plasma%20Med%20Sci&title=Deep%20learning-based%20image%20segmentation%20on%20multimodal%20medical%20imaging&author=Guo%20Z&author=Li%20X&author=Huang%20H&author=Guo%20N&author=Li%20Q&volume=3&issue=2&publication_year=2019&pages=162-169&pmid=34722958&doi=10.1109/TRPMS.2018.2890359&)]. doi: 10.1007/s13246-020-00865-4 [[DOI](https://doi.org/10.1007/s13246-020-00865-4)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7118364/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32524445/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Phys%20Eng%20Sci%20Med&title=COVID-19%3A%20automatic%20detection%20from%20X-ray%20images%20utilizing%20transfer%20learning%20with%20convolutional%20neural%20networks&author=Apostolopoulos%20ID&author=Mpesiana%20TA&volume=43&issue=2&publication_year=2020&pages=635-640&pmid=32524445&doi=10.1007/s13246-020-00865-4&)]. doi: 10.1016/j.compbiomed.2020.103869 [[DOI](https://doi.org/10.1016/j.compbiomed.2020.103869)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7305745/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32658740/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Comput%20Biol%20Med&title=CovXNet%3A%20a%20multi-dilation%20convolutional%20neural%20network%20for%20automatic%20COVID-19%20and%20other%20pneumonia%20detection%20from%20chest%20X-ray%20images%20with%20transferable%20multi-receptive%20feature%20optimization&author=Mahmud%20T&author=Rahman%20MA&author=Fattah%20SA&volume=122&publication_year=2020&pages=103869&pmid=32658740&doi=10.1016/j.compbiomed.2020.103869&)]. doi: 10.1016/j.chaos.2020.110122 [[DOI](https://doi.org/10.1016/j.chaos.2020.110122)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7357532/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32834634/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Chaos%20Solitons%20Fractals&title=Convolutional%20capsnet%3A%20a%20novel%20artificial%20neural%20network%20approach%20to%20detect%20COVID-19%20disease%20from%20X-ray%20images%20using%20capsule%20networks&author=Toraman%20S&author=Alakus%20TB&author=Turkoglu%20I&volume=140&publication_year=2020&pages=110122&pmid=32834634&doi=10.1016/j.chaos.2020.110122&)]. doi: 10.1109/JBHI.2020.3027566 [[DOI](https://doi.org/10.1109/JBHI.2020.3027566)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32991296/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=IEEE%20J%20Biomed%20Health%20Inform&title=Attention-guided%20multi-branch%20convolutional%20neural%20network%20for%20mitosis%20detection%20from%20histopathological%20images&author=Lei%20H&author=Liu%20S&author=Elazab%20A&author=Lei%20B&volume=25&issue=2&publication_year=2020&pages=358-370&pmid=32991296&doi=10.1109/JBHI.2020.3027566&)]. doi: 10.1007/s11517-020-02175-z [[DOI](https://doi.org/10.1007/s11517-020-02175-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32445109/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Biol%20Eng%20Comput&title=Maskmitosis%3A%20a%20deep%20learning%20framework%20for%20fully%20supervised%2C%20weakly%20supervised%2C%20and%20unsupervised%20mitosis%20detection%20in%20histopathology%20images&author=Sebai%20M&author=Wang%20X&author=Wang%20T&volume=58&publication_year=2020&pages=1603-1623&pmid=32445109&doi=10.1007/s11517-020-02175-z&)]. doi: 10.3390/jcm9030749 [[DOI](https://doi.org/10.3390/jcm9030749)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7141212/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32164298/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Clin%20Med&title=Artificial%20intelligence-based%20mitosis%20detection%20in%20breast%20cancer%20histopathology%20images%20using%20faster%20R-CNN%20and%20deep%20CNNs&author=Mahmood%20T&author=Arsalan%20M&author=Owais%20M&author=Lee%20MB&author=Park%20KR&volume=9&issue=3&publication_year=2020&pages=749&pmid=32164298&doi=10.3390/jcm9030749&)]. doi: 10.1016/j.media.2020.101813 [[DOI](https://doi.org/10.1016/j.media.2020.101813)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC7725956/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33049577/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Image%20Anal&title=Deep%20neural%20network%20models%20for%20computational%20histopathology%3A%20a%20survey&author=Srinidhi%20CL&author=Ciga%20O&author=Martel%20AL&volume=67&publication_year=2020&pages=101813&pmid=33049577&doi=10.1016/j.media.2020.101813&)]. doi: 10.1016/j.compmedimag.2019.101673 [[DOI](https://doi.org/10.1016/j.compmedimag.2019.101673)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31635910/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Comput%20Med%20Imaging%20Gr&title=Convolutional%20neural%20networks%20for%20multi-class%20brain%20disease%20detection%20using%20MRI%20images&author=Talo%20M&author=Yildirim%20O&author=Baloglu%20UB&author=Aydin%20G&author=Acharya%20UR&volume=78&publication_year=2019&pages=101673&pmid=31635910&doi=10.1016/j.compmedimag.2019.101673&)]. doi: 10.1177/1352458519856843 [[DOI](https://doi.org/10.1177/1352458519856843)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6908772/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31190607/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Mult%20Scler%20J&title=Brain%20and%20lesion%20segmentation%20in%20multiple%20sclerosis%20using%20fully%20convolutional%20neural%20networks%3A%20a%20large-scale%20study&author=Gabr%20RE&author=Coronado%20I&author=Robinson%20M&author=Sujit%20SJ&author=Datta%20S&volume=26&issue=10&publication_year=2020&pages=1217-1226&pmid=31190607&doi=10.1177/1352458519856843&)]. doi: 10.1007/s10278-017-9983-4 [[DOI](https://doi.org/10.1007/s10278-017-9983-4)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC5537095/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28577131/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Digit%20Imaging&title=Deep%20learning%20for%20brain%20MRI%20segmentation%3A%20state%20of%20the%20art%20and%20future%20directions&author=Akkus%20Z&author=Galimzianova%20A&author=Hoogi%20A&author=Rubin%20DL&author=Erickson%20BJ&volume=30&issue=4&publication_year=2017&pages=449-459&pmid=28577131&doi=10.1007/s10278-017-9983-4&)]. doi: 10.1016/j.neuroimage.2017.07.008 [[DOI](https://doi.org/10.1016/j.neuroimage.2017.07.008)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6036629/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28705497/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=NeuroImage&title=Quicksilver%3A%20fast%20predictive%20image%20registration%E2%80%94a%20deep%20learning%20approach&author=Yang%20X&author=Kwitt%20R&author=Styner%20M&author=Niethammer%20M&volume=158&publication_year=2017&pages=378-396&pmid=28705497&doi=10.1016/j.neuroimage.2017.07.008&)]. doi: 10.3390/s19020350 [[DOI](https://doi.org/10.3390/s19020350)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6359710/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30654569/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Sensors&title=Real-time%20underwater%20image%20recognition%20with%20FPGA%20embedded%20system%20for%20convolutional%20neural%20network&author=Zhao%20M&author=Hu%20C&author=Wei%20F&author=Wang%20K&author=Wang%20C&volume=19&issue=2&publication_year=2019&pages=350&pmid=30654569&doi=10.3390/s19020350&)]."
+    },
+    {
+      "title": "COLD-12: A multi-level feature extraction hybrid CNN Model for ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2773186325000532",
+      "snippet": "This study aims to provide an up-to-date approach to diagnosing diseases of cotton leaves using advanced DL (Deep Learning) that is accessible and actionable"
+    },
+    {
+      "title": "Every aspect of American life is getting more expensive - CNN",
+      "url": "https://www.cnn.com/2021/07/13/economy/rising-prices-buying-a-car",
+      "snippet": "There's no escaping it: Prices are rising across the board, including all the essentials \u2013 food, clothing and shelter."
+    },
+    {
+      "title": "CNN Student News - 2/11/13",
+      "url": "https://www.cnn.com/videos/education/2013/02/10/sn-0211.cnn",
+      "snippet": "A massive blizzard hits the U.S. Northeast, we explore the financial aspects of New York Fashion Week, and a Japanese chef dishes up dirt"
+    },
+    {
+      "title": "5 things to know for May 13: Price of war, drug cartels, hantavirus worries, Trump-Xi meeting, ICE rebrand | CNN",
+      "url": "https://www.cnn.com/2026/05/13/us/5-things-to-know-for-may-13-price-of-war-drug-cartels-hantavirus-worries-trump-xi-meeting-ice-rebrand",
+      "snippet": "# 5 things to know for May 13: Price of war, drug cartels, hantavirus worries, Trump-Xi meeting, ICE rebrand. President Donald Trump is not giving up on his idea to add a 51st state. **Here\u2019s what else you need to know to get up to speed and on with your day.**. Ford prepares for a mission supporting US operations in the war with Iran. The Iran war has cost the US $29 billion so far \u2014 an estimate that\u2019s higher than the $25 billion figure the Pentagon provided to Congress just two weeks ago. The CIA is escalating a secret war on drug cartels with deadly operations inside Mexico, CNN reported Tuesday. President Trump has arrived in China to begin a multi-day state visit that carries global consequences, as the world\u2019s two largest economies frame their trade relationship \u2014 and the tone of their rivalry. He\u2019s teased the idea repeatedly on social media and in interviews, leaning into a softer acronym for one of the administration\u2019s hardest-edged agencies."
+    },
+    {
+      "title": "5 things to know for Oct. 14: Middle East, SpaceX, Alaska typhoon ...",
+      "url": "https://www.cnn.com/2025/10/14/us/5-things-to-know-for-oct-14-middle-east-spacex-alaska-typhoon-tsa-checkpoints-tariff-threats",
+      "snippet": "In a rare show of acknowledgment, former President Joe Biden commended President Donald Trump on Monday for helping broker the Gaza"
+    },
+    {
+      "title": "CNN Explainer - Polo Club of Data Science",
+      "url": "https://poloclub.github.io/cnn-explainer",
+      "snippet": "An interactive visualization system designed to help non-experts learn about Convolutional Neural Networks (CNNs)."
+    },
+    {
+      "title": "April 15, 2026: Latest news on the Trump administration | CNN Politics",
+      "url": "https://www.cnn.com/2026/04/15/politics/live-news/trump-administration-news",
+      "snippet": "\u2022 **Push to extend surveillance law:** House Republican leaders are still negotiating with their own members to wrangle enough support before holding a vote to extend Section 702 of the Foreign Intelligence Surveillance Act, a critical foreign surveillance program for the government. GOP Rep. Anna Paulina Luna said on X Wednesday that the Senate \u201chas its own trash to take out\u201d and called on Senate Majority Leader John Thune to \u201clook into the allegations against one of your Senators,\u201d though she did not specify what or who she was referring to in the post. Asked later if he had heard from Luna\u2019s staff, Thune said, \u201clet me get back to you.\u201d Asked what he would do with any information, he said, \u201cWell, I\u2019m sure refer to the proper people.\u201d. CNN has reached out to Luna\u2019s office to ask who she is referring to and if they\u2019ve been in contact yet with Thune\u2019s staff."
+    },
+    {
+      "title": "5 things to know for August 15: DC, Alaska summit, Gerrymandering, ERs, Homelessness | CNN",
+      "url": "https://www.cnn.com/2025/08/15/us/5-things-to-know-for-august-15-dc-alaska-summit-gerrymandering-ers-homelessness",
+      "snippet": "# 5 things to know for August 15: DC, Alaska summit, Gerrymandering, ERs, Homelessness. **Here\u2019s what else you need to know to get up to speed and on with your day.**. Last night, Attorney General Pam Bondi ordered DC\u2019s mayor and police department to accept Terry Cole, the head of the DEA, as the district\u2019s \u201cemergency police commissioner\u201d and give him full control of the department during the federal takeover. But the mayor pushed back on Bondi\u2019s command, posting on social media: \u201cThere is no statute that conveys the District\u2019s personnel authority to a federal official.\u201d DC Attorney General Brian Schwalb also reviewed Bondi\u2019s order and declared it illegal after determining that the Home Rule Act does not give President Trump the authority to remove or replace the chief of police or alter the MPD chain of command. In a letter to DC Police Chief Pamela Smith, Schwalb wrote, \u201cIt is my opinion that the Bondi order is unlawful, and that you are not legally obligated to follow it.\u201d."
+    },
+    {
+      "title": "Heuristic Method for Minimizing Model Size of CNN by Combining ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9371397",
+      "snippet": "# Heuristic Method for Minimizing Model Size of CNN by Combining Multiple Pruning Techniques. We use network slimming for the structured pruning method and deep compression for the unstructured one. In the best case of the VGGNet, our method results in a 13\u00d7 reduction ratio in the model size, and also gives a 15\u00d7 reduction ratio regarding the pruning time compared with the brute-force search method. This will achieve the best reduction ratio regarding the parameters of the CNN models.We have developed an algorithm that achieves a better compression ratio than the individual usage of the structured and unstructured pruning methods under a target accuracy.We have shown the efficiency of our proposed method according to evaluations with five actual CNN models and validated the correctness of the algorithm.We also optimized our proposed algorithm to require significantly less computational time to find the best compression ratio compared to the case when we apply brute-force search algorithm."
+    },
+    {
+      "title": "Aspect-Based Sentiment Analysis Approach with CNN - IEEE Xplore",
+      "url": "https://ieeexplore.ieee.org/document/8752857",
+      "snippet": "This study uses an existing method of Convolution Neural Network (CNN) method, which was introduced again by Alex K. The study by Alex K reduces the error rate"
+    },
+    {
+      "title": "A Patch-Based CNN Built on the VGG-16 Architecture for Real-Time ...",
+      "url": "https://www.mdpi.com/2071-1050/14/16/10024",
+      "snippet": "Liveness Detection. A patch-based CNN that was built on the VGG-16 architecture with a deep aspect was proposed for liveness detection to improve security."
+    },
+    {
+      "title": "Performance Analysis of State-of-the-Art CNN Architectures for LUNA16 - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9227226",
+      "snippet": "# Performance Analysis of State-of-the-Art CNN Architectures for LUNA16. This study focuses on the intrinsic various CNN architectures: LeNet, AlexNet, VGG16, ResNet-50, and Inception-V1, which have been scrutinized and compared with each other for the detection of lung cancer using publicly available LUNA16 datasets. The experimental results showed that the CNN AlexNet architecture with the SGD optimizer achieved the highest validation accuracy for CT lung cancer with an accuracy of 97.42%, misclassification rate of 2.58%, 97.58% sensitivity, 97.25% specificity, 97.58% positive predictive value, 97.25% negative predictive value, false omission rate of 2.75%, and F1 score of 97.58%. AlexNet with the SGD optimizer was the best and outperformed compared to the other state-of-the-art CNN architectures. Another study [23] presented a hybrid version of a convolutional neural network for the classification of pulmonary nodules based on LeNet and AlexNet. The hybrid framework used LeNet\u2019s layers and parameters of AlexNet. A total number of 1018 CT images was obtained from the LIDC-IDRI dataset to train and evaluate the agile convolutional neural network."
+    },
+    {
+      "title": "VGG16 | CNN model",
+      "url": "https://www.geeksforgeeks.org/computer-vision/vgg-16-cnn-model",
+      "snippet": "*   [Satellite Image Processing 2 min read](https://www.geeksforgeeks.org/computer-vision/satellite-image-processing/). *   [Image Formats 5 min read](https://www.geeksforgeeks.org/techtips/image-formats/). *   [Image Enhancement Techniques using OpenCV - Python 15+ min read](https://www.geeksforgeeks.org/machine-learning/image-enhancement-techniques-using-opencv-python/). *   [Image Classification using CNN 3 min read](https://www.geeksforgeeks.org/machine-learning/image-classifier-using-cnn/). *   [ML | Introduction to Strided Convolutions 2 min read](https://www.geeksforgeeks.org/machine-learning/ml-introduction-to-strided-convolutions/). *   [Dilated Convolution 5 min read](https://www.geeksforgeeks.org/machine-learning/dilated-convolution/). *   [Continuous Kernel Convolution 6 min read](https://www.geeksforgeeks.org/machine-learning/continous-kernel-convolution/). *   [Introduction to Pooling Layer in CNN 4 min read](https://www.geeksforgeeks.org/deep-learning/introduction-to-pooling-layer-cnn/). *   [Introduction to Padding 3 min read](https://www.geeksforgeeks.org/machine-learning/cnn-introduction-to-padding/). *   [Convolutional Neural Network (CNN) Architectures 11 min read](https://www.geeksforgeeks.org/machine-learning/convolutional-neural-network-cnn-architectures/). *   [Understanding GoogLeNet Model - CNN Architecture 3 min read](https://www.geeksforgeeks.org/machine-learning/understanding-googlenet-model-cnn-architecture/). *   [Image Recognition with Mobilenet 4 min read](https://www.geeksforgeeks.org/machine-learning/image-recognition-with-mobilenet/). *   [VGG-16 | CNN model 4 min read](https://www.geeksforgeeks.org/computer-vision/vgg-16-cnn-model/). *   [How Autoencoders works ?6 min read](https://www.geeksforgeeks.org/deep-learning/how-autoencoders-works/). *   [Deep Convolutional GAN with Keras 6 min read](https://www.geeksforgeeks.org/machine-learning/deep-convolutional-gan-with-keras/). *   [R-CNN - Region-Based Convolutional Neural Networks 8 min read](https://www.geeksforgeeks.org/machine-learning/r-cnn-region-based-cnns/). *   [Deep Face Recognition 8 min read](https://www.geeksforgeeks.org/machine-learning/deep-face-recognition/). *   [Image Segmentation Using U-Net 5 min read](https://www.geeksforgeeks.org/deep-learning/image-segmentation-using-u-net/). *   [40+ Top Computer Vision Projects [2025 Updated]4 min read](https://www.geeksforgeeks.org/computer-vision/computer-vision-projects/). ![Image 9](https://www.geeksforgeeks.org/computer-vision/vgg-16-cnn-model/)."
+    },
+    {
+      "title": "Why Training your CNN with 16 Bit Images isn't Working | Towards Data Science",
+      "url": "https://towardsdatascience.com/why-training-your-cnn-with-16-bit-images-isnt-working-e91da350c49d",
+      "snippet": "# Why Training your CNN with 16 Bit Images isn\u2019t Working. If you\u2019ve trained neural nets on large amounts of data, especially images, you\u2019ll know that you have to pass the images in batches to your network for training, because the amount of total data is larger than your computer can load into its working memory at one time. However, I was eventually able to track down in some github issues threads that TensorFlow is not currently set up to handle 16 bit RBG images, and it would attempt to compress the pixel values contained in the first channel of my images down to be between 0 and 255, the allowable values for 8 bit images, instead of retaining the prepared high resolution 16 bit pixel values between 0 and 65535. This information may be useful in other machine learning applications, but for training with a CNN, I was happy with only the pixel data, and what\u2019s more is Tensorflow *can* handle 16 bit grayscale images."
+    },
+    {
+      "title": "5 things to know for Jan. 16: Minneapolis protests, Greenland ... - CNN",
+      "url": "https://www.cnn.com/2026/01/16/us/5-things-to-know-for-jan-16-minneapolis-protests-greenland-takeover-nobel-peace-prize-flu-season-iran-unrest",
+      "snippet": "5 things to know for Jan. 16: Minneapolis protests, Greenland takeover, Nobel Peace Prize, Flu season, Iran unrest. By."
+    },
+    {
+      "title": "CNN10 - 05/17/17 | CNN",
+      "url": "https://www.cnn.com/videos/cnn10/2017/05/16/ten-0517.cnn",
+      "snippet": "A debate concerning the U.S. president, sensitive intelligence, and Russia is our first story today, and it's followed by a report on Iran's"
+    },
+    {
+      "title": "5 things to know for Nov. 17: Epstein files, Air travel, Immigration blitz ...",
+      "url": "https://www.cnn.com/2025/11/17/us/5-things-to-know-for-nov-17-epstein-files-air-travel-immigration-blitz-venezuela-ukraine",
+      "snippet": "The US government recently stopped minting pennies due to rising production costs. Economists say the nickel could be next as officials"
+    },
+    {
+      "title": "An Empirical Study on Lightweight CNN Models for Efficient ... - MDPI",
+      "url": "https://www.mdpi.com/2071-1050/16/17/7607",
+      "snippet": "This research empirically develops a lightweight convolutional neural network (CNN) model by exploring models utilising various grayscale image resolutions."
+    },
+    {
+      "title": "CNN's Fareed Zakaria says Iran made a 'foolish mistake' by ...",
+      "url": "https://www.facebook.com/cnn/videos/cnns-fareed-zakaria-says-iran-made-a-foolish-mistake-by-conducting-retaliatory-s/865685169776169",
+      "snippet": "The gulf states house many US- aligned weapons systems or platforms, and the media have shown that those are being targeted. 3mo. 17. Profile"
+    },
+    {
+      "title": "Controlled CNN-based Sequence Labeling for Aspect Extraction",
+      "url": "https://arxiv.org/abs/1905.06407",
+      "snippet": "This paper focuses on supervised aspect extraction using a modified CNN called controlled CNN (Ctrl). The modified CNN has two types of control modules."
+    },
+    {
+      "title": "CNN-News18 Will Get You The Most Accurate And Real Time Data ...",
+      "url": "https://www.youtube.com/watch?v=8gTeHp-ZLRM",
+      "snippet": "... Expert Analysis. 452 views \u00b7 1 year ago. #MaharashtraElection2024 #ResultsWithNews18 #JharkhandAssemblyPolls2024 ...more. CNN-News18. 10.7M."
+    },
+    {
+      "title": "CNN's Kasie Hunt looks at the major cultural impact of the iPhone 19 ...",
+      "url": "https://www.facebook.com/cnn/videos/cnns-kasie-hunt-looks-at-the-major-cultural-impact-of-the-iphone-19-years-after-/1781393899200321",
+      "snippet": "It's not the device itself, it's the social media/Internet aspect. \ufffc. 5mo. 32. Profile photo of Charles. Charles Robins. Aaron Nelson sigh and"
+    },
+    {
+      "title": "Real-Time Face Mask Detection Using CNN in Covid-19 Aspect ...",
+      "url": "https://www.springerprofessional.de/en/real-time-face-mask-detection-using-cnn-in-covid-19-aspect/20310750",
+      "snippet": "The proposed system, which employs OpenCV, MobileNetV2, Keras, and Python, is capable of detecting multiple faces and classifying whether they are wearing masks"
+    },
+    {
+      "title": "Photos this week: March 12-19, 2026 - CNN",
+      "url": "https://www.cnn.com/2026/03/19/world/gallery/photos-this-week-march-12-march-19",
+      "snippet": "Take a look at 38 photos of the week from March 12 to March 19."
+    },
+    {
+      "title": "Contour-enhanced attention CNN for CT-based COVID-19 ... - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8767763",
+      "snippet": "In this research, a Contour-aware Attention Decoder CNN has been proposed to precisely segment COVID-19 infected tissues in a very effective way."
+    },
+    {
+      "title": "Aspect issues voice recognition application",
+      "url": "https://edition.cnn.com/2001/TECH/industry/10/20/aspect.fingerprint.idg/index.html",
+      "snippet": "(IDG) -- Aspect Communications has detailed Version 6.0 of the Aspect Customer Self-Service application, which features the ability to identify"
+    },
+    {
+      "title": "24 Hour Media and War: 20 years of 'the CNN Effect'",
+      "url": "https://www.youtube.com/watch?v=XLIR_hT9m0I",
+      "snippet": "The 1991 Gulf War ushered in a new era of reporting 24-hour news pioneer CNN brought real-time video of faraway battles into living rooms"
+    },
+    {
+      "title": "What is a Convolutional Neural Network (CNN)? - AI21 Labs",
+      "url": "https://www.ai21.com/glossary/foundational-llm/convolutional-neural-network",
+      "snippet": "A convolutional neural network (CNN) is a specialized type of neural network used in deep learning to process visual data."
+    },
+    {
+      "title": "5 things to know for May 21: AI, compensation fund, Iran\u2019s weapons, California wildfires, food preservatives | CNN",
+      "url": "https://www.cnn.com/2026/05/21/us/5-things-to-know-for-may-21-ai-compensation-fund-irans-weapons-california-wildfires-food-preservatives",
+      "snippet": "# 5 things to know for May 21: AI, compensation fund, Iran\u2019s weapons, California wildfires, food preservatives. What comes next for one of TV\u2019s biggest personalities is an open question as others across the industry try to navigate the fragile world of network comedy.Write a short intro with link to story. **Here\u2019s what else you need to know to get up to speed and on with your day.**. President Donald Trump speaks to reporters as he leaves the White House on May 12, 2026. Amid those concerns, the White House could issue an executive order as soon as today that would push for a government review of new AI models before they\u2019re released publicly. The Trump administration has created a nearly $1.8 billion fund to compensate people who claim they faced political persecution. A massive blaze that officials say was \u201chuman-caused\u201d has scorched nearly a third of Santa Rosa Island in Channel Islands National Park, threatening a fragile ecosystem that is home to dozens of rare plants and animals \u2014 including some found nowhere else on Earth."
+    },
+    {
+      "title": "CNN 5 21 26 - YouTube",
+      "url": "https://www.youtube.com/watch?v=P79igwdjKwU",
+      "snippet": "Discussing with Sara Sidner of CNN reports of Iran reconstitution its weapons stockpile more quickly than anticipated, tense discussions"
+    },
+    {
+      "title": "An Efficient CNN-Based Deep Learning Model to Detect Malware ...",
+      "url": "https://www.mdpi.com/1424-8220/21/19/6346",
+      "snippet": "In this article, a new deep learning model (CNN-DMA) is proposed to detect malware attacks based on a classifier\u2014Convolution Neural Network (CNN)"
+    },
+    {
+      "title": "5 things to know for Jan. 22: Immigration crackdown, Davos, Winter ...",
+      "url": "https://www.cnn.com/2026/01/22/us/5-things-to-know-for-jan-22-immigration-crackdown-davos-winter-storm-jack-smith-uvalde-officer-trial",
+      "snippet": "5 things to know for Jan. 22: Immigration crackdown, Davos, Winter storm, Jack Smith, Uvalde officer trial ... Former first lady Michelle Obama"
+    },
+    {
+      "title": "This group is fighting to bring back the night sky | August 22, 2025",
+      "url": "https://www.youtube.com/watch?v=2oMTXbUKrQk",
+      "snippet": "This group is fighting to bring back the night sky | August 22, 2025\nCNN 10\n1150000 subscribers\n892 likes\n83915 views\n22 Aug 2025\nToday on CNN10: We get the latest on TikTok's legal troubles, and why the popular social media app could have a bigger impact on mental health than we think. Then, we get an update on Hurricane Erin's ongoing impact on the US East Coast. We'll also get a special look at a group fighting to keep the night sky dark in an effort to help protect wildlife. All this and more on today's CNN10!\n871 comments\n"
+    },
+    {
+      "title": "Simple explanation of convolutional neural network - YouTube",
+      "url": "https://www.youtube.com/watch?v=zfiSAzpy9NM",
+      "snippet": "Simple explanation of convolutional neural network | Deep Learning Tutorial 23 (Tensorflow & Python) \u00b7 Comments."
+    },
+    {
+      "title": "5 things to know for Sept. 23: Autism announcement, UN General ...",
+      "url": "https://www.cnn.com/2025/09/23/us/5-things-to-know-for-sept-23-autism-announcement-un-general-assembly-hurricane-gabrielle-artificial-intelligence-drones",
+      "snippet": "5 things to know for Sept. 23: Autism announcement, UN General Assembly, Hurricane Gabrielle, Artificial intelligence, Drones ... Should older"
+    },
+    {
+      "title": "Attention-based CNN and BiLSTM hybrid Model for Aspect-level ...",
+      "url": "https://ieeexplore.ieee.org/document/9788647",
+      "snippet": "CNN is used to extract the feature of aspect words, and it is fused with processed by Bi-LSTM. The attention mechanism captures the sentiment information of"
+    },
+    {
+      "title": "F23 Recitation 5: CNN Basics and Backprop - YouTube",
+      "url": "https://www.youtube.com/watch?v=5OWaaQ7c774",
+      "snippet": "F23 Recitation 5: CNN Basics and Backprop. 503 views \u00b7 2 years ago ...more. Carnegie Mellon University Deep Learning. 28.5K. Subscribe."
+    },
+    {
+      "title": "A Multiple-Aspect Optimal CNN Accelerator in Top1 Accuracy ...",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025ICAL...24..349H/abstract",
+      "snippet": "These accelerators for low-bit or mixed-bit CNNS tend to achieve good results in only one aspect, such as performance, power efficiency, or Top1 accuracy, and"
+    },
+    {
+      "title": "CNN's Jake Tapper breaks down the past 24 hours of President ...",
+      "url": "https://www.tiktok.com/@cnn/video/7597734385198091533",
+      "snippet": "9110 Likes, 296 Comments. TikTok video from CNN (@cnn): \u201cCNN's Jake Tapper breaks down the past 24 hours of President Trump's first"
+    },
+    {
+      "title": "Bond 25: CNN 'No Time to Die' Special (TV Special 2021 ... - IMDb",
+      "url": "https://m.imdb.com/title/tt15790528/technical?ref_=tt_spec_sm",
+      "snippet": "Bond 25: CNN 'No Time to Die' Special \u00b7 Runtime. 25m \u00b7 Color. Color \u00b7 Black and White \u00b7 Aspect ratio. 16 : 9 \u00b7 Negative Format. Digital \u00b7 Printed Film Format."
+    },
+    {
+      "title": "August 25, 2025: Trump administration news | CNN Politics",
+      "url": "https://www.cnn.com/politics/live-news/trump-administration-news-08-25-25",
+      "snippet": "\u2022 **Deportation push:** Meanwhile, a federal judge said she will order that Kilmar Abrego Garcia, whose case has served as a flashpoint in the debate over Trump\u2019s deportation push, must stay in the US while she weighs a new legal challenge to the administration\u2019s plans to quickly deport him to Uganda. South Korea's leader gifted President Donald Trump and the US first lady cowboy hats on Monday. South Korean President Lee Jae Myung brought along more than an entourage of CEOs to his meeting with US counterpart Donald Trump at the White House. The red hat was intended for the president, while the white hat was gifted to US first lady Melania Trump, and both were also embroidered with US and South Korean flags. The golf putter gifted to Donald Trump by South Korea's leader was engraved with the US president's name. President Donald Trump meets with South Korean President Lee Jae Myung at the Oval Office, at the White House, in Washington, DC, on Monday."
+    },
+    {
+      "title": "President Trump says a new 25% tariff on countries that do business ...",
+      "url": "https://x.com/CNN/status/2010842236733268258?lang=en",
+      "snippet": "President Trump says a new 25% tariff on countries that do business with Iran is \"effective immediately\""
+    }
+  ]
+}

@@ -10,6 +10,9 @@ export default function ProgressTracker({ events }: ProgressTrackerProps) {
     { id: "planner", label: "Planner (Gemini)" },
     { id: "search", label: "Search (Tavily)" },
     { id: "extractor", label: "Extractor (Trafilatura)" },
+    { id: "fact_checker", label: "Fact Checker" },
+    { id: "evidence_compressor", label: "Evidence Compressor" },
+    { id: "claim_verifier", label: "Claim Verifier" },
     { id: "analyst", label: "Analyst (Gemini)" },
     { id: "writer", label: "Writer (Gemini)" }
   ];

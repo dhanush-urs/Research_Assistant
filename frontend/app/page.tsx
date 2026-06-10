@@ -16,6 +16,7 @@ export default function Home() {
   const [logs, setLogs] = useState<string[]>([]);
   const [report, setReport] = useState("");
   const [extractionStats, setExtractionStats] = useState<{ sources: number; words: number; time: number } | null>(null);
+  const [reportData, setReportData] = useState<{ factCheck?: any; analysis?: any; duration?: number } | null>(null);
 
   const handleResearch = () => {
     if (!query.trim() || query.length < 3) return;
@@ -25,6 +26,9 @@ export default function Home() {
     setLogs([]);
     setReport("");
     setExtractionStats(null);
+    setReportData(null);
+    
+    const start = Date.now();
     
     streamResearch(
       query,
@@ -48,6 +52,13 @@ export default function Home() {
         }
         if (event.type === "report") {
           setReport(event.message);
+          setReportData({
+            factCheck: event.fact_check_stats,
+            analysis: event.analysis_stats,
+            evidence: event.evidence_stats,
+            claims: event.claim_stats,
+            duration: Math.floor((Date.now() - start) / 1000)
+          });
         }
       },
       () => {
@@ -91,7 +102,7 @@ export default function Home() {
             <AgentLogs logs={logs} />
           </div>
           <div className="xl:col-span-8 h-full">
-            <ReportViewer report={report} isGenerating={isGenerating} extractionStats={extractionStats} />
+            <ReportViewer report={report} isGenerating={isGenerating} extractionStats={extractionStats} reportData={reportData} />
           </div>
         </div>
       </div>

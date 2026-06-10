@@ -1,0 +1,14 @@
+{
+  "consensus_findings": [],
+  "conflicting_findings": [],
+  "emerging_trends": [
+    "Unable to compute abstract trends in fallback mode."
+  ],
+  "research_gaps": [
+    "Further research required due to API quota limits."
+  ],
+  "unique_insights": [
+    "Procedural aggregation applied without advanced LLM synthesis."
+  ],
+  "average_confidence": 0.0
+}

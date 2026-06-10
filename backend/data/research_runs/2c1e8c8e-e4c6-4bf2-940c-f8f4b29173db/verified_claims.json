@@ -1,0 +1,366 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "e8a3b196-09bf-44cb-92bc-2a33f1f2b5e5",
+      "claim": "While the KNN algorithm can be used for either regression or classification problems, it is typically used as a classification algorithm, working off the assumption that similar points can be found near one another.",
+      "supporting_sources": [
+        "https://www.ibm.com/think/topics/knn",
+        "https://www.elastic.co/what-is/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 49
+    },
+    {
+      "claim_id": "2385c04d-61c6-4c5b-bb43-f1a6e3a90829",
+      "claim": "Click here if you are not automatically redirected after 5 seconds.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916348"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "324e054f-5872-4862-98ff-48cb67e03f0e",
+      "claim": "Quiz#1: How does $k$ affect the classifier?",
+      "supporting_sources": [
+        "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "58dd2e78-59a7-4ff6-99b5-cb38fd7aa504",
+      "claim": "\\[ \\text{The Bayes optimal classifier predicts:}\\ y^* = h_\\mathrm{opt}(\\mathbf{x}) = \\operatorname*{argmax}_y P(y|\\mathbf{x}) \\] Although the Bayes optimal classifier is as good as it gets, it still can make mistakes.",
+      "supporting_sources": [
+        "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "e37aa710-9d64-4221-a741-d31c90646383",
+      "claim": "We can compute the probability of that happening precisely (which is exactly the error rate): $$\\epsilon_{BayesOpt}=1-\\mathrm{P}(h_\\mathrm{opt}(\\mathbf{x})|\\mathbf{x}) = 1- \\mathrm{P}(y^*|\\mathbf{x})$$ Assume for example an email $\\mathbf{x}$ can either be classified as spam $(+1)$ or ham $(-1)$.",
+      "supporting_sources": [
+        "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "f1f07dc5-63ec-47dc-8d7d-fceafa5cc935",
+      "claim": "For the same email $\\mathbf{x}$ the conditional class probabilities are: $$ \\mathrm{P}(+1| \\mathbf{x})=0.8\\\\ \\mathrm{P}(-1| \\mathbf{x})=0.2\\\\ $$ In this case the Bayes optimal classifier would predict the label $y^*=+1$ as it is most likely, and its error rate would be $\\epsilon_{BayesOpt}=0.2$.",
+      "supporting_sources": [
+        "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "9708f0d1-731c-4a0d-824a-2c84290bf19e",
+      "claim": "Why is the Bayes optimal classifier interesting, if it cannot be used in practice?",
+      "supporting_sources": [
+        "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "acd333e6-4d96-4172-8c48-afa031de12b4",
+      "claim": "- Metric can be: - Euclidean (\"straight line\", distance between two points) - Manhattan (sum of absolute differences of all attributes) - Maximal (greatest of absolute differences between attributes) - Mahalanobis (distance between point and distribution).",
+      "supporting_sources": [
+        "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "7795f028-6ca3-4014-8c23-16bb8c044609",
+      "claim": "- The Weights you can use are: - Uniform: all points in each neighborhood are weighted equally.",
+      "supporting_sources": [
+        "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "60f5bee1-3ee4-40b2-a0b3-8d78416f5dd1",
+      "claim": "Changes can also be applied automatically by clicking the box on the left side of the Apply button.",
+      "supporting_sources": [
+        "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "dff66ca1-b940-4999-ba9a-612c275dd8c6",
+      "claim": "It executes them in the following order: - removes instances with unknown target values - continuizes categorical variables (with one-hot-encoding) - removes empty columns - imputes missing values with mean values - normalizes the data by centering to mean and scaling to standard deviation of 1 To remove default preprocessing, connect an empty Preprocess widget to the learner.",
+      "supporting_sources": [
+        "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "7f06a319-064c-4581-b4c9-4235571a12c4",
+      "claim": "Specifically, we are using a cross-sectional dataset measuring student math achievement in two Portuguese secondary schools from N = 395 students.",
+      "supporting_sources": [
+        "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "dbc426a4-ee3a-4b59-9df3-38f615329376",
+      "claim": "#set filepath for data file filepath <- \"https://quantdev.ssri.psu.edu/sites/qdev/files/student-mat.csv\" #read in the .csv file using the url() function data <- read.table(file=url(filepath),sep=\";\",header=TRUE) #change all variable names to lowercase var.names.data <-tolower(colnames(data)) colnames(data) <- var.names.data head(data)## school sex age address famsize pstatus medu fedu mjob fjob ## 1 GP F 18 U GT3 A 4 4 at_home teacher ## 2 GP F 17 U GT3 T 1 1 at_home other ## 3 GP F 15 U LE3 T 1 1 at_home other ## 4 GP F 15 U GT3 T 4 2 health services ## 5 GP F 16 U GT3 T 3 3 other other ## 6 GP M 16 U LE3 T 4 3 services other ## reason guardian traveltime studytime failures schoolsup famsup paid ## 1 course mother 2 2 0 yes no no ## 2 course father 1 2 0 no yes no ## 3 other mother 1 2 3 yes no yes ## 4 home mother 1 3 0 no yes yes ## 5 home father 1 2 0 no yes yes ## 6 reputation mother 1 2 0 no yes yes ## activities nursery higher internet romantic famrel freetime goout dalc ## 1 no yes yes no no 4 3 4 1 ## 2 no no yes yes no 5 3 3 1 ## 3 no yes yes yes no 4 3 2 2 ## 4 yes yes yes yes yes 3 2 2 1 ## 5 no yes yes no no 4 3 2 1 ## 6 yes yes yes yes no 5 4 2 1 ## walc health absences g1 g2 g3 ## 1 1 3 6 5 6 6 ## 2 1 3 4 5 5 6 ## 3 3 3 10 7 8 10 ## 4 1 5 2 15 14 15 ## 5 2 5 4 6 10 10 ## 6 2 5 10 15 15 15#libraries needed library(caret) library(class) library(dplyr) library(e1071) library(FNN) library(gmodels) library(psych)We will make a copy of our data set so that we can prepare it for our k-NN classification.",
+      "supporting_sources": [
+        "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "12dcb8b6-f832-45b2-8eaf-bb3a0ec805ff",
+      "claim": "## $ age : int 18 17 15 15 16 16 16 17 15 15 ...",
+      "supporting_sources": [
+        "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "0d8f1bb0-873d-42b4-a89e-327fef173d2b",
+      "claim": "You can choose which attributes to compute; see Select Attributes for Classification for more information.",
+      "supporting_sources": [
+        "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3a806967-560c-410b-a8ed-6ec768571b5e",
+      "claim": "The training regions are shown in a 2D graph of attribute values as follows: The following figure shows distances from one segment to all of the training regions (i.e., its neighbors).",
+      "supporting_sources": [
+        "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "b40ffe0c-7641-4e0f-848a-26949e255652",
+      "claim": "Enter an odd integer value, ranging from 1 to a value less than or equal to the total number of training regions for all classes.",
+      "supporting_sources": [
+        "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "9d79be4d-a5ab-4b65-bb36-09e4708ff1a6",
+      "claim": "Since there are six neighboring training regions in this example, you could set the Neighbors field to 1, 3, or 5.",
+      "supporting_sources": [
+        "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "efb6e34a-afee-4470-aaaf-a444d335f706",
+      "claim": "A value of 1 means the segment is assigned to the class of its nearest neighbor.",
+      "supporting_sources": [
+        "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3313008e-16ee-4e5a-9930-7322c162566b",
+      "claim": "DataStream<Row> trainStream = env.fromElements( Row.of(Vectors.dense(2.0, 3.0), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(200.1, 300.1), 2.0), Row.of(Vectors.dense(200.2, 300.2), 2.0), Row.of(Vectors.dense(200.3, 300.3), 2.0), Row.of(Vectors.dense(200.4, 300.4), 2.0), Row.of(Vectors.dense(200.4, 300.4), 2.0), Row.of(Vectors.dense(200.6, 300.6), 2.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.3, 3.2), 1.0), Row.of(Vectors.dense(2.3, 3.2), 1.0), Row.of(Vectors.dense(2.8, 3.2), 3.0), Row.of(Vectors.dense(300., 3.2), 4.0), Row.of(Vectors.dense(2.2, 3.2), 1.0), Row.of(Vectors.dense(2.4, 3.2), 5.0), Row.of(Vectors.dense(2.5, 3.2), 5.0), Row.of(Vectors.dense(2.5, 3.2), 5.0), Row.of(Vectors.dense(2.1, 3.1), 1.0)); Table trainTable = tEnv.fromDataStream(trainStream).as(\"features\", \"label\"); DataStream<Row> predictStream = env.fromElements( Row.of(Vectors.dense(4.0, 4.1), 5.0), Row.of(Vectors.dense(300, 42), 2.0)); Table predictTable = tEnv.fromDataStream(predictStream).as(\"features\", \"label\"); // Creates a Knn object and initializes its parameters.",
+      "supporting_sources": [
+        "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "9294b34f-5aa3-4c2c-a78d-3ab00d2cd905",
+      "claim": "Knn knn = new Knn().setK(4); // Trains the Knn Model.",
+      "supporting_sources": [
+        "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "96e4443d-71d2-4d08-9f0e-f1dbf8376691",
+      "claim": "Table outputTable = knnModel.transform(predictTable)[0]; // Extracts and displays the results.",
+      "supporting_sources": [
+        "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "b331525c-0efc-4a54-943b-d57ffb7aebeb",
+      "claim": "for (CloseableIterator<Row> it = outputTable.execute().collect(); it.hasNext(); ) { Row row = it.next(); DenseVector features = (DenseVector) row.getField(knn.getFeaturesCol()); double expectedResult = (Double) row.getField(knn.getLabelCol()); double predictionResult = (Double) row.getField(knn.getPredictionCol()); System.out.printf( \"Features: %-15s \\tExpected Result: %s \\tPrediction Result: %s\\n\", features, expectedResult, predictionResult); } } } # Simple program that trains a Knn model and uses it for classification.",
+      "supporting_sources": [
+        "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "8e3faf31-d868-4c65-95f5-a549ade990b5",
+      "claim": "The guideline # can be found at # # https://nightlies.apache.org/flink/flink-ml-docs-master/docs/try-flink-ml/quick-start/ from pyflink.common import Types from pyflink.datastream import StreamExecutionEnvironment from pyflink.ml.core.linalg import Vectors, DenseVectorTypeInfo from pyflink.ml.lib.classification.knn import KNN from pyflink.table import StreamTableEnvironment # create a new StreamExecutionEnvironment env = StreamExecutionEnvironment.get_execution_environment() # create a StreamTableEnvironment t_env = StreamTableEnvironment.create(env) # generate input training and prediction data train_data = t_env.from_data_stream( env.from_collection([ (Vectors.dense([2.0, 3.0]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([200.1, 300.1]), 2.0), (Vectors.dense([200.2, 300.2]), 2.0), (Vectors.dense([200.3, 300.3]), 2.0), (Vectors.dense([200.4, 300.4]), 2.0), (Vectors.dense([200.4, 300.4]), 2.0), (Vectors.dense([200.6, 300.6]), 2.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.3, 3.2]), 1.0), (Vectors.dense([2.3, 3.2]), 1.0), (Vectors.dense([2.8, 3.2]), 3.0), (Vectors.dense([300., 3.2]), 4.0), (Vectors.dense([2.2, 3.2]), 1.0), (Vectors.dense([2.4, 3.2]), 5.0), (Vectors.dense([2.5, 3.2]), 5.0), (Vectors.dense([2.5, 3.2]), 5.0), (Vectors.dense([2.1, 3.1]), 1.0) ], type_info=Types.ROW_NAMED( ['features', 'label'], [DenseVectorTypeInfo(), Types.DOUBLE()]))) predict_data = t_env.from_data_stream( env.from_collection([ (Vectors.dense([4.0, 4.1]), 5.0), (Vectors.dense([300, 42]), 2.0), ], type_info=Types.ROW_NAMED( ['features', 'label'], [DenseVectorTypeInfo(), Types.DOUBLE()]))) # create a knn object and initialize its parameters knn = KNN().set_k(4) # train the knn model model = knn.fit(train_data) # use the knn model for predictions output = model.transform(predict_data)[0] # extract and display the results field_names = output.get_schema().get_field_names() for result in t_env.to_data_stream(output).execute_and_collect(): features = result[field_names.index(knn.get_features_col())] expected_result = result[field_names.index(knn.get_label_col())] actual_result = result[field_names.index(knn.get_prediction_col())] print('Features: ' + str(features) + ' \\tExpected Result: ' + str(expected_result) + ' \\tActual Result: ' + str(actual_result))",
+      "supporting_sources": [
+        "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "11bb8b85-16cd-4b1e-ad3c-2a046d003b5b",
+      "claim": "The algorithm may stop earlier if the neighbor lists only change by a small amount, which can be controlled by the configuration parameter deltaThreshold.",
+      "supporting_sources": [
+        "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ef4da882-26df-4243-b1fa-9732305682c7",
+      "claim": "This can be controlled with the configuration parameter sampleRate: - A valid sample rate must be in between 0 (exclusive) and 1 (inclusive).",
+      "supporting_sources": [
+        "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "04a2f6c6-4c1c-4c2e-9100-d06463ac5310",
+      "claim": "- When encountered neighbors have equal similarity to the least similar already known neighbor, randomly selecting which node to keep can reduce the risk of some neighborhoods not being explored.",
+      "supporting_sources": [
+        "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "62b0b170-48bc-4daa-83c1-f31b7fceb1ee",
+      "claim": "You can consider the filtered K-Nearest Neighbors algorithm for this purpose.",
+      "supporting_sources": [
+        "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "37b7d7b5-264c-4e11-ab66-d941cab42585",
+      "claim": "Scalar numbers When a property is a scalar number, the similarity is computed as follows: This gives us a number in the range (0, 1].",
+      "supporting_sources": [
+        "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    }
+  ],
+  "conflicts": [
+    {
+      "claim_id": "59e6494c-1943-47a6-aacf-08728a396d09",
+      "claim": "of 32 variables: ## $ school : Factor w/ 2 levels \"GP\",\"MS\": 1 1 1 1 1 1 1 1 1 1 ...",
+      "supporting_sources": [
+        "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+      ],
+      "contradicting_sources": [
+        "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 38
+    },
+    {
+      "claim_id": "b083ed06-840a-4227-ba8c-f77a15ccad14",
+      "claim": "Signed in as: filler@godaddy.com Signed in as: filler@godaddy.com At 5.05 inches and just under 4.6oz this Titanium mono-core suppressor will give you a lifetime of smiles.",
+      "supporting_sources": [
+        "https://armorspecialties.com/suppressor-information"
+      ],
+      "contradicting_sources": [
+        "https://armorspecialties.com/suppressor-information"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 8
+    },
+    {
+      "claim_id": "bb155988-6c69-4b5f-93ab-1c32ea287b73",
+      "claim": "Depending on the host firearm you can expect 28 to 32 decibel sound reduction.",
+      "supporting_sources": [
+        "https://armorspecialties.com/suppressor-information"
+      ],
+      "contradicting_sources": [
+        "https://armorspecialties.com/suppressor-information"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 8
+    }
+  ],
+  "total_rejected": 83
+}

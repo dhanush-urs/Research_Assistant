@@ -1,0 +1,9 @@
+{
+  "session_id": "2c1e8c8e-e4c6-4bf2-940c-f8f4b29173db",
+  "query": "knn",
+  "created_at": "2026-06-10T03:58:07.981787",
+  "total_documents": 74,
+  "total_words": 31926,
+  "successful_extractions": 48,
+  "failed_extractions": 26
+}

@@ -122,7 +122,8 @@ async def run_extractor(sources: List[Source], emit_cb: Callable) -> ExtractorOu
     import time
     start_time = time.time()
     
-    async with httpx.AsyncClient(timeout=10.0, headers={"User-Agent": "Mozilla/5.0 (compatible; ResearchBot/2.0)"}) as client:
+    limits = httpx.Limits(max_keepalive_connections=50, max_connections=100)
+    async with httpx.AsyncClient(timeout=10.0, headers={"User-Agent": "Mozilla/5.0 (compatible; ResearchBot/2.0)"}, limits=limits) as client:
         tasks = [fetch_and_extract(client, src, idx + 1, total, emit_cb) for idx, src in enumerate(sources)]
         results = await asyncio.gather(*tasks, return_exceptions=True)
     

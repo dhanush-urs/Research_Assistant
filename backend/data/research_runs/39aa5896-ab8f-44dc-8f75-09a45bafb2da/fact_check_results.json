@@ -1,0 +1,21 @@
+{
+  "conflicts": [
+    {
+      "claim": "The MIT 6.7960 Deep Learning course is offered in Fall 2024.",
+      "sources": [
+        "https://learn.mit.edu/video-playlist/detail/88423?playlist=88418",
+        "https://learn.mit.edu/video-playlist/detail/88426?playlist=88418"
+      ],
+      "conflict_detected": true
+    },
+    {
+      "claim": "The YouTube content is copyrighted for the year 2026.",
+      "sources": [
+        "https://www.youtube.com/watch?v=VsjhpUuOKn0"
+      ],
+      "conflict_detected": true
+    }
+  ],
+  "duplicates_removed": 1,
+  "average_quality_score": 40.90909090909091
+}

@@ -13,6 +13,10 @@ export interface ProgressEvent {
   timestamp: string;
   current?: number;
   total?: number;
+  fact_check_stats?: any;
+  analysis_stats?: any;
+  evidence_stats?: any;
+  claim_stats?: any;
 }
 
 export function streamResearch(query: string, onEvent: (event: ProgressEvent) => void, onComplete: () => void) {

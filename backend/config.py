@@ -6,6 +6,9 @@ class Settings(BaseSettings):
     model_name: str = "gemini-2.5-flash"
     cors_origins: list[str] = ["http://localhost:3000"]
     storage_path: str = "storage/sessions.json"
+    max_analyst_sources: int = 10
+    max_analyst_words: int = 5000
+    max_writer_words: int = 3000
 
     model_config = SettingsConfigDict(env_file="../.env", env_file_encoding="utf-8")
 

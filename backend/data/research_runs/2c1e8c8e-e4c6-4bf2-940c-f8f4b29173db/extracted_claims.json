@@ -1,0 +1,949 @@
+{
+  "claims": [
+    {
+      "id": "34aba324-d856-47a6-8679-edee1aa65874",
+      "claim": "For example, consider two features i.e Category 1 and Category 2: - KNN assigns the category based on the majority of nearby points.",
+      "subject": "Fallback Extraction",
+      "value": "For example, consider two features i.e Category 1 ",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/machine-learning/k-nearest-neighbours"
+    },
+    {
+      "id": "c14dee5f-7c9b-40f3-94fb-066666717bdb",
+      "claim": "- The green points represent Category 1 and the red points represent Category 2.",
+      "subject": "Fallback Extraction",
+      "value": "- The green points represent Category 1 and the re",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/machine-learning/k-nearest-neighbours"
+    },
+    {
+      "id": "05e76c0a-2584-4412-9680-60b87809b8cb",
+      "claim": "- Since the majority of its closest neighbors are red points (Category 2) KNN predicts the new data point belongs to Category 2.",
+      "subject": "Fallback Extraction",
+      "value": "- Since the majority of its closest neighbors are ",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/machine-learning/k-nearest-neighbours"
+    },
+    {
+      "id": "eaa5d885-3d12-4530-a79a-5217dd8bfa15",
+      "claim": "- If k = 3, the algorithm looks at the 3 closest fruits to the new one.",
+      "subject": "Fallback Extraction",
+      "value": "- If k = 3, the algorithm looks at the 3 closest f",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/machine-learning/k-nearest-neighbours"
+    },
+    {
+      "id": "adad411d-3411-421b-a1f6-bfadce2c83ef",
+      "claim": "- If 2 of those 3 fruits are apples and 1 is a banana, the algorithm says the new fruit is an apple because most of its neighbors are apples.",
+      "subject": "Fallback Extraction",
+      "value": "- If 2 of those 3 fruits are apples and 1 is a ban",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/machine-learning/k-nearest-neighbours"
+    },
+    {
+      "id": "981b3b16-710b-4ac6-af0c-3d30a055cf60",
+      "claim": "While the KNN algorithm can be used for either regression or classification problems, it is typically used as a classification algorithm, working off the assumption that similar points can be found near one another.",
+      "subject": "Fallback Extraction",
+      "value": "While the KNN algorithm can be used for either reg",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/topics/knn"
+    },
+    {
+      "id": "54ac957f-5b17-4855-b86c-ef42e4fc8d72",
+      "claim": "The distinction between these terminologies is that \u201cmajority voting\u201d technically requires a majority of greater than 50%, which primarily works when there are only two categories.",
+      "subject": "Fallback Extraction",
+      "value": "The distinction between these terminologies is tha",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/topics/knn"
+    },
+    {
+      "id": "a74e907e-9991-44f5-98db-26f1ff9136ff",
+      "claim": "four categories, you don\u2019t necessarily need 50% of the vote to make a conclusion about a class; you could assign a class label with a vote of greater than 25%.",
+      "subject": "Fallback Extraction",
+      "value": "four categories, you don\u2019t necessarily need 50% of",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/topics/knn"
+    },
+    {
+      "id": "9cae7026-2ef6-49f9-aa11-5b2109e3adad",
+      "claim": "However, before a classification can be made, the distance must be defined.",
+      "subject": "Fallback Extraction",
+      "value": "However, before a classification can be made, the ",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/topics/knn"
+    },
+    {
+      "id": "7f1086b7-59bf-4538-acdc-ca7dc7ad2448",
+      "claim": "Evelyn Fix and Joseph Hodges are credited with the initial ideas around the KNN model in this 1951 paper while Thomas Cover expands on their concept in his research, \u201cNearest Neighbor Pattern Classification.\u201d While it\u2019s not as popular as it once was, it is still one of the first algorithms one learns in data science due to its simplicity and accuracy.",
+      "subject": "Fallback Extraction",
+      "value": "Evelyn Fix and Joseph Hodges are credited with the",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/topics/knn"
+    },
+    {
+      "id": "306d57cf-45fe-4b8b-b1ce-720471c929a3",
+      "claim": "kNN works off the assumption that similar points can be found near one another \u2014 birds of a feather flock together.",
+      "subject": "Fallback Extraction",
+      "value": "kNN works off the assumption that similar points c",
+      "claim_type": "fact",
+      "source_id": "https://www.elastic.co/what-is/knn"
+    },
+    {
+      "id": "336115a7-25e4-4855-a44d-48b5ef832ef6",
+      "claim": "Brief history of the kNN algorithm kNN was first developed by Evelyn Fix and Joseph Hodges in 1951 in the context of research performed for the US military1.",
+      "subject": "Fallback Extraction",
+      "value": "Brief history of the kNN algorithm kNN was first d",
+      "claim_type": "fact",
+      "source_id": "https://www.elastic.co/what-is/knn"
+    },
+    {
+      "id": "b8b96de6-aca2-448a-95b5-6a47c509746f",
+      "claim": "In 1967, Thomas Cover and Peter Hart expanded on the non-parametric classification method and published their \"Nearest Neighbor Pattern Classification\" paper2.",
+      "subject": "Fallback Extraction",
+      "value": "In 1967, Thomas Cover and Peter Hart expanded on t",
+      "claim_type": "fact",
+      "source_id": "https://www.elastic.co/what-is/knn"
+    },
+    {
+      "id": "18168e83-e9a1-4bbe-8919-aedddf0ec0be",
+      "claim": "Almost 20 years later, the algorithm was refined by James Keller, who developed a \"fuzzy KNN\" that produces lower error rates3.",
+      "subject": "Fallback Extraction",
+      "value": "Almost 20 years later, the algorithm was refined b",
+      "claim_type": "fact",
+      "source_id": "https://www.elastic.co/what-is/knn"
+    },
+    {
+      "id": "ec5ced6a-320b-4482-9996-9f9890726c76",
+      "claim": "plurality voting Majority voting denotes anything over 50% as the majority.",
+      "subject": "Fallback Extraction",
+      "value": "plurality voting Majority voting denotes anything ",
+      "claim_type": "fact",
+      "source_id": "https://www.elastic.co/what-is/knn"
+    },
+    {
+      "id": "9d9c3611-f53c-41cc-9fdf-7ba8bce6e044",
+      "claim": "Click here if you are not automatically redirected after 5 seconds.",
+      "subject": "Fallback Extraction",
+      "value": "Click here if you are not automatically redirected",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916348"
+    },
+    {
+      "id": "bd72b164-10c6-470b-b150-fe73a8b77981",
+      "claim": "by VIKRAM Last updated over 6 years ago Hide Comments (\u2013) Share Hide Toolbars \u00d7 Post on: Twitter Facebook Google+ Or copy & paste this link into an email or IM:",
+      "subject": "Fallback Extraction",
+      "value": "by VIKRAM Last updated over 6 years ago Hide Comme",
+      "claim_type": "fact",
+      "source_id": "https://rpubs.com/vikrams/563486"
+    },
+    {
+      "id": "12331cf2-724c-4fd1-8707-1d44039f0f77",
+      "claim": "Quiz#1: How does $k$ affect the classifier?",
+      "subject": "Fallback Extraction",
+      "value": "Quiz#1: How does $k$ affect the classifier?",
+      "claim_type": "fact",
+      "source_id": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+    },
+    {
+      "id": "e8e9cc3c-8998-4204-ab66-35869ea3efc9",
+      "claim": "\\[ \\text{The Bayes optimal classifier predicts:}\\ y^* = h_\\mathrm{opt}(\\mathbf{x}) = \\operatorname*{argmax}_y P(y|\\mathbf{x}) \\] Although the Bayes optimal classifier is as good as it gets, it still can make mistakes.",
+      "subject": "Fallback Extraction",
+      "value": "\\[ \\text{The Bayes optimal classifier predicts:}\\ ",
+      "claim_type": "fact",
+      "source_id": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+    },
+    {
+      "id": "22b638b5-34cc-434e-97d6-fd6c6e2b62dc",
+      "claim": "We can compute the probability of that happening precisely (which is exactly the error rate): $$\\epsilon_{BayesOpt}=1-\\mathrm{P}(h_\\mathrm{opt}(\\mathbf{x})|\\mathbf{x}) = 1- \\mathrm{P}(y^*|\\mathbf{x})$$ Assume for example an email $\\mathbf{x}$ can either be classified as spam $(+1)$ or ham $(-1)$.",
+      "subject": "Fallback Extraction",
+      "value": "We can compute the probability of that happening p",
+      "claim_type": "fact",
+      "source_id": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+    },
+    {
+      "id": "d923b3ef-0452-462c-811c-f325c3821258",
+      "claim": "For the same email $\\mathbf{x}$ the conditional class probabilities are: $$ \\mathrm{P}(+1| \\mathbf{x})=0.8\\\\ \\mathrm{P}(-1| \\mathbf{x})=0.2\\\\ $$ In this case the Bayes optimal classifier would predict the label $y^*=+1$ as it is most likely, and its error rate would be $\\epsilon_{BayesOpt}=0.2$.",
+      "subject": "Fallback Extraction",
+      "value": "For the same email $\\mathbf{x}$ the conditional cl",
+      "claim_type": "fact",
+      "source_id": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+    },
+    {
+      "id": "e9957271-73af-4779-8ef4-fa8894d80a18",
+      "claim": "Why is the Bayes optimal classifier interesting, if it cannot be used in practice?",
+      "subject": "Fallback Extraction",
+      "value": "Why is the Bayes optimal classifier interesting, i",
+      "claim_type": "fact",
+      "source_id": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html"
+    },
+    {
+      "id": "dd1405cf-3510-4230-967a-b91a07d46fd9",
+      "claim": "- Metric can be: - Euclidean (\"straight line\", distance between two points) - Manhattan (sum of absolute differences of all attributes) - Maximal (greatest of absolute differences between attributes) - Mahalanobis (distance between point and distribution).",
+      "subject": "Fallback Extraction",
+      "value": "- Metric can be: - Euclidean (\"straight line\", dis",
+      "claim_type": "fact",
+      "source_id": "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+    },
+    {
+      "id": "543a08a6-615f-476b-a647-7d5c06527464",
+      "claim": "- The Weights you can use are: - Uniform: all points in each neighborhood are weighted equally.",
+      "subject": "Fallback Extraction",
+      "value": "- The Weights you can use are: - Uniform: all poin",
+      "claim_type": "fact",
+      "source_id": "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+    },
+    {
+      "id": "e741598a-3a48-43d2-940f-f7fa03740322",
+      "claim": "Changes can also be applied automatically by clicking the box on the left side of the Apply button.",
+      "subject": "Fallback Extraction",
+      "value": "Changes can also be applied automatically by click",
+      "claim_type": "fact",
+      "source_id": "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+    },
+    {
+      "id": "4c1933ec-97b1-4e2f-a04c-c779956d85d5",
+      "claim": "It executes them in the following order: - removes instances with unknown target values - continuizes categorical variables (with one-hot-encoding) - removes empty columns - imputes missing values with mean values - normalizes the data by centering to mean and scaling to standard deviation of 1 To remove default preprocessing, connect an empty Preprocess widget to the learner.",
+      "subject": "Fallback Extraction",
+      "value": "It executes them in the following order: - removes",
+      "claim_type": "fact",
+      "source_id": "https://orange3.readthedocs.io/projects/orange-visual-programming/en/latest/widgets/model/knn.html"
+    },
+    {
+      "id": "e810d468-a75b-44dd-8acc-f370326ad7f7",
+      "claim": "Specifically, we are using a cross-sectional dataset measuring student math achievement in two Portuguese secondary schools from N = 395 students.",
+      "subject": "Fallback Extraction",
+      "value": "Specifically, we are using a cross-sectional datas",
+      "claim_type": "fact",
+      "source_id": "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+    },
+    {
+      "id": "2352bd5b-2434-46b1-9ef5-df36d308eb67",
+      "claim": "#set filepath for data file filepath <- \"https://quantdev.ssri.psu.edu/sites/qdev/files/student-mat.csv\" #read in the .csv file using the url() function data <- read.table(file=url(filepath),sep=\";\",header=TRUE) #change all variable names to lowercase var.names.data <-tolower(colnames(data)) colnames(data) <- var.names.data head(data)## school sex age address famsize pstatus medu fedu mjob fjob ## 1 GP F 18 U GT3 A 4 4 at_home teacher ## 2 GP F 17 U GT3 T 1 1 at_home other ## 3 GP F 15 U LE3 T 1 1 at_home other ## 4 GP F 15 U GT3 T 4 2 health services ## 5 GP F 16 U GT3 T 3 3 other other ## 6 GP M 16 U LE3 T 4 3 services other ## reason guardian traveltime studytime failures schoolsup famsup paid ## 1 course mother 2 2 0 yes no no ## 2 course father 1 2 0 no yes no ## 3 other mother 1 2 3 yes no yes ## 4 home mother 1 3 0 no yes yes ## 5 home father 1 2 0 no yes yes ## 6 reputation mother 1 2 0 no yes yes ## activities nursery higher internet romantic famrel freetime goout dalc ## 1 no yes yes no no 4 3 4 1 ## 2 no no yes yes no 5 3 3 1 ## 3 no yes yes yes no 4 3 2 2 ## 4 yes yes yes yes yes 3 2 2 1 ## 5 no yes yes no no 4 3 2 1 ## 6 yes yes yes yes no 5 4 2 1 ## walc health absences g1 g2 g3 ## 1 1 3 6 5 6 6 ## 2 1 3 4 5 5 6 ## 3 3 3 10 7 8 10 ## 4 1 5 2 15 14 15 ## 5 2 5 4 6 10 10 ## 6 2 5 10 15 15 15#libraries needed library(caret) library(class) library(dplyr) library(e1071) library(FNN) library(gmodels) library(psych)We will make a copy of our data set so that we can prepare it for our k-NN classification.",
+      "subject": "Fallback Extraction",
+      "value": "#set filepath for data file filepath <- \"https://q",
+      "claim_type": "fact",
+      "source_id": "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+    },
+    {
+      "id": "0499c0ab-912e-473c-9072-28191a1bbb26",
+      "claim": "of 32 variables: ## $ school : Factor w/ 2 levels \"GP\",\"MS\": 1 1 1 1 1 1 1 1 1 1 ...",
+      "subject": "Fallback Extraction",
+      "value": "of 32 variables: ## $ school : Factor w/ 2 levels ",
+      "claim_type": "fact",
+      "source_id": "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+    },
+    {
+      "id": "1b926b73-54ee-4db5-b6aa-fd2dfb4005dd",
+      "claim": "## $ sex : Factor w/ 2 levels \"F\",\"M\": 1 1 1 1 1 2 2 1 2 2 ...",
+      "subject": "Fallback Extraction",
+      "value": "## $ sex : Factor w/ 2 levels \"F\",\"M\": 1 1 1 1 1 2",
+      "claim_type": "fact",
+      "source_id": "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+    },
+    {
+      "id": "1f08cfed-ac1f-4bf0-9483-9d65ef15ff2c",
+      "claim": "## $ age : int 18 17 15 15 16 16 16 17 15 15 ...",
+      "subject": "Fallback Extraction",
+      "value": "## $ age : int 18 17 15 15 16 16 16 17 15 15 ...",
+      "claim_type": "fact",
+      "source_id": "https://quantdev.ssri.psu.edu/sites/qdev/files/kNN_tutorial.html"
+    },
+    {
+      "id": "ea4ed833-7bb7-4184-9e08-c5334e69b797",
+      "claim": "About Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features \u00a9 2026 Google LLC",
+      "subject": "Fallback Extraction",
+      "value": "About Press Copyright Contact us Creator Advertise",
+      "claim_type": "fact",
+      "source_id": "https://www.youtube.com/watch?v=gs9E7E0qOIc"
+    },
+    {
+      "id": "6436b430-3e36-495e-8f21-93c1d7639148",
+      "claim": "Chapter 8 K-Nearest Neighbors K-nearest neighbor (KNN) is a very simple algorithm in which each observation is predicted based on its \u201csimilarity\u201d to other observations.",
+      "subject": "Fallback Extraction",
+      "value": "Chapter 8 K-Nearest Neighbors K-nearest neighbor (",
+      "claim_type": "fact",
+      "source_id": "https://bradleyboehmke.github.io/HOML/knn.html"
+    },
+    {
+      "id": "a8371fb5-1ccc-4071-859b-a27b3573f633",
+      "claim": "Unlike most methods in this book, KNN is a memory-based algorithm and cannot be summarized by a closed-form model.",
+      "subject": "Fallback Extraction",
+      "value": "Unlike most methods in this book, KNN is a memory-",
+      "claim_type": "fact",
+      "source_id": "https://bradleyboehmke.github.io/HOML/knn.html"
+    },
+    {
+      "id": "81650e03-7062-49ce-a3b0-002478495b3e",
+      "claim": "Consequently, KNNs are also known as lazy learners (Cunningham and Delany 2007) and can be computationally inefficient.",
+      "subject": "Fallback Extraction",
+      "value": "Consequently, KNNs are also known as lazy learners",
+      "claim_type": "fact",
+      "source_id": "https://bradleyboehmke.github.io/HOML/knn.html"
+    },
+    {
+      "id": "9e9fae90-b111-47e0-a883-dd983bb96808",
+      "claim": "(2012) and Mccord and Chuah (2011)) and are useful for preprocessing purposes as well (as was discussed in Section 3.3.2).",
+      "subject": "Fallback Extraction",
+      "value": "(2012) and Mccord and Chuah (2011)) and are useful",
+      "claim_type": "fact",
+      "source_id": "https://bradleyboehmke.github.io/HOML/knn.html"
+    },
+    {
+      "id": "bb736aad-7cbc-4c72-a76a-460ad2455a6c",
+      "claim": "8.1 Prerequisites For this chapter we\u2019ll use the following packages: # Helper packages library(dplyr) # for data wrangling library(ggplot2) # for awesome graphics library(rsample) # for creating validation splits library(recipes) # for feature engineering # Modeling packages library(caret) # for fitting KNN modelsTo illustrate various concepts we\u2019ll continue working with the ames_train and ames_test data sets created in Section 2.7; however, we\u2019ll also illustrate the performance of KNNs on the employee attrition and MNIST data sets.",
+      "subject": "Fallback Extraction",
+      "value": "8.1 Prerequisites For this chapter we\u2019ll use the f",
+      "claim_type": "fact",
+      "source_id": "https://bradleyboehmke.github.io/HOML/knn.html"
+    },
+    {
+      "id": "6e873d39-9656-47b9-8039-d151d3af8656",
+      "claim": "You can choose which attributes to compute; see Select Attributes for Classification for more information.",
+      "subject": "Fallback Extraction",
+      "value": "You can choose which attributes to compute; see Se",
+      "claim_type": "fact",
+      "source_id": "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+    },
+    {
+      "id": "dc0e9574-10a9-427a-9102-6c34b6c36bfc",
+      "claim": "The training regions are shown in a 2D graph of attribute values as follows: The following figure shows distances from one segment to all of the training regions (i.e., its neighbors).",
+      "subject": "Fallback Extraction",
+      "value": "The training regions are shown in a 2D graph of at",
+      "claim_type": "fact",
+      "source_id": "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+    },
+    {
+      "id": "6a1a6c4f-7272-404b-a331-d628813b3c1e",
+      "claim": "Enter an odd integer value, ranging from 1 to a value less than or equal to the total number of training regions for all classes.",
+      "subject": "Fallback Extraction",
+      "value": "Enter an odd integer value, ranging from 1 to a va",
+      "claim_type": "fact",
+      "source_id": "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+    },
+    {
+      "id": "c97bbe55-ddd5-4923-a347-b989f2c2ae95",
+      "claim": "Since there are six neighboring training regions in this example, you could set the Neighbors field to 1, 3, or 5.",
+      "subject": "Fallback Extraction",
+      "value": "Since there are six neighboring training regions i",
+      "claim_type": "fact",
+      "source_id": "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+    },
+    {
+      "id": "8a1fae8c-3e27-4b0a-b681-ea6e2e07ca40",
+      "claim": "A value of 1 means the segment is assigned to the class of its nearest neighbor.",
+      "subject": "Fallback Extraction",
+      "value": "A value of 1 means the segment is assigned to the ",
+      "claim_type": "fact",
+      "source_id": "https://www.nv5geospatialsoftware.com/docs/BackgroundKNN.html"
+    },
+    {
+      "id": "85ef74b1-b437-4d47-8f8b-ae8a8fbd5e50",
+      "claim": "DataStream<Row> trainStream = env.fromElements( Row.of(Vectors.dense(2.0, 3.0), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(200.1, 300.1), 2.0), Row.of(Vectors.dense(200.2, 300.2), 2.0), Row.of(Vectors.dense(200.3, 300.3), 2.0), Row.of(Vectors.dense(200.4, 300.4), 2.0), Row.of(Vectors.dense(200.4, 300.4), 2.0), Row.of(Vectors.dense(200.6, 300.6), 2.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.1, 3.1), 1.0), Row.of(Vectors.dense(2.3, 3.2), 1.0), Row.of(Vectors.dense(2.3, 3.2), 1.0), Row.of(Vectors.dense(2.8, 3.2), 3.0), Row.of(Vectors.dense(300., 3.2), 4.0), Row.of(Vectors.dense(2.2, 3.2), 1.0), Row.of(Vectors.dense(2.4, 3.2), 5.0), Row.of(Vectors.dense(2.5, 3.2), 5.0), Row.of(Vectors.dense(2.5, 3.2), 5.0), Row.of(Vectors.dense(2.1, 3.1), 1.0)); Table trainTable = tEnv.fromDataStream(trainStream).as(\"features\", \"label\"); DataStream<Row> predictStream = env.fromElements( Row.of(Vectors.dense(4.0, 4.1), 5.0), Row.of(Vectors.dense(300, 42), 2.0)); Table predictTable = tEnv.fromDataStream(predictStream).as(\"features\", \"label\"); // Creates a Knn object and initializes its parameters.",
+      "subject": "Fallback Extraction",
+      "value": "DataStream<Row> trainStream = env.fromElements( Ro",
+      "claim_type": "fact",
+      "source_id": "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+    },
+    {
+      "id": "6c6ed434-0e4d-48bb-ba60-c4dcb0edbace",
+      "claim": "Knn knn = new Knn().setK(4); // Trains the Knn Model.",
+      "subject": "Fallback Extraction",
+      "value": "Knn knn = new Knn().setK(4); // Trains the Knn Mod",
+      "claim_type": "fact",
+      "source_id": "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+    },
+    {
+      "id": "25ec9c70-db0c-4fd2-a1de-3bedb03a3dee",
+      "claim": "Table outputTable = knnModel.transform(predictTable)[0]; // Extracts and displays the results.",
+      "subject": "Fallback Extraction",
+      "value": "Table outputTable = knnModel.transform(predictTabl",
+      "claim_type": "fact",
+      "source_id": "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+    },
+    {
+      "id": "9a59c2c4-5a86-4899-8160-8f3fc5574653",
+      "claim": "for (CloseableIterator<Row> it = outputTable.execute().collect(); it.hasNext(); ) { Row row = it.next(); DenseVector features = (DenseVector) row.getField(knn.getFeaturesCol()); double expectedResult = (Double) row.getField(knn.getLabelCol()); double predictionResult = (Double) row.getField(knn.getPredictionCol()); System.out.printf( \"Features: %-15s \\tExpected Result: %s \\tPrediction Result: %s\\n\", features, expectedResult, predictionResult); } } } # Simple program that trains a Knn model and uses it for classification.",
+      "subject": "Fallback Extraction",
+      "value": "for (CloseableIterator<Row> it = outputTable.execu",
+      "claim_type": "fact",
+      "source_id": "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+    },
+    {
+      "id": "79b0f48f-85aa-4097-a6e4-13e4976b2461",
+      "claim": "The guideline # can be found at # # https://nightlies.apache.org/flink/flink-ml-docs-master/docs/try-flink-ml/quick-start/ from pyflink.common import Types from pyflink.datastream import StreamExecutionEnvironment from pyflink.ml.core.linalg import Vectors, DenseVectorTypeInfo from pyflink.ml.lib.classification.knn import KNN from pyflink.table import StreamTableEnvironment # create a new StreamExecutionEnvironment env = StreamExecutionEnvironment.get_execution_environment() # create a StreamTableEnvironment t_env = StreamTableEnvironment.create(env) # generate input training and prediction data train_data = t_env.from_data_stream( env.from_collection([ (Vectors.dense([2.0, 3.0]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([200.1, 300.1]), 2.0), (Vectors.dense([200.2, 300.2]), 2.0), (Vectors.dense([200.3, 300.3]), 2.0), (Vectors.dense([200.4, 300.4]), 2.0), (Vectors.dense([200.4, 300.4]), 2.0), (Vectors.dense([200.6, 300.6]), 2.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.1, 3.1]), 1.0), (Vectors.dense([2.3, 3.2]), 1.0), (Vectors.dense([2.3, 3.2]), 1.0), (Vectors.dense([2.8, 3.2]), 3.0), (Vectors.dense([300., 3.2]), 4.0), (Vectors.dense([2.2, 3.2]), 1.0), (Vectors.dense([2.4, 3.2]), 5.0), (Vectors.dense([2.5, 3.2]), 5.0), (Vectors.dense([2.5, 3.2]), 5.0), (Vectors.dense([2.1, 3.1]), 1.0) ], type_info=Types.ROW_NAMED( ['features', 'label'], [DenseVectorTypeInfo(), Types.DOUBLE()]))) predict_data = t_env.from_data_stream( env.from_collection([ (Vectors.dense([4.0, 4.1]), 5.0), (Vectors.dense([300, 42]), 2.0), ], type_info=Types.ROW_NAMED( ['features', 'label'], [DenseVectorTypeInfo(), Types.DOUBLE()]))) # create a knn object and initialize its parameters knn = KNN().set_k(4) # train the knn model model = knn.fit(train_data) # use the knn model for predictions output = model.transform(predict_data)[0] # extract and display the results field_names = output.get_schema().get_field_names() for result in t_env.to_data_stream(output).execute_and_collect(): features = result[field_names.index(knn.get_features_col())] expected_result = result[field_names.index(knn.get_label_col())] actual_result = result[field_names.index(knn.get_prediction_col())] print('Features: ' + str(features) + ' \\tExpected Result: ' + str(expected_result) + ' \\tActual Result: ' + str(actual_result))",
+      "subject": "Fallback Extraction",
+      "value": "The guideline # can be found at # # https://nightl",
+      "claim_type": "fact",
+      "source_id": "https://nightlies.apache.org/flink/flink-ml-docs-release-2.1/docs/operators/classification/knn"
+    },
+    {
+      "id": "84785696-22d6-49fb-86c8-b56c7437822f",
+      "claim": "Topic 6 KNN Regression and the Bias-Variance Tradeoff Learning Goals - Clearly describe / implement by hand the KNN algorithm for making a regression prediction - Explain how the number of neighbors relates to the bias-variance tradeoff - Explain the difference between parametric and nonparametric methods - Explain how the curse of dimensionality relates to the performance of KNN Slides from today are available here.",
+      "subject": "Fallback Extraction",
+      "value": "Topic 6 KNN Regression and the Bias-Variance Trade",
+      "claim_type": "fact",
+      "source_id": "https://lmyint.github.io/253_spring_2021/knn-regression-and-the-bias-variance-tradeoff.html"
+    },
+    {
+      "id": "d055b227-4a80-4afe-bde2-7bc294145156",
+      "claim": "Identifying the \u201cbest\u201d KNN model The \u201cbest\u201d model in the sequence of models fit is defined relative to the chosen selectionFunction and metric.",
+      "subject": "Fallback Extraction",
+      "value": "Identifying the \u201cbest\u201d KNN model The \u201cbest\u201d model ",
+      "claim_type": "fact",
+      "source_id": "https://lmyint.github.io/253_spring_2021/knn-regression-and-the-bias-variance-tradeoff.html"
+    },
+    {
+      "id": "551c4e0b-f9ad-437d-8a73-baa47ad403ad",
+      "claim": "# Plot CV-estimated test performance versus the tuning parameter plot(knn_mod) # CV metrics for each model knn_mod$results # Identify which tuning parameter is \"best\" knn_mod$bestTune # Get information from all CV iterations for the \"best\" model knn_mod$resample # Use the best model to make predictions # newdata should be a data.frame with required predictors predict(knn_mod, newdata = ___)Exercises You can download a template RMarkdown file to start from here.",
+      "subject": "Fallback Extraction",
+      "value": "# Plot CV-estimated test performance versus the tu",
+      "claim_type": "fact",
+      "source_id": "https://lmyint.github.io/253_spring_2021/knn-regression-and-the-bias-variance-tradeoff.html"
+    },
+    {
+      "id": "5f701094-0d8e-4cc5-aaef-6d046dfb4fcb",
+      "claim": "You can use ?College in the Console to look at the data codebook.",
+      "subject": "Fallback Extraction",
+      "value": "You can use ?College in the Console to look at the",
+      "claim_type": "fact",
+      "source_id": "https://lmyint.github.io/253_spring_2021/knn-regression-and-the-bias-variance-tradeoff.html"
+    },
+    {
+      "id": "f820fdb9-16f2-4022-8436-0f70fc592c18",
+      "claim": "library(caret) library(ggplot2) library(dplyr) library(readr) library(ISLR) data(College) # A little data cleaning college_clean <- College %>% mutate(school = rownames(College)) %>% filter(Grad.Rate <= 100) # Remove one school with grad rate of 118% rownames(college_clean) <- NULL # Remove school names as row namesHello, how are things?",
+      "subject": "Fallback Extraction",
+      "value": "library(caret) library(ggplot2) library(dplyr) lib",
+      "claim_type": "fact",
+      "source_id": "https://lmyint.github.io/253_spring_2021/knn-regression-and-the-bias-variance-tradeoff.html"
+    },
+    {
+      "id": "a31315f0-84cf-4664-a494-cad826dca082",
+      "claim": "Chapter 7 KNN - K Nearest Neighbour Clustering is an unsupervised learning technique.",
+      "subject": "Fallback Extraction",
+      "value": "Chapter 7 KNN - K Nearest Neighbour Clustering is ",
+      "claim_type": "fact",
+      "source_id": "https://fderyckel.github.io/machinelearningwithr/knnchapter.html"
+    },
+    {
+      "id": "e8af3737-a403-422a-9909-5ef5020267ba",
+      "claim": "Despite its simplicity, KNN can outperform more powerful classifiers and is used in a variety of applications.",
+      "subject": "Fallback Extraction",
+      "value": "Despite its simplicity, KNN can outperform more po",
+      "claim_type": "fact",
+      "source_id": "https://fderyckel.github.io/machinelearningwithr/knnchapter.html"
+    },
+    {
+      "id": "45541439-5c47-4ff7-8899-9d4f230c3829",
+      "claim": "Clustering can be broadly divided into two subgroups: - Hard clustering: in hard clustering, each data object or point either belongs to a cluster completely or not.",
+      "subject": "Fallback Extraction",
+      "value": "Clustering can be broadly divided into two subgrou",
+      "claim_type": "fact",
+      "source_id": "https://fderyckel.github.io/machinelearningwithr/knnchapter.html"
+    },
+    {
+      "id": "97ea5f68-93b1-4dfe-b740-3a1a12de7934",
+      "claim": "- Soft clustering: in soft clustering, a data point can belong to more than one cluster with some probability or likelihood value.",
+      "subject": "Fallback Extraction",
+      "value": "- Soft clustering: in soft clustering, a data poin",
+      "claim_type": "fact",
+      "source_id": "https://fderyckel.github.io/machinelearningwithr/knnchapter.html"
+    },
+    {
+      "id": "9fe6867a-527d-4ba2-81aa-ad7e906171cc",
+      "claim": "Prostate Cancer dataset df <- read_csv(\"dataset/prostate_cancer.csv\") glimpse(df)## Observations: 100 ## Variables: 10 ## $ id <dbl> 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14,\u2026 ## $ diagnosis_result <chr> \"M\", \"B\", \"M\", \"M\", \"M\", \"B\", \"M\", \"M\", \"M\", \"\u2026 ## $ radius <dbl> 23, 9, 21, 14, 9, 25, 16, 15, 19, 25, 24, 17, \u2026 ## $ texture <dbl> 12, 13, 27, 16, 19, 25, 26, 18, 24, 11, 21, 15\u2026 ## $ perimeter <dbl> 151, 133, 130, 78, 135, 83, 120, 90, 88, 84, 1\u2026 ## $ area <dbl> 954, 1326, 1203, 386, 1297, 477, 1040, 578, 52\u2026 ## $ smoothness <dbl> 0.143, 0.143, 0.125, 0.070, 0.141, 0.128, 0.09\u2026 ## $ compactness <dbl> 0.278, 0.079, 0.160, 0.284, 0.133, 0.170, 0.10\u2026 ## $ symmetry <dbl> 0.242, 0.181, 0.207, 0.260, 0.181, 0.209, 0.17\u2026 ## $ fractal_dimension <dbl> 0.079, 0.057, 0.060, 0.097, 0.059, 0.076, 0.05\u2026Change the diagnosis result into a factor, then remove the ID variable as it does not bring anything.",
+      "subject": "Fallback Extraction",
+      "value": "Prostate Cancer dataset df <- read_csv(\"dataset/pr",
+      "claim_type": "fact",
+      "source_id": "https://fderyckel.github.io/machinelearningwithr/knnchapter.html"
+    },
+    {
+      "id": "d2d7eaa0-85ce-46c8-8802-5a85e7e133e0",
+      "claim": "Parkray Aspect 8 Eco: Designed Around the Glass Every design decision on the Parkray Aspect 8 Eco starts with one question: how does it look when the fire is burning?",
+      "subject": "Fallback Extraction",
+      "value": "Parkray Aspect 8 Eco: Designed Around the Glass Ev",
+      "claim_type": "fact",
+      "source_id": "https://hunterstoves.com.au/news/parkray-aspect-8-eco-design-features"
+    },
+    {
+      "id": "f12b2bbe-e6f9-4b79-aef9-74497b6f4a39",
+      "claim": "A Panoramic Viewing Window Built to Impress The Aspect 8 Eco features an oversized panoramic viewing window that dominates the front face of the stove.",
+      "subject": "Fallback Extraction",
+      "value": "A Panoramic Viewing Window Built to Impress The As",
+      "claim_type": "fact",
+      "source_id": "https://hunterstoves.com.au/news/parkray-aspect-8-eco-design-features"
+    },
+    {
+      "id": "7fff8e4e-dc3b-4426-9915-8bcbcdaf54fc",
+      "claim": "The Aspect 8 Eco\u2019s integrated airwash system directs a controlled flow of air across the inside of the glass, creating a curtain that prevents combustion particles from settling.",
+      "subject": "Fallback Extraction",
+      "value": "The Aspect 8 Eco\u2019s integrated airwash system direc",
+      "claim_type": "fact",
+      "source_id": "https://hunterstoves.com.au/news/parkray-aspect-8-eco-design-features"
+    },
+    {
+      "id": "e5a96139-bc57-42b2-b349-db37be6aaa44",
+      "claim": "This means more heat extracted from every log, less smoke escaping up the flue, and significantly reduced particulate emissions.",
+      "subject": "Fallback Extraction",
+      "value": "This means more heat extracted from every log, les",
+      "claim_type": "fact",
+      "source_id": "https://hunterstoves.com.au/news/parkray-aspect-8-eco-design-features"
+    },
+    {
+      "id": "2b4cf903-585c-4dab-88ce-b633958e1ce3",
+      "claim": "The Aspect 8 Eco is certified to AS/NZS 4012 and 4013 standards.",
+      "subject": "Fallback Extraction",
+      "value": "The Aspect 8 Eco is certified to AS/NZS 4012 and 4",
+      "claim_type": "fact",
+      "source_id": "https://hunterstoves.com.au/news/parkray-aspect-8-eco-design-features"
+    },
+    {
+      "id": "aa7aa13f-bdd4-4e35-88af-9acdc974faf3",
+      "claim": "Chapter 10 KNN K-nearest neighbors (KNN) is an approach that can be used for prediction.",
+      "subject": "Fallback Extraction",
+      "value": "Chapter 10 KNN K-nearest neighbors (KNN) is an app",
+      "claim_type": "fact",
+      "source_id": "https://bookdown.org/dalzelnm/bookdown-demo/knn.html"
+    },
+    {
+      "id": "1e3c8763-e63a-46fe-8de7-3397a4b1c63d",
+      "claim": "It can be used when Y is categorical or numeric, but the code is slightly different depending on the Y.",
+      "subject": "Fallback Extraction",
+      "value": "It can be used when Y is categorical or numeric, b",
+      "claim_type": "fact",
+      "source_id": "https://bookdown.org/dalzelnm/bookdown-demo/knn.html"
+    },
+    {
+      "id": "63989626-90ce-4358-87f8-e0d1d69207dc",
+      "claim": "In the codes below, we perform KNN with Euclidean Distance, but other distance metrics can be used.",
+      "subject": "Fallback Extraction",
+      "value": "In the codes below, we perform KNN with Euclidean ",
+      "claim_type": "fact",
+      "source_id": "https://bookdown.org/dalzelnm/bookdown-demo/knn.html"
+    },
+    {
+      "id": "962e23a4-f2e0-4735-8b01-0e0e8ed6e53c",
+      "claim": "10.1 KNN: Categorical Y Inputs - train =: This is the training data set.",
+      "subject": "Fallback Extraction",
+      "value": "10.1 KNN: Categorical Y Inputs - train =: This is ",
+      "claim_type": "fact",
+      "source_id": "https://bookdown.org/dalzelnm/bookdown-demo/knn.html"
+    },
+    {
+      "id": "1ba73559-bce6-4c0e-9e42-18fdda15fba6",
+      "claim": "10.2 KNN: Numeric Y # The library we need library(caret) # The code we need to run the algorithm results <- knnreg( train , Y, k = ) # The code we need to make predictions knnPred <- predict(results, newdata = )Inputs - train: Replace this with your training data.",
+      "subject": "Fallback Extraction",
+      "value": "10.2 KNN: Numeric Y # The library we need library(",
+      "claim_type": "fact",
+      "source_id": "https://bookdown.org/dalzelnm/bookdown-demo/knn.html"
+    },
+    {
+      "id": "0aefca19-414a-4798-a055-1229ecd96e46",
+      "claim": "Aspect 12 Building on the core functionality of market favorites like Dynamic and Prisma, the Aspect series brings an exciting new aesthetic to the Fractal range of fans.",
+      "subject": "Fallback Extraction",
+      "value": "Aspect 12 Building on the core functionality of ma",
+      "claim_type": "fact",
+      "source_id": "https://www.fractal-design.com/products/fans/aspect/aspect-12"
+    },
+    {
+      "id": "87bff7bc-ed90-4b63-9e5a-c3526a5814a2",
+      "claim": "- \u2022 Less turbulence thanks to aerodynamic stator struts - \u2022 Trip Wire technology introduces a micro-turbulent layer for enhanced blade efficiency - \u2022 Supports chaining to simplify cable management The aesthetic Aspect Less turbulence - The aerodynamic stator struts decrease turbulence and noise caused by flowing air - The Aspect frame offers aesthetics without compromising on performance - Available in black or white Rifle bearings More efficient than standard sleeve bearings Minimalistic nozzle frame The Aspect frame offers aesthetics without compromising on performance Trip Wire Technology Introducing a micro-turbulent layer for enhanced blade efficiency Chain feature Simplify cable management by using the Aspect chain feature for multiple units Specifications - Size120 x 120 x 25 mm - Screw hole pattern105 x 105 mm - Power connector3-pin - BearingRifle - Number of blades7 - Rotational speed1200 RPM - Noise level18.3 dB(A) - Max airflow (CFM)32 CFM - Max airflow (m\u00b3/h)54.4 m\u00b3/h - Max pressure1.20 mm H2O - Fan typical input power0.96 W - Fan max input current0.16 A - Fan input voltage12 V - Minimum startup voltage7 V - MTTF90.000 h - Unit weight135 g - Cable length500 mm - Cable typeBlack/white ribbon (allows chaining) Other - Package contentsAspect Fan, 4x Fan screw - Package weight158 g - Packaging dimensions including hanging tab123 x 192 x 30 mm - Packaging dimensions excluding hanging tab (WxHxD)123 x 150 x 30 mm - EANBlack - 7340172703280, White - 7340172703297 - UPCBlack - 843276103286, White - 843276103293 - JANBlack - 4537694287456, White - 4537694287463 - Product codeBlack - FD-F-AS1-1201, White - FD-F-AS1-1202 - Warranty2 Years",
+      "subject": "Fallback Extraction",
+      "value": "- \u2022 Less turbulence thanks to aerodynamic stator s",
+      "claim_type": "fact",
+      "source_id": "https://www.fractal-design.com/products/fans/aspect/aspect-12"
+    },
+    {
+      "id": "aced92eb-5fcb-4fd0-b910-e058c9b4cb55",
+      "claim": "There are negatives too, but with the right application you can neatly avoid them.",
+      "subject": "Fallback Extraction",
+      "value": "There are negatives too, but with the right applic",
+      "claim_type": "fact",
+      "source_id": "https://www.hwcooling.net/en/sigthly-and-efficient-the-fractal-design-aspect-12-rgb-pwm-test"
+    },
+    {
+      "id": "97e52f2f-a3ce-46fa-a9e9-02d93031f220",
+      "claim": "Fractal Design Aspect fans are priced between the FD Dynamic X2 and the FD Prisma.",
+      "subject": "Fallback Extraction",
+      "value": "Fractal Design Aspect fans are priced between the ",
+      "claim_type": "fact",
+      "source_id": "https://www.hwcooling.net/en/sigthly-and-efficient-the-fractal-design-aspect-12-rgb-pwm-test"
+    },
+    {
+      "id": "607421d4-e473-447f-b3bb-80e319a0a6e6",
+      "claim": "The variants without LEDs are closer to the Dynamic X2 and the illuminated ones to the Prisma fans.",
+      "subject": "Fallback Extraction",
+      "value": "The variants without LEDs are closer to the Dynami",
+      "claim_type": "fact",
+      "source_id": "https://www.hwcooling.net/en/sigthly-and-efficient-the-fractal-design-aspect-12-rgb-pwm-test"
+    },
+    {
+      "id": "fd136f6f-3ca6-4db8-bcb9-3cf800fe0b41",
+      "claim": "This is no marketing ploy, and the beneficial effects of this feature can be seen in the improved performance compared to fans that have a similar rotor shape except for this detail.",
+      "subject": "Fallback Extraction",
+      "value": "This is no marketing ploy, and the beneficial effe",
+      "claim_type": "fact",
+      "source_id": "https://www.hwcooling.net/en/sigthly-and-efficient-the-fractal-design-aspect-12-rgb-pwm-test"
+    },
+    {
+      "id": "0f37be01-eb53-4032-a4c0-08b6ea571183",
+      "claim": "The blades can be said to have average rigidity.",
+      "subject": "Fallback Extraction",
+      "value": "The blades can be said to have average rigidity.",
+      "claim_type": "fact",
+      "source_id": "https://www.hwcooling.net/en/sigthly-and-efficient-the-fractal-design-aspect-12-rgb-pwm-test"
+    },
+    {
+      "id": "a0697a0c-cde4-42d3-905d-c11c4d5ad8ab",
+      "claim": "Fractal Design Aspect 12 RGB (Non-PWM) White Fans Review Introduction Fractal Design has released their new series of fans named Aspect.",
+      "subject": "Fallback Extraction",
+      "value": "Fractal Design Aspect 12 RGB (Non-PWM) White Fans ",
+      "claim_type": "fact",
+      "source_id": "https://www.enostech.com/fractal-design-aspect-12-rgb-non-pwm-white-fans-review"
+    },
+    {
+      "id": "331eff95-18a9-4e5b-b2b4-0e478a1177dd",
+      "claim": "These fans utilize the industry\u2019s standard ARGB connectors which can be daisy-chained for neat and simple cable management.",
+      "subject": "Fallback Extraction",
+      "value": "These fans utilize the industry\u2019s standard ARGB co",
+      "claim_type": "fact",
+      "source_id": "https://www.enostech.com/fractal-design-aspect-12-rgb-non-pwm-white-fans-review"
+    },
+    {
+      "id": "5f7f49e4-3b0e-4f8c-826d-940bdb53217b",
+      "claim": "These fans are available in 120mm and 140mm variants which are further categorized in black and RGB fans as well as white and black colors.",
+      "subject": "Fallback Extraction",
+      "value": "These fans are available in 120mm and 140mm varian",
+      "claim_type": "fact",
+      "source_id": "https://www.enostech.com/fractal-design-aspect-12-rgb-non-pwm-white-fans-review"
+    },
+    {
+      "id": "0982959d-baa2-4e40-9a39-d5e025a48b92",
+      "claim": "We will be taking a look at Aspect 12 White RGB fans in this content.",
+      "subject": "Fallback Extraction",
+      "value": "We will be taking a look at Aspect 12 White RGB fa",
+      "claim_type": "fact",
+      "source_id": "https://www.enostech.com/fractal-design-aspect-12-rgb-non-pwm-white-fans-review"
+    },
+    {
+      "id": "b9128e30-1652-4def-b07d-d3ad639eb04d",
+      "claim": "Item: Aspect 12 RGB White Fans Manufacturer: Fractal Design Pricing: \u00a310.99 SCAN UK pricing at the time of the Review Specifications Packaging and Unboxing A single fan is shipped inside a black and white color paperboard packing box.",
+      "subject": "Fallback Extraction",
+      "value": "Item: Aspect 12 RGB White Fans Manufacturer: Fract",
+      "claim_type": "fact",
+      "source_id": "https://www.enostech.com/fractal-design-aspect-12-rgb-non-pwm-white-fans-review"
+    },
+    {
+      "id": "11842945-1199-474b-8015-0d9f569d93f0",
+      "claim": "Fractal Design Aspect 14 RGB 140 mm PWM Wide 500-1700 RPM Range Black Frame 3-Pack Computer Fan Return this item for free We offer easy, convenient returns with at least one free return option: no shipping charges.",
+      "subject": "Fallback Extraction",
+      "value": "Fractal Design Aspect 14 RGB 140 mm PWM Wide 500-1",
+      "claim_type": "fact",
+      "source_id": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08LGX541X"
+    },
+    {
+      "id": "d91210eb-a619-405b-b167-928e75594403",
+      "claim": "Purchase options and add-ons About this item - Less turbulence thanks to aerodynamic stator struts - 6 individually addressable hub-mounted RGB LEDs - Compatible with ASUS AURA, Gigabyte Fusion, MSI Mystic Light, ASRock Polychrome and Razer Chroma - Trip Wire technology introduces a micro-turbulent layer for enhanced blade efficiency - Supports chaining for both power and RGB wires to simplify cable management - Rifle bearings \u2013 more efficient than standard sleeve Frequently bought together From the manufacturer About Fractal Design Fractal Design is a PC gaming hardware manufacturer based in Gothenburg, Sweden.",
+      "subject": "Fallback Extraction",
+      "value": "Purchase options and add-ons About this item - Les",
+      "claim_type": "fact",
+      "source_id": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08LGX541X"
+    },
+    {
+      "id": "8714883c-fe01-4925-9986-5d1851e77d43",
+      "claim": "Since its inception in 2007, Fractal has developed gaming products which fuse Scandinavian design, user-centric innovation and premium quality.",
+      "subject": "Fallback Extraction",
+      "value": "Since its inception in 2007, Fractal has developed",
+      "claim_type": "fact",
+      "source_id": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08LGX541X"
+    },
+    {
+      "id": "dac27edd-ed3b-4a9e-83be-93ad85071ea8",
+      "claim": "- Less turbulence thanks to aerodynamic stator struts - 6 individually addressable hub-mounted RGB LEDs - Supports ASUS AURA, Gigabytes Fusion, MSI Mystic Light and ASRock Polychrome Less turbulence The aerodynamic stator struts decrease turbulence and noise caused by flowing air.",
+      "subject": "Fallback Extraction",
+      "value": "- Less turbulence thanks to aerodynamic stator str",
+      "claim_type": "fact",
+      "source_id": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08LGX541X"
+    },
+    {
+      "id": "c4baf818-d37c-434f-a8ef-8e74a0cbd4f2",
+      "claim": "What's in the box Top Brand: Fractal Design Customer reviews - 5 star4 star3 star2 star1 star2 star88%8%4%0%0%0% - 5 star4 star3 star2 star1 star1 star88%8%4%0%0%0% Customer Reviews, including Product Star Ratings help customers to learn more about the product and decide whether it is the right product for them.",
+      "subject": "Fallback Extraction",
+      "value": "What's in the box Top Brand: Fractal Design Custom",
+      "claim_type": "fact",
+      "source_id": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08LGX541X"
+    },
+    {
+      "id": "b35ee82c-9e40-4ee5-931c-1ffded0ae6a8",
+      "claim": "In this edition of 2025, we will delve into the KNN- What is it, how does it work, why is it still relevant in today's AI world, and how can you use it with real-life examples, formulas, and Python code?",
+      "subject": "Fallback Extraction",
+      "value": "In this edition of 2025, we will delve into the KN",
+      "claim_type": "fact",
+      "source_id": "https://pwskills.com/blog/data-science/k-nearest-neighbor-data-science"
+    },
+    {
+      "id": "469b2f42-9c3b-4f14-b8a9-6a50ec2be45e",
+      "claim": "Look at the 5 students most similar (k=5).",
+      "subject": "Fallback Extraction",
+      "value": "Look at the 5 students most similar (k=5).",
+      "claim_type": "fact",
+      "source_id": "https://pwskills.com/blog/data-science/k-nearest-neighbor-data-science"
+    },
+    {
+      "id": "66477c93-8dc1-4e7e-9687-1b392064738c",
+      "claim": "If 4 out of 5 passed, chances are the new student will pass too.Mathematical Foundations of K Nearest Neighbor The distance calculation is the backbone of the k nearest neighbor algorithm.",
+      "subject": "Fallback Extraction",
+      "value": "If 4 out of 5 passed, chances are the new student ",
+      "claim_type": "fact",
+      "source_id": "https://pwskills.com/blog/data-science/k-nearest-neighbor-data-science"
+    },
+    {
+      "id": "671b474a-e730-4af1-a6c6-7221ed0de474",
+      "claim": "The most widely applied formulas are: The choice of the right metric can build or break the accuracy in k nearest neighbor.",
+      "subject": "Fallback Extraction",
+      "value": "The most widely applied formulas are: The choice o",
+      "claim_type": "fact",
+      "source_id": "https://pwskills.com/blog/data-science/k-nearest-neighbor-data-science"
+    },
+    {
+      "id": "2f57f8c0-91cf-44cb-a94c-f8974e728adc",
+      "claim": "Choosing the Right Value of K in K Nearest Neighbor The foremost crucial decision in k nearest neighbor algorithm is selecting k: - Small k (like k=1 or 3): Very sensitive; may misclassify due to noise.",
+      "subject": "Fallback Extraction",
+      "value": "Choosing the Right Value of K in K Nearest Neighbo",
+      "claim_type": "fact",
+      "source_id": "https://pwskills.com/blog/data-science/k-nearest-neighbor-data-science"
+    },
+    {
+      "id": "4ad108b9-af33-43ae-a102-80552c40e944",
+      "claim": "Our need for a durable, snowmobile-specific avalanche backpack led us to the industry-leading Alpride E2 Airbag System.",
+      "subject": "Fallback Extraction",
+      "value": "Our need for a durable, snowmobile-specific avalan",
+      "claim_type": "fact",
+      "source_id": "https://www.klim.com/Aspect-16-Avalanche-Airbag-Pak-3318-001"
+    },
+    {
+      "id": "893f5b5c-0fcb-4217-b407-8c05feee5867",
+      "claim": "The 16-liter Aspect pack is designed around the new Alpride E2 multi-use electronic airbag system, which is smaller, lighter, produces a larger airbag, reduces transceiver interference, and features many other advancements over the previous E1 system.",
+      "subject": "Fallback Extraction",
+      "value": "The 16-liter Aspect pack is designed around the ne",
+      "claim_type": "fact",
+      "source_id": "https://www.klim.com/Aspect-16-Avalanche-Airbag-Pak-3318-001"
+    },
+    {
+      "id": "f9b048c2-616c-4f3c-99da-6d9bd154a0ae",
+      "claim": "E2 Quick start Manual - CLICK HERE E2 Quick start Manual - CLICK HERE - ALPRIDE E2 AIRBAG SYSTEM - ASPECT 16 TOTAL WEIGHT 2990 GRAMS (6.59 LBS) - 1140 GRAM ALPRIDE E2 SYSTEM WEIGHT - 162L AIRBAG VOLUME - SMALLER E2 SYSTEM SIZE ONLY OCCUPIES 1.19L OF SPACE - AMBIDEXTROUS AIRBAG DEPLOYMENT - MECHANICAL TRIGGER AND EXTERNALLY-ACCESSIBLE DEFLATION RELEASE - AUTOMATIC PRESSURE RELIEF VALVE RELEASES AIRBAG PRESSURE AFTER 3 MINS - SUPERCAPACITOR POWERS RADIAL COMPRESSOR - SUPERCAPACITOR NOT AFFECTED BY COLD TEMPERATURES - BAG CAN BE DEPLOYED WHILE LAYING ON BACK - USB-C PORT RECHARGES SUPERCAPACITOR IN 20 MINUTES - 2x AA BATTERIES RECHARGE SUPERCAPACITOR IN 40 MINUTES - SUPERCONDUCTOR TESTED TO AUTOMOTIVE STANDARDS - LIGHTEST ELECTRICAL AIRBAG SYSTEM ON THE MARKET - NO CANISTER/LI-ION BATTERY MEANS NO FLIGHT RESTRICTIONS - AUTO-TEST AND LED INDICATORS - LCD SCREEN FOR SUPERCAPACITOR & AA BATTERY LEVEL INDICATION - 16 LITER BACKPACK VOLUME - S.O.S.",
+      "subject": "Fallback Extraction",
+      "value": "E2 Quick start Manual - CLICK HERE E2 Quick start ",
+      "claim_type": "fact",
+      "source_id": "https://www.klim.com/Aspect-16-Avalanche-Airbag-Pak-3318-001"
+    },
+    {
+      "id": "3770a228-1e94-462c-9b5e-b38506b20a9e",
+      "claim": "LABEL WITH EMERGENCY INSTRUCTIONS - 360\u00ba WAIST WEBBING WITH METAL BUCKLE - ADJUSTABLE WAIST AND LEG STRAP W/ STASHABLE LEG STRAP - NAC PAK INSPIRED CHEST HARNESS W/ BREATHABLE PADS - COLOR CODED ZIPPERS FOR AVY GEAR COMPARTMENT - EXTERNAL SHOVEL BLADE STORAGE - INTERNAL SHOVEL HANDLE STORAGE AND PROBE STORAGE WITH DRAIN - RADIO POCKET WITH MIC ROUTING - LOOPS ON FRONT HARNESS FOR RADIO MIC AND PULL HANDLE - INCLUDES MOISTURE RESISTANT TOOL PACK W/ EXTERNAL ATTACHMENT - MOLDED GOGGLE POCKET WITH REMOVABLE CHAMOIS - ORGANIZATION POCKET WITH SMALLER COMPARTMENTS - COMPRESSION STRAPS - FULL ZIPPER OPENING FOR EASY ACCESS - MOLDED BACK PANEL RETAINS SHAPE - 3M\u2122 SCOTCHLITE\u2122 REFLECTIVE MATERIAL - EMERGENCY WHISTLE - INTERNAL KEY ATTACHMENT CLIP - YKK\u00ae HEAVY DUTY ZIPPERS - 8.5\u201dx10\u201dx19\u201d Made with PFAS chemicals Aspect 16 Avalanche Airbag Pak WARNING: www.P65Warnings.ca.gov",
+      "subject": "Fallback Extraction",
+      "value": "LABEL WITH EMERGENCY INSTRUCTIONS - 360\u00ba WAIST WEB",
+      "claim_type": "fact",
+      "source_id": "https://www.klim.com/Aspect-16-Avalanche-Airbag-Pak-3318-001"
+    },
+    {
+      "id": "272f1231-12b2-4b4f-a13b-528b7077fc30",
+      "claim": "Outside of owning one of the safest snowmobile helmets you can afford, avalanche safety gear like a backpack and an avalanche transceiver is of the utmost importance.",
+      "subject": "Fallback Extraction",
+      "value": "Outside of owning one of the safest snowmobile hel",
+      "claim_type": "fact",
+      "source_id": "https://sledheadzzz.com/klim-aspect-16-avalanche-backpack-review"
+    },
+    {
+      "id": "fdf7af83-d7a1-468f-93da-17989b73f32f",
+      "claim": "That is why today we are here to tell you about the Klim Aspect 16 Avalanche Backpack.",
+      "subject": "Fallback Extraction",
+      "value": "That is why today we are here to tell you about th",
+      "claim_type": "fact",
+      "source_id": "https://sledheadzzz.com/klim-aspect-16-avalanche-backpack-review"
+    },
+    {
+      "id": "3da59624-de39-45bb-84b5-978f0d646e98",
+      "claim": "Throughout the remainder of this article we discuss the features and design of this backpack, how it works, the costs of owning, the difference between the Aspect 16 and the Atlas 26 and finally what we here at Sledheadzzz like and dislike about the Aspect 16 Avalanche Backpack.",
+      "subject": "Fallback Extraction",
+      "value": "Throughout the remainder of this article we discus",
+      "claim_type": "fact",
+      "source_id": "https://sledheadzzz.com/klim-aspect-16-avalanche-backpack-review"
+    },
+    {
+      "id": "0a204255-8b3a-47c3-ae2b-469a2e8df93a",
+      "claim": "Klim Aspect 16 Avalanche Backpack Review If you are into snowmobiling you know Klim makes high quality products designed to keep you safe on the snow.",
+      "subject": "Fallback Extraction",
+      "value": "Klim Aspect 16 Avalanche Backpack Review If you ar",
+      "claim_type": "fact",
+      "source_id": "https://sledheadzzz.com/klim-aspect-16-avalanche-backpack-review"
+    },
+    {
+      "id": "81b3ab4e-70c5-4f3a-a3df-6c1f9ce380a5",
+      "claim": "That is exactly why they made the Aspect 16 Avalanche Backpack.",
+      "subject": "Fallback Extraction",
+      "value": "That is exactly why they made the Aspect 16 Avalan",
+      "claim_type": "fact",
+      "source_id": "https://sledheadzzz.com/klim-aspect-16-avalanche-backpack-review"
+    },
+    {
+      "id": "5d342326-4396-455c-bf2b-c8e8274ed03c",
+      "claim": "The algorithm may stop earlier if the neighbor lists only change by a small amount, which can be controlled by the configuration parameter deltaThreshold.",
+      "subject": "Fallback Extraction",
+      "value": "The algorithm may stop earlier if the neighbor lis",
+      "claim_type": "fact",
+      "source_id": "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+    },
+    {
+      "id": "d50e4042-9001-4ac3-afea-f53c089424e2",
+      "claim": "This can be controlled with the configuration parameter sampleRate: - A valid sample rate must be in between 0 (exclusive) and 1 (inclusive).",
+      "subject": "Fallback Extraction",
+      "value": "This can be controlled with the configuration para",
+      "claim_type": "fact",
+      "source_id": "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+    },
+    {
+      "id": "3b4869ac-6478-4b18-81b6-a17be21044e8",
+      "claim": "- When encountered neighbors have equal similarity to the least similar already known neighbor, randomly selecting which node to keep can reduce the risk of some neighborhoods not being explored.",
+      "subject": "Fallback Extraction",
+      "value": "- When encountered neighbors have equal similarity",
+      "claim_type": "fact",
+      "source_id": "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+    },
+    {
+      "id": "c34152b8-4b02-4d1e-ab15-2c3cf4de6058",
+      "claim": "You can consider the filtered K-Nearest Neighbors algorithm for this purpose.",
+      "subject": "Fallback Extraction",
+      "value": "You can consider the filtered K-Nearest Neighbors ",
+      "claim_type": "fact",
+      "source_id": "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+    },
+    {
+      "id": "cd56c1f2-caf6-4cb2-8693-c0434937b99c",
+      "claim": "Scalar numbers When a property is a scalar number, the similarity is computed as follows: This gives us a number in the range (0, 1].",
+      "subject": "Fallback Extraction",
+      "value": "Scalar numbers When a property is a scalar number,",
+      "claim_type": "fact",
+      "source_id": "https://neo4j.com/docs/graph-data-science/current/algorithms/knn"
+    },
+    {
+      "id": "864780fb-027e-453a-84fb-564b13694fa9",
+      "claim": "A 500-meter radius might capture 20 candidate features in Manhattan but zero in rural Wyoming.",
+      "subject": "Fallback Extraction",
+      "value": "A 500-meter radius might capture 20 candidate feat",
+      "claim_type": "fact",
+      "source_id": "https://wherobots.com/blog/scaling-spatial-analysis-how-knn-solves-the-spatial-density-problem-for-large-scale-proximity-analysis"
+    },
+    {
+      "id": "9787059e-8715-4495-9b65-05c0c15401db",
+      "claim": "ST_KNN To validate this approach, we ran a buildings-to-roads proximity analysis across five US states on Wherobots Cloud: 44.4 million buildings against 535,000 road segments in 2.3 hours for $157\u2014less than half a cent per geometry.",
+      "subject": "Fallback Extraction",
+      "value": "ST_KNN To validate this approach, we ran a buildin",
+      "claim_type": "fact",
+      "source_id": "https://wherobots.com/blog/scaling-spatial-analysis-how-knn-solves-the-spatial-density-problem-for-large-scale-proximity-analysis"
+    },
+    {
+      "id": "d444c898-4122-4eab-a2b0-22f4d5a50951",
+      "claim": "For any GIS professional, the standard approach to spatial proximity analysis is `ST_DWithin` with a fixed radius: sedona.sql(''' SELECT a.*, b.*, ST_Distance(a.geometry, b.geometry) as distance FROM query_geometries a JOIN target_geometries b ON ST_DWithin(a.geometry, b.geometry, 500, true) -- Fixed 500m radius ORDER BY distance ''') This works beautifully for spatially homogeneous regions.",
+      "subject": "Fallback Extraction",
+      "value": "For any GIS professional, the standard approach to",
+      "claim_type": "fact",
+      "source_id": "https://wherobots.com/blog/scaling-spatial-analysis-how-knn-solves-the-spatial-density-problem-for-large-scale-proximity-analysis"
+    },
+    {
+      "id": "22f9937a-e175-40c1-a107-167aa9486418",
+      "claim": "Consider the same ST_DWithin(geometry, 500m) query across different spatial contexts: ST_DWithin(geometry, 500m) The same query produces wildly different result set cardinalities based on local feature density.",
+      "subject": "Fallback Extraction",
+      "value": "Consider the same ST_DWithin(geometry, 500m) query",
+      "claim_type": "fact",
+      "source_id": "https://wherobots.com/blog/scaling-spatial-analysis-how-knn-solves-the-spatial-density-problem-for-large-scale-proximity-analysis"
+    },
+    {
+      "id": "ffcce975-1090-4fb3-9b77-8d2e02c633e2",
+      "claim": "Attempting to solve this with radius adjustment creates new problems: No single radius value works for heterogeneous spatial data: increase it to capture sparse regions, and dense regions become intractable with combinatorial explosion in candidate counts.",
+      "subject": "Fallback Extraction",
+      "value": "Attempting to solve this with radius adjustment cr",
+      "claim_type": "fact",
+      "source_id": "https://wherobots.com/blog/scaling-spatial-analysis-how-knn-solves-the-spatial-density-problem-for-large-scale-proximity-analysis"
+    },
+    {
+      "id": "bf392aa5-9043-4a41-a89f-051cfe81b4c9",
+      "claim": "Signed in as: filler@godaddy.com Signed in as: filler@godaddy.com At 5.05 inches and just under 4.6oz this Titanium mono-core suppressor will give you a lifetime of smiles.",
+      "subject": "Fallback Extraction",
+      "value": "Signed in as: filler@godaddy.com Signed in as: fil",
+      "claim_type": "fact",
+      "source_id": "https://armorspecialties.com/suppressor-information"
+    },
+    {
+      "id": "80d00857-8451-4290-8481-fe7f7778db80",
+      "claim": "Depending on the host firearm you can expect 28 to 32 decibel sound reduction.",
+      "subject": "Fallback Extraction",
+      "value": "Depending on the host firearm you can expect 28 to",
+      "claim_type": "fact",
+      "source_id": "https://armorspecialties.com/suppressor-information"
+    },
+    {
+      "id": "bf4cfe29-1c7f-4d2c-81e9-d4fb7288b018",
+      "claim": "The aspect 22 will accommodate calibers from 17hmr to 5.7x28 but works best and is Full auto rated on 22LR only.",
+      "subject": "Fallback Extraction",
+      "value": "The aspect 22 will accommodate calibers from 17hmr",
+      "claim_type": "fact",
+      "source_id": "https://armorspecialties.com/suppressor-information"
+    },
+    {
+      "id": "37b7e03e-a5d8-45d9-b0ce-ea23ffa949f3",
+      "claim": "At 6.250 inches and just under 11oz this Titanium mono-core suppressor will give you a lifetime of punishment proof performance.",
+      "subject": "Fallback Extraction",
+      "value": "At 6.250 inches and just under 11oz this Titanium ",
+      "claim_type": "fact",
+      "source_id": "https://armorspecialties.com/suppressor-information"
+    },
+    {
+      "id": "2cac98d0-0b27-4d19-a85d-5fa44b24e45e",
+      "claim": "Depending on the host firearm you can expect 24 to 32 decibel sound reduction.",
+      "subject": "Fallback Extraction",
+      "value": "Depending on the host firearm you can expect 24 to",
+      "claim_type": "fact",
+      "source_id": "https://armorspecialties.com/suppressor-information"
+    },
+    {
+      "id": "29bb793d-056d-4c89-9e15-0366b0f4cf37",
+      "claim": "Note: As you\u2019ll see in this article, doing KNN-search or even ANN-search at scale can be slow and expensive.",
+      "subject": "Fallback Extraction",
+      "value": "Note: As you\u2019ll see in this article, doing KNN-sea",
+      "claim_type": "fact",
+      "source_id": "https://www.pinecone.io/learn/k-nearest-neighbor"
+    },
+    {
+      "id": "9d44409f-41f3-49d4-bcce-646725aff5d7",
+      "claim": "- Healthcare: to identify cancer risk factors, predict heart attacks, or analyze gene expression data.",
+      "subject": "Fallback Extraction",
+      "value": "- Healthcare: to identify cancer risk factors, pre",
+      "claim_type": "fact",
+      "source_id": "https://www.pinecone.io/learn/k-nearest-neighbor"
+    },
+    {
+      "id": "7e2a7bf8-4c2d-4a17-9c56-3c6fd07b5266",
+      "claim": "Vectors which are most similar will have a value of 0 degrees between them (the value of cos = 0 is 1), while vectors that are most dissimilar will have a value of -1.",
+      "subject": "Fallback Extraction",
+      "value": "Vectors which are most similar will have a value o",
+      "claim_type": "fact",
+      "source_id": "https://www.pinecone.io/learn/k-nearest-neighbor"
+    },
+    {
+      "id": "469078b2-5bd0-4384-87ca-b3a126717b86",
+      "claim": "This different perspective about distance can provide novel insights which might not be found using the previous distance metrics.",
+      "subject": "Fallback Extraction",
+      "value": "This different perspective about distance can prov",
+      "claim_type": "fact",
+      "source_id": "https://www.pinecone.io/learn/k-nearest-neighbor"
+    },
+    {
+      "id": "3bead408-a190-453b-960f-375fb3484c4b",
+      "claim": "- Hamming represents the number of points at which two corresponding pieces of data can be different.",
+      "subject": "Fallback Extraction",
+      "value": "- Hamming represents the number of points at which",
+      "claim_type": "fact",
+      "source_id": "https://www.pinecone.io/learn/k-nearest-neighbor"
+    }
+  ],
+  "total_extracted": 118
+}
