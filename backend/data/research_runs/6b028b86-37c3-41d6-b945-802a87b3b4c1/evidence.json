@@ -1,0 +1,336 @@
+{
+  "documents": [
+    {
+      "title": "Quantum Computing: Current Scenario and Future Prospects",
+      "url": "https://www.orfonline.org/research/quantum-computing-current-scenario-and-future-prospects",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Quantum computers use qubits that can exist in superposition of 0 and 1, unlike classical bits which are either 0 or 1.\n- The principle of superposition allows a qubit to represent any linear combination of 0 and 1, increasing information\u2011carrying capacity.\n- Two common quantum computing paradigms are adiabatic quantum computation (AQC) and the gate model.\n- The first commercial quantum computers, produced by D\u2011Wave, were quantum\u2011annealing (QA) machines based on the adiabatic model.\n- Current QA computers are used for optimisation, scheduling, machine learning and simulations.\n\nKey Sentences:\n- 713, May 2024, Observer Research Foundation.\n- Since its inception in 1900,[1] quantum theory has found its use in most technologies, from transistors to superconductors.\n- The development of microprocessors in the 1970s led to a rapid increase in the processing power of computers, but classical computers remained unequipped to simulate quantum systems.\n- Computing with quantum systems was proposed by Richard Feynman[2] in one of his lectures in 1982.\n- Today, most of the discussion around \u201cemerging technologies\u201d is centred around quantum computing (QC), primarily due to its increased computing speed and the fact that it can break most current encryption protocols."
+    },
+    {
+      "title": "Quantum computing's six most important trends for 2025 - Moody's",
+      "url": "https://www.moodys.com/web/en/us/insights/quantum/quantum-computings-six-most-important-trends-for-2025.html",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- The financial industry is expected to be one of the earliest adopters of commercially useful quantum computing technologies.\n- Logical qubits are arrangements of physical qubits that encode information to protect against errors.\n- On August 27, 2024 Google announced a quantum memory with below\u2011threshold error rates and double the coherence lifetimes of physical qubits.\n- On September 10, 2024 Microsoft and Quantinuum entangled 12 logical qubits, tripling the logical\u2011qubit count from six months earlier.\n- The physical error rate of 0.024 was reduced to a logical error rate of 0.0011 in the September 2024 Microsoft\u2011Quantinuum experiment.\n\nKey Sentences:\n- Quantum computing\u2019s six most important trends for 2025 The financial industry is anticipated to become one of the earliest adopters of commercially useful quantum computing technologies.\n- Therefore, as 2024 comes to a close, we pause to reflect upon what has recently transpired and look for trends we believe will continue through 2025 and beyond.\n- This exercise has led to the identification of six trends, each of which we cover through 2024 reports and announcements: - More experiments with logical qubits - More specialized hardware/software (as opposed to universal quantum computing) - More networking noisy intermediate-scale quantum (NISQ) devices together - More layers of software abstraction - More workforce development tools - Improved and novel physical qubits These trends are not ordered by significance or likelihood; we see all of these as equally likely.\n- More experiments with logical qubits In \u201cThe road to useful quantum computing,\u201d published on February 13, 2024, we reviewed the events of 2023 that started shifting our conversations from physical qubits in 2022 to logical qubits in 2024.\n- Whereas a \u201cphysical qubit\u201d refers to actual error-prone hardware, a \u201clogical qubit\u201d is an arrangement of these physical qubits that encodes information in such a way as to protect against errors [1]."
+    },
+    {
+      "title": "Alice & Bob 2030 Roadmap to Useful Quantum Computers",
+      "url": "https://alice-bob.com/blog/alice-bob-2030-roadmap-to-useful-quantum-computers",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Alice &\u202fBob claim their Boson\u202f4 device set a world record for bit\u2011flip protection of 7\u202fminutes, far exceeding the tens\u2011of\u2011milliseconds performance of other superconducting systems.\n- Alice &\u202fBob state that a quantum computer using cat qubits could run Shor\u2019s algorithm with up to 60\u202ftimes fewer qubits than other approaches, and 200\u202ftimes fewer with advanced error\u2011correction schemes.\n- Alice &\u202fBob estimate that a few hundred thousand cat qubits could break RSA encryption, whereas competing architectures would need about 20\u202fmillion qubits.\n- Alice &\u202fBob\u2019s roadmap targets the delivery of a useful, fault\u2011tolerant quantum computer by the year 2030.\n\nKey Sentences:\n- When Th\u00e9au and I started Alice & Bob in 2020, quantum computing was already progressing rapidly.\n- By focusing on quality over quantity, we can avoid massive hardware setups.\n- Our cat qubits can be reliably manufactured and controlled, and we are scaling up to 16 cat qubits now.\n- On Boson 4, our single-qubit device, we set a world record for bit-flip protection, 7 minutes, far beyond the tens of millisecond of other superconducting quantum systems.\n- Boson 4 was launched on Google Cloud for everyone to access and test earlier this year, marking an important product milestone."
+    },
+    {
+      "title": "Quantum Roadmap",
+      "url": "https://quantum.microsoft.com/en-us/vision/quantum-roadmap",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Microsoft is developing a topological qubit that is described as unique, small, fast, and controllable, intended to enable a scaled quantum supercomputer.\n- Microsoft\u2019s quantum\u2011computing implementation plan consists of three levels: Level\u202f1 Foundational, Level\u202f2 Resilient, and Level\u202f3 Scale.\n- Microsoft has achieved the second milestone on its path to building a fault\u2011tolerant quantum computer.\n- Microsoft envisions quantum networking that can entangle two separate quantum devices, connect sites, and enable long\u2011distance quantum communication.\n\nKey Sentences:\n- Our growing global footprint of 8 billion people requires new innovations to reverse climate change and address food insecurity.\n- To achieve utility scale, quantum computing must graduate through three implementation levels: Level 1 Foundational, Level 2 Resilient, Level 3 Scale."
+    },
+    {
+      "title": "What is Physical Qubit",
+      "url": "https://www.quera.com/glossary/physical-qubit",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- A qubit is the fundamental unit of quantum information and is the quantum analogue of the classical bit.\n- Physical qubits are highly susceptible to environmental noise and are prone to errors, making their direct usage impractical without error correction.\n- In the NISQ era, the term \u201cqubit\u201d is largely synonymous with a physical qubit.\n- A 256\u2011qubit neutral\u2011atom quantum computer contains 256 atoms, giving a 1:1 ratio of qubits to atoms.\n- Atoms used as qubits are identical, have no per\u2011device calibrations, and provide all\u2011to\u2011all connectivity, eliminating the need for qubit mapping.\n\nKey Sentences:\n- It is the quantum analogue of the classical bit and can be implemented either as a physical qubit or as a logical qubit.\n- A 256-qubit neutral atom quantum computer, for example, has 256 atoms.\n- However, digital mode quantum computers can be agnostic to physical qubits.\n- Physical Qubit Implementations Physical qubits can take a number of different forms.\n- The best-known modalities are: - Atoms, aka \u201cneutral atoms\u201d or \u201ccold atoms,\u201d which encode information into the physical geometric arrangements of the atoms - Electron spins, which encode information within the intrinsic spins of individual electrons trapped either within quantum dots, vacuum chambers, or carbon lattice vacancies - Ions, which encode information within the stable energy levels of the ions, as well as in the collective motions of the ions within the vacuum chamber - Nitrogen vacancy, aka \u201cNV Center,\u201d which encode information either within the nuclear spins of nitrogen atoms or within the intrinsic spins of electrons in the vacancies - Photons, which encode information within the paths that photons might travel, as well as in the number of photons that might follow each path - Quantum dots, which encode information in superpositions of whether or not individual electrons are physically present - Superconducting qubits, which cryogenically cool electronic circuits to temperatures so low that they have the behaviors of artificially-created atoms - Topological qubits, which encode information within the patterns created by the physical movements of the qubits It\u2019s worth noting that not all of these have been realized, and those that have been realized have been implemented at different scales."
+    },
+    {
+      "title": "Quantum Bits (Qubits)-Harnessing Quantum Potential and Overcoming Implementation Challenges -",
+      "url": "https://ampcus.com/quantum-bits-qubits-harnessing-quantum-potential-and-overcoming-implementation-challenges",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Qubits can exist in a superposition of both 0 and 1 states simultaneously, enabling parallel computation.\n- Entanglement links the condition of one qubit to another regardless of physical distance, allowing instantaneous correlation.\n- Measuring a qubit collapses its superposition to a classical 0 or 1 with probabilistic outcomes.\n- Superconducting qubits are implemented with Josephson junction circuits that require extremely low temperatures to achieve zero electrical resistance.\n- Trapped\u2011ion qubits encode information in the internal energy states of individual ions manipulated by lasers and electromagnetic fields.\n\nKey Sentences:\n- Unlike classical bits, which can exist in one of two states, 0 or 1, qubits can exist in a superposition of both states simultaneously due to the principles of quantum mechanics.\n- In classical computing, a bit can take on either the value 0 or 1.\n- In quantum computing, a qubit can be 0, 1, or any quantum superposition of these states.\n- - Quantum Measurement: The act of measuring a qubit collapses its superposition into one of the classical states (0 or 1).\n- These operations can include creating entanglement, performing rotations, and executing other manipulations that form the basis of quantum algorithms."
+    },
+    {
+      "title": "Qubit - Quandela",
+      "url": "https://www.quandela.com/resources/quantum-computing-glossary/qubit",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Qubits enable exponential computational scaling: N qubits can represent 2^N states simultaneously.\n- Photonic qubits encode information in photon properties such as polarization, path, or time\u2011bins and are favored for long\u2011distance quantum communication.\n- Key challenges for qubit implementation include decoherence, scalability, error rates, integration with classical control, reproducibility, and photon loss (for photonic systems).\n- Recent advances in qubit technology have improved fidelity, increased scalability, extended coherence times, and explored hybrid and novel qubit types.\n- Superconducting qubits are currently the most common type in commercial quantum systems.\n\nKey Sentences:\n- Unlike classical bits, which can only be in a state of 0 or 1, a qubit can exist in a superposition of both states simultaneously.\n- This means it can represent a continuum of states between 0 and 1, allowing for much more complex information storage and processing.\n- Qubits can be physically realized in various ways, such as the spin of an electron, the polarization of a photon, or the energy levels of a superconducting circuit.\n- These are some key features and characteristics of qubits - Quantum Superposition: Qubits can exist in multiple states at once - Quantum Measurement: Observing a qubit collapses its state to either 0 or 1 - Quantum Entanglement: Qubits can be correlated with each other, even at a distance - Quantum Gates: Operations that manipulate qubit states for computation - Quantum Coherence: The ability of qubits to maintain their quantum state over time - Photonic Encoding: In photonic systems, qubit states can be encoded in properties of photons such as polarization, path, or time-bins The Critical Importance of Qubits in Quantum Computing Qubits are crucial for several reasons in advancing quantum technologies: - Exponential Computational Scaling: N qubits can represent 2N states simultaneously - Quantum Algorithm Implementation: Forms the basis for algorithms that outperform classical counterparts - Quantum Simulation: Allows for efficient simulation of quantum systems - Quantum Communication: Enables secure communication protocols like quantum key distribution - Photonic Quantum Computing: Photonic qubits, which we work with at Quandela, offer unique advantages in terms of coherence, networking and long-distance information transfer Types of Qubits Several physical implementations of qubits exist, each with their own advantages and challenges.\n- These are some of the most commonly considered qubit types: - Photonic Qubits: Use properties of light, promising for quantum communication and computation - Superconducting Qubits: Typically use Josephson junctions, currently the most common in commercial systems - Trapped Ion Qubits: Utilize charged atoms held in electromagnetic fields - Spin Qubits: Typically based on the spin states of electrons or atomic nuclei - Topological Qubits: Theoretical qubits resistant to environmental noise for which implementations are an active research topic - Neutral Atom Qubits: Use neutral atoms trapped in optical lattices or tweezer arrays Challenges in Implementing Qubits Key challenges in qubit implementation, which are addressed in more detail in our discussion of physical qubits, include: - Decoherence: Maintaining quantum states against environmental interference - Scalability: Creating and controlling large numbers of qubits - Error Rates: Reducing errors in qubit operations and measurements - Integration: Interfacing qubits with classical control systems - Reproducibility: Consistently manufacturing high-quality qubits - Photon Loss: In photonic systems, minimizing photon loss to maintain qubit integrity Cutting-Edge Research and Breakthroughs in Qubit Technology Recent advancements in qubit technology include: - Improved Qubit Fidelity: Enhancing the accuracy of qubit operations - Qubit Scalability: Developing methods to increase the number of qubits in a system - Hybrid Qubit Systems: Combining different qubit types to leverage their respective strengths - Increased Qubit Coherence Times: Extending the duration qubits maintain quantum states - Novel Qubit Types: Exploring new physical implementations, like neutral atom qubits - Integrated Photonic Qubit Platforms: At Quandela, we\u2019re developing scalable photonic qubit systems on integrated chips, combining high coherence with potential for large-scale integration Frequently Asked Questions About Qubits - How many states can a single qubit represent?"
+    },
+    {
+      "title": "Quantum Networking Basics: Introduction to qubits with real-world examples",
+      "url": "https://www.aliroquantum.com/blog/qn-basics-introduction-to-qubits-with-real-world-examples",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- A qubit is the fundamental unit of quantum information and is the quantum analogue of the classical bit.\n- A qubit is described by the state \\(\\ket{\\Psi}=\\alpha \\ket{0}+\\beta \\ket{1}\\) where \\(\\alpha\\) and \\(\\beta\\) are complex amplitudes whose squared magnitudes sum to one.\n- When \\(\\alpha=1\\) and \\(\\beta=0\\), a qubit is guaranteed (100\u202f%) to be measured as \\(\\ket{0}\\).\n- A qubit with \\(\\alpha=\\frac{1}{\\sqrt{2}}\\) and \\(\\beta=\\frac{1}{\\sqrt{2}}\\) has a 50\u202f% probability of being measured as \\(\\ket{0}\\) and a 50\u202f% probability of being measured as \\(\\ket{1}\\).\n\nKey Sentences:\n- By harnessing the power of quantum-mechanical properties via qubits, quantum technologies can accomplish things that their classical counterparts could never match.\n- In this post, which assumes no prior knowledge of quantum technology, we will explore qubits, the quantum-mechanical properties they can display, and how they can be physically realized.\n- In this post, we will look both at the logical properties of qubits as well as how qubits are implemented in the real world, through the lens of photonic qubits.Computing with 0\u2019s and 1\u2019s: Classical bits Classical bits are the fundamental building block of classical computers.\n- A bit's value can be changed using classical gates.\n- For example, the NOT gate sends bit value 0 to bit value 1, and bit value 1 to bit value 0."
+    },
+    {
+      "title": "Quantum Error Correction and Fault-Tolerant Computing - Sciety",
+      "url": "https://sciety.org/articles/activity/10.20944/preprints202509.2149.v2",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Quantum error correction (QEC) is described as the cornerstone technology for achieving fault\u2011tolerant quantum computing in noisy intermediate\u2011scale quantum (NISQ) devices.\n- The review covers advances in quantum error correction from 2020 to 2024, including theoretical foundations and hardware demonstrations.\n- Surface codes and low\u2011density parity\u2011check (LDPC) codes have demonstrated below\u2011threshold error correction in superconducting and trapped\u2011ion systems.\n- Google, IBM, and Quantinuum are cited as leading experimental platforms that have performed breakthrough fault\u2011tolerant quantum computing experiments.\n- Achieving resource\u2011efficient and reliable large\u2011scale quantum computation remains a major challenge despite progress toward fault\u2011tolerance thresholds.\n\nKey Sentences:\n- This comprehensive review examines recent advances in QEC implementations from 2020-2024, spanning theoretical foundations to practical hardware demonstrations.\n- Our quantitative analysis reveals that while significant progress has been made toward practical fault-tolerance thresholds, achieving the resource efficiency and reliability required for large-scale quantum computation remains challenging."
+    },
+    {
+      "title": "Architectures for Heterogeneous Quantum Error Correction Codes",
+      "url": "https://arxiv.org/html/2411.03202v2",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The surface code provides a fault\u2011tolerance threshold of approximately 1% physical error rate.\n- Physical overhead for the surface code scales quadratically with the number of correctable errors.\n- The gross code (a qLDPC variant) achieves a logical\u2011to\u2011physical qubit encoding rate of 1/24.\n- Heterogeneous architectures that combine surface code processing units with gross\u2011code memory units can reduce total physical qubit count while preserving a target logical error rate.\n- The proposed HetEC architecture uses an ancilla bus to move quantum information between surface\u2011code and gross\u2011code regions.\n\nKey Sentences:\n- The surface code is a leading error-correcting code candidate because of its local topological structure, experimentally achievable thresholds, and support for universal gate operations with magic states.\n- Therefore, it is becoming increasingly evident that there are significant advantages to designing architectures using multiple codes.\n- The Surface Code stands out as one of the most studied QEC codes (Fowler et al., 2012).\n- It requires only local interactions, provides a threshold of , and can perform universal quantum computation when combined with a magic state factory (Fowler et al., 2012).\n- A well studied low overhead approach for computation on fault-tolerant systems involves the Clifford + T formalism, where Clifford gates are executed fault-tolerantly, and T gates are executed via magic state injection (Litinski, 2019b)."
+    },
+    {
+      "title": "Quantum codes with fault-tolerant gadgets - Error Correction Zoo",
+      "url": "https://errorcorrectionzoo.org/list/quantum_fault_tolerance",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- The Error Correction Zoo lists quantum codes with fault\u2011tolerant gadgets that are not descendants of generic error\u2011correcting codes.\n- C. Gidney and T. Bergamaschi proposed a constant\u2011rate quantum computer on a line in a 2025 arXiv preprint (arXiv:2502.16132).\n- H. Bomb\u00edn introduced gauge color codes with optimal transversal gates and gauge fixing in topological stabilizer codes in 2015 (arXiv:1311.0879).\n- M. Vasmer and D. E. Browne presented three\u2011dimensional surface codes with transversal gates and fault\u2011tolerant architectures in Physical Review A 100 (2019, arXiv:1801.04255).\n- A. Bauer reported low\u2011overhead non\u2011Clifford fault\u2011tolerant circuits for all non\u2011chiral abelian topological phases in Quantum 9 (2025, arXiv:2403.12119).\n\nKey Sentences:\n- Bergamaschi, \u201cA Constant Rate Quantum Computer on a Line\u201d, (2025) arXiv:2502.16132 - [2] - H.\n- Bombin, \u201cGauge Color Codes: Optimal Transversal Gates and Gauge Fixing in Topological Stabilizer Codes\u201d, (2015) arXiv:1311.0879 - [3] - M.\n- Browne, \u201cThree-dimensional surface codes: Transversal gates and fault-tolerant architectures\u201d, Physical Review A 100, (2019) arXiv:1801.04255 DOI - [4] - A.\n- Bauer, \u201cLow-overhead non-Clifford fault-tolerant circuits for all non-chiral abelian topological phases\u201d, Quantum 9, 1673 (2025) arXiv:2403.12119 DOI - [5] - M.\n- Brown, \u201cAnyon Condensation and the Color Code\u201d, PRX Quantum 5, (2024) arXiv:2212.00042 DOI - [6] - H."
+    },
+    {
+      "title": "Exploring Types of Quantum Computers: Which Technology Leads?",
+      "url": "https://www.quandela.com/resources/blog/exploring-types-of-quantum-computers-which-technology-leads",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Classical vs Quantum Computing Classical computers process information using bits that can only be in one of two states \u2013 0 or 1.\n- Quantum computers, however, use quantum bits (qubits) that can exist in multiple states simultaneously through a phenomenon called superposition.\n- The fascinating aspect of this quantum property is that a 4-qubit computer register has the capability to handle 16 different numbers simultaneously.\n- A quantum computer with 300 qubits could theoretically perform more calculations instantaneously than there are atoms in our visible universe \u2013 the computational power scales exponentially.\n- Importance of Qubit Quality and Quantity Having more qubits matters, but their quality is significant."
+    },
+    {
+      "title": "Quantum error correction and noise mitigation - GESDA",
+      "url": "https://radar.gesda.global/sub-topics/quantum-error-correction-and-noise-mitigation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Future Horizons: 10-yearhorizon Error correction is routine 25-yearhorizon Qubit availability makes QEC easy Researchers have long planned to integrate quantum error correction (QEC) resources into their quantum processors.13Theoretical research indicates that holding the bit in a network of qubits designed to detect and correct errors as they arise can significantly reduce the chances of a computation going awry.\n- Examples include the surface code14 and the low density parity code (LDPC).15 Though this increases the required number of qubits, research in this area has uncovered ways in which this overhead can be reduced.16 To avoid the overhead of error correction, some other techniques have been effective for NISQ devices.\n- These include the implementations of \u201cerror suppression\u201d, which decreases the errors created in hardware operations, and \u201cerror mitigation\u201d routines that inspect circuit operation and inject \u201cinverted\u201d noise to clean up qubit states while a computation is ongoing.17 18 Other recent error mitigation methods deal with noise fully in post-processing, that is after the readout of quantum computers, and have been proven to be optimal.19 20 Noise-reduction techniques applied to the classical electronics used to control the circuit have also proved to be useful.\n- These can reconfigure the electronics\u2019 settings and the signals applied so that the information held in qubits is better protected.\n- Quantum error correction and noise mitigation - Anticipation Scores The Anticipation Potential of a research field is determined by the capacity for impactful action in the present, considering possible future transformative breakthroughs in a field over a 25-year outlook."
+    },
+    {
+      "title": "Ultimate Guide to Coherence Time: Everything You Need to Know | SpinQ",
+      "url": "https://www.spinquanta.com/news-detail/ultimate-guide-to-coherence-time",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Ultimate Guide to Coherence Time: Everything You Need to Know 2025.05.16 \u00b7 Blog coherence time In the world of quantum computing, coherence time is one of the most critical parameters determining the performance and reliability of a quantum computer.\n- It directly impacts how long a quantum bit (qubit) can maintain its quantum state, which is essential for performing accurate quantum computations.\n- Unlike classical bits that are either 0 or 1, qubits can be in a combination of both simultaneously.\n- There are generally two types of coherence time: - T1 (relaxation time): The time it takes for a qubit to lose energy and fall from the excited state to the ground state.\n- - T2 (dephasing time): The time over which the phase information of the qubit's wavefunction is preserved."
+    },
+    {
+      "title": "How to Control Quantum Entanglement Noise in Experimental Setups",
+      "url": "https://eureka.patsnap.com/report-how-to-control-quantum-entanglement-noise-in-experimental-setups",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- How to Control Quantum Entanglement Noise in Experimental Setups APR 28, 20269 MIN READ Generate Your Research Report Instantly with AI Agent PatSnap Eureka helps you evaluate technical feasibility & market potential.\n- Quantum Entanglement Noise Control Background and Objectives Quantum entanglement represents one of the most fundamental phenomena in quantum mechanics, where particles become correlated in such a way that the quantum state of each particle cannot be described independently.\n- Since its theoretical foundation was established by Einstein, Podolsky, and Rosen in 1935, and later formalized through Bell's theorem, quantum entanglement has evolved from a purely theoretical concept to a cornerstone of emerging quantum technologies.\n- The phenomenon has demonstrated its practical significance across multiple domains, including quantum computing, quantum cryptography, and quantum sensing applications.\n- The historical development of entanglement research has progressed through distinct phases, beginning with foundational theoretical work in the mid-20th century, followed by experimental demonstrations in the 1970s and 1980s, and culminating in today's sophisticated quantum technology implementations."
+    },
+    {
+      "title": "What is Gate Fidelity",
+      "url": "https://www.quera.com/glossary/gate-fidelity",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- If the target quantum computer does not provide the average gate fidelity as a metric, the process of modeling gate fidelity can be simplified as: - Prepare a quantum state.\n- The low fidelities of today\u2019s hardware contribute to the significance of ongoing research into Quantum Error Correction (QEC) and fault tolerance.\n- For example, the resultant quantum states could be labeled F = 1, which means that they are identical, or they could be labeled F = 0, which means that they can be distinguished perfectly.\n- The best possible result, of course, would be F = 1, indicating that the actual result is identical to the ideal result.\n- One answer, in particular, is worth noting, as it includes the mathematics of calculating fidelity, however it is defined."
+    },
+    {
+      "title": "Simple framework for systematic high-fidelity gate operations - IOPscience",
+      "url": "https://iopscience.iop.org/article/10.1088/2058-9565/acf786",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- To ensure we keep this website safe, please can you confirm you are a human by ticking the box below."
+    },
+    {
+      "title": "Circuit Optimization And The Quantum Transpilation Problem",
+      "url": "https://quantumzeitgeist.com/circuit-optimization-and-the-quantum-transpilation-problem",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Circuit optimization and the quantum transpilation problem represent a significant hurdle in realizing the potential of quantum computation.\n- Advanced techniques such as gate cancellation, pulse shaping, and prioritization of critical gates are employed to preserve entanglement and minimize errors.\n- Quantum Circuit Complexity Challenges Quantum circuit complexity presents a significant obstacle to realizing the potential of quantum computation, stemming from the inherent limitations in mapping abstract quantum algorithms onto the physical constraints of available quantum hardware.\n- The quantification of quantum circuit complexity is not straightforward, as several metrics can be employed, each capturing different aspects of the circuit\u2019s resource requirements.\n- Another relevant metric is the 2-qubit gate count, as minimizing this number can reduce the overall error rate and improve circuit fidelity."
+    },
+    {
+      "title": "Quantum Circuit Optimization and Transpilation via Parameterized ...",
+      "url": "https://arxiv.org/abs/2206.07885",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The transpilation algorithm can target any gate set, including those containing multiple two\u2011qubit gate types.\n- Incorporating parameterized circuit instantiation into the compilation flow improves circuit quality while keeping compile\u2011time overhead reasonably low.\n\nKey Sentences:\n- Quantum Physics [Submitted on 16 Jun 2022] Title:Quantum Circuit Optimization and Transpilation via Parameterized Circuit Instantiation View PDFAbstract:Parameterized circuit instantiation is a common technique encountered in the generation of circuits for a large class of hybrid quantum-classical algorithms.\n- When placed in a compilation workflow, our circuit optimization algorithm produces circuits with an average of 13% fewer gates than other optimizing compilers.\n- Our gate-set transpilation algorithm can target any gate-set, even sets with multiple two-qubit gates, and produces circuits with an average of 12% fewer two-qubit gates than other compilers.\n- Overall, we show how instantiation can be incorporated into a compiler workflow to improve circuit quality and enhance portability, all while maintaining a reasonably low compile time overhead."
+    },
+    {
+      "title": "Quantum Algorithms Explained: Types and Use Cases",
+      "url": "https://www.bqpsim.com/blogs/quantum-algorithms",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- They use quantum mechanical phenomena to process information in ways classical logic cannot replicate.\n- Superposition In classical computing, a bit is either 0 or 1.\n- A qubit in superposition can represent both simultaneously.\n- That quadratic speedup compounds significantly at scale.\n- Organizations with data that must remain secure for 10+ years need to act now, before fault-tolerant quantum hardware arrives."
+    },
+    {
+      "title": "Of course Grover's algorithm offers a quantum advantage!",
+      "url": "https://scottaaronson.blog?p=7143",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Stoudenmire and Xavier Waintal: Grover\u2019s Algorithm Offers No Quantum Advantage Grover\u2019s algorithm is one of the primary algorithms offered as evidence that quantum computers can provide an advantage over classical computers.\n- In this work, we construct a quantum inspired algorithm, executable on a classical computer, that performs Grover\u2019s task in a linear number of call to the oracle \u2013 an exponentially smaller number than Grover\u2019s algorithm \u2013 and demonstrate this algorithm explicitly for boolean satisfiability problems (3-SAT).\n- So, desperately seeking an escape, this morning I asked GPT-4 to read the preprint and comment on it just like I would.\n- The paper\u2019s most eye-popping claim is that the Grover search problem\u2014namely, finding an n-bit string x such that f(x)=1, given oracle access to a Boolean function f:{0,1}n\u2192{0,1}\u2014is solvable classically, using a number of calls that\u2019s only linear in n, or in many cases only constant (!!).\n- Since this claim contradicts a well-known, easily provable lower bound\u2014namely, that \u03a9(2n) oracle calls are needed for classical brute-force searching\u2014the authors must be using words in nonstandard ways, leaving only the question of how."
+    },
+    {
+      "title": "Hybrid Quantum-Classical Benchmarking - Assessing workflows that combine quantum and classical computation",
+      "url": "https://publica.fraunhofer.de/entities/publication/8efdc91d-c863-480a-9e96-32a6ef3bb5e9",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Options 2025 Presentation Title Hybrid Quantum-Classical Benchmarking - Assessing workflows that combine quantum and classical computation Title Supplement Presentation held at TQCI Seminar Quantum Benchmark, 24 and 25 June 2025, Palaiseau Abstract Although quantum hardware makes significant progress in the direction of both scalability and fault-tolerance, it becomes increasingly clear that quantum computers will also work together with classical computers in the future."
+    },
+    {
+      "title": "What is Hybrid Quantum-classical Computing?",
+      "url": "https://www.quera.com/glossary/hybrid-quantum-classical-computing",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This isn\u2019t about \u201cdoing two things at once\u201d in a multitasking sense; it is about delegating a specific portion of a calculation to a system that can represent a coherent quantum state mathematically inaccessible to classical bits.\n- The process typically follows these steps: 1.\n- Noisy Intermediate-Scale Quantum (NISQ) devices have limited T1 relaxation times and are susceptible to gate errors.\n- Strengths and Limitations of Hybrid Architectures Strengths: \u2022 Error Resilience: Because the classical optimizer can \u201csteer\u201d the algorithm, it can sometimes compensate for small systematic errors in the quantum hardware.\n- \u2022 Optimization Hardness: Classical optimizers can get stuck in \u201cBarren Plateaus,\u201d where the quantum output provides no clear direction on how to improve the parameters."
+    },
+    {
+      "title": "What are hybrid quantum-classical algorithms?",
+      "url": "https://milvus.io/ai-quick-reference/what-are-hybrid-quantumclassical-algorithms",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The quantum component generates candidate solutions through parameterized rotations, and the classical system iteratively refines the parameters to improve results."
+    },
+    {
+      "title": "[Literature Review] Paving the Way to Hybrid Quantum-Classical ...",
+      "url": "https://www.themoonlight.io/en/review/paving-the-way-to-hybrid-quantum-classical-scientific-workflows",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- - Defines \"quantum candidate\" tasks as tasks for which there exists a quantum equivalent.\n- - Identification of Quantum Candidates: The task of choosing quantum candidates is highly dependent on the problem, model, and system.- Highlights the use of collective variables (CVs) in MD simulations, capturing relevant molecular motions enabling efficient monitoring of rare events in huge molecular structures and chains.\n- - States that compute-intensive data analysis of time-evolving molecular systems can be solved with collective variables.\n- - Defines criteria for identifying suitable quantum candidates in MD-based experiments, such as theoretical speedup, capturing electronic properties, and availability of a quantum algorithm.\n- - Identifies two specific classical tasks as potential quantum candidates: (1) distance (bipartite) matrix generation between different C\u03b1 atoms using SWAP test and (2) Largest Eigenvalues of Bipartite Matrix (LEBM) using Variational Quantum Eigensolvers (VQEs)."
+    },
+    {
+      "title": "Hybrid Quantum\u2013Classical Algorithm - Quantum Computing Explained",
+      "url": "https://www.quandela.com/resources/quantum-computing-glossary/hybrid-quantum-classical-algorithm",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The quantum circuit handles subroutines that can benefit from quantum parallelism or entanglement, while the classical computer manages optimization, control, or data preprocessing."
+    },
+    {
+      "title": "Quantum Computing Software Development Kits (QSDKs) and Programming Languages",
+      "url": "https://drbobsutor.substack.com/p/quantum-computing-software-development",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Quantum Computing Software Development Kits (QSDKs) and Programming Languages A survey of the 32 top SDKs and quantum-specific programming languages Image Credit: Google Gemini Nano Banana In this post, we provide the essential information about the top 32 quantum software development kits and quantum-specific programming languages."
+    },
+    {
+      "title": "What is a Quantum SDK?",
+      "url": "https://www.quera.com/glossary/quantum-sdk",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The SDK takes the developer\u2019s high-level instructions and translates them into an intermediate representation that a quantum middleware or compiler can understand.\n- Core Components of a Modern Quantum SDK To be effective, an sdk for quantum computing must include several interlocking parts: 1.\n- Because quantum hardware is currently in the NISQ (Noisy Intermediate-Scale Quantum) era, developers cannot simply hit \u201crun\u201d and expect perfect results.\n- Managing a single QPU is difficult; managing an interconnected network of them requires a software orchestrator that can handle data movement and synchronization.\n- For small systems (under 30 qubits), these simulators provide an exact mathematical representation of the quantum state, helping developers identify logic errors before committing to a physical run."
+    },
+    {
+      "title": "Quantum Software Development: 2025 Full Guide | SpinQ",
+      "url": "https://www.spinquanta.com/news-detail/quantum-software-development",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Quantum Software Development: 2025 Full Guide 2025.05.06 \u00b7 Blog quantum software development As quantum hardware continues to evolve, the role of quantum software development becomes increasingly critical."
+    },
+    {
+      "title": "Quantum Programming Languages: A Beginner\u2019s Guide for 2026",
+      "url": "https://www.bluequbit.io/blog/quantum-programming-languages",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- These languages enable the development of quantum algorithms that can solve complex problems much faster than classical computing, especially in fields like cryptography, optimization, and machine learning.\n- Classical programming operates on binary logic, where information is represented as bits (0s and 1s), and computations follow deterministic steps.\n- Quantum programming is baked on quantum mechanics principles, using qubits that exist in superposition and can be entangled to perform much faster computations.\n- Through our cloud platform, you can write and run quantum algorithms on both high-performance simulators and actual quantum hardware.\n- By understanding key algorithms like Shor's and Grover's and using popular languages and libraries such as Qiskit, Cirq, PyQuil, Q#, and OpenQasm, beginners can enter the quantum realm with confidence."
+    },
+    {
+      "title": "On-Prem Quantum Grows for Security as Cloud Expands Accessibility",
+      "url": "https://www.quera.com/blog-posts/prediction-on-premises-quantum-deployments-will-increase-for-high-security-while-cloud-services-will-expand-for-broader-accessibility",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- - Cloud Services Demand Drivers: - Broad Access and Collaboration: For businesses and research institutions new to quantum or with sporadic quantum workloads, cloud services will remain the most viable solution, offering access to cutting-edge quantum technology without significant capital investment.\n- - Challenges and Hurdles: While on-premises systems provide control and security, they demand significant investment in infrastructure and talent for maintenance and operation.\n- By 2025, this dual deployment model is likely to be a hallmark of the industry, with on-premises deployments seen as essential for security-sensitive and high-frequency use cases, while cloud-based quantum services will continue expanding access, fostering R&D, and supporting collaborative innovation.\n- To read the full list of our 2025 predictions, visit here."
+    },
+    {
+      "title": "The Leap\u2122 Quantum Cloud Service | D-Wave",
+      "url": "https://www.dwavequantum.com/quantum-cloud-services",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This means we can create better proteins and ultimately enable new drug discoveries.\u201d Immediate Access to the Latest and Greatest Quantum Technology Problems run on the latest Advantage quantum computer as they are inputted.\n- - Useful and PracticalWith the Leap Quantum Application Environment, developers can get started writing and running quantum applications today."
+    },
+    {
+      "title": "Bringing Quantum to the Cloud With Quantum Cloud Computing",
+      "url": "https://www.bluequbit.io/blog/quantum-cloud-computing",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Instead of relying on local hardware, users can access high-tech infrastructure remotely\u2014often on a pay-as-you-go basis.\n- This article covers the fundamentals of this game-changing innovation, including how it works, what we can use it for, and where it stands today.\n- Before running algorithms on real quantum processors, developers can test their code on quantum simulators, which mimic quantum behavior on classical hardware.\n- For example, Quantum Key Distribution (QKD) can allow for ultra-secure communication by using the principles of quantum mechanics to detect any eavesdropping attempts.\n- Meanwhile, materials scientists can use cloud quantum simulators to design new materials, superconductors, and nanostructures with better properties."
+    },
+    {
+      "title": "How Will QaaS Technology Become Available to The Masses? | BizTech Magazine",
+      "url": "https://biztechmagazine.com/article/2025/01/qaas-technology-becoming-available-perfcon",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The most common images of quantum computers feature gold \u201cchandeliers\u201d that encase specialized refrigerators cooling superconducting qubits to frigid temperatures (around minus 273 degrees Kelvin).\n- However, quantum computing resources can be accessed today through cloud services known as Quantum as a Service.\n- It\u2019s an attractive option for many organizations, because very few can afford the millions of dollars it would cost to build, house and maintain an on-premises quantum system, says Heather West, research manager specializing in quantum computing at IDC.\n- Make no mistake: QaaS is itself pricey, with costs estimated between $1,000-$2,000 per hour by Sam Lucero, chief analyst for quantum computing at research firm Omdia, in a 2023 report.\n- But given that a new on-premises hardware system costs as much as $40 million, the \u201cas a service\u201d model makes sense."
+    },
+    {
+      "title": "Benchmarking Quantum Computers: Towards a Standard Performance Evaluation Approach",
+      "url": "https://arxiv.org/html/2407.10941v3",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- Quantum benchmarking aims to fairly compare the performance of quantum processors across different platforms.\n- Key quality attributes of a good benchmark are relevance, reproducibility, fairness, verifiability and usability.\n- Classical benchmarking standards such as SPEC and TPC were established after early controversial debates on suitable metrics and workloads.\n- Adoption of standardized benchmarks positively impacts the scientific maturity of a discipline.\n- Quantum computers have not yet demonstrated a practical advantage over classical systems in real\u2011world applications.\n\nKey Sentences:\n- However, we can still leverage some of the lessons learned such as the quality attributes of a good benchmark such as relevance, reproducibility, fairness, verifiability and usability.\n- Fortunately, some ground rules were set by some preliminary works on benchmarking 6448963 ; HowNotToLieWithStatistics ; Jacob1995NotesOC ; CharacterizingComputerPerformanceWithASingleDigit .\n- Moreover, they paved the way for the introduction of standardization through Standard Performance Evaluation Corporation (SPEC) and Transaction Processing Performance Council (TPC) HowToBuildABenchmark ; Eigenmann2001nl .\n- Eventually, authors were able to compile a solid framework for the evaluation of performance for classical computers, offering a systematic approach to benchmarking Lilja2005o ; Jain1991-xw ; Kounev2020mh ; leboudec2010performance ; Feitelson2015 .\n- Benchmarks can help to establish standards and best practices for research and development, as well as provide a basis for objective comparison between different systems."
+    },
+    {
+      "title": "P7131 - Standard for Quantum Computing Performance Metrics & Performance Benchmarking | StandICT.eu",
+      "url": "https://standict.eu/standards-repository/p7131-standard-quantum-computing-performance-metrics-performance-benchmarking",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- ICT rolling plan topic Quantum Technologies Working Groups SDO IEEE Standard/Working group Standard Standard Number P7131"
+    },
+    {
+      "title": "Quantum benchmarking",
+      "url": "https://www.ionq.com/quantum-benchmarks",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Higher gate fidelity can mean slower gate speed.\n- Open benchmarks fix the success criterion but allow algorithmic innovation, so teams can show their best results without disclosing proprietary methods (it is \u201copen\u201d to new code).\n- Energy-to-Solution (ETS) and Cost-to-Solution (CTS) are the outcomes of each benchmark and can be compared head-to-head across systems.\n- When measuring Time-to-Solution (TTS), what counts as a correct answer is defined before any system runs.\n- A single aggregated benchmarking score cannot represent performance across problems that differ in structure, depth, and required accuracy."
+    },
+    {
+      "title": "IonQ | Scaling quantum computers the roadmap",
+      "url": "https://www.ionq.com/blog/december-09-2020-scaling-quantum-computer-roadmap",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The qubit count race today reminds me of the transistor count races of the mid-80s, when every vendor truly believed their architecture, manufacturing process, and performance advantages were real.\n- The computational power of a quantum computer can be limited by many factors: qubit lifetime and coherence time (T1 and T2), average 2 qubit gate fidelity, number of qubits, and many other things.\n- At some point, when gate fidelity can no longer easily be improved, error correction will be needed.\n- IonQ co-founder Chris Monroe, advisor Kenneth Brown, and their academic collaborators recently demonstrated the first fault tolerant error corrected operation using a trapped ion system, with an overhead of just 13:1.\n- Other technologies, because of their poor gate fidelity and qubit connectivity, might need 1,000, 10,000 or even 1,000,000 qubits to create a single error-corrected qubit."
+    },
+    {
+      "title": "Alice & Bob Publishes Quantum Computing Roadmap to 100 Logical Qubits in 2030 - Alice & Bob",
+      "url": "https://alice-bob.com/newsroom/alice-bob-quantum-computing-roadmap",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Alice & Bob\u2019s first white paper explains how cat qubits address the quantum computing field\u2019s issue of scaling and unveils their roadmap Paris, France \u2013 December 4 \u2013 Alice & Bob, a global frontrunner in the race for fault-tolerant quantum computing, has unveiled its white paper and five-year roadmap.\n- The white paper outlines a clear path to achieving useful quantum computing through Alice & Bob\u2019s cat qubit technology, which promises to deliver high-fidelity logical qubits while using significantly fewer hardware and energy resources compared to alternative approaches.\n- The roadmap details five key milestones in Alice & Bob\u2019s plan to deliver a universal, fault-tolerant quantum computer by 2030: - Milestone 1: Master the Cat Qubit Achieved in 2024 with the Boson chip series, this milestone established a reliable, reproducible cat qubit capable of storing quantum information while resisting bit-flip errors.\n- - Milestone 2: Build a Logical Qubit Currently under development with the Helium chip series, this stage focuses on creating the company\u2019s first error-corrected logical qubit operating below the error-correction threshold.\n- - Milestone 3: Fault-Tolerant Quantum Computing With the upcoming Lithium chip series, Alice & Bob aims to scale multi-logical-qubit systems and demonstrate the first error-corrected logical gate."
+    },
+    {
+      "title": "Roadmap For Scaling From Demonstration Codes To Practical Logical Qubits",
+      "url": "https://eureka.patsnap.com/report-roadmap-for-scaling-from-demonstration-codes-to-practical-logical-qubits",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Roadmap For Scaling From Demonstration Codes To Practical Logical Qubits SEP 2, 20259 MIN READ Generate Your Research Report Instantly with AI Agent PatSnap Eureka helps you evaluate technical feasibility & market potential.\n- Quantum Computing Evolution and Scaling Objectives Quantum computing has evolved significantly since its theoretical conception in the 1980s.\n- Early milestones include the development of Shor's and Grover's algorithms in the 1990s, demonstrating quantum computing's theoretical advantages.\n- The 2010s witnessed the emergence of physical quantum processors with increasing qubit counts, though still limited by noise and decoherence issues.\n- Second, implementing effective quantum error correction codes that can maintain quantum information integrity over extended computation periods."
+    },
+    {
+      "title": "Integration of a quantum computer into an HPC",
+      "url": "https://www.aqt.eu/solution/hpc-qc-integration",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This hybrid infrastructure can now be used to tackle challenges in various fields such as chemistry, material sciences, or optimization.\n- \u00a9 Photocredits: AQT/Helene Hainzer Quantum computers promise to solve certain problems significantly faster than classical computers.\n- However, they cannot solve all problems faster or more accurately than classical computers.\n- Thus, the optimal solution to an arbitrary problem can be offered by a hybrid execution model consisting of a quantum computer and a classical high-performance computer infrastructure.\n- Building on top of standardised interfaces for quantum computers, the team in Innsbruck successfully interfaced the UIBK-operated computing cluster \u201cLEO5\u201d with the \u201cIBEX Q1\u201d quantum computer at AQT."
+    },
+    {
+      "title": "[2507.03540] A Survey on Integrating Quantum Computers into High Performance Computing Systems",
+      "url": "https://arxiv.org/abs/2507.03540",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The survey evaluated 107 publications on integrating quantum computers into HPC systems.\n- The 107 publications were categorized into seven distinct categories describing the state of the art.\n- Hybrid quantum\u2011classical systems require standardization of interfaces and methods to foster synergy.\n\nKey Sentences:\n- Computer Science > Emerging Technologies [Submitted on 4 Jul 2025] Title:A Survey on Integrating Quantum Computers into High Performance Computing Systems View PDFAbstract:Quantum computers use quantum mechanical phenomena to perform conventionally intractable calculations for specific problems.\n- We methodologically search literature databases and manually evaluate 107 publications."
+    },
+    {
+      "title": "Integrating Quantum Computing with High-Performance Computing",
+      "url": "https://impact.ornl.gov/en/publications/integrating-quantum-computing-with-high-performance-computing-a-s",
+      "quality_score": 100,
+      "category": "Government",
+      "summary": "Verified Claims in Document:\n- Quantum computing can solve certain problems exponentially faster than classical computers.\n- Widespread adoption of quantum computers for general-purpose computing is still a future prospect.\n- A resource\u2011management framework has been designed to streamline the use of quantum simulators within HPC environments.\n- The framework optimizes resource utilization and improves runtime performance for hybrid quantum\u2011classical applications.\n- The research used the Oak Ridge Leadership Computing Facility at Oak Ridge National Laboratory.\n\nKey Sentences:\n- "
+    },
+    {
+      "title": "Navigating the Three Horizons of Quantum-HPC Integration - QuEra",
+      "url": "https://www.quera.com/blog-posts/the-road-to-convergence-navigating-the-three-horizons-of-quantum-hpc-integration",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Recent discussions with industry leaders and infrastructure partners have highlighted a critical reality: we cannot treat quantum resources as immediately interchangeable with typical HPC nodes.\n- Horizon 1: The Software Handshake Focus: API Stability and Job Scheduling The first phase is not about deep hardware entanglement, but rather establishing the lines of communication.\n- The emphasis is on predictable behavior: making sure a quantum job can be submitted, tracked, and recovered with the same reliability expectations as any specialized accelerator.\n- Horizon 2: The Hybrid Loop Focus: Variational Algorithms As the orchestration layer stabilizes, we move into the era of true hybrid utility.\n- Horizon 2 is defined by the execution of hybrid quantum-classical algorithms, specifically Variational Quantum Eigensolvers (VQE) and the Quantum Approximate Optimization Algorithm (QAOA)."
+    },
+    {
+      "title": "Large\u2011Scale Quantum Infrastructure - Bluefors.com",
+      "url": "https://bluefors.com/products/large-scale-quantum-infrastructure",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Large\u2011scale quantum applications demand infrastructure that can support ambitious architectures and enable reliable validation at scale.\n- Large\u2011Scale Quantum Platforms 1.0 Large\u2011Scale Quantum Infrastructure Products High\u2011Throughput Characterization 2.0 Large\u2011Scale Quantum Infrastructure Products"
+    },
+    {
+      "title": "PsiQuantum opens UK-based research facility to develop next-generation high-power cryogenic systems for large-scale quantum computing \u2014 PsiQuantum",
+      "url": "https://www.psiquantum.com/news-import/psiquantum-opens-uk-based-research-facility-to-develop-next-generation-high-power-cryogenic-systems-for-large-scale-quantum-computing",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- PsiQuantum opens UK-based research facility to develop next-generation high-power cryogenic systems for large-scale quantum computing UK Government commits \u00a39m to support PsiQuantum\u2019s collaboration with the UK\u2019s Science and Technology Facilities Council (STFC) to overcome cryogenic infrastructure challenges facing quantum computing PALO ALTO, Calif.\n- 06, 2023 \u2013 PsiQuantum announced today the opening of its UK-based advanced R&D facility at STFC\u2019s Daresbury Laboratory in the north west of England.\n- This effort is backed by \u00a39M of funding from the UK government\u2019s Department for Science, Innovation and Technology (DSIT), and gives PsiQuantum access to one of Europe\u2019s largest liquid-helium (approx.\n- Working with STFC\u2019s Daresbury Laboratory will increase PsiQuantum\u2019s cryogenic capabilities 100-fold, with single cryogenic modules capable of delivering 100W of cooling power at liquid-helium temperatures.\n- This collaboration between PsiQuantum, STFC and the UK National Quantum Computing Centre will accelerate PsiQuantum\u2019s roadmap by leveraging the UK\u2019s well-established infrastructure and skill-base, including: \u00b7 Collaboration with UK Science and Technology Facilities Council (STFC) \u00b7 Access to one of Europe\u2019s largest liquid-helium cryogenic plants \u00b7 Access to SciTech Daresbury\u2019s large-scale R&D engineering facilities and workshops \u00b7 Cryogenic module development - providing 100W of cooling power \u00b7 Access to highly-skilled UK talent and knowledge in cryogenic engineering \u00b7 \u00a39M of funding from the UK government (DSIT) Mark Thompson, Chief Technologist and Co-Founder at PsiQuantum, said: \u201cWe are very excited to be setting up a lab in the UK in collaboration with the STFC\u2019s Daresbury Laboratory."
+    },
+    {
+      "title": "Quantum Cryogenic Infrastructure and Helium-3 Guide",
+      "url": "https://postquantum.com/building-quantum-computers/quantum-cryogenic-infrastructure-helium3",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This article draws extensively on Applied Quantum\u2018s Systems Integration Playbook (v2.0, May 2026), the primary source for signal chain specifications, calibration sequences, integration timelines, and troubleshooting data throughout the series.\n- Cost figures are list-price estimates from vendor disclosures and Applied Quantum\u2019s field experience; negotiated prices vary 20\u201340%.\n- Introduction A superconducting transmon qubit operates at 10-20 millikelvin.\n- The mixing chamber of a dilution refrigerator is roughly 150 times colder than the cosmic microwave background, and maintaining that temperature continuously while pumping microwave signals through hundreds of cables into a chip that must remain coherent for tens of microseconds is the central engineering challenge of superconducting quantum computing.\n- It is an industrial installation that weighs three-quarters of a metric ton, takes months to procure, costs more than many of the QPUs it will host, runs on a working fluid derived from nuclear weapons stockpile decay that costs $2,500 per liter, and will shut down your entire quantum operation for a week if the power goes out."
+    }
+  ],
+  "words_compressed": 7155,
+  "original_words": 52363,
+  "compression_ratio": 86.33577144166682
+}

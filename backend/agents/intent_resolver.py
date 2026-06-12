@@ -1,14 +1,11 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from llm import get_llm
 from langchain_core.messages import HumanMessage
 from models.schemas import IntentOutput
 from config import settings
 from typing import Callable
+import json
 
-llm = ChatGoogleGenerativeAI(
-    model=settings.model_name,
-    api_key=settings.gemini_api_key,
-    temperature=0.0
-)
+llm = get_llm(settings.intent_model, temperature=0.0)
 
 async def run_intent_resolver(query: str, emit_cb: Callable) -> IntentOutput:
     emit_cb("info", f"Resolving intent for query: {query}", "log")
@@ -24,19 +21,27 @@ Determine:
    - "small": Highly specific, niche topic.
    - "medium": Standard topic.
    - "large": Broad, complex topic with many subfields.
+   - "research": Extremely broad, covering entire disciplines.
+
+Output valid JSON ONLY matching this schema:
+{{
+  "user_query": "{query}",
+  "resolved_topic": "string",
+  "domain": "string",
+  "aliases": ["string"],
+  "scale": "small" | "medium" | "large" | "research"
+}}
 
 Query: {query}
 """
-    structured_llm = llm.with_structured_output(IntentOutput)
-    try:
-        result = await structured_llm.ainvoke([HumanMessage(content=prompt)])
-        emit_cb("info", f"Resolved Topic: {result.resolved_topic} (Scale: {result.scale})", "log")
-        return result
-    except Exception as e:
-        emit_cb("error", f"Intent resolver failed, using fallback. {e}", "log")
-        return IntentOutput(
-            resolved_topic=query,
-            domain="General",
-            aliases=[query],
-            scale="medium"
-        )
+    # OpenRouter's structured output compatibility varies, using JSON mode or raw output with parsing
+    response = await llm.ainvoke([HumanMessage(content=prompt)])
+    content = response.content.replace("```json", "").replace("```", "").strip()
+    data = json.loads(content)
+    
+    # Ensure 'user_query' is in the returned model (needs to be added to Schema too)
+    data['user_query'] = query
+    result = IntentOutput(**data)
+    
+    emit_cb("info", f"Resolved Topic: {result.resolved_topic} (Scale: {result.scale})", "log")
+    return result

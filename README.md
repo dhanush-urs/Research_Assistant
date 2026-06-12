@@ -9,10 +9,10 @@ A Multi-Agent Research Assistant built with FastAPI, LangGraph, and Next.js.
 - Node.js 18+
 
 ### 1. Environment Variables
-Copy `.env.example` to `.env` in the root directory and add your Gemini API key:
+Copy `.env.example` to `.env` in the root directory and add your API keys:
 ```bash
 cp .env.example .env
-# Edit .env and add your GEMINI_API_KEY
+# Edit .env and add your OPENROUTER_API_KEY
 ```
 
 ### 2. Backend Setup

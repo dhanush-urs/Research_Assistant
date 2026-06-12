@@ -1,16 +1,23 @@
 from pydantic import BaseModel, Field
-from typing import List, Literal
+from typing import List, Literal, Optional
 from datetime import datetime
 import uuid
+import re
+
+def make_claim_slug(claim: str) -> str:
+    """Deterministic, short, readable ID from claim text. Never a UUID."""
+    slug = re.sub(r'[^a-z0-9]+', '-', claim.lower())[:60].strip('-')
+    return slug or "claim"
 
 class ResearchRequest(BaseModel):
     query: str = Field(..., min_length=3, max_length=200)
 
 class IntentOutput(BaseModel):
+    user_query: str
     resolved_topic: str
     domain: str
     aliases: List[str]
-    scale: Literal["small", "medium", "large"]
+    scale: Literal["small", "medium", "large", "research"]
 
 class PlannerOutput(BaseModel):
     research_goal: str
@@ -27,6 +34,8 @@ class Source(BaseModel):
 
 class SearchOutput(BaseModel):
     sources: List[Source]
+    filtered_count: int = 0
+    duration: int = 0
 
 class ExtractedDocument(BaseModel):
     title: str
@@ -45,6 +54,7 @@ class ExtractorOutput(BaseModel):
     total_attempted: int
     total_successful: int
     total_words_extracted: int
+    duration: int = 0
 
 class Conflict(BaseModel):
     claim: str
@@ -56,6 +66,7 @@ class FactCheckOutput(BaseModel):
     conflicts: List[Conflict]
     duplicates_removed: int
     average_quality_score: float
+    duration: int = 0
 
 class StructuredClaim(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
@@ -68,9 +79,11 @@ class StructuredClaim(BaseModel):
 class ClaimExtractionOutput(BaseModel):
     claims: List[StructuredClaim]
     total_extracted: int
+    duration: int = 0
 
 class EvidenceMatch(BaseModel):
-    claim_id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    # Deterministic slug-based ID, never a UUID shown to users
+    claim_id: str = Field(default="")
     claim: str
     supporting_sources: List[str]
     contradicting_sources: List[str]
@@ -78,10 +91,15 @@ class EvidenceMatch(BaseModel):
     contradiction_count: int
     confidence: int
 
+    def model_post_init(self, __context):
+        if not self.claim_id:
+            self.claim_id = make_claim_slug(self.claim)
+
 class ClaimVerificationOutput(BaseModel):
     verified_claims: List[EvidenceMatch]
     conflicts: List[EvidenceMatch]
     total_rejected: int
+    duration: int = 0
 
 class CompressedDocument(BaseModel):
     title: str
@@ -96,6 +114,51 @@ class EvidenceOutput(BaseModel):
     original_words: int
     compression_ratio: float
 
+# ---------------------------------------------------------------------------
+# Evidence Clustering schemas
+# ---------------------------------------------------------------------------
+
+class ClusterGroup(BaseModel):
+    """A semantically coherent group of claims about the same subject."""
+    cluster_id: str                         # slug-based, stable
+    subject: str                            # dominant subject of the cluster
+    representative_claim: str              # strongest / most supported claim text
+    all_claims: List[str]                  # every claim text in the cluster
+    supporting_sources: List[str]          # union of all supporting URLs
+    contradicting_sources: List[str]       # union of all contradicting URLs
+    support_count: int                     # distinct supporting sources
+    contradiction_count: int
+    has_contradiction: bool
+    avg_confidence: int                    # averaged from member EvidenceMatches
+    evidence_strength: float               # composite score for ranking
+    claim_type: str = "fact"               # dominant claim type
+
+class ClusteredEvidenceOutput(BaseModel):
+    clusters: List[ClusterGroup]
+    total_clusters: int
+    high_strength_clusters: int            # evidence_strength > 50
+    contradicted_clusters: int
+    total_claims_processed: int
+    total_sources_processed: int
+
+# ---------------------------------------------------------------------------
+# Structured citation (used by Writer to avoid raw URLs)
+# ---------------------------------------------------------------------------
+
+class CitedSource(BaseModel):
+    ref_num: int                           # [1], [2], ...
+    title: str
+    url: str
+    domain: str
+    source_type: str
+    quality_score: int
+    publication_date: str = "unknown"
+    category: str = "Unknown"
+
+# ---------------------------------------------------------------------------
+# Analyst schemas
+# ---------------------------------------------------------------------------
+
 class FindingOutput(BaseModel):
     finding: str
     verified_claim_ids: List[str]
@@ -106,6 +169,8 @@ class AnalystLLMOutput(BaseModel):
     emerging_trends: List[str]
     research_gaps: List[str]
     unique_insights: List[str]
+    future_predictions: List[str]
+    high_confidence_conclusions: List[str]
 
 class Finding(BaseModel):
     finding: str
@@ -120,13 +185,36 @@ class AnalystOutput(BaseModel):
     emerging_trends: List[str]
     research_gaps: List[str]
     unique_insights: List[str]
+    future_predictions: List[str]
+    high_confidence_conclusions: List[str]
     average_confidence: float
+    is_partial: bool = False
+    verification_coverage: float = 0.0    # percentage of claims that contributed to findings
 
 class SessionRecord(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     query: str
     created_at: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
     report: str
+
+class SessionMetrics(BaseModel):
+    session_id: str
+    query: str
+    created_at: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
+    sources_found: int = 0
+    sources_used: int = 0
+    total_words: int = 0
+    successful_extractions: int = 0
+    failed_extractions: int = 0
+    claims_extracted: int = 0
+    claims_verified: int = 0
+    claims_rejected: int = 0
+    verification_coverage: float = 0.0
+    clusters_formed: int = 0
+    findings_generated: int = 0
+    findings_displayed: int = 0
+    source_success_rate: float = 0.0
+    source_failure_rate: float = 0.0
 
 class SessionMetadata(BaseModel):
     session_id: str
@@ -136,3 +224,68 @@ class SessionMetadata(BaseModel):
     total_words: int
     successful_extractions: int
     failed_extractions: int
+
+# ---------------------------------------------------------------------------
+# Evidence Graph schemas (Phase 3)
+# ---------------------------------------------------------------------------
+
+class SourceNode(BaseModel):
+    id: str
+    url: str
+    domain: str
+    title: str
+    source_type: str
+    quality_score: float
+
+class ClaimNode(BaseModel):
+    id: str
+    text: str
+    subject: str
+
+class EntityNode(BaseModel):
+    id: str
+    name: str
+    type: str
+
+class TopicNode(BaseModel):
+    id: str
+    name: str
+
+class Edge(BaseModel):
+    source_id: str
+    target_id: str
+    relationship: str
+    weight: float = 1.0
+
+class EvidenceGraphOutput(BaseModel):
+    source_nodes: List[SourceNode]
+    claim_nodes: List[ClaimNode]
+    entity_nodes: List[EntityNode]
+    topic_nodes: List[TopicNode]
+    edges: List[Edge]
+
+# ---------------------------------------------------------------------------
+# Consensus Engine schemas (Phase 5 & 6 & 8)
+# ---------------------------------------------------------------------------
+
+class ConsensusFinding(BaseModel):
+    finding: str
+    confidence: float
+    confidence_explanation: str
+    supporting_sources: List[str]
+    contradicting_sources: List[str]
+    supporting_claims: List[str]
+    resolution_status: str = "Consensus"
+
+class EmergingFinding(ConsensusFinding):
+    resolution_status: str = "Emerging"
+
+class DisputedFinding(ConsensusFinding):
+    resolution_status: str = "Disputed"
+    opposing_evidence: str = ""
+
+class ConsensusOutput(BaseModel):
+    consensus_findings: List[ConsensusFinding]
+    emerging_findings: List[EmergingFinding]
+    disputed_findings: List[DisputedFinding]
+    total_findings: int

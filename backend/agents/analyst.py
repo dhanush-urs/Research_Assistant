@@ -1,127 +1,115 @@
 import asyncio
-from langchain_google_genai import ChatGoogleGenerativeAI
+import time
+from llm import get_llm
 from langchain_core.messages import HumanMessage
-from models.schemas import AnalystLLMOutput, AnalystOutput, EvidenceOutput, FactCheckOutput, ClaimVerificationOutput, Finding
-from config import settings
-
-llm = ChatGoogleGenerativeAI(
-    model=settings.model_name,
-    api_key=settings.gemini_api_key,
-    temperature=0.3
+from models.schemas import (
+    AnalystOutput,
+    ConsensusOutput,
+    EvidenceGraphOutput,
+    AnalystLLMOutput
 )
+from config import settings
+import json
 
-async def run_analyst(evidence_out: EvidenceOutput, fact_check_out: FactCheckOutput, claims_out: ClaimVerificationOutput, emit_cb) -> AnalystOutput:
-    ranked_verified = sorted(claims_out.verified_claims, key=lambda x: x.confidence, reverse=True)
-    ranked_conflicts = sorted(claims_out.conflicts, key=lambda x: x.confidence, reverse=True)
+llm = get_llm(settings.analyst_model, temperature=0.3)
+
+async def run_analyst(
+    graph: EvidenceGraphOutput,
+    consensus: ConsensusOutput,
+    emit_cb
+) -> AnalystOutput:
+    """
+    Phase 10: Analyst Resilience.
+    Only generates meta-analysis (Trends, Gaps). Findings are strictly deterministic.
+    """
+    start = time.time()
     
-    batch_size = 30
-    batches = [ranked_verified[i:i + batch_size] for i in range(0, len(ranked_verified), batch_size)]
+    total_findings = consensus.total_findings
+    emit_cb("running", f"Analyst: 0/{total_findings} findings being analyzed", "progress")
     
-    if not batches:
-        batches = [[]]
+    if total_findings == 0:
+        emit_cb("error", "No consensus findings to analyze.", "log")
+        return AnalystOutput(
+            consensus_findings=[], # Handled by Writer directly from consensus output
+            conflicting_findings=[],
+            emerging_trends=[],
+            research_gaps=["Insufficient evidence formed no clusters."],
+            unique_insights=[],
+            future_predictions=[],
+            high_confidence_conclusions=[],
+            average_confidence=0.0,
+            is_partial=True,
+            verification_coverage=0.0
+        )
+
+    # Format findings for LLM to extract trends
+    findings_text = ""
+    for idx, f in enumerate(consensus.consensus_findings[:10]):
+        findings_text += f"[CONSENSUS {idx+1}] {f.finding} (Confidence: {f.confidence}%)\n"
+    for idx, f in enumerate(consensus.emerging_findings[:5]):
+        findings_text += f"[EMERGING {idx+1}] {f.finding} (Confidence: {f.confidence}%)\n"
+    for idx, f in enumerate(consensus.disputed_findings[:5]):
+        findings_text += f"[DISPUTED {idx+1}] {f.finding} | Resolution: {f.resolution_status}\n"
         
-    emit_cb("info", f"Analyzing {len(ranked_verified)} verified claims across {len(batches)} batches", "log")
-    
-    all_consensus_outputs = []
-    all_conflict_outputs = []
-    all_trends = []
-    all_gaps = []
-    all_insights = []
-    
-    structured_llm = llm.with_structured_output(AnalystLLMOutput)
-    
-    for i, batch in enumerate(batches):
-        verified_context = "\n".join([f"[{c.claim_id}] [Conf: {c.confidence}%] {c.claim} (Supports: {c.support_count})" for c in batch])
-        conflicts_context = "\n".join([f"[{c.claim_id}] [Conf: {c.confidence}%] {c.claim} (Contradicts: {c.contradiction_count})" for c in ranked_conflicts[:15]])
-        
-        prompt = f"""You are a research analyst. Synthesize the following structured evidence into findings.
+    prompt = f"""You are a research analyst. Review the following algorithmically generated findings and extract high-level insights.
+
 Rules:
-- Generate consensus_findings and conflicting_findings.
-- EVERY finding must be backed by evidence. You MUST provide the `verified_claim_ids` that support each finding.
-- Do not duplicate findings.
+- Do NOT restate the findings.
+- Extract patterns, trends, gaps, and extrapolations.
+- Base everything ONLY on the provided findings.
+- Output valid JSON ONLY.
 
-Batch {i+1}/{len(batches)} Verified Claims:
-{verified_context if verified_context else "None"}
+{{
+  "emerging_trends": ["string"],
+  "research_gaps": ["string"],
+  "unique_insights": ["string"],
+  "future_predictions": ["string"],
+  "high_confidence_conclusions": ["string"]
+}}
 
-Top Conflicts:
-{conflicts_context if conflicts_context else "None"}
+Findings:
+{findings_text}
 """
-        max_retries = 3
-        for attempt in range(max_retries):
-            try:
+    
+    is_partial = False
+    output_data = {}
+    
+    max_retries = 3
+    for attempt in range(max_retries):
+        try:
+            response = await asyncio.wait_for(llm.ainvoke([HumanMessage(content=prompt)]), timeout=60.0)
+            content = response.content.replace("```json", "").replace("```", "").strip()
+            output_data = json.loads(content)
+            break
+        except asyncio.TimeoutError:
+            emit_cb("error", f"Analyst timeout (attempt {attempt+1})", "log")
+            if attempt == max_retries - 1:
+                is_partial = True
+        except Exception as e:
+            emit_cb("error", f"Analyst LLM error: {str(e)[:50]}", "log")
+            if "429" in str(e) or "quota" in str(e).lower():
                 await asyncio.sleep(2 ** attempt)
-                result = await structured_llm.ainvoke(prompt)
-                all_consensus_outputs.extend(result.consensus_findings)
-                all_conflict_outputs.extend(result.conflicting_findings)
-                all_trends.extend(result.emerging_trends)
-                all_gaps.extend(result.research_gaps)
-                all_insights.extend(result.unique_insights)
-                break
-            except Exception as e:
-                err_str = str(e).lower()
-                if "429" in err_str or "quota" in err_str:
-                    if attempt < max_retries - 1:
-                        emit_cb("info", f"Rate limit hit for analyst batch {i+1}, retrying...", "log")
-                        continue
-                emit_cb("error", f"LLM Quota Exceeded on batch {i+1}. Keeping partial results.", "log")
-                break
-                
-    claim_dict = {c.claim_id: c for c in ranked_verified + ranked_conflicts}
+            elif attempt == max_retries - 1:
+                is_partial = True
+
+    if is_partial:
+        emit_cb("error", "Analyst failed to complete meta-analysis. Degraded confidence mode active.", "log")
+        
+    # Average confidence of consensus findings
+    confidences = [f.confidence for f in consensus.consensus_findings]
+    avg_conf = sum(confidences) / len(confidences) if confidences else 0.0
     
-    final_consensus = []
-    final_conflicts = []
-    
-    def process_findings(outputs, target_list):
-        for out in outputs:
-            supports = set()
-            contradicts = set()
-            sum_conf = 0
-            count = 0
-            
-            valid_claim_ids = []
-            
-            for cid in out.verified_claim_ids:
-                if cid in claim_dict:
-                    c = claim_dict[cid]
-                    if c.support_count >= 2:
-                        valid_claim_ids.append(cid)
-                        supports.update(c.supporting_sources)
-                        contradicts.update(c.contradicting_sources)
-                        sum_conf += c.confidence
-                        count += 1
-                        
-            if count > 0:
-                confidence = sum_conf // count
-                target_list.append(Finding(
-                    finding=out.finding,
-                    confidence=confidence,
-                    supporting_sources=list(supports),
-                    contradicting_sources=list(contradicts),
-                    verified_claim_ids=valid_claim_ids
-                ))
-                
-    process_findings(all_consensus_outputs, final_consensus)
-    process_findings(all_conflict_outputs, final_conflicts)
-    
-    all_confidences = [f.confidence for f in final_consensus] + [f.confidence for f in final_conflicts]
-    avg_conf = sum(all_confidences) / len(all_confidences) if all_confidences else 0
-    
-    trends = list(set(all_trends))
-    gaps = list(set(all_gaps))
-    insights = list(set(all_insights))
-    
-    emit_cb("info", f"Analyst generated {len(final_consensus)} backed findings", "log")
-    
-    if len(final_consensus) == 0:
-        emit_cb("info", "No findings generated, falling back to procedural generation.", "log")
-        from agents.fallback_analyst import run_fallback_analyst
-        return run_fallback_analyst(evidence_out, fact_check_out, claims_out, emit_cb)
-    
+    # We leave consensus_findings and conflicting_findings empty here 
+    # because the Writer will pull them directly from the ConsensusOutput.
     return AnalystOutput(
-        consensus_findings=final_consensus,
-        conflicting_findings=final_conflicts,
-        emerging_trends=trends,
-        research_gaps=gaps,
-        unique_insights=insights,
-        average_confidence=avg_conf
+        consensus_findings=[], 
+        conflicting_findings=[],
+        emerging_trends=output_data.get("emerging_trends", []) if not is_partial else ["Analysis degraded due to provider limits."],
+        research_gaps=output_data.get("research_gaps", []) if not is_partial else ["Analysis degraded due to provider limits."],
+        unique_insights=output_data.get("unique_insights", []),
+        future_predictions=output_data.get("future_predictions", []),
+        high_confidence_conclusions=output_data.get("high_confidence_conclusions", []),
+        average_confidence=avg_conf,
+        is_partial=is_partial,
+        verification_coverage=0.0 # Computed in validation_gate_node
     )

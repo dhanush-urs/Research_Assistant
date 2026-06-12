@@ -1,0 +1,1101 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "channel-coding-research-has-progressed-from-classical-algebr",
+      "claim": "Channel coding research has progressed from classical algebraic codes to capacity\u2011approaching schemes such as Turbo codes, LDPC codes, and polar codes.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "emerging-5g-application-requirements-include-ultra-reliable",
+      "claim": "Emerging 5G application requirements include ultra\u2011reliable low\u2011latency communications, short\u2011packet transmission, high\u2011speed optical links, and data\u2011driven system design.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "finite-length-performance-limits-decoding-complexity-under-l",
+      "claim": "Finite\u2011length performance limits, decoding complexity under latency constraints, robustness to model uncertainty, and adaptability to heterogeneous environments remain unresolved challenges in channel coding.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "xu-et-al-constructed-ldpc-codes-from-balanced-incomplete-blo",
+      "claim": "Xu et al. constructed LDPC codes from balanced incomplete block designs (BIBDs) and provided a rigorous analysis of Tanner\u2011graph girth and short\u2011cycle multiplicities.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "a-bit-level-construction-framework-for-multiplicative-repeti",
+      "claim": "A bit\u2011level construction framework for multiplicative\u2011repetition\u2011based non\u2011binary polar codes improves finite\u2011length decoding performance and allows variable numbers of information bits per synthesized channel.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "restart-mechanisms-for-successive-cancellation-list-flip-scl",
+      "claim": "Restart mechanisms for successive\u2011cancellation list\u2011flip (SCLF) decoding of polar codes can substantially reduce average execution time with only marginal memory overhead.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "a-mutual-information-neural-estimation-framework-enables-geo",
+      "claim": "A mutual\u2011information neural\u2011estimation framework enables geometric, probabilistic, and joint constellation shaping without explicit channel state information.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "joint-design-of-polar-codes-and-physical-layer-network-codin",
+      "claim": "Joint design of polar codes and physical\u2011layer network coding for relay\u2011assisted visible\u2011light communication improves reliability, throughput, and coverage.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840139"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "5g-is-the-fifth-generation-of-cellular-network-technology-an",
+      "claim": "5G is the fifth generation of cellular network technology and the successor to 4G.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-3gpp-release-15-specification-first-released-in-2018-def",
+      "claim": "The 3GPP Release\u202f15 specification, first released in 2018, defined the 5G New Radio (NR) air interface.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "large-scale-commercial-5g-deployments-began-in-2019-starting",
+      "claim": "Large\u2011scale commercial 5G deployments began in 2019, starting with South Korea\u2019s national rollout.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-networks-can-operate-in-non-standalone-mode-using-existin",
+      "claim": "5G networks can operate in non\u2011standalone mode (using existing LTE core) or standalone mode (with a dedicated 5G Core).",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "itu-imt-2020-peak-data-rate-requirements-are-20-gbit-s-downl",
+      "claim": "ITU\u2011IMT\u20112020 peak data\u2011rate requirements are 20\u202fGbit/s downlink and 10\u202fGbit/s uplink under ideal conditions.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-is-designed-to-provide-higher-data-rates-greater-network",
+      "claim": "5G is designed to provide higher data rates, greater network capacity, lower latency, improved support for dense device deployments, and more flexible network management compared with 4G.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "on-april-3-2019-south-korea-launched-the-world-s-first-full",
+      "claim": "On April\u202f3\u202f2019 South Korea launched the world\u2019s first full commercial 5G network.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-can-be-deployed-using-low-band-mid-band-and-high-band-spe",
+      "claim": "5G can be deployed using low\u2011band, mid\u2011band, and high\u2011band spectrum, with coverage and performance heavily dependent on frequency, network design, congestion, and device capabilities.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-supports-features-such-as-network-slicing-edge-computing",
+      "claim": "5G supports features such as network slicing, edge computing, non\u2011public networks, and ultra\u2011reliable low\u2011latency services, though not all deployments implement every feature.",
+      "supporting_sources": [
+        "https://en.wikipedia.org/wiki/5G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-cellular-technology-can-achieve-data-speeds-up-to-20-gbps",
+      "claim": "5G cellular technology can achieve data speeds up to 20\u202fGbps.",
+      "supporting_sources": [
+        "http://multitech.com/iot-wiki/5g-fifth-generation-cellular-networks"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-provides-lower-latency-than-previous-generations-enabling",
+      "claim": "5G provides lower latency than previous generations, enabling real\u2011time applications such as remote surgery and autonomous vehicles.",
+      "supporting_sources": [
+        "http://multitech.com/iot-wiki/5g-fifth-generation-cellular-networks"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-improves-network-capacity-allowing-more-devices-to-connec",
+      "claim": "5G improves network capacity, allowing more devices to connect simultaneously without degrading performance.",
+      "supporting_sources": [
+        "http://multitech.com/iot-wiki/5g-fifth-generation-cellular-networks"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-is-designed-to-support-new-applications-such-as-autonomou",
+      "claim": "5G is designed to support new applications such as autonomous vehicles, virtual/augmented reality, smart cities, and the Internet of Things.",
+      "supporting_sources": [
+        "http://multitech.com/iot-wiki/5g-fifth-generation-cellular-networks"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-technology-is-intended-to-be-more-energy-efficient-than-p",
+      "claim": "5G technology is intended to be more energy\u2011efficient than previous cellular generations, reducing environmental impact.",
+      "supporting_sources": [
+        "http://multitech.com/iot-wiki/5g-fifth-generation-cellular-networks"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-5g-core-network-architecture-is-based-on-a-service-based",
+      "claim": "The 5G core network architecture is based on a service\u2011based model and uses cloud\u2011native and virtualized network functions.",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "key-5g-core-components-include-amf-smf-upf-nrf-nssf-pcf-ausf",
+      "claim": "Key 5G core components include AMF, SMF, UPF, NRF, NSSF, PCF, AUSF, NEF, and UDM.",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "amf-in-5g-is-equivalent-to-the-mme-in-4g",
+      "claim": "AMF in 5G is equivalent to the MME in 4G.",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-5g-core-architecture-enables-network-slicing-end-to-end",
+      "claim": "The 5G core architecture enables network slicing, end\u2011to\u2011end QoS, and efficient resource management.",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "enodeb-integrates-the-radio-network-controller-functionality",
+      "claim": "eNodeB integrates the Radio Network Controller functionality, eliminating the need for a separate RNC in LTE networks.",
+      "supporting_sources": [
+        "https://nybsys.com/enodeb-vs-gnodeb"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "enodeb-supports-lte-release-14-both-fdd-and-tdd-with-bandwid",
+      "claim": "eNodeB supports LTE Release 14, both FDD and TDD, with bandwidths from 1.4\u202fMHz to 20\u202fMHz.",
+      "supporting_sources": [
+        "https://nybsys.com/enodeb-vs-gnodeb"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "enodeb-uses-ofdma-and-mimo-technologies-to-allocate-radio-re",
+      "claim": "eNodeB uses OFDMA and MIMO technologies to allocate radio resources dynamically.",
+      "supporting_sources": [
+        "https://nybsys.com/enodeb-vs-gnodeb"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "gnodeb-gnb-is-the-base-station-used-in-5g-new-radio-nr-netwo",
+      "claim": "gNodeB (gNB) is the base station used in 5G New Radio (NR) networks and supports higher data rates, ultra\u2011low latency, and enhanced connectivity compared to eNodeB.",
+      "supporting_sources": [
+        "https://nybsys.com/enodeb-vs-gnodeb"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "in-modern-lte-networks-the-core-is-an-evolved-packet-core-ep",
+      "claim": "In modern LTE networks the core is an Evolved Packet Core (EPC).",
+      "supporting_sources": [
+        "https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ran-controller-performs-radio-resource-management-mobility-m",
+      "claim": "RAN controller performs radio resource management, mobility management, and data encryption.",
+      "supporting_sources": [
+        "https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-ran-architecture-separates-user-plane-and-control-plane",
+      "claim": "The RAN architecture separates user plane and control plane into distinct elements, enabling SDN\u2011based flexibility and NFV techniques such as network slicing.",
+      "supporting_sources": [
+        "https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "base-stations-can-be-split-into-a-baseband-unit-bbu-and-one",
+      "claim": "Base stations can be split into a Baseband Unit (BBU) and one or more Remote Radio Heads (RRH), a typical design for 4G LTE.",
+      "supporting_sources": [
+        "https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-configurations-e-g-8-8-can-be-used-for-long-ran",
+      "claim": "Massive MIMO configurations (e.g., 8\u00d78) can be used for long\u2011range or rural broadband when combined with beamsteering.",
+      "supporting_sources": [
+        "https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "for-5g-the-core-network-is-referred-to-as-the-next-generatio",
+      "claim": "For 5G, the core network is referred to as the Next Generation Core (NGC) or 5G Core.",
+      "supporting_sources": [
+        "https://www.cablefree.net/wirelesstechnology/4glte/lte-4g-5g-radio-access-network-ran"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-ran-can-be-split-into-distributed-unit-du-and-centralized",
+      "claim": "5G RAN can be split into Distributed Unit (DU) and Centralized Unit (CU) where DU handles PHY, MAC, and RLC and is deployed close to cell sites, while CU handles PDCP and RRC and can be placed centrally or in the cloud.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/ran-evolution-control-user-plane-separation-and-splits-in-5g/35037"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-cu-can-be-further-divided-into-cu-cp-control-plane-and-c",
+      "claim": "The CU can be further divided into CU\u2011CP (Control Plane) and CU\u2011UP (User Plane) for greater flexibility.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/ran-evolution-control-user-plane-separation-and-splits-in-5g/35037"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "scaling-additional-phy-mac-capacity-in-5g-networks-only-requ",
+      "claim": "Scaling additional PHY/MAC capacity in 5G networks only requires scaling the DU, not the CU.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/ran-evolution-control-user-plane-separation-and-splits-in-5g/35037"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-ran-split-interfaces-are-defined-as-e1-between-cu-cp-and",
+      "claim": "5G RAN split interfaces are defined as: E1 between CU\u2011CP and CU\u2011UP, F1\u2011C between CU\u2011CP and DU, and F1\u2011U between CU\u2011UP and DU.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/ran-evolution-control-user-plane-separation-and-splits-in-5g/35037"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-introduces-new-physical-layer-features-compared-to-4g-lte",
+      "claim": "5G introduces new physical layer features compared to 4G LTE to achieve high data rates, low latency, and massive connectivity.",
+      "supporting_sources": [
+        "https://www.mathworks.com/videos/understanding-and-modeling-the-5g-nr-physical-layer-1576072995802.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-5g-nr-physical-layer-includes-concepts-such-as-waveforms",
+      "claim": "The 5G NR physical layer includes concepts such as waveforms, frame structure and numerology, physical channels and signals, synchronization, and beam management.",
+      "supporting_sources": [
+        "https://www.mathworks.com/videos/understanding-and-modeling-the-5g-nr-physical-layer-1576072995802.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "mmwave-fr2-operates-at-frequencies-above-24-ghz-and-below-52",
+      "claim": "mmWave (FR2) operates at frequencies above 24\u202fGHz and below 52\u202fGHz, with some definitions extending up to 100\u202fGHz.",
+      "supporting_sources": [
+        "https://nybsys.com/5g-mmwave-vs-sub-6"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sub-6-ghz-fr1-includes-all-5g-bands-below-6-ghz-encompassing",
+      "claim": "Sub\u20116\u202fGHz (FR1) includes all 5G bands below 6\u202fGHz, encompassing low\u2011band (600\u202fMHz\u202f\u2013\u202f2.4\u202fGHz) and mid\u2011band (1\u202fGHz\u202f\u2013\u202f6\u202fGHz) spectra.",
+      "supporting_sources": [
+        "https://nybsys.com/5g-mmwave-vs-sub-6"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "mmwave-can-deliver-average-data-rates-up-to-1-6-gbps-and-pea",
+      "claim": "mmWave can deliver average data rates up to 1.6\u202fGbps and peak rates up to 20\u202fGbps, with latency as low as 1\u202fms.",
+      "supporting_sources": [
+        "https://nybsys.com/5g-mmwave-vs-sub-6"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "nokia-reported-sustained-average-downlink-speeds-of-over-2-g",
+      "claim": "Nokia reported sustained average downlink speeds of over 2\u202fGbps using mmWave spectrum for 5G Fixed Wireless Access over a distance of 10.86\u202fkm.",
+      "supporting_sources": [
+        "https://nybsys.com/5g-mmwave-vs-sub-6"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "india-plans-to-auction-5g-spectrum-in-the-3-3-3-6-ghz-and-5",
+      "claim": "India plans to auction 5G spectrum in the 3.3\u20133.6\u202fGHz and 5.2\u20135.9\u202fGHz ranges, which are part of the Sub\u20116 mid\u2011band.",
+      "supporting_sources": [
+        "https://nybsys.com/5g-mmwave-vs-sub-6"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-theoretical-peak-speed-of-5g-mmwave-is-up-to-10-gbps",
+      "claim": "The theoretical peak speed of 5G mmWave is up to 10\u202fGbps.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "in-real-world-conditions-mmwave-can-deliver-up-to-1-gbps-und",
+      "claim": "In real\u2011world conditions mmWave can deliver up to 1\u202fGbps under ideal circumstances.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "mmwave-range-is-approximately-500-meters-under-line-of-sight",
+      "claim": "mmWave range is approximately 500\u202fmeters under line\u2011of\u2011sight conditions.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sub-6-ghz-provides-coverage-up-to-several-kilometers",
+      "claim": "Sub\u20116\u202fGHz provides coverage up to several kilometers.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "typical-sub-6-ghz-5g-speeds-range-from-100-mbps-to-400-mbps",
+      "claim": "Typical Sub\u20116\u202fGHz 5G speeds range from 100\u202fMbps to 400\u202fMbps.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "beamforming-and-massive-mimo-can-improve-mmwave-signal-stren",
+      "claim": "Beamforming and Massive MIMO can improve mmWave signal strength and directionality.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sub-6-ghz-is-also-known-as-fr1-and-historically-supported-2g",
+      "claim": "Sub\u20116\u202fGHz is also known as FR1 and historically supported 2G, 3G, LTE, and Wi\u2011Fi.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "mmwave-is-especially-suited-for-dense-urban-venues-such-as-s",
+      "claim": "mmWave is especially suited for dense urban venues such as stadiums and concert halls.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-systems-are-expected-to-be-deployed-in-5g-netwo",
+      "claim": "Massive MIMO systems are expected to be deployed in 5G networks from 2020 onward.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-increases-both-spectral-efficiency-and-energy-e",
+      "claim": "Massive MIMO increases both spectral efficiency and energy efficiency.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "smart-antennas-consist-of-many-antenna-elements-that-manage",
+      "claim": "Smart antennas consist of many antenna elements that manage signals to improve link performance.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "smart-antennas-increase-system-capacity-by-reducing-multipat",
+      "claim": "Smart antennas increase system capacity by reducing multipath fading and channel interference.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "transmit-beamforming-aims-to-maximize-each-user-s-received-s",
+      "claim": "Transmit beamforming aims to maximize each user\u2019s received signal power while minimizing interference from other users.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "beamforming-achieves-its-effect-by-transmitting-the-same-sig",
+      "claim": "Beamforming achieves its effect by transmitting the same signal from multiple antennas with different amplitudes and phases.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "beamforming-techniques-can-reduce-intra-cell-and-inter-cell",
+      "claim": "Beamforming techniques can reduce intra\u2011cell and inter\u2011cell interference, thereby improving system throughput.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "cognitive-beamforming-methods-have-been-evaluated-using-game",
+      "claim": "Cognitive beamforming methods have been evaluated using game theory, genetic algorithms, and neural networks.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "analog-and-hybrid-beamforming-architectures-are-prominent-fo",
+      "claim": "Analog and hybrid beamforming architectures are prominent for mmWave MIMO systems.",
+      "supporting_sources": [
+        "https://link.springer.com/article/10.1631/FITEE.1601817"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ericsson-s-dual-polarized-beamforming-dpbf-creates-broad-rad",
+      "claim": "Ericsson\u2019s dual\u2011polarized beamforming (DPBF) creates broad radiation patterns while avoiding power underutilisation.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "dpbf-is-also-known-as-array-size-invariant-beamforming",
+      "claim": "DPBF is also known as array\u2011size invariant beamforming.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "dpbf-can-be-applied-to-both-single-ssb-and-multi-ssb-scenari",
+      "claim": "DPBF can be applied to both single\u2011SSB and multi\u2011SSB scenarios in NR.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-is-a-key-5g-technology-used-in-most-mid-band-td",
+      "claim": "Massive MIMO is a key 5G technology used in most mid\u2011band TDD deployments to improve coverage, user bitrates and network capacity.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "user-specific-beamforming-forms-narrow-beams-with-high-anten",
+      "claim": "User\u2011specific beamforming forms narrow beams with high antenna gain directed at individual users.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "traditional-ssb-sweeping-transmits-multiple-narrow-beams-seq",
+      "claim": "Traditional SSB sweeping transmits multiple narrow beams sequentially, adding overhead and reducing peak rate.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "dpbf-enables-a-single-broad-ssb-beam-eliminating-the-overhea",
+      "claim": "DPBF enables a single broad SSB beam, eliminating the overhead associated with SSB sweeping.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "beamforming-weights-based-on-discrete-fourier-transform-dft",
+      "claim": "Beamforming weights based on discrete Fourier transform (DFT) vectors produce narrow beams with maximum possible array gain.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "larger-antenna-arrays-at-a-base-station-result-in-narrower-r",
+      "claim": "Larger antenna arrays at a base station result in narrower radiation patterns and higher beam gain.",
+      "supporting_sources": [
+        "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/beamforming-in-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-is-a-key-enabler-of-5g-new-radio-nr-that-increa",
+      "claim": "Massive MIMO is a key enabler of 5G New Radio (NR) that increases data throughput and capacity.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3gpp-first-specified-mimo-for-lte-in-release-8-2008-using-a",
+      "claim": "3GPP first specified MIMO for LTE in Release 8 (2008) using a 2x2 configuration.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "current-4g-lte-networks-use-4-4-mimo",
+      "claim": "Current 4G LTE networks use 4\u00d74 MIMO.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3gpp-specified-32-antennas-32-32-mimo-for-5g-nr-in-release-1",
+      "claim": "3GPP specified 32 antennas (32\u00d732 MIMO) for 5G NR in Release 15.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "future-5g-releases-will-increase-the-mimo-antenna-count-to-6",
+      "claim": "Future 5G releases will increase the MIMO antenna count to 64 or more.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-relies-on-spatial-diversity-spatial-multiplexin",
+      "claim": "Massive MIMO relies on spatial diversity, spatial multiplexing, and beamforming.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "beamforming-focuses-a-wireless-signal-in-a-specific-directio",
+      "claim": "Beamforming focuses a wireless signal in a specific direction, reducing interference between beams.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3d-beamforming-in-massive-mimo-creates-horizontal-and-vertic",
+      "claim": "3D beamforming in Massive MIMO creates horizontal and vertical beams, improving data rates in urban high\u2011rise environments.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "channel-state-information-reference-signal-csi-rs-is-a-pilot",
+      "claim": "Channel State Information Reference Signal (CSI\u2011RS) is a pilot signal sent by the base station to enable UE to compute CSI.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "massive-mimo-systems-require-tight-coordination-between-the",
+      "claim": "Massive MIMO systems require tight coordination between the network and connected mobile devices using complex algorithms.",
+      "supporting_sources": [
+        "https://my.avnet.com/abacus/solutions/markets/communications/5g-solutions/understanding-massive-mimo-technology"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-archive-team-was-formed-in-2009-as-a-rogue-archivist-col",
+      "claim": "The Archive Team was formed in 2009 as a rogue archivist collective dedicated to preserving rapidly dying or deleted websites.",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Beamforming-techniques-for-massive-MIMO-systems-in-Ali-Ismail/d6906ca6f4d4890597b8e38d561c2ca61f8d422e"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-archive-team-is-composed-entirely-of-volunteers-and-has",
+      "claim": "The Archive Team is composed entirely of volunteers and has expanded into many related digital heritage projects.",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Beamforming-techniques-for-massive-MIMO-systems-in-Ali-Ismail/d6906ca6f4d4890597b8e38d561c2ca61f8d422e"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-archive-team-s-main-site-is-archiveteam-org-which-hosts",
+      "claim": "The Archive Team\u2019s main site is archiveteam.org, which hosts up\u2011to\u2011date information on projects, manifestos, plans, and walkthroughs.",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Beamforming-techniques-for-massive-MIMO-systems-in-Ali-Ismail/d6906ca6f4d4890597b8e38d561c2ca61f8d422e"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-archive-team-s-collection-includes-multi-terabyte-datase",
+      "claim": "The Archive Team\u2019s collection includes multi\u2011terabyte datasets made available through the Internet Archive and the Wayback Machine.",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Beamforming-techniques-for-massive-MIMO-systems-in-Ali-Ismail/d6906ca6f4d4890597b8e38d561c2ca61f8d422e"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ldpc-codes-were-invented-by-robert-gallager-in-the-1960s-and",
+      "claim": "LDPC codes were invented by Robert Gallager in the 1960s and rediscovered in the 1990s.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ldpc-codes-are-used-in-satellite-communications-wi-fi-standa",
+      "claim": "LDPC codes are used in satellite communications, Wi\u2011Fi standards, and 5G.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "turbo-codes-were-introduced-in-the-early-1990s-and-approach",
+      "claim": "Turbo codes were introduced in the early 1990s and approach theoretical channel capacity limits.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "turbo-codes-are-constructed-from-two-or-more-convolutional-c",
+      "claim": "Turbo codes are constructed from two or more convolutional codes interleaved to form a long block code.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "polar-codes-were-introduced-by-erdal-ar-kan-in-2008-and-are",
+      "claim": "Polar codes were introduced by Erdal Ar\u0131kan in 2008 and are the first class of codes to provably achieve the capacity of symmetric binary\u2011input discrete memoryless channels.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "polar-codes-use-channel-polarization-to-transform-channels-i",
+      "claim": "Polar codes use channel polarization to transform channels into highly reliable and highly unreliable sets.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "polar-codes-are-included-in-the-5g-standard-for-ultra-reliab",
+      "claim": "Polar codes are included in the 5G standard for ultra\u2011reliable low\u2011latency communications and massive machine\u2011type communications.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ldpc-codes-generally-have-lower-decoding-complexity-than-tur",
+      "claim": "LDPC codes generally have lower decoding complexity than Turbo codes due to their sparse parity\u2011check matrices.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "turbo-codes-can-introduce-higher-latency-than-ldpc-codes-bec",
+      "claim": "Turbo codes can introduce higher latency than LDPC codes because of their iterative decoding process.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "polar-codes-successive-cancellation-decoding-is-relatively-s",
+      "claim": "Polar codes\u2019 successive cancellation decoding is relatively straightforward and can be highly efficient when parallelized.",
+      "supporting_sources": [
+        "https://eureka.patsnap.com/article/channel-coding-101-ldpc-vs-turbo-vs-polar-codes"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    }
+  ],
+  "conflicts": [
+    {
+      "claim_id": "reference-point-n1-connects-the-ue-to-the-amf",
+      "claim": "Reference point N1 connects the UE to the AMF.",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture.html"
+      ],
+      "contradicting_sources": [
+        "https://www.sharetechnote.com/html/5G/5G_NetworkArchitecture.html"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 20
+    },
+    {
+      "claim_id": "frequency-range-1-fr1-spans-410-mhz-to-7-125-ghz",
+      "claim": "Frequency Range\u202f1 (FR1) spans 410\u202fMHz to 7.125\u202fGHz.",
+      "supporting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "contradicting_sources": [
+        "https://www.cavliwireless.com/blog/not-mini/5g-mmwave-vs-sub-6ghz"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 20
+    }
+  ],
+  "total_rejected": 0,
+  "duration": 0
+}

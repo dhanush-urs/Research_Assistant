@@ -88,7 +88,7 @@ export default function ReportViewer({ report, isGenerating, extractionStats, re
           <div className="flex flex-col"><span className="text-gray-500">Findings Gen.</span><span className="font-semibold">{(reportData.analysis?.consensus_findings?.length || 0) + (reportData.analysis?.conflicting_findings?.length || 0)}</span></div>
           <div className="flex flex-col"><span className="text-gray-500">Avg Source Quality</span><span className="font-semibold">{reportData.factCheck?.average_quality_score ? Math.round(reportData.factCheck.average_quality_score) : 0}/100</span></div>
           <div className="flex flex-col"><span className="text-gray-500">Avg Confidence</span><span className="font-semibold">{reportData.analysis?.average_confidence ? Math.round(reportData.analysis.average_confidence) : 0}%</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Verification Cov.</span><span className="font-semibold">{reportData.claims?.total_extracted ? Math.round((reportData.claims.verified_claims.length / reportData.claims.total_extracted) * 100) : 0}%</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Verification Cov.</span><span className="font-semibold">{reportData.claims?.total_extracted ? Math.round(((reportData.claims?.verified_claims?.length || 0) / reportData.claims.total_extracted) * 100) : 0}%</span></div>
         </div>
       )}
       <div className="p-6 overflow-y-auto prose prose-sm sm:prose-base max-w-none">

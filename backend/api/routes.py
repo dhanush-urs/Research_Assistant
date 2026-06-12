@@ -26,11 +26,13 @@ def save_sessions(sessions: list[SessionRecord]):
 
 @router.post("/api/research/stream")
 async def stream_research(request: ResearchRequest, req: Request):
+    print(f"Backend API: Received /api/research/stream request for query: {request.query}")
     event_queue = asyncio.Queue()
     import uuid
     session_id = str(uuid.uuid4())
     
     async def run_workflow():
+        print(f"Backend API: run_workflow task started for session {session_id}")
         state = {
             "session_id": session_id,
             "query": request.query,
@@ -41,7 +43,15 @@ async def stream_research(request: ResearchRequest, req: Request):
             "report": "",
             "progress": [],
             "logs": [],
-            "event_queue": event_queue
+            "event_queue": event_queue,
+            "intent": {},
+            "planner": {},
+            "mapper": {},
+            "fact_check": {},
+            "extracted_claims": {},
+            "claims": {},
+            "evidence": {},
+            "clustered_evidence": {},
         }
         try:
             final_state = await app_graph.ainvoke(state)
@@ -68,7 +78,14 @@ async def stream_research(request: ResearchRequest, req: Request):
                 break
             yield json.dumps(event)
     
-    return EventSourceResponse(event_generator())
+    return EventSourceResponse(
+        event_generator(),
+        headers={
+            "X-Accel-Buffering": "no",
+            "Cache-Control": "no-cache, no-transform",
+            "Connection": "keep-alive"
+        }
+    )
 
 @router.get("/api/sessions")
 async def get_sessions():

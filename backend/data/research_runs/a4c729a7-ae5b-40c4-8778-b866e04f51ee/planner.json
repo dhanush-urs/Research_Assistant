@@ -1,0 +1,10 @@
+{
+  "research_goal": "Produce a concise, evidence-based overview of quantum computing that explains its core principles, current capabilities, leading hardware and software approaches, major applications, and key limitations.",
+  "tasks": [
+    "Define the core concepts of quantum computing, including qubits, superposition, entanglement, quantum gates, and measurement.",
+    "Compare major quantum computing hardware approaches, such as superconducting qubits, trapped ions, photonic systems, neutral atoms, and silicon spin qubits.",
+    "Summarize the current state of quantum computing development, including qubit counts, error rates, coherence times, and progress toward fault tolerance.",
+    "Identify practical and potential applications of quantum computing in cryptography, optimization, materials science, chemistry, machine learning, and finance.",
+    "Assess the main technical, economic, and security challenges facing quantum computing, including quantum error correction, scalability, talent shortages, and post-quantum cryptography."
+  ]
+}

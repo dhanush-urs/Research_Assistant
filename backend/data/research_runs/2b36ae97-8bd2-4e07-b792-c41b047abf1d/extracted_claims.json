@@ -1,0 +1,2653 @@
+{
+  "claims": [
+    {
+      "id": "5cbe3add-ec01-428d-8b0e-b6c0cccf7464",
+      "claim": "The ABC test for independent contractors was set forth in the California Supreme Court\u2019s ruling in Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903.",
+      "subject": "ABC test",
+      "value": "Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "29fcce2c-c06e-4f74-822d-3dee2fc22e25",
+      "claim": "Part A of the ABC test requires that the worker is free from the control and direction of the hiring entity in connection with the performance of the work, both under the contract and in fact.",
+      "subject": "ABC test Part A",
+      "value": "Worker must be free from control and direction of the hiring entity",
+      "claim_type": "Definition",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "a24e3dc0-1862-4bbe-93cd-0c30097cd27b",
+      "claim": "Part B of the ABC test requires that the worker performs work that is outside the usual course of the hiring entity\u2019s business.",
+      "subject": "ABC test Part B",
+      "value": "Work must be outside the usual course of the hiring entity's business",
+      "claim_type": "Definition",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "fd5a1fab-89bd-4d5e-9511-97eece10d2da",
+      "claim": "Part C of the ABC test requires that the worker is customarily engaged in an independently established trade, occupation, or business of the same nature as the work performed.",
+      "subject": "ABC test Part C",
+      "value": "Worker must be customarily engaged in an independently established trade, occupation, or business",
+      "claim_type": "Definition",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "43670199-4948-4293-ad7a-520201e9d113",
+      "claim": "Under Part C of the ABC test, the analysis is whether the plaintiff independently decided to go into business for themselves and took usual steps to establish and promote that business.",
+      "subject": "ABC test Part C analysis",
+      "value": "Independent decision to go into business and taking steps to establish/promote it",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "8b5329a7-0802-4beb-b922-bba94a8011ff",
+      "claim": "Steps to establish an independent business for Part C may include incorporation, licensure, advertisements, and routine offerings of services to the public.",
+      "subject": "Independent business establishment",
+      "value": "incorporation, licensure, advertisements, routine offerings to the public",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "5926f823-eee6-4064-80dc-a18223773665",
+      "claim": "The Dynamex ABC test applies only to wage-order claims.",
+      "subject": "Dynamex ABC test application",
+      "value": "wage-order claims",
+      "claim_type": "Limitation",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "07736515-19da-4644-8847-5c8b41b7f01b",
+      "claim": "The Borello test applies to all claims other than wage-order claims.",
+      "subject": "Borello test application",
+      "value": "non-wage order claims",
+      "claim_type": "Limitation",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "5915a5cc-1654-4c80-a824-77a0a2bbad86",
+      "claim": "The Borello test articulated a multifactor test for determining employment status under the Worker\u2019s Compensation Act.",
+      "subject": "Borello test",
+      "value": "multifactor test for Worker\u2019s Compensation Act employment status",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "7a0b0c5f-518a-43e1-a0ef-7a7dc09d082a",
+      "claim": "The Borello standard is the applicable standard for determining employment status for causes of action predicated solely on the Labor Code that are not governed by the wage order.",
+      "subject": "Borello standard",
+      "value": "applicable for Labor Code claims not governed by wage order",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "8dcf8e38-672a-4234-8bd9-d90742dc9b68",
+      "claim": "The most significant consideration under the Borello test is the putative employer\u2019s right to control work details.",
+      "subject": "Borello test primary factor",
+      "value": "right to control work details",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "c2e9e485-98b2-4c1a-9ad0-b1536a6efd8d",
+      "claim": "The Borello test is based on S.G. Borello & Sons, Inc. v. Dep\u2019t of Indus. Relations (1989) 48 Cal. 3d 341.",
+      "subject": "Borello test origin",
+      "value": "S.G. Borello & Sons, Inc. v. Dep\u2019t of Indus. Relations (1989) 48 Cal. 3d 341",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "b9f4a654-3963-4e59-a390-e45447e98ec8",
+      "claim": "Under the right-of-control test, the critical factor is how much control the hirer retains the right to exercise, rather than how much control they actually exercise.",
+      "subject": "right-of-control test",
+      "value": "right to exercise control vs actual exercise of control",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "b36187e6-3e0f-489b-87f5-62b75253cea8",
+      "claim": "The distinction between retained right of control and actual exercise of control was noted by the California Supreme Court in Ayala v. Antelope Valley Newspapers, Inc. (2014) 59 Cal. 4th 522.",
+      "subject": "right-of-control interpretation",
+      "value": "Ayala v. Antelope Valley Newspapers, Inc. (2014) 59 Cal. 4th 522",
+      "claim_type": "Fact",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "46bf9310-c060-4d84-a84f-4f06d5e398ab",
+      "claim": "The ruling in Garcia v. Border Transportation Group, LLC (2018) 28 Cal.App.5th 558 clarified that Dynamex Part C focuses on the worker's decision to go into business, not whether the employer prohibited them from doing so.",
+      "subject": "Garcia v. Border Transportation Group, LLC",
+      "value": "Part C focuses on worker's decision to go into business",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california"
+    },
+    {
+      "id": "79fcb789-754c-48e4-b028-d0b36a7effc3",
+      "claim": "The document describes a team trying to set up an A/B/C test in Adobe Target and find an efficient way to QA each treatment when testing more than one experience against the control.",
+      "subject": "A/B/C test setup in Adobe Target",
+      "value": "The team needs an efficient QA process for multiple test experiences against a control.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "c0d585be-4b05-4526-b1e3-1c15128c4d73",
+      "claim": "In the described context, an A/B/C test involves testing more than one experience against a control within one activity.",
+      "subject": "A/B/C test",
+      "value": "More than one experience is tested against a control in a single activity.",
+      "claim_type": "Definition",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "f289e706-8393-471a-bcbf-ac3ead2ac154",
+      "claim": "The team's current A/B test QA process begins by building out the test experience.",
+      "subject": "Current A/B test QA process",
+      "value": "Build out the test experience.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "39fd4f53-b485-4b62-926d-1039e120ca0d",
+      "claim": "The team's current QA process includes creating and applying a new audience that contains a query parameter.",
+      "subject": "Current A/B test QA process",
+      "value": "Create and apply a new audience including a query parameter.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "7bbca000-286d-4668-a08e-2304ce39b7b9",
+      "claim": "The team sets traffic to the test experience to 100% during QA.",
+      "subject": "Traffic allocation during QA",
+      "value": "100% of traffic is sent to the test experience.",
+      "claim_type": "Statistics",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "933707d0-fb7f-4246-bf7d-836d49023e29",
+      "claim": "The team pushes the test live and QA's it using the query parameters configured in the new audience.",
+      "subject": "QA execution method",
+      "value": "The test is pushed live and QA'd using query parameters from the QA audience.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "b68d40b1-94e8-4e67-8aa9-90242f034ee4",
+      "claim": "After QA confirms the test is working properly, the team updates the audience to remove the query parameter.",
+      "subject": "Post-QA audience update",
+      "value": "The QA query parameter is removed from the audience.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "0e8c0015-46f2-4345-80f8-8bb640004310",
+      "claim": "After QA, the team updates traffic allocation to an even split.",
+      "subject": "Post-QA traffic allocation",
+      "value": "Traffic is changed from the QA allocation to an even split.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "b20df728-2004-49fa-bc78-fc2b43629eb1",
+      "claim": "The team pushes the activity live again after QA and after updating the audience and traffic allocation.",
+      "subject": "Post-QA activation",
+      "value": "The activity is pushed live again after QA changes are made.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "110f6417-05d5-4424-b693-964a953af694",
+      "claim": "The team states that its current A/B QA process has worked for them.",
+      "subject": "Current A/B QA process",
+      "value": "The process works for the team in A/B tests.",
+      "claim_type": "Conclusion",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "cfeed283-2023-4dec-84c0-dbfacfcd45d5",
+      "claim": "When introducing two or more experiences in one activity, the team cannot determine how to assign a QA parameter to each individual experience.",
+      "subject": "Multi-experience QA process",
+      "value": "The team cannot figure out how to assign one QA parameter per individual experience.",
+      "claim_type": "Limitation",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "b4b86742-2ebe-4581-a772-d77f3f7b2879",
+      "claim": "To QA a different experience in a multi-experience activity, the team reallocates 100% of traffic to the next experience and repeats the QA process.",
+      "subject": "Multi-experience QA workaround",
+      "value": "Each experience is QA'd by temporarily allocating 100% of traffic to that experience.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "c9606ea9-a1ba-4851-a5b8-5a7ad86a100b",
+      "claim": "The team describes its multi-experience QA workaround as time-consuming.",
+      "subject": "Multi-experience QA workaround",
+      "value": "Repeated traffic reallocation for each experience is time-consuming.",
+      "claim_type": "Conclusion",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "56c9bc8e-b97e-453f-a872-14bec69e7d79",
+      "claim": "The team's clients like to QA the tests themselves.",
+      "subject": "Client QA behavior",
+      "value": "Clients prefer to perform QA on the tests directly.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "17ec3161-e3d5-452b-af7b-86833742fe56",
+      "claim": "The team is seeking a way to assign a separate QA parameter to each experience within one activity so clients can QA without traffic adjustments.",
+      "subject": "Desired QA capability",
+      "value": "Separate QA parameters per experience would allow QA without adjusting traffic within the activity.",
+      "claim_type": "Fact",
+      "source_id": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635"
+    },
+    {
+      "id": "431a31b2-7b92-4d0d-a5d1-1616ef018aa0",
+      "claim": "PostgreSQL receives SQL statements as raw text strings that cannot be executed directly.",
+      "subject": "PostgreSQL",
+      "value": "SQL is received as a string of characters that must be parsed before execution.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "8fedacef-c5b3-473d-956f-449b9ba3de7e",
+      "claim": "Query processing in PostgreSQL is divided into two phases: parsing and semantic analysis.",
+      "subject": "PostgreSQL query processing",
+      "value": "The two phases are parsing (syntactic analysis) and semantic analysis (meaningful validation).",
+      "claim_type": "definition",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "3e5a4346-08f4-48ee-a853-2408669796d7",
+      "claim": "Parsing tokenizes the SQL text into keywords, identifiers, and numbers before building a parse tree.",
+      "subject": "Parser",
+      "value": "The parser first breaks the input into tokens (keywords, identifiers, numbers) and then organizes them into a tree structure.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "ab853c6f-a869-44dd-ac3e-7e5f57c16272",
+      "claim": "The parse tree represents the syntactic structure of the SQL query.",
+      "subject": "Parse tree",
+      "value": "It shows how tokens are hierarchically related according to grammar rules.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "3bf15da1-e1d7-4722-8e1d-d289f0033625",
+      "claim": "Semantic analysis checks that column and table names exist in the database catalog.",
+      "subject": "Semantic analyzer",
+      "value": "It looks up identifiers in PostgreSQL\u2019s internal catalog tables to verify their existence and properties.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "3eb73ad7-0a47-44bc-ae15-97c07269545b",
+      "claim": "Semantic analysis validates that operand types are compatible (e.g., integer compared to integer).",
+      "subject": "Semantic analyzer",
+      "value": "It ensures type compatibility, such as rejecting comparisons between integer and text.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "e9f1e7b7-f7f6-4cad-a46a-874ff024063e",
+      "claim": "Semantic analysis records the permissions required for a query, but the actual permission check occurs at execution time.",
+      "subject": "Semantic analyzer",
+      "value": "Permission information is captured during semantic analysis, with the final check performed when the query runs.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "fe7b6b5a-61ab-457f-b52d-c35079051ad2",
+      "claim": "Syntax errors are detected during parsing without any database lookups or transaction initiation.",
+      "subject": "Parser",
+      "value": "Parsing can reject invalid syntax using only CPU and memory, without accessing catalogs or starting a transaction.",
+      "claim_type": "capability",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "443c61e8-e256-4bc3-b179-6800902120ce",
+      "claim": "A query containing the typo 'WHER' is rejected during parsing without checking if the 'users' table exists.",
+      "subject": "Parser",
+      "value": "The typo is caught syntactically, so PostgreSQL never verifies table existence.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "c95528c8-c2ec-46cc-a906-b6b88c0663a0",
+      "claim": "During parsing, no transaction is started, no locks are acquired, and no catalog access occurs.",
+      "subject": "Parser",
+      "value": "Parsing operates without initiating a transaction, acquiring locks, or reading the system catalog.",
+      "claim_type": "limitation",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "de31ba97-a895-4b75-808f-244c3aeccfe6",
+      "claim": "The processing pipeline follows the order: SQLText \u2192 Lexer \u2192 Tokens \u2192 Parser \u2192 ParseTree \u2192 Analyzer \u2192 QueryTree.",
+      "subject": "Processing pipeline",
+      "value": "The diagram shows this exact sequence of stages.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "463867ed-5681-4fc5-aa2b-1950858a23b0",
+      "claim": "Fast failure for syntax errors improves performance by avoiding unnecessary resource usage.",
+      "subject": "Phase separation",
+      "value": "Because parsing can reject bad SQL immediately, it saves CPU, memory, and I/O compared to full execution.",
+      "claim_type": "conclusion",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "779a40bf-a0a0-45b6-9446-d825ce07d790",
+      "claim": "PostgreSQL\u2019s wire protocol is used for establishing a backend connection before queries are sent.",
+      "subject": "PostgreSQL communication",
+      "value": "The wire protocol handles client\u2011backend communication prior to query submission.",
+      "claim_type": "fact",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "73add918-04d1-46d1-8cc3-8d966e1c78a3",
+      "claim": "Parsing uses only CPU and memory resources, not I/O or transactional resources.",
+      "subject": "Parser",
+      "value": "It performs syntactic analysis using CPU cycles and memory, without disk I/O or transaction handling.",
+      "claim_type": "capability",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "1a37f4ec-babd-4282-83f9-f10b47eeeeed",
+      "claim": "The two\u2011phase design allows PostgreSQL to catch syntax errors instantly, providing rapid feedback to users.",
+      "subject": "Two\u2011phase design",
+      "value": "Separating parsing from semantic analysis enables immediate detection of syntactic mistakes.",
+      "claim_type": "benefit",
+      "source_id": "https://internals-for-interns.com/posts/postgresql-sql-parsing"
+    },
+    {
+      "id": "d67ac141-16b2-495c-be19-39d8e1c22bf2",
+      "claim": "A query parser converts a user\u2019s search terms into a Lucene query to find appropriately matching documents.",
+      "subject": "Query parser",
+      "value": "converts user search terms into a Lucene query",
+      "claim_type": "Definition",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "13fd8c99-f0ad-4ec3-96ae-2789ea8abf11",
+      "claim": "Solr supports several query parsers.",
+      "subject": "Solr",
+      "value": "several query parsers",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "a075d17c-907f-4e98-b44b-90a176031d61",
+      "claim": "Query parsers provide flexibility for search application designers to control how queries are parsed.",
+      "subject": "Query parsers",
+      "value": "flexibility for designers to control query parsing",
+      "claim_type": "Capability",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "d2d785a7-df1e-4818-8f85-b3ee27c45376",
+      "claim": "The document explains how to specify a query parser.",
+      "subject": "Document",
+      "value": "explains how to specify a query parser",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "c06799b4-da43-4a59-992c-c7b83156a76b",
+      "claim": "The document describes the syntax and features supported by several parsers available in Solr.",
+      "subject": "Document",
+      "value": "describes syntax and features of several Solr parsers",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "7ead6b5d-0f43-43c2-b7c1-7a45f18f180c",
+      "claim": "There are query parameters common to all Solr parsers.",
+      "subject": "Query parameters",
+      "value": "common to all Solr parsers",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "5f01d841-0aae-45ac-aadd-ce8900b7464b",
+      "claim": "Common query parameters are discussed in the section Common Query Parameters.",
+      "subject": "Common query parameters",
+      "value": "discussed in the section Common Query Parameters",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "497226e4-0b1b-4578-89d0-98b5754c43ea",
+      "claim": "Query parsers are also called QParserPlugins.",
+      "subject": "Query parsers",
+      "value": "also called QParserPlugins",
+      "claim_type": "Definition",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "8f0a617c-1bf2-4bba-a4f8-61d0aa1d7196",
+      "claim": "All QParserPlugin subclasses are subclasses of QParserPlugin.",
+      "subject": "QParserPlugin subclasses",
+      "value": "subclasses of QParserPlugin",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "e4c53806-7cc0-4d98-b882-828f53eee326",
+      "claim": "Custom parsing needs can be addressed by extending the QParserPlugin class.",
+      "subject": "Custom parsing needs",
+      "value": "addressed by extending QParserPlugin",
+      "claim_type": "Capability",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "d519c55c-0ec6-4d1a-a57f-8dee50292171",
+      "claim": "Extending QParserPlugin allows creation of a custom query parser.",
+      "subject": "Extending QParserPlugin",
+      "value": "allows creation of a custom query parser",
+      "claim_type": "Conclusion",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "cdb3ead4-4d88-4751-9097-c26327c482b3",
+      "claim": "The document is part of the Apache Solr Reference Guide.",
+      "subject": "Document",
+      "value": "part of the Apache Solr Reference Guide",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "0ffbab43-1176-48a5-b2c7-276f4ac1b38f",
+      "claim": "The document title is 'Query Syntax and Parsers :: Apache Solr Reference Guide'.",
+      "subject": "Document title",
+      "value": "Query Syntax and Parsers :: Apache Solr Reference Guide",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "6d8ab2e9-cb38-48b8-aa20-010631904ff7",
+      "claim": "The document explains that query parsers are used to interpret user search terms.",
+      "subject": "Document",
+      "value": "explains that query parsers interpret user search terms",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "857f29a4-f0ec-45fc-ad20-02b177337ab9",
+      "claim": "The document includes a section on common query parameters applicable to all parsers.",
+      "subject": "Document",
+      "value": "includes a section on common query parameters",
+      "claim_type": "Fact",
+      "source_id": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html"
+    },
+    {
+      "id": "66ef59fe-93ff-453d-83b3-12b4500ac3fe",
+      "claim": "Translating SQL to a Relational Algebra expression is the first step in the Query Processing Pipeline.",
+      "subject": "Query Processing Pipeline",
+      "value": "SQL-to-Relational-Algebra translation is the first step",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "2abe83f4-3340-4009-9c89-b337ab9f440a",
+      "claim": "The input to SQL-to-Relational-Algebra translation is SQL.",
+      "subject": "SQL-to-Relational-Algebra translation",
+      "value": "Input: SQL",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "6597a3cf-02f4-45ab-8489-b9b89fa8fcec",
+      "claim": "The output of SQL-to-Relational-Algebra translation is a Logical Query Plan expressed in Extended Relational Algebra.",
+      "subject": "SQL-to-Relational-Algebra translation",
+      "value": "Output: Logical Query Plan in Extended Relational Algebra",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "760dc281-3ea2-4209-b3f7-57b63d7af29a",
+      "claim": "Logical query optimization is the process of finding a cheaper equivalent Relational Algebra expression.",
+      "subject": "Logical query optimization",
+      "value": "Finding a cheaper equivalent expression",
+      "claim_type": "Definition",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "9abd7517-e83a-4775-8c66-6c73968f03e2",
+      "claim": "Fewer nodes in a Relational Algebra expression imply faster execution because every node needs to be executed.",
+      "subject": "Relational Algebra expression optimality",
+      "value": "Fewer nodes mean faster execution",
+      "claim_type": "Conclusion",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "1739715a-e439-436e-bd68-556205bc41ee",
+      "claim": "A Relational Algebra expression e is optimal if no equivalent expression e\u2032 has fewer operations.",
+      "subject": "Optimal Relational Algebra expression",
+      "value": "No equivalent expression has fewer operations",
+      "claim_type": "Definition",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "1da8ed8d-08ef-48a1-ba95-9358eb2bc088",
+      "claim": "The optimization problem takes a Relational Algebra expression e as input.",
+      "subject": "Relational Algebra optimization problem",
+      "value": "Input: a Relational Algebra expression e",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "71a07e7e-0659-44ff-a070-0f94328765fe",
+      "claim": "The optimization problem outputs an optimal expression e\u2032 such that e\u2032 is equivalent to e.",
+      "subject": "Relational Algebra optimization problem",
+      "value": "Output: optimal equivalent expression e\u2032",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "5cc8fbc4-340c-4dea-8526-fd072dca6c14",
+      "claim": "The general Relational Algebra optimization problem is undecidable and may run forever on some expressions.",
+      "subject": "Relational Algebra optimization problem",
+      "value": "Undecidable; may run forever on some expressions",
+      "claim_type": "Limitation",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "552c672e-f273-480f-b706-c05f3cd441f7",
+      "claim": "In practice, most queries are of the Select-Project-Join form.",
+      "subject": "Practical database queries",
+      "value": "Most are Select-Project-Join queries",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "09a16a69-b7d8-4d6c-a6d0-aeb9b290c632",
+      "claim": "Select-Project-Join expressions use only selections, projections, and joins.",
+      "subject": "Select-Project-Join expression",
+      "value": "Only selections, projections, and joins are used",
+      "claim_type": "Definition",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "122e0b35-88aa-427b-aefc-ead4957b120c",
+      "claim": "In Select-Project-Join expressions, selections use only equality predicates.",
+      "subject": "Select-Project-Join expression",
+      "value": "Selection predicates are equalities",
+      "claim_type": "Definition",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "7394e863-09d5-476c-b03e-dbe533342e04",
+      "claim": "The nested StarsIn, MovieStar, and StarsIn query shown is equivalent to a version with one fewer join.",
+      "subject": "Example redundant-join query",
+      "value": "Equivalent optimized query has one fewer join",
+      "claim_type": "Comparison",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "cde4effe-afcb-4994-a508-1b2c5930b1b1",
+      "claim": "Removing redundant joins automatically translates a Select-Project-Join query into an equivalent query with redundant joins removed.",
+      "subject": "Removing redundant joins",
+      "value": "Automatic translation to an equivalent query with fewer redundant joins",
+      "claim_type": "Capability",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "03dd2e91-c235-4a2f-97b5-f9873b8ebc72",
+      "claim": "Redundant joins can be removed by translating a Select-Project-Join expression to a Conjunctive Query, trying to remove atoms, checking equivalence, and translating the optimized Conjunctive Query back to Relational Algebra.",
+      "subject": "Redundant-join removal algorithm",
+      "value": "Translate to Conjunctive Query, remove equivalent atoms, translate back to Relational Algebra",
+      "claim_type": "Fact",
+      "source_id": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization"
+    },
+    {
+      "id": "5415fc20-ecac-4dcd-8acc-ada69fcbac09",
+      "claim": "Before a SQL query is executed, the database engine first creates a logical query plan.",
+      "subject": "SQL query execution",
+      "value": "A logical query plan is created before execution.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "8850a4e9-0b19-4412-86da-80f63c8a99aa",
+      "claim": "A logical query plan is an abstract representation of what a SQL query intends to accomplish.",
+      "subject": "Logical query plan",
+      "value": "Abstract representation of query intent.",
+      "claim_type": "Definition",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "60b085a5-dc03-463c-8887-ebaf6db25178",
+      "claim": "A logical query plan is independent of how the operations will be performed.",
+      "subject": "Logical query plan",
+      "value": "It does not specify implementation methods.",
+      "claim_type": "Definition",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "bb27d634-68dd-486d-b4f0-ebb24a417e10",
+      "claim": "Logical plans focus on what needs to be done rather than on precise algorithms or physical methods.",
+      "subject": "Logical query plans",
+      "value": "They specify operations, not execution algorithms.",
+      "claim_type": "Comparison",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "75bd2945-e07d-4f5b-9a87-a4670be8b8f3",
+      "claim": "Logical plans identify which tables to read, how to combine data, and which columns or rows to return.",
+      "subject": "Logical query plans",
+      "value": "They describe table access, data combination, and output selection.",
+      "claim_type": "Definition",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "3be386d1-73cb-4595-8f50-4021405c12fb",
+      "claim": "Separating logical planning from physical execution allows the optimizer to consider multiple strategies for executing a query efficiently.",
+      "subject": "Query optimization",
+      "value": "The optimizer can evaluate multiple execution strategies.",
+      "claim_type": "Conclusion",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "f5405b6e-e46c-4614-b0f6-6994509c5051",
+      "claim": "The example SQL query joins the employees and departments tables using the condition e.department_id = d.id.",
+      "subject": "Example SQL query",
+      "value": "employees.department_id is joined to departments.id.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "10a69c3f-e15f-44e3-b369-db054851fee7",
+      "claim": "The logical plan for the example join query includes scanning the employees table to retrieve all rows.",
+      "subject": "Example logical query plan",
+      "value": "Includes scanning the employees table.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "32304d94-97ac-407c-b23d-8993ff0e33fe",
+      "claim": "The logical plan for the example join query includes scanning the departments table to retrieve all rows.",
+      "subject": "Example logical query plan",
+      "value": "Includes scanning the departments table.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "9daffe32-7407-4179-9541-c9d2fd64d381",
+      "claim": "The logical plan for the example join query includes a join operation between employees and departments.",
+      "subject": "Example logical query plan",
+      "value": "Includes joining employees and departments.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "9fac40b2-efc0-4b7e-9b17-166665396916",
+      "claim": "The logical plan for the example join query projects only the columns e.name and d.name from the joined result.",
+      "subject": "Example logical query plan",
+      "value": "Projects e.name and d.name.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "8fde3f88-3edf-40d0-a65c-ad04ef29a67e",
+      "claim": "Each step in a logical plan describes what needs to happen, not how it will be carried out.",
+      "subject": "Logical plan steps",
+      "value": "Steps specify required operations, not execution mechanics.",
+      "claim_type": "Definition",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "9b0cd1ef-e02c-486f-89fd-a142df776fe2",
+      "claim": "A logical plan serves as a blueprint that the optimizer can later transform into a physical plan.",
+      "subject": "Logical query plan",
+      "value": "It is transformed into a physical plan by the optimizer.",
+      "claim_type": "Capability",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "40c869cf-74ec-47a0-82eb-d8ba66ec0e8c",
+      "claim": "Adding a condition such as WHERE d.name = 'Engineering' introduces an additional filter operation into the logical plan.",
+      "subject": "Filtered SQL query",
+      "value": "Adds a filter operation for d.name = 'Engineering'.",
+      "claim_type": "Fact",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "2a22f712-e5e0-45ed-b708-04a5ad2664b3",
+      "claim": "The modular structure of logical plans makes them flexible and easy to optimize because operations can be rearranged or combined before query execution.",
+      "subject": "Logical query plans",
+      "value": "Operations can be rearranged or combined before execution.",
+      "claim_type": "Conclusion",
+      "source_id": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988"
+    },
+    {
+      "id": "0648078b-ab7c-45e1-9cee-678b41cd1a22",
+      "claim": "Interacting with Large Language Models (LLMs) via declarative queries is increasingly popular for tasks like question answering and data extraction.",
+      "subject": "LLM interaction via declarative queries",
+      "value": "increasing popularity for QA and data extraction",
+      "claim_type": "Fact",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "08212690-0ab3-4841-b3cf-a5edab97b12b",
+      "claim": "LLMs often struggle with answering complex factual questions, exhibiting low precision and recall in the returned data.",
+      "subject": "LLM performance on complex factual questions",
+      "value": "low precision and recall",
+      "claim_type": "Limitation",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "f799d5b9-4cd2-4359-bf9b-19399d3c0274",
+      "claim": "Conventional cost\u2011driven query optimization overlooks LLM\u2011specific quality challenges such as contextual understanding.",
+      "subject": "Traditional query optimization",
+      "value": "ignores LLM quality challenges",
+      "claim_type": "Limitation",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "a32633c0-de7c-4673-b54f-9f588e669260",
+      "claim": "New physical operators are needed to address the unique characteristics of LLMs in query execution.",
+      "subject": "Physical operators for LLMs",
+      "value": "required to handle LLM characteristics",
+      "claim_type": "Conclusion",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "444c5e8e-5e46-4c15-9282-923d53406e99",
+      "claim": "Adhering strictly to conventional query optimization principles fails to generate the best plans in terms of result quality for LLMs.",
+      "subject": "Conventional optimization principles",
+      "value": "do not yield best quality plans for LLMs",
+      "claim_type": "Conclusion",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "0c29dd83-48b5-46c3-a0ec-99e4efce5dc0",
+      "claim": "The authors present Galois, a database system that sits between the query and the LLM, using the LLM as a storage layer.",
+      "subject": "Galois system",
+      "value": "acts as middleware, LLM as storage",
+      "claim_type": "Definition",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "b54e94a1-f9b9-463b-8d83-ccb683ed1357",
+      "claim": "Galois includes alternative physical operators tailored for LLM\u2011based query execution.",
+      "subject": "Galois physical operators",
+      "value": "tailored for LLM execution",
+      "claim_type": "Capability",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "3c81c861-4643-47d2-a7aa-ee18c7a2248f",
+      "claim": "Pushing down operators in the query plan reduces execution cost (fewer calls to the model) but may deteriorate result quality.",
+      "subject": "Operator push\u2011down effect",
+      "value": "lower cost, possible quality loss",
+      "claim_type": "Comparison",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "3726598a-ee5d-48a4-b513-867183ac8b5e",
+      "claim": "LLMs lack a traditional catalog for optimization, requiring dynamic metadata gathering during query execution.",
+      "subject": "LLM catalog availability",
+      "value": "absent, needs dynamic metadata",
+      "claim_type": "Limitation",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "f19c01a8-52bf-45c1-98f6-598f87b576a1",
+      "claim": "Galois is compatible with any LLM and balances the trade\u2011off between query result quality and execution cost.",
+      "subject": "Galois compatibility",
+      "value": "works with any LLM, balances quality vs cost",
+      "claim_type": "Capability",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "91e30647-720a-405e-a291-b639eda04a74",
+      "claim": "Experiments show up to 144% quality improvement over questions in Natural Language.",
+      "subject": "Quality improvement over NL questions",
+      "value": "up to 144% increase",
+      "claim_type": "Statistic",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "c7813d37-bf21-46d2-b8f6-9bd25eceb57f",
+      "claim": "Experiments show up to 29% quality improvement over direct SQL execution.",
+      "subject": "Quality improvement over direct SQL",
+      "value": "up to 29% increase",
+      "claim_type": "Statistic",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "eba518de-c006-43c5-a81c-2ec0a2dbc270",
+      "claim": "The paper was presented at SIGMOD/PODS 2025, ACM International Conference on Management of Data, June 22\u201127, 2025, Berlin, Germany.",
+      "subject": "Conference presentation",
+      "value": "SIGMOD/PODS 2025, June 22\u201127, Berlin",
+      "claim_type": "Date",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "f32b6db2-d87e-4379-b0e4-21d00639bd56",
+      "claim": "The article appears in Proceedings of the ACM on Management of Data, Vol.\u202f3, Issue\u202f3, Article\u202fN\u00b0181.",
+      "subject": "Publication venue",
+      "value": "Proceedings of the ACM on Management of Data, Vol.\u202f3, Issue\u202f3, Article\u202fN\u00b0181",
+      "claim_type": "Fact",
+      "source_id": "http://www.eurecom.fr/en/publication/8182"
+    },
+    {
+      "id": "8b42759d-b62f-4cf9-a4d7-47b37daea8c6",
+      "claim": "A query plan is also known as a query execution plan.",
+      "subject": "Query plan",
+      "value": "also known as a query execution plan",
+      "claim_type": "Definition",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "abea754f-8ed5-4265-8c3d-3f2c75a73156",
+      "claim": "A query plan is a detailed roadmap devised by a database management system to execute a SQL query efficiently.",
+      "subject": "Query plan",
+      "value": "detailed roadmap devised by a DBMS to execute a SQL query efficiently",
+      "claim_type": "Definition",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "1c1705d8-0246-425a-a6b3-8e44950d7625",
+      "claim": "The query plan outlines the steps and methods the system will employ to retrieve and process data.",
+      "subject": "Query plan",
+      "value": "outlines steps and methods for data retrieval and processing",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "895c3807-5884-4f3a-b13c-1b710b085a60",
+      "claim": "A good query execution plan influences how quickly and efficiently data can be retrieved, impacting database performance.",
+      "subject": "Query execution plan",
+      "value": "affects speed and efficiency of data retrieval, impacting performance",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "aafdf0ca-90ed-4945-b6f8-46f0b8ce288b",
+      "claim": "The SQL query first reaches the network layer, which acts as the gateway for incoming queries.",
+      "subject": "SQL query processing",
+      "value": "starts at network layer acting as gateway",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "bf93f9e9-e860-41df-ad7a-fef379cd7459",
+      "claim": "The planner interprets the SQL query and crafts a physical distributed plan tailored to the case requirements.",
+      "subject": "Planner",
+      "value": "creates physical distributed plan from SQL query",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "03a44b8b-61ef-4c6f-9e4c-a40770cd23de",
+      "claim": "The execution engine scans and retrieves data from the storage engine based on the physical plan.",
+      "subject": "Execution engine",
+      "value": "scans and retrieves data from storage engine per physical plan",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "895d0d61-ea82-41de-a256-f1d4a7e7108c",
+      "claim": "Predicate pushdown allows selective data scanning instead of processing the entire dataset.",
+      "subject": "Predicate pushdown",
+      "value": "enables selective data scanning",
+      "claim_type": "Capability",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "8dda1eed-ba01-4d9e-b01b-91aed7c876ac",
+      "claim": "The execution engine computes the result based on the physical plan and returns it to the user.",
+      "subject": "Execution engine",
+      "value": "computes result from physical plan and returns to user",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "e0925f1c-2fc3-4242-82c1-5c8ea280c7e1",
+      "claim": "In StarRocks, the SQL query is first parsed into an Abstract Syntax Tree (AST).",
+      "subject": "StarRocks query processing",
+      "value": "parses SQL into AST",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "197df3d8-d22e-40a7-a8bb-c4a9395eb63c",
+      "claim": "The AST is transformed into a logical plan that optimizes the query through techniques like expression reuse and predicate pushdown.",
+      "subject": "Logical plan formation",
+      "value": "optimizes via expression reuse and predicate pushdown",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "ada59081-7479-4a2b-bceb-ef3207ebaa3c",
+      "claim": "The optimizer converts the logical plan into a physical plan, determining the actual execution strategy.",
+      "subject": "Optimizer",
+      "value": "converts logical plan to physical plan, sets execution strategy",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "5d7f60e9-eeec-4bd9-8bd1-cf6bc8295bf0",
+      "claim": "A fragment builder creates a distributed plan that guides the execution process across nodes.",
+      "subject": "Fragment builder",
+      "value": "creates distributed plan for execution across nodes",
+      "claim_type": "Fact",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "427b5d55-c28e-464b-a2ef-c4b9ff83565d",
+      "claim": "The logical plan describes what the query aims to achieve, while the physical plan describes how those goals are accomplished.",
+      "subject": "Logical vs. physical plan",
+      "value": "logical = what, physical = how",
+      "claim_type": "Definition",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "bb0fd395-0098-4eeb-9a56-b4de1de8516b",
+      "claim": "Significant optimization opportunities exist during the physical planning stage, making the optimizer a key element in query execution.",
+      "subject": "Physical planning stage",
+      "value": "offers major optimization opportunities; optimizer is crucial",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.phoenixdata.ai/glossary/query-execution-plan"
+    },
+    {
+      "id": "9672de7e-bc61-4fc1-b9a9-0bf584d920af",
+      "claim": "SparkPlan is the contract that defines physical operators for building a physical query plan in Spark SQL.",
+      "subject": "SparkPlan",
+      "value": "It is the contract of physical operators to build a physical query plan (query execution plan).",
+      "claim_type": "definition",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "7c1dd1d5-de84-4441-a793-2a4687ce9664",
+      "claim": "A concrete physical operator must implement the doExecute method.",
+      "subject": "Physical Operator",
+      "value": "The SparkPlan contract requires that a concrete physical operator implements the doExecute method.",
+      "claim_type": "requirement",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "52c5e5a1-9818-461c-ae77-baa7ba6614b8",
+      "claim": "doExecute describes a distributed computation as an RDD[InternalRow] and triggers execution.",
+      "subject": "doExecute method",
+      "value": "doExecute allows a physical operator to describe a distributed computation (runtime representation) as an RDD[InternalRow] and execute it.",
+      "claim_type": "capability",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "89badbc8-37dc-494d-bf54-c0ac62d950e1",
+      "claim": "SparkPlan is a recursive data structure in Catalyst that represents a single physical operator and the entire query plan tree.",
+      "subject": "SparkPlan",
+      "value": "SparkPlan is a recursive data structure in Spark SQL\u2019s Catalyst tree manipulation framework, representing a single physical operator and the whole query plan as a tree of physical operators.",
+      "claim_type": "definition",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "f6abab6a-0a10-4fd0-8cc4-b8576833c67c",
+      "claim": "A SparkPlan physical operator may have zero or more child physical operators.",
+      "subject": "SparkPlan physical operator",
+      "value": "It may have zero or more child physical operators.",
+      "claim_type": "structural fact",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "b510a9dc-1af3-4557-8c24-6a6d6f3d4f6a",
+      "claim": "The entry point to the Physical Operator Execution Pipeline is the execute method.",
+      "subject": "execute method",
+      "value": "execute is the entry point to the Physical Operator Execution Pipeline.",
+      "claim_type": "capability",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "5a45cacb-a9f1-4560-829a-f0aae06666e6",
+      "claim": "During execution, SparkPlan first prepares child operators, then prepareSubqueries, then doPrepare, and finally triggers doExecute after subqueries finish.",
+      "subject": "execution pipeline",
+      "value": "When execute runs, it prepares children, waits for subqueries, calls prepareSubqueries, then doPrepare, and finally triggers doExecute.",
+      "claim_type": "process",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "eb06cdb8-6f14-4bd8-af50-6d2444e66c21",
+      "claim": "Executing a SparkPlan yields an RDD[InternalRow].",
+      "subject": "SparkPlan execution result",
+      "value": "The result of executing a SparkPlan is an RDD[InternalRow].",
+      "claim_type": "output fact",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "48fbf715-f597-46d9-8e19-5740721dea85",
+      "claim": "SparkPlan has access to the owning SparkContext from Spark Core.",
+      "subject": "SparkPlan",
+      "value": "SparkPlan has access to the owning SparkContext (from Spark Core).",
+      "claim_type": "access fact",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "192d607d-a6e7-4a05-9527-745cdfd7e944",
+      "claim": "The SparkPlan contract assumes concrete physical operators define doExecute (with optional doPrepare hooks) which is executed when the operator executes.",
+      "subject": "SparkPlan contract",
+      "value": "The contract assumes that concrete physical operators define doExecute (with optional hooks like doPrepare) which is executed when the operator is executed.",
+      "claim_type": "assumption",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "a0c074f6-5e5a-4bf1-82d0-58eafa9c1089",
+      "claim": "getByteArrayRdd compresses partitions of UnsafeRows into Byte Arrays after executing a physical operator.",
+      "subject": "getByteArrayRdd method",
+      "value": "After executing a physical operator, getByteArrayRdd compresses partitions of UnsafeRows to Byte Arrays.",
+      "claim_type": "capability",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "7203231c-7106-4507-a54f-f1c0071f518b",
+      "claim": "executeCollectIterator returns a tuple (Long, Iterator[InternalRow]).",
+      "subject": "executeCollectIterator method",
+      "value": "executeCollectIterator returns a tuple containing a Long and an Iterator[InternalRow].",
+      "claim_type": "method return",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "f7bcd096-c5c5-48ab-912a-9d1860070611",
+      "claim": "executeQuery[T] runs the input query in a named scope, preparing and waiting for subqueries before execution.",
+      "subject": "executeQuery method",
+      "value": "executeQuery executes the input query in a named scope, calling prepare and waitForSubqueries before executing the query.",
+      "claim_type": "capability",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "67bf7372-489e-4b98-910a-676bd059e167",
+      "claim": "executeBroadcast[T] returns a broadcast variable of the query result, internally delegating to doExecuteBroadcast.",
+      "subject": "executeBroadcast method",
+      "value": "executeBroadcast returns the result of a structured query as a broadcast variable, internally calling doExecuteBroadcast.",
+      "claim_type": "capability",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "c19b28ce-c1c8-4ae4-9451-387b0866987e",
+      "claim": "By default, the metrics map in SparkPlan is empty (Map.empty) and contains no SQLMetrics.",
+      "subject": "metrics property",
+      "value": "metrics returns a Map[String, SQLMetric] that is empty by default (Map.empty) and contains no SQLMetrics.",
+      "claim_type": "statistic",
+      "source_id": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html"
+    },
+    {
+      "id": "e0436b04-555e-4638-a8cd-af51e8fa9133",
+      "claim": "A query plan is a detailed roadmap generated by the StarRocks FE that describes how your SQL statement will be executed.",
+      "subject": "Query plan",
+      "value": "A detailed roadmap generated by the StarRocks FE describing execution of an SQL statement.",
+      "claim_type": "Definition",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "23dace4a-f11c-44a2-b8b3-1886629bd75a",
+      "claim": "StarRocks provides EXPLAIN statements with options LOGICAL, VERBOSE, COSTS, and ANALYZE to inspect query plans.",
+      "subject": "EXPLAIN statement options",
+      "value": "EXPLAIN LOGICAL, EXPLAIN, EXPLAIN VERBOSE, EXPLAIN COSTS, EXPLAIN ANALYZE",
+      "claim_type": "Capability",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "504603db-eff4-4899-ac9c-5fc99f8641bb",
+      "claim": "EXPLAIN ANALYZE executes the query and displays the actual execution plan along with real runtime statistics.",
+      "subject": "EXPLAIN ANALYZE",
+      "value": "Executes the query and shows actual execution plan with real runtime statistics.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "62e3c456-8464-439e-843c-9ec4a9fab0bb",
+      "claim": "Query Profile after query execution includes timing, resource usage, and operator-level statistics.",
+      "subject": "Query Profile",
+      "value": "Includes timing, resource usage, and operator-level statistics.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "bd4bf9ab-821a-4822-9def-b90d03a38097",
+      "claim": "SHOW PROFILE LIST and ANALYZE PROFILE FOR <query_id> retrieve the execution profile for a specific query.",
+      "subject": "SHOW PROFILE LIST and ANALYZE PROFILE",
+      "value": "Retrieve execution profile for a specific query.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "0e85d719-e9c8-461e-b504-3401d782d0b8",
+      "claim": "Slow queries can impair user experience and overall cluster performance.",
+      "subject": "Slow queries",
+      "value": "Can impair user experience and overall cluster performance.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "29006f27-9a2f-4382-8dd5-3defe945e64f",
+      "claim": "The query execution lifecycle consists of three phases: Planning, Scheduling, and Execution.",
+      "subject": "Query execution lifecycle",
+      "value": "Consists of three phases: Planning, Scheduling, Execution.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "8517bdfb-81d3-4a19-b882-8b99f22edec9",
+      "claim": "Planning phase includes parsing, analysis, and optimization to generate a query plan.",
+      "subject": "Planning phase",
+      "value": "Includes parsing, analysis, and optimization to generate a query plan.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "7a5c9b28-394c-4f9f-ac69-98d8d16d1796",
+      "claim": "EXPLAIN COSTS includes estimated costs for each operation, used to diagnose statistics issues.",
+      "subject": "EXPLAIN COSTS",
+      "value": "Includes estimated costs for each operation, used to diagnose statistics issues.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "a8c53402-563d-46be-b845-268dc4826743",
+      "claim": "EXPLAIN LOGICAL shows a simplified plan.",
+      "subject": "EXPLAIN LOGICAL",
+      "value": "Shows a simplified plan.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "4536c302-64f1-467e-b13a-e4ba595c1f32",
+      "claim": "EXPLAIN VERBOSE shows the physical plan with detailed information.",
+      "subject": "EXPLAIN VERBOSE",
+      "value": "Shows the physical plan with detailed information.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "ffbef016-4a9b-4ac3-8052-25f76f9de08a",
+      "claim": "Managed deployments allow viewing query plans and profiles via a web console or monitoring dashboard with enhanced visualization.",
+      "subject": "Managed deployments",
+      "value": "Allow viewing query plans and profiles via web console or monitoring dashboard with enhanced visualization.",
+      "claim_type": "Capability",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "07c16889-201e-4094-bf78-e6f4322c3a0f",
+      "claim": "Query plan is used to diagnose planning and optimization issues, while query profile identifies performance problems during execution.",
+      "subject": "Query plan vs query profile",
+      "value": "Query plan diagnoses planning/optimization issues; query profile identifies performance problems during execution.",
+      "claim_type": "Comparison",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "6762b073-fcc2-4ffb-b2ad-21d16d5f84cf",
+      "claim": "StarRocks breaks down queries into operations such as scans, joins, aggregations, and sorts.",
+      "subject": "Query operations",
+      "value": "Includes scans, joins, aggregations, and sorts.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "14a09ad2-8870-4365-9a00-4bbd11901f1d",
+      "claim": "The scheduler and coordinator distribute the query plan to all participating backend nodes.",
+      "subject": "Scheduler and coordinator",
+      "value": "Distribute the query plan to all participating backend nodes.",
+      "claim_type": "Fact",
+      "source_id": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning"
+    },
+    {
+      "id": "4113e068-9f8b-49d3-a7d1-a91594724b50",
+      "claim": "Logical plans describe what operations to perform but not the execution details.",
+      "subject": "Logical plans",
+      "value": "Describe what operations to perform but not the execution details.",
+      "claim_type": "definition",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "99911ef6-d876-4d5d-af03-ff0eb02ba964",
+      "claim": "Physical plans return iterators over record batches.",
+      "subject": "Physical plans",
+      "value": "Return iterators over record batches.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "c3b0611e-fe26-4ea3-95a6-bc82c5960482",
+      "claim": "A single logical plan can correspond to multiple distinct physical plans.",
+      "subject": "Logical-to-physical mapping",
+      "value": "Can correspond to multiple distinct physical plans.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "35bd5292-1021-4598-9894-b54da5572613",
+      "claim": "Physical plans may differ by execution mode such as single-process vs distributed or CPU vs GPU.",
+      "subject": "Physical plan variations",
+      "value": "May differ by execution mode such as single-process vs distributed or CPU vs GPU.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "a3158540-3575-4aad-81e0-2425e49dfcc2",
+      "claim": "When input data is already sorted by grouping keys, a Group Aggregate (Sort Aggregate) is efficient because it holds state for only one set of grouping keys at a time.",
+      "subject": "Group Aggregate",
+      "value": "Efficient when input is sorted; holds state for only one set of grouping keys at a time.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "71c8c5d2-7a98-4a93-b4f9-46ba1b5dd4e2",
+      "claim": "If grouping data is not sorted, a Hash Aggregate typically uses a HashMap of accumulators keyed by grouping keys.",
+      "subject": "Hash Aggregate",
+      "value": "Typically uses a HashMap of accumulators keyed by grouping keys.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "f3427990-20ae-4e6a-a87e-dfae14c50ff0",
+      "claim": "Join operations support multiple algorithms including Nested Loop Join, Sort-Merge Join, and Hash Join.",
+      "subject": "Join algorithms",
+      "value": "Include Nested Loop Join, Sort-Merge Join, and Hash Join.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "9f9504bb-5ba4-4b3e-bd46-4fa6379b21e9",
+      "claim": "Physical expressions implement runtime evaluation of logical expressions and may have multiple implementations (e.g., CPU or GPU).",
+      "subject": "Physical expressions",
+      "value": "Implement runtime evaluation; may have multiple implementations (CPU or GPU).",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "b9e7367a-f399-465f-bd5c-2039db11d2e3",
+      "claim": "The Expression interface defines a method evaluate(input: RecordBatch): ColumnVector.",
+      "subject": "Expression interface",
+      "value": "Defines evaluate(input: RecordBatch): ColumnVector.",
+      "claim_type": "definition",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "53d2837e-66dc-4c75-a671-eb3f8efe8031",
+      "claim": "ColumnExpression references columns by index to avoid the overhead of name lookups.",
+      "subject": "ColumnExpression",
+      "value": "References columns by index to avoid name lookup overhead.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "d6520eb5-802f-4486-93c3-115a524cda1b",
+      "claim": "ColumnExpression.evaluate returns the ColumnVector at the specified index from the input RecordBatch.",
+      "subject": "ColumnExpression.evaluate",
+      "value": "Returns the ColumnVector at the specified index from the input RecordBatch.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "26f780a7-f643-4b22-a4be-151f18e15e96",
+      "claim": "Literal expressions are implemented as physical expressions that produce constant column values.",
+      "subject": "Literal expressions",
+      "value": "Implemented as physical expressions that produce constant column values.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "3c805e1b-2fcb-4575-a1a1-d0cfaa07f707",
+      "claim": "PhysicalPlan interface includes methods schema(), execute(), and children().",
+      "subject": "PhysicalPlan interface",
+      "value": "Includes methods schema(), execute(), and children().",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "29d702a2-374f-4d1a-b894-0c271943722b",
+      "claim": "Physical plans are responsible for producing iterators over record batches during query execution.",
+      "subject": "Physical plans execution",
+      "value": "Produce iterators over record batches during query execution.",
+      "claim_type": "fact",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "79018634-ed26-4338-afb3-f723a45cc089",
+      "claim": "The query planner can select a physical expression implementation based on the server's hardware capabilities.",
+      "subject": "Query planner selection",
+      "value": "Can select physical expression implementation based on hardware capabilities.",
+      "claim_type": "capability",
+      "source_id": "https://howqueryengineswork.com/07-physical-plan.html"
+    },
+    {
+      "id": "18cbdeb3-a7b9-4060-ac1c-c050baa5a2ff",
+      "claim": "Indexes speed up read operations but slow down write operations (INSERT, UPDATE, DELETE).",
+      "subject": "Database indexes",
+      "value": "Indexes improve read performance but add overhead to write operations because each write must also update every index referencing the modified column.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "87d45003-47d5-4e94-89ab-e65adae7286a",
+      "claim": "B\u2011Tree indexes are optimal for range queries such as >, <, and BETWEEN.",
+      "subject": "B\u2011Tree index",
+      "value": "Good for range queries (>, <, BETWEEN).",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "bf5c1ff9-8566-4e79-8857-cabde1ad1f85",
+      "claim": "Hash indexes are optimal for equality lookups.",
+      "subject": "Hash index",
+      "value": "Perfect for equality lookups (=).",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "1b61ab4e-c57b-4dba-9cbd-3872e280d736",
+      "claim": "GIN and GiST indexes (PostgreSQL) are suited for JSON, full\u2011text, or other complex data types.",
+      "subject": "GIN / GiST indexes",
+      "value": "For JSON, full\u2011text, or complex data.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "4e6fbdfc-d40b-4393-9cf3-4226e9ee6936",
+      "claim": "Composite indexes only help when the query filters on the leftmost column(s) of the index.",
+      "subject": "Composite index usage",
+      "value": "INDEX(col1, col2) helps only if the query filters by col1 first; WHERE col2 = ? alone will not use the index efficiently.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "0fd2a48d-28bb-40cc-98ef-e503414eaea9",
+      "claim": "Index selectivity determines usefulness; an index on a column where 90% of rows share the same value is largely ineffective.",
+      "subject": "Index selectivity",
+      "value": "If 90% of rows have the same value, the index is almost useless and may be skipped by the optimizer.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "94c8eb78-339e-455c-9f65-975501a72513",
+      "claim": "EXPLAIN and EXPLAIN ANALYZE can be used to monitor whether indexes are being utilized by queries.",
+      "subject": "Query plan tools",
+      "value": "Use EXPLAIN or EXPLAIN ANALYZE to see if an index is being used or if a full scan occurs.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "58571ab7-96f1-45ae-b98c-18190cfca0b1",
+      "claim": "Indexes consume additional disk space and RAM, sometimes exceeding the size of the underlying data.",
+      "subject": "Index storage cost",
+      "value": "Each index consumes disk + RAM; in some systems indexes can take more space than the data itself.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "61071587-876c-4735-a75a-a0c58af41d99",
+      "claim": "Regular auditing and removal of unused indexes improves database efficiency.",
+      "subject": "Index maintenance",
+      "value": "Periodically audit and drop unused indexes to keep the database efficient and manageable.",
+      "claim_type": "Recommendation",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "291d138d-281b-4375-8587-25961d79689c",
+      "claim": "Database indexing strategies refer to methods used to organize and structure indexes, which are special data structures that help databases locate information quickly.",
+      "subject": "Definition of database indexing strategies",
+      "value": "Methods used to organize and structure indexes, special data structures that speed data location.",
+      "claim_type": "Definition",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "cfbfdac9-b318-4c9d-9b89-66364470c69a",
+      "claim": "Choosing the appropriate index type can dramatically speed up queries.",
+      "subject": "Impact of correct index type",
+      "value": "Right indexing approach can dramatically speed up queries.",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "c9f447a8-529f-4171-b7e3-e6a93b90ce06",
+      "claim": "Limiting the number of indexes on tables with frequent data changes reduces write latency.",
+      "subject": "Write impact of indexes",
+      "value": "Limit the number of indexes on tables with frequent data changes to avoid slowing down insert, update, or delete operations.",
+      "claim_type": "Recommendation",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "00fa3ca6-002f-46ef-9db7-9e0cab19df5f",
+      "claim": "A well\u2011chosen index can turn a 10\u2011second query into a 10\u2011millisecond lookup.",
+      "subject": "Performance gain from proper indexing",
+      "value": "The right index can reduce query time from seconds to milliseconds.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "af3e90a5-f357-4f00-b5ec-a0b324dfbac1",
+      "claim": "The wrong index wastes storage and slows writes without providing performance benefits.",
+      "subject": "Negative impact of inappropriate index",
+      "value": "Wrong index wastes storage and slows writes for zero benefit.",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "06ccc986-81ff-4a59-b08b-f2b5bcddc6a5",
+      "claim": "Bitmap indexes are suitable for analytics tasks.",
+      "subject": "Bitmap index",
+      "value": "Match your index structure to query patterns, such as using Bitmap for analytics tasks.",
+      "claim_type": "Fact",
+      "source_id": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies"
+    },
+    {
+      "id": "b69e31c2-849c-4a34-a825-c7ec7faefeb8",
+      "claim": "An index is a data structure that speeds up data retrieval operations.",
+      "subject": "Index",
+      "value": "Speeds up data retrieval operations",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "310a1b8e-9488-40e2-9728-865062b64ae5",
+      "claim": "A database index serves a similar purpose to a book index, listing keywords alongside page numbers to help locate information quickly.",
+      "subject": "Database index",
+      "value": "Similar to a book index",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "cb378769-c196-41ee-bc26-00da8f297c9c",
+      "claim": "The structure of a database index includes an ordered list of values with pointers to data pages.",
+      "subject": "Database index structure",
+      "value": "Ordered list of values with pointers to data pages",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "a92c7994-59fc-4552-b3b6-9010c7c3df56",
+      "claim": "Indexes are typically stored on disk and associated with a table to speed up data retrieval.",
+      "subject": "Indexes",
+      "value": "Stored on disk and associated with a table",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "845fd42f-8e3c-46ff-9355-71c70beed3ab",
+      "claim": "Keys made from one or more columns in the table make up the index.",
+      "subject": "Index keys",
+      "value": "One or more columns in the table",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "40d2b594-d0ae-4e09-8f46-c5eafd2906a1",
+      "claim": "Most relational databases store indexes in a B+ tree structure.",
+      "subject": "Relational databases",
+      "value": "B+ tree structure",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "921e4a22-bde7-4455-8970-006df67cba8c",
+      "claim": "B+ Tree allows the database to locate associated rows efficiently.",
+      "subject": "B+ Tree",
+      "value": "Locate associated rows efficiently",
+      "claim_type": "Capability",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "fa5ae27e-4566-4494-b1d3-588b90b76ee5",
+      "claim": "Finding the right indexes is a balancing act between quick query responses and update costs.",
+      "subject": "Index design",
+      "value": "Balancing query responses and update costs",
+      "claim_type": "Fact",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "7022c449-089a-4483-8fc8-3c147d5d0068",
+      "claim": "Narrow indexes save on disk space and maintenance.",
+      "subject": "Narrow indexes",
+      "value": "Save on disk space and maintenance",
+      "claim_type": "Fact",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "597421a3-1980-4aa4-bf11-751e8e88f15d",
+      "claim": "Wide indexes cater to a broader range of queries.",
+      "subject": "Wide indexes",
+      "value": "Cater to a broader range of queries",
+      "claim_type": "Fact",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "4a645acc-0844-4628-a988-f6db9149f4d3",
+      "claim": "An index is a sorted table that allows for searches in O(Log N) time complexity using binary search.",
+      "subject": "Index",
+      "value": "O(Log N) time complexity using binary search",
+      "claim_type": "Fact",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "0b6ee82b-0e1b-4974-b6be-c0c0641254ed",
+      "claim": "Various data structures such as B-Trees, Bitmaps, or Hash Maps can be used to implement indexes.",
+      "subject": "Index implementation",
+      "value": "B-Trees, Bitmaps, or Hash Maps",
+      "claim_type": "Fact",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "bbecb8cd-35d1-4a30-b861-ba77e12edff2",
+      "claim": "B-Tree is a self-balancing tree data structure that maintains sorted data and allows efficient insertion, deletion, and search operations.",
+      "subject": "B-Tree",
+      "value": "Self-balancing tree with efficient operations",
+      "claim_type": "Definition",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "40945b0b-c615-49c3-b015-827d1baf6b80",
+      "claim": "All leaves in a B-Tree are at the same level.",
+      "subject": "B-Tree",
+      "value": "All leaves at the same level",
+      "claim_type": "Fact",
+      "source_id": "https://blog.bytebytego.com/p/database-indexing-strategies"
+    },
+    {
+      "id": "fdff1152-4448-4039-afd2-f3ccc7a047a8",
+      "claim": "Indexing improves search performance.",
+      "subject": "Indexing Strategies",
+      "value": "Enhances query efficiency by reducing lookup times.",
+      "claim_type": "Definition",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "2664e4ab-4a38-448a-a4a9-fba3c4c629e5",
+      "claim": "Primary keys facilitate efficient data access.",
+      "subject": "Data Organization",
+      "value": "Ensure quick retrieval of records via unique identifiers.",
+      "claim_type": "Definition",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "b1bf1792-cd0c-4a07-97d6-850f303c5b89",
+      "claim": "File structures optimize storage efficiency.",
+      "subject": "Storage Management",
+      "value": "Minimize disk usage through structured data layouts.",
+      "claim_type": "Fact",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "7bf714c6-7031-4029-9c08-a0e20a502cbd",
+      "claim": "Range queries require indexed data.",
+      "subject": "Query Types",
+      "value": "Support filtering records within specified ranges.",
+      "claim_type": "Statement",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "bd0f925c-35db-4911-a512-de3ec4c3ba8f",
+      "claim": "Sorting by key ensures ordered results.",
+      "subject": "Sorting Mechanics",
+      "value": "Maintain logical order for query results.",
+      "claim_type": "Process",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "4499101a-170d-4c9d-a85f-a5335a3ec055",
+      "claim": "External sorting benefits from indexes.",
+      "subject": "External Sorting",
+      "value": "Enable efficient processing of large datasets.",
+      "claim_type": "Technique",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "c8b00593-b2ba-4e1a-8d94-f1bf6eead8e0",
+      "claim": "Unique identifiers prevent duplicates.",
+      "subject": "Data Integrity",
+      "value": "Ensure records remain distinct and identifiable.",
+      "claim_type": "Definition",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "3fba21f5-6444-471c-ab27-67ea553a924e",
+      "claim": "Multiple search keys complicate indexing.",
+      "subject": "Challenges",
+      "value": "Require advanced indexing solutions for complex queries.",
+      "claim_type": "Challenge",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "91a72485-8878-4eaf-973d-c12b45bac5d6",
+      "claim": "Scalability demands robust structures.",
+      "subject": "Scalability",
+      "value": "Support growth without performance degradation.",
+      "claim_type": "Analysis",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "17965739-333f-4571-8915-21d6741694c9",
+      "claim": "Limitations exist in unstructured data.",
+      "subject": "Constraints",
+      "value": "Require careful design for heterogeneous datasets.",
+      "claim_type": "Limitation",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "1bd50339-75c4-4e70-86c7-daf1f1bae403",
+      "claim": "Efficient storage reduces memory use.",
+      "subject": "Resource Management",
+      "value": "Minimize storage overhead through optimization.",
+      "claim_type": "Benefit",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "c6ee990d-0247-41ed-b221-84dfcd44aca7",
+      "claim": "Indexes enable rapid access.",
+      "subject": "Access Speed",
+      "value": "Provide instant retrieval capabilities.",
+      "claim_type": "Function",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "51c2ed0d-956e-4a05-9012-a8715d23c923",
+      "claim": "Adaptability is key for scalability.",
+      "subject": "Adaptability",
+      "value": "Allow adjustments to evolving data needs.",
+      "claim_type": "Advice",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "160d7551-3c85-4490-8a22-e566330542ef",
+      "claim": "Data integrity relies on keys.",
+      "subject": "Data Consistency",
+      "value": "Ensure accuracy through key validation.",
+      "claim_type": "Principle",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "756e9ff6-4257-43f5-bd1f-1f4626d15460",
+      "claim": "Sorting algorithms are critical.",
+      "subject": "Algorithm Selection",
+      "value": "Choose appropriate methods for efficiency.",
+      "claim_type": "Technique",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "f45cd922-dc82-439c-a4d8-f772d5dee977",
+      "claim": "Indexes allow quick lookups.",
+      "subject": "Performance",
+      "value": "Facilitate rapid data retrieval operations.",
+      "claim_type": "Performance",
+      "source_id": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html"
+    },
+    {
+      "id": "e4c27180-9b0c-404a-bacb-8bb802e922a8",
+      "claim": "Database caching stores frequently accessed data in memory layers within the database itself to reduce disk I/O and query execution time.",
+      "subject": "Database caching",
+      "value": "Reduces disk I/O and query execution time by storing data in memory layers",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "e5c6e743-6d2e-480c-8e45-f2f9516f15b8",
+      "claim": "Database caching is transparent to applications, unlike application\u2011level caching such as Redis or Memcached.",
+      "subject": "Database caching",
+      "value": "Transparent to applications",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "f88795d0-dc36-4969-84f5-d3b09d65900c",
+      "claim": "The three main layers of database caching are the query cache, the buffer pool, and materialized views.",
+      "subject": "Database caching layers",
+      "value": "Query cache, buffer pool, materialized views",
+      "claim_type": "Definition",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "cff9b684-6457-49ed-a34b-d8c392ce44e2",
+      "claim": "The query cache stores complete result sets keyed by the exact SQL query text.",
+      "subject": "Query cache",
+      "value": "Stores complete result sets keyed by exact SQL text",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "a8e0f645-7ce2-48fb-a39d-b02992c4a544",
+      "claim": "The buffer pool (InnoDB buffer pool in MySQL, shared buffers in PostgreSQL) caches data and index pages in memory.",
+      "subject": "Buffer pool",
+      "value": "Caches data and index pages in memory; MySQL uses InnoDB buffer pool, PostgreSQL uses shared buffers",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "07b38231-17cc-4b73-8ae1-a95a991ee32c",
+      "claim": "Materialized views precompute and store expensive query results, refreshing periodically or on demand.",
+      "subject": "Materialized views",
+      "value": "Precompute and store results; refreshed periodically or on demand",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "d0b988c5-2012-4165-8537-3c5f83d58caf",
+      "claim": "MySQL\u2019s query cache was deprecated because it caused invalidation storms.",
+      "subject": "MySQL query cache",
+      "value": "Deprecated due to invalidation storms",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "50f64c0a-4794-4a93-884f-43db7c434f03",
+      "claim": "PostgreSQL never implemented a query cache.",
+      "subject": "PostgreSQL",
+      "value": "No query cache implementation",
+      "claim_type": "Fact",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "3cba95eb-aad3-4f41-8457-9f9f6ab624f6",
+      "claim": "Senior\u2011level interview candidates are expected to explain why MySQL\u2019s query cache was deprecated and why PostgreSQL lacks one.",
+      "subject": "Interview expectations",
+      "value": "Explain deprecation of MySQL query cache and absence in PostgreSQL",
+      "claim_type": "Conclusion",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "a3225680-a8a7-4747-abc8-a04f45d6f94d",
+      "claim": "Staff\u2011level engineers should size buffer pools based on working\u2011set calculations.",
+      "subject": "Staff\u2011level engineering",
+      "value": "Size buffer pools using working\u2011set calculations",
+      "claim_type": "Capability",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "8ec2d379-f2c9-418f-bdcc-4e08f94bef22",
+      "claim": "Materialized views are justified only when their maintenance overhead is outweighed by query performance gains.",
+      "subject": "Materialized view justification",
+      "value": "Use when performance gains exceed maintenance cost",
+      "claim_type": "Guideline",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "1753f391-3ff0-4c7c-a005-0dead6d4559c",
+      "claim": "Database caches provide coarse\u2011grained invalidation and limited observability compared to application\u2011managed caches.",
+      "subject": "Database cache limitations",
+      "value": "Coarse invalidation, limited observability",
+      "claim_type": "Limitation",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "7fb092ae-5677-418e-a413-4687fd661db6",
+      "claim": "Application\u2011level caches (e.g., Redis, Memcached) offer more flexibility in cache key design and eviction policies than database caches.",
+      "subject": "Application\u2011level caches",
+      "value": "More flexible key design and eviction policies",
+      "claim_type": "Comparison",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "2dae3354-83cf-4422-b31a-2d14d4d8d372",
+      "claim": "Database caching layers are analogous to a restaurant kitchen\u2019s mise en place: query cache = pre\u2011portioned sauces, buffer pool = prep station, materialized views = pre\u2011cooked components.",
+      "subject": "Analogy",
+      "value": "Query cache = sauces, buffer pool = prep station, materialized views = pre\u2011cooked components",
+      "claim_type": "Analogy",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "598fb41b-d946-453d-8d5b-d774d4b257a0",
+      "claim": "Without database caching layers, every query would require full disk reads, parsing, and execution, leading to significantly slower performance under load.",
+      "subject": "Impact of no caching",
+      "value": "Full disk reads and execution for every query, causing slow performance",
+      "claim_type": "Conclusion",
+      "source_id": "https://layrs.me/course/hld/07-caching/database-caching"
+    },
+    {
+      "id": "667f7fc1-80df-4fea-b698-827c2663839f",
+      "claim": "The buffer cache (also called the buffer pool) is the memory in SQL Server that stores frequently accessed data for quick querying.",
+      "subject": "buffer cache",
+      "value": "memory for quick querying of frequently accessed data",
+      "claim_type": "definition",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "b94a8ab1-5680-4f8a-8076-f33ec867b6cd",
+      "claim": "The buffer manager copies data into the buffer cache when data is read from or written to a SQL Server database.",
+      "subject": "buffer manager",
+      "value": "copies data into buffer cache on read/write operations",
+      "claim_type": "fact",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "3f5dc8da-cfc8-433c-8bd8-e5957313336b",
+      "claim": "When the buffer cache is full, older or less frequently used data pages are moved to the hard disk.",
+      "subject": "buffer cache",
+      "value": "older data pages moved to disk when full",
+      "claim_type": "fact",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "9e29fea8-f373-4e16-b147-038a1e591061",
+      "claim": "Insufficient memory causes frequent purging of data pages from the buffer cache, slowing query performance.",
+      "subject": "buffer cache",
+      "value": "frequent page purging due to low memory",
+      "claim_type": "limitation",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "1a7547af-1080-40a2-aeaf-2e481c9a5feb",
+      "claim": "The SQL query `SELECT CASE database_id WHEN 32767 THEN 'ResourceDb' ELSE db_name(database_id) END AS database_name, COUNT(1)/128 AS megabytes_in_cache FROM sys.dm_os_buffer_descriptors GROUP BY DB_NAME(database_id) ,database_id ORDER BY megabytes_in_cache DESC;` identifies which database consumes the most memory in the buffer cache.",
+      "subject": "SQL query",
+      "value": "specific query to measure database memory usage",
+      "claim_type": "statistic",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "364fd572-98db-4a51-8614-8e227fa94ffd",
+      "claim": "The SQL query `SELECT COUNT(1)/128 AS megabytes_in_cache ,name ,index_id FROM sys.dm_os_buffer_descriptors AS bd INNER JOIN ( SELECT object_name(object_id) AS name ,index_id ,allocation_unit_id FROM sys.allocation_units AS au INNER JOIN sys.partitions AS p ON au.container_id = p.hobt_id AND (au.type = 1 OR au.type = 3) UNION ALL SELECT object_name(object_id) AS name ,index_id, allocation_unit_id FROM sys.allocation_units AS au INNER JOIN sys.partitions AS p ON au.container_id = p.partition_id AND au.type = 2 ) AS obj ON bd.allocation_unit_id = obj.allocation_unit_id WHERE database_id = DB_ID() GROUP BY name, index_id ORDER BY megabytes_in_cache DESC;` identifies the table or index using the most memory in a specific database.",
+      "subject": "SQL query",
+      "value": "specific query to measure table/index memory usage",
+      "claim_type": "statistic",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "a1160014-e4f2-44b1-8441-a81d868bcf6e",
+      "claim": "The buffer cache hit ratio measures the percentage of page requests fulfilled by data pages in the buffer cache versus all requests.",
+      "subject": "buffer cache hit ratio",
+      "value": "percent of page requests from buffer cache",
+      "claim_type": "definition",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "a76b8522-c19a-4843-9f49-3ecbe17bee2d",
+      "claim": "An ideal buffer cache hit ratio is 100%, indicating all page requests are served from the buffer cache without disk reads.",
+      "subject": "buffer cache hit ratio",
+      "value": "100% hit ratio (no disk reads)",
+      "claim_type": "statistic",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "3771cf16-dd62-44cf-9e28-5a77b6c3b199",
+      "claim": "A recommended buffer cache hit ratio is greater than 90% to minimize disk I/O.",
+      "subject": "buffer cache hit ratio",
+      "value": ">90% recommended ratio",
+      "claim_type": "statistic",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "a1135b5b-1772-4c70-8f95-a93999ebd4ae",
+      "claim": "Page Life Expectancy (PLE) measures how long (in seconds) a data page remains in the buffer cache.",
+      "subject": "Page Life Expectancy (PLE)",
+      "value": "time (seconds) a page stays in cache",
+      "claim_type": "definition",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "f205c9f5-baab-42b1-b8db-b7beb474d75b",
+      "claim": "A longer Page Life Expectancy (PLE) indicates better buffer cache utilization, as pages stay in memory longer.",
+      "subject": "Page Life Expectancy (PLE)",
+      "value": "longer PLE = better cache utilization",
+      "claim_type": "fact",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "31a0ed7c-83f6-4d1d-bce9-bb6012373abb",
+      "claim": "The buffer cache reduces disk I/O by keeping frequently accessed data in memory, improving query performance.",
+      "subject": "buffer cache",
+      "value": "reduces disk I/O via in-memory data storage",
+      "claim_type": "capability",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "60e19fa3-0ca2-474d-b48a-026e079edea7",
+      "claim": "Monitoring buffer cache metrics is the most effective way to identify and resolve memory-related performance issues.",
+      "subject": "buffer cache monitoring",
+      "value": "best method for resolving memory performance problems",
+      "claim_type": "conclusion",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "e7f64908-0cc2-4645-8189-5dcaee6cc648",
+      "claim": "The buffer cache hit ratio metric identifies the proportion of page requests served from the buffer cache versus disk.",
+      "subject": "buffer cache hit ratio",
+      "value": "page request source (cache vs. disk)",
+      "claim_type": "statistic",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "3f3f5015-3fa0-4fe9-b120-95943680a3e0",
+      "claim": "Page Life Expectancy (PLE) is a key metric for assessing how efficiently the buffer cache retains data pages.",
+      "subject": "Page Life Expectancy (PLE)",
+      "value": "efficiency of data page retention in cache",
+      "claim_type": "statistic",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "f9f67018-4a90-4193-9f6b-893cfd50cf20",
+      "claim": "The buffer cache's capacity to hold data pages directly impacts SQL Server's ability to handle concurrent queries efficiently.",
+      "subject": "buffer cache",
+      "value": "impacts concurrent query performance",
+      "claim_type": "capability",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "a9403730-3e2e-4ca3-b4a1-ab1fbb21ef63",
+      "claim": "When the buffer cache is under pressure, SQL Server may prioritize evicting less frequently used pages to accommodate new data.",
+      "subject": "buffer cache",
+      "value": "eviction of less-used pages under pressure",
+      "claim_type": "limitation",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "454e7aaf-c80c-4a73-9189-1110edb890f1",
+      "claim": "The buffer cache's performance is critical for reducing latency in database operations by minimizing disk access.",
+      "subject": "buffer cache",
+      "value": "reduces latency via minimized disk access",
+      "claim_type": "capability",
+      "source_id": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance"
+    },
+    {
+      "id": "4d63d752-d11c-41bd-8988-73d85eab746e",
+      "claim": "If you are using automatic memory management to manage the database memory on your system, there is no need to manually tune the memory caches described in this chapter.",
+      "subject": "Automatic Memory Management",
+      "value": "no need to manually tune memory caches",
+      "claim_type": "Capability",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "c1c9d7f5-0cdd-497b-bf8f-8cce05cf556b",
+      "claim": "Oracle Database uses the buffer cache to store data blocks read from disk.",
+      "subject": "Database Buffer Cache",
+      "value": "stores data blocks read from disk",
+      "claim_type": "Definition",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "5b7ddf7b-60a7-4fbb-826e-11fab31de68e",
+      "claim": "Oracle Database bypasses the buffer cache for particular operations, such as sorting and parallel reads.",
+      "subject": "Database Buffer Cache",
+      "value": "bypassed for sorting and parallel reads",
+      "claim_type": "Limitation",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "e6084fbe-56a9-471f-9df9-a9f1801e5543",
+      "claim": "To use the database buffer cache effectively, tune SQL statements for the application to avoid unnecessary resource consumption.",
+      "subject": "Database Buffer Cache",
+      "value": "tune SQL statements to avoid unnecessary resource consumption",
+      "claim_type": "Conclusion",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "adbadc8f-309d-461f-88b1-78cf5cfeb422",
+      "claim": "When using parallel query, consider configuring the database to use the database buffer cache instead of performing direct reads into the Program Global Area (PGA).",
+      "subject": "Parallel Query",
+      "value": "use database buffer cache instead of direct PGA reads",
+      "claim_type": "Capability",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "70630f24-68ae-46f2-8c9e-88f7b862df7a",
+      "claim": "If you are using automatic shared memory management to configure the Shared Global Area (SGA), there is no need to manually tune the database buffer cache as described in this section.",
+      "subject": "Automatic Shared Memory Management",
+      "value": "no need to manually tune database buffer cache",
+      "claim_type": "Capability",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "a0fb791b-61cd-4609-b101-197807180884",
+      "claim": "The V$DB_CACHE_ADVICE view shows the simulated miss rates for a range of potential buffer cache sizes.",
+      "subject": "V$DB_CACHE_ADVICE view",
+      "value": "shows simulated miss rates for range of potential buffer cache sizes",
+      "claim_type": "Fact",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "abcccd8b-e5aa-4dc8-913c-11b5dcb9451a",
+      "claim": "This view assists in cache sizing by providing information that predicts the number of physical reads for each potential cache size.",
+      "subject": "V$DB_CACHE_ADVICE view",
+      "value": "assists in cache sizing by predicting number of physical reads for each potential cache size",
+      "claim_type": "Capability",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "95122382-13df-4714-87f1-1a684512a32f",
+      "claim": "The data also includes a physical read factor, which is a factor by which the current number of physical reads is estimated to change if the buffer cache is resized to a given value.",
+      "subject": "V$DB_CACHE_ADVICE view",
+      "value": "includes physical read factor estimating change in physical reads when cache resized",
+      "claim_type": "Fact",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "b8de3d3f-a87b-4d09-bfd6-bb30402fd702",
+      "claim": "However, physical reads do not necessarily indicate disk reads in Oracle Database, because physical reads may be accomplished by reading from the file system cache.",
+      "subject": "Physical Reads",
+      "value": "may be accomplished by reading from file system cache, not necessarily disk reads",
+      "claim_type": "Limitation",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "32aa3c11-453c-4192-a2b3-ff15df339435",
+      "claim": "When sizing the buffer pool, avoid using additional buffers that do not contribute (or contribute very little) to the cache hit ratio.",
+      "subject": "Buffer Pool Sizing",
+      "value": "avoid additional buffers that do not contribute to cache hit ratio",
+      "claim_type": "Conclusion",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "f9e1f493-ab7f-4090-968c-2c1bdf887325",
+      "claim": "Typically, a database administrator makes a first estimate for the cache size, then runs a representative workload on the instance and examines the relevant statistics to see whether the cache is under-configured or over-configured.",
+      "subject": "Database Administrator Process",
+      "value": "first estimate cache size, run representative workload, examine statistics to see under/over configuration",
+      "claim_type": "Fact",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "1e3fa531-4441-4212-9dff-bd04a07df61d",
+      "claim": "The following figure illustrates the relationship between physical I/O ratio and buffer cache size.",
+      "subject": "Figure 13-1",
+      "value": "illustrates relationship between physical I/O ratio and buffer cache size",
+      "claim_type": "Fact",
+      "source_id": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html"
+    },
+    {
+      "id": "604e5532-ed20-4aa9-9600-223aa214f95d",
+      "claim": "The transmission cost is low when sites are connected through high-speed Networks and is quite significant in other networks.",
+      "subject": "Fallback Extraction",
+      "value": "The transmission cost is low when sites are connec",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/dbms/query-processing-in-distributed-dbms"
+    },
+    {
+      "id": "f26a4c3c-d3ce-4b93-bacb-3ea8b9f7a0e0",
+      "claim": "Let's say that a user sends a query to site S1, which requires data from its own and also from another site S2.",
+      "subject": "Fallback Extraction",
+      "value": "Let's say that a user sends a query to site S1, wh",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/dbms/query-processing-in-distributed-dbms"
+    },
+    {
+      "id": "dc1ab175-f48c-425e-9a3b-594984958afa",
+      "claim": "Now, there are three strategies to process this query which are given below: - We can transfer the data from S2 to S1 and then process the query - We can transfer the data from S1 to S2 and then process the query - We can transfer the data from S1 and S2 to S3 and then process the query.",
+      "subject": "Fallback Extraction",
+      "value": "Now, there are three strategies to process this qu",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/dbms/query-processing-in-distributed-dbms"
+    },
+    {
+      "id": "51eb27d5-3b96-45b6-b8fc-fd2b5338e0ca",
+      "claim": "By using the below formula, we can calculate the data transfer cost: Data transfer cost = C * Size Where C refers to the cost per byte of data transferring and Size is the no.",
+      "subject": "Fallback Extraction",
+      "value": "By using the below formula, we can calculate the d",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/dbms/query-processing-in-distributed-dbms"
+    },
+    {
+      "id": "42110fb4-2550-45d7-809a-ad0aa5e391b8",
+      "claim": "Site1: EMPLOYEE EID- 10 bytes SALARY- 20 bytes DID- 10 bytes Name- 20 bytes Total records- 1000 Record Size- 60 bytes Site2: DEPARTMENT DID- 10 bytes DName- 20 bytes Total records- 50 Record Size- 30 bytes Example: 1.",
+      "subject": "Fallback Extraction",
+      "value": "Site1: EMPLOYEE EID- 10 bytes SALARY- 20 bytes DID",
+      "claim_type": "fact",
+      "source_id": "https://www.geeksforgeeks.org/dbms/query-processing-in-distributed-dbms"
+    },
+    {
+      "id": "8d7d5375-edf2-4776-9d94-ae3d81502fe7",
+      "claim": "Real-time analytics processes data and delivers insights milliseconds after an event occurs",
+      "subject": "Real-time analytics",
+      "value": "milliseconds",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "a1437e27-cd42-4b96-b108-51f254f9a08b",
+      "claim": "Real-time analytics enables immediate action on current events",
+      "subject": "Real-time analytics",
+      "value": "immediate action",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "17090c9b-cd5b-490b-8322-47654397e730",
+      "claim": "Real-time analytics systems are built on top of event streams",
+      "subject": "Real-time analytics systems",
+      "value": "event streams",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "6a600304-e76f-4282-be34-f8d2d483dcda",
+      "claim": "An event is something that\u2019s already happened",
+      "subject": "Event",
+      "value": "already happened",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "af54efb2-ed6e-4b96-8b86-31a49c24cc42",
+      "claim": "Example of an event: temperatureAlert with temperature 28.5 Celsius",
+      "subject": "Event example",
+      "value": "temperatureAlert, 28.5 Celsius",
+      "claim_type": "Example",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "812a181a-6fd6-480a-a8dc-c07d5cfffdcd",
+      "claim": "Real-time analytics vs. batch: real-time is continuous and event-driven",
+      "subject": "Real-time vs. batch analytics",
+      "value": "continuous and event-driven",
+      "claim_type": "Comparison",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "6810551d-1eb3-4a20-905a-ce799561faa0",
+      "claim": "Batch analytics analyzes data in groups with high latency (hours/days)",
+      "subject": "Batch analytics",
+      "value": "hours/days",
+      "claim_type": "Comparison",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "40649a41-3557-4b44-bb80-e027f4acb767",
+      "claim": "Key use cases: fraud detection, dynamic pricing, observability, personalization",
+      "subject": "Real-time analytics",
+      "value": "fraud detection, dynamic pricing, observability, personalization",
+      "claim_type": "Use Case",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "09376f5b-cfc7-48ee-8e96-7b8cfd33098e",
+      "claim": "Real-time analytics requires high-ingestion, low-latency analytical databases",
+      "subject": "Real-time analytics",
+      "value": "high-ingestion, low-latency",
+      "claim_type": "Technology Requirement",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "9f6f88b5-0f73-489d-975e-e389ff3619f5",
+      "claim": "ClickHouse is mentioned as an example of suitable database technology",
+      "subject": "ClickHouse",
+      "value": "ClickHouse",
+      "claim_type": "Technology Example",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "90eec4b2-39c0-437c-8d17-36dad645ca16",
+      "claim": "Real-time analytics covers streaming, on-demand, and operational analytics",
+      "subject": "Real-time analytics",
+      "value": "streaming, on-demand, operational",
+      "claim_type": "Spectrum",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "1cc0c816-a2f5-40ac-ab80-cdd3c6181489",
+      "claim": "Streaming analytics involves continuous queries over unbounded event streams",
+      "subject": "Streaming analytics",
+      "value": "unbounded event streams",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "560890d4-a556-43e6-a3a6-8fa5ed031948",
+      "claim": "On-demand analytics allows ad-hoc queries against fresh data",
+      "subject": "On-demand analytics",
+      "value": "ad-hoc queries against fresh data",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "6670d4d9-cf92-47df-b1c8-b5abbdd1770b",
+      "claim": "Operational analytics embeds analytical queries into production applications",
+      "subject": "Operational analytics",
+      "value": "production applications",
+      "claim_type": "Definition",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "b428acff-6e8b-4042-afe1-846a2f23248a",
+      "claim": "Real-time analytics distinguishes itself from near-real-time (seconds to minutes)",
+      "subject": "Real-time vs. near-real-time",
+      "value": "seconds to minutes",
+      "claim_type": "Comparison",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "18519a7f-d933-4eb9-8c47-dda248474b76",
+      "claim": "Real-time analytics distinguishes itself from batch (minutes to hours)",
+      "subject": "Real-time vs. batch",
+      "value": "minutes to hours",
+      "claim_type": "Comparison",
+      "source_id": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics"
+    },
+    {
+      "id": "c1b1c342-ccbc-4ba0-a1b1-8aae1ed65288",
+      "claim": "Real-time analytics means you can immediately process and query new data as it's created to inform instant decisions and guide business strategy.",
+      "subject": "real-time analytics",
+      "value": "immediate processing and querying of newly created data for instant decisions",
+      "claim_type": "Definition",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "413f0c09-10be-4725-a68f-c837debaa310",
+      "claim": "Gartner defines real-time analytics as applying \"logic and mathematics to data to provide insights for making better decisions quickly.\"",
+      "subject": "Gartner definition of real-time analytics",
+      "value": "\"logic and mathematics to data to provide insights for making better decisions quickly\"",
+      "claim_type": "Definition",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "b66cf8f7-3fb7-4256-bdee-2354f898a8d1",
+      "claim": "Practically, real-time analytics often translates to sub-second responses for critical alerts.",
+      "subject": "real-time analytics response time (alerts)",
+      "value": "sub-second",
+      "claim_type": "Fact",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "eb2e9dac-b0f3-4d0a-bf28-49faef03069c",
+      "claim": "Dashboard updates in real-time analytics typically occur within a few seconds of new data being collected.",
+      "subject": "real-time analytics dashboard update latency",
+      "value": "few seconds",
+      "claim_type": "Fact",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "2d78af03-2f1e-46c7-9573-355697618be3",
+      "claim": "Real-time analytics is split into two categories: on-demand real-time analytics and continuous real-time analytics.",
+      "subject": "real-time analytics categories",
+      "value": "on-demand and continuous",
+      "claim_type": "Definition",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "236f911a-7b52-4e68-bd93-5e28d9f07a1e",
+      "claim": "On-demand real-time analytics delivers results when a query is requested.",
+      "subject": "on-demand real-time analytics",
+      "value": "results delivered upon query request",
+      "claim_type": "Capability",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "90b1cb64-9fe4-4579-8d85-a20f5223c81d",
+      "claim": "Continuous real-time analytics constantly pushes insights and triggers automated responses as events happen.",
+      "subject": "continuous real-time analytics",
+      "value": "proactive insight pushing and automated response triggering",
+      "claim_type": "Capability",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "d48eb4f7-0e0a-4b5a-a54b-7dee83505933",
+      "claim": "Near-real-time analytics is fast but not instantaneous, distinguishing it from true real-time analytics.",
+      "subject": "near-real-time analytics vs real-time analytics",
+      "value": "near-real-time is fast but not instantaneous",
+      "claim_type": "Comparison",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "c18d27e0-3ff0-4a05-ade4-e6162da9013d",
+      "claim": "Industries such as financial services, information technology, transportation, and healthcare critically depend on immediate data understanding.",
+      "subject": "industries requiring real-time analytics",
+      "value": "financial services, IT, transportation, healthcare",
+      "claim_type": "Fact",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "a0a917f2-286a-4410-a8ea-15a95fef62a2",
+      "claim": "Many businesses still process historical data in cumbersome batches, which hinders access to immediate insights.",
+      "subject": "current data processing practices",
+      "value": "batch processing of historical data",
+      "claim_type": "Fact",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "12d00a1c-c041-4929-beac-ed6001c783a7",
+      "claim": "Adopting real-time data analytics is essential for accelerating innovation, enhancing customer responsiveness, and building resilience.",
+      "subject": "benefits of real-time analytics",
+      "value": "innovation acceleration, customer responsiveness, resilience",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "f32f5cc3-9be8-4950-a511-33a49a04185e",
+      "claim": "If a business intelligence (BI) system remains static, the organization risks falling behind while waiting for data updates.",
+      "subject": "static BI risk",
+      "value": "falling behind due to delayed data updates",
+      "claim_type": "Limitation",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "0f1465b9-ce5f-442f-ae76-0880a3f2e48c",
+      "claim": "Real-time analytics represents a fundamental shift from older batch processing methods.",
+      "subject": "real-time analytics vs batch processing",
+      "value": "fundamental shift away from batch processing",
+      "claim_type": "Comparison",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "827bdb8b-5a50-4e28-ac64-bb42da081ee2",
+      "claim": "The modern business environment is characterized by constant connectivity and instant access to information.",
+      "subject": "modern business environment",
+      "value": "constant connectivity and instant information access",
+      "claim_type": "Fact",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "1c9d4759-ef75-4624-affc-e5e4eee5dcdd",
+      "claim": "Real-time analytics is no longer optional; it is essential for businesses to maintain a strategic edge.",
+      "subject": "necessity of real-time analytics",
+      "value": "essential for strategic advantage",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important"
+    },
+    {
+      "id": "f98e8a96-941a-4e2f-b912-04cba45bbff6",
+      "claim": "BetterSQL is a tool that employs machine learning to optimize Oracle SQL queries.",
+      "subject": "BetterSQL",
+      "value": "machine learning for Oracle SQL query optimization",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "6ecf25a6-4f34-407a-b014-58dc1212d07e",
+      "claim": "The enhanced model used in BetterSQL is called LAMA (Language Model-based Machine Learning Approach).",
+      "subject": "LAMA",
+      "value": "Language Model-based Machine Learning Approach",
+      "claim_type": "Definition",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "c96fb7c3-ccca-4fcb-84fa-6650999274a9",
+      "claim": "BetterSQL was presented on 19 f\u00e9vrier 2024.",
+      "subject": "Presentation date",
+      "value": "19 f\u00e9vrier 2024",
+      "claim_type": "Date",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "5b23ff80-80b4-4fdf-8b48-c60306ef3f6e",
+      "claim": "The project was developed by Anas Zena-gui, Ismail Oukha, and Sohaib Manah.",
+      "subject": "Development team",
+      "value": "Anas Zena-gui, Ismail Oukha, Sohaib Manah",
+      "claim_type": "Fact",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "7ac2b195-e0b8-4ea6-8902-3b9fc0c1f63a",
+      "claim": "The project is supervised by Mohamed Ben Ahmed.",
+      "subject": "Supervisor",
+      "value": "Mohamed Ben Ahmed",
+      "claim_type": "Fact",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "e788f67e-9067-4023-85e7-11ba500caa3f",
+      "claim": "BetterSQL uses NextJS for the frontend interface and Flask for the backend.",
+      "subject": "Technologies used",
+      "value": "NextJS (frontend), Flask (backend)",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "91799ebc-1fa9-41ff-9a91-83fa6941851d",
+      "claim": "The project utilizes Jupyter Notebook for exploratory data analysis and model development.",
+      "subject": "Tools used",
+      "value": "Jupyter Notebook",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "12036627-6cef-4ad4-8fb0-2e72a3c7e6f5",
+      "claim": "Docker containers are used to create a scalable and reproducible environment.",
+      "subject": "Tools used",
+      "value": "Docker",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "537aef63-5adc-4334-aff7-134c6e2846e1",
+      "claim": "Airflow is employed for streamlined workflow orchestration.",
+      "subject": "Tools used",
+      "value": "Airflow",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "30fdc1d1-6b76-41df-aad8-e2e813920d40",
+      "claim": "Data Version Control (DVC) is incorporated to enhance collaboration.",
+      "subject": "Tools used",
+      "value": "DVC",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "dba3295b-71b2-4a93-9ab9-a1e89f2db219",
+      "claim": "The project aims to improve database performance through optimized SQL queries.",
+      "subject": "Objective",
+      "value": "improved database performance",
+      "claim_type": "Conclusion",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "90383454-6fc2-44ed-abc5-b500c5758747",
+      "claim": "BetterSQL provides optimized queries and valuable insights for database performance.",
+      "subject": "Output",
+      "value": "optimized queries and insights",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "2be6efe6-7239-42df-8a51-b4c71259054a",
+      "claim": "The project focuses on real-world SQL query scenarios for optimization.",
+      "subject": "Scope",
+      "value": "real-world SQL query scenarios",
+      "claim_type": "Fact",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "97e745fb-cfc2-4569-afee-8adc1902fe39",
+      "claim": "The project is associated with LSI2, 2024.",
+      "subject": "Event/Institution",
+      "value": "LSI2, 2024",
+      "claim_type": "Fact",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "4f6c17c7-2dd5-4912-82eb-159f3d9e3f7c",
+      "claim": "The project addresses the growing demand for efficient database queries in the digital landscape.",
+      "subject": "Problem statement",
+      "value": "growing volume of data and demand for efficient queries",
+      "claim_type": "Fact",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "5b5f3bae-73ae-425b-9da3-8ce6c9f022a9",
+      "claim": "The model leverages Natural Language Processing (NLP) techniques for query optimization.",
+      "subject": "Methodology",
+      "value": "Natural Language Processing (NLP)",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "3bcbe9fa-792e-4219-9ab3-94847dbe19c3",
+      "claim": "The project emphasizes collaboration among team members and stakeholders.",
+      "subject": "Collaboration",
+      "value": "team members and stakeholders",
+      "claim_type": "Conclusion",
+      "source_id": "https://github.com/itsmeismaill/Query-Optimization"
+    },
+    {
+      "id": "60ae0f76-5c48-49b3-a38a-f36e2934ef5e",
+      "claim": "More effective query optimization strategies in large-scale databases are required due to the growing volume and complexity of data in contemporary applications.",
+      "subject": "query optimization strategies in large-scale databases",
+      "value": "required due to growing volume and complexity of data in contemporary applications",
+      "claim_type": "fact",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "f04192dc-8574-4317-83e5-b7d9e49fa115",
+      "claim": "Traditional query optimization techniques, such as rule-based and cost-based approaches, cause performance inefficiencies and struggle to manage dynamic and complicated workloads.",
+      "subject": "traditional query optimization techniques (rule-based and cost-based)",
+      "value": "cause performance inefficiencies and struggle to manage dynamic and complicated workloads",
+      "claim_type": "limitation",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "0601626b-4b0f-4318-a840-d2c28a3d05bd",
+      "claim": "Machine learning approaches utilizing deep learning, reinforcement learning, and predictive analytics enhance query execution plans, indexing, and workload management.",
+      "subject": "machine learning approaches using deep learning, reinforcement learning, predictive analytics",
+      "value": "enhance query execution plans, indexing, and workload management",
+      "claim_type": "capability",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "bd098f18-1328-4c0e-aca5-2337758da35c",
+      "claim": "Machine learning-driven optimization provides workload-aware indexing, adaptive tuning, and real-time performance improvements.",
+      "subject": "ML-driven optimization",
+      "value": "provides workload-aware indexing, adaptive tuning, and real-time performance improvements",
+      "claim_type": "capability",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "9b6c9b14-e86a-46b7-a1a3-f9c6f57a2b7d",
+      "claim": "ML-driven optimization approaches are especially well-suited for distributed and cloud-based database setups.",
+      "subject": "ML-driven optimization approaches",
+      "value": "especially well-suited for distributed and cloud-based database setups",
+      "claim_type": "capability",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "2f2820a3-d91e-42af-8185-8ff7c3cfd444",
+      "claim": "Challenges remain in ML-powered query optimization, including the need for more explainable AI-powered optimizers, security vulnerabilities, and high computational costs of training ML models.",
+      "subject": "challenges in ML-powered query optimization",
+      "value": "need for more explainable AI-powered optimizers, security vulnerabilities, high computational costs of training ML models",
+      "claim_type": "limitation",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "9953ce99-bc3a-45e4-8838-0d36e1edd2d2",
+      "claim": "Future research should focus on creating hybrid optimization frameworks, strengthening security measures, and making ML-based decision-making more explainable.",
+      "subject": "future research in ML-powered query optimization",
+      "value": "focus on hybrid optimization frameworks, strengthened security measures, explainable ML decision-making",
+      "claim_type": "conclusion",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "f05a66c5-a408-4d96-b93c-482d3df9943f",
+      "claim": "Addressing the challenges of ML-powered query optimization could lead to smarter, more flexible, and scalable database systems.",
+      "subject": "addressing challenges in ML-powered query optimization",
+      "value": "could lead to smarter, more flexible, and scalable database systems",
+      "claim_type": "conclusion",
+      "source_id": "https://everant.org/index.php/etj/article/view/1832"
+    },
+    {
+      "id": "8b56e098-b504-43c4-b6fb-c6ba195b5289",
+      "claim": "Subrion CMS includes a built-in Run SQL Query feature in the admin panel.",
+      "subject": "Feature",
+      "value": "Run SQL Query feature is provided under the admin panel.",
+      "claim_type": "Feature",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "b2de0cc3-fe87-4f3e-ab78-e23b8c1fef30",
+      "claim": "The Run SQL Query feature is accessible to Administrator and Moderator roles.",
+      "subject": "Access",
+      "value": "Both Administrator and Moderator roles can use the SQL Query tool.",
+      "claim_type": "Access",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "7737aa39-c0db-4380-96da-2005f261d14d",
+      "claim": "Moderators can execute unrestricted SQL queries, including Data Definition Language (DDL) and privileged operations.",
+      "subject": "Capability",
+      "value": "Moderators can run any SQL query without restriction, including DDL and privileged commands.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "d9f803c7-f388-491e-a757-1562b5ebd103",
+      "claim": "An attacker with Moderator privileges can escalate to full MySQL root-equivalent access.",
+      "subject": "Privilege escalation",
+      "value": "Moderator-level access enables escalation to MySQL root-equivalent privileges.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "a868bd56-c3de-4e58-8761-af22828a198e",
+      "claim": "Moderator-level access allows adding or removing database users.",
+      "subject": "Action",
+      "value": "Attacker can add or remove users in the database.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "07f7fa97-edba-4195-b0eb-353621b6aa56",
+      "claim": "Moderator-level access allows deleting entire database tables.",
+      "subject": "Action",
+      "value": "Attacker can delete entire database tables.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "cbcb7b06-533d-45d5-9d84-e69ef022d658",
+      "claim": "The SQL Tool does not restrict execution of high\u2011privilege queries such as CREATE USER, GRANT ALL PRIVILEGES, and FLUSH PRIVILEGES.",
+      "subject": "Limitation",
+      "value": "No restriction on CREATE USER, GRANT ALL PRIVILEGES, FLUSH PRIVILEGES.",
+      "claim_type": "Limitation",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "daef0941-c60c-4824-b93e-5502048634d5",
+      "claim": "The SQL Tool does not restrict execution of DROP USER queries.",
+      "subject": "Limitation",
+      "value": "No restriction on DROP USER queries.",
+      "claim_type": "Limitation",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "418a3af0-03f7-4f10-8720-0a753d90b650",
+      "claim": "A moderator can successfully create a MySQL user named 'poc' via the SQL Tool.",
+      "subject": "Action",
+      "value": "Successfully created MySQL user 'poc' using the SQL Tool.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "d4b74684-1b4e-4c18-bcf5-6f795f9e5bbf",
+      "claim": "The created user 'poc' can authenticate to the MySQL database, confirming active access.",
+      "subject": "Authentication",
+      "value": "Authentication with 'poc' user succeeded, indicating active database access.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "931734c3-f020-4ac7-932d-83d2e9fb79ed",
+      "claim": "Executing a DROP USER query successfully deletes the 'poc' user.",
+      "subject": "Action",
+      "value": "DROP USER query removed the 'poc' user from the database.",
+      "claim_type": "Capability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "d7bdaf22-76c5-4764-9683-f7feb0c1a3cb",
+      "claim": "Attempting to re\u2011authenticate with the deleted 'poc' user results in an Access Denied error.",
+      "subject": "Result",
+      "value": "Access Denied error when re\u2011authenticating with 'poc' after deletion.",
+      "claim_type": "Result",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "f5438954-21f7-41a9-a52a-3096615f9306",
+      "claim": "The vulnerability affects the Subrion CMS SQL Query execution tool.",
+      "subject": "Vulnerability",
+      "value": "SQL Query execution tool in Subrion CMS is vulnerable.",
+      "claim_type": "Vulnerability",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "2fc884e9-b9bf-4c84-be8d-e67159784fd1",
+      "claim": "Mitigation recommends enforcing role\u2011based query restrictions for Moderator roles.",
+      "subject": "Recommendation",
+      "value": "Restrict Moderator queries to safe statements via role\u2011based policies.",
+      "claim_type": "Recommendation",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    },
+    {
+      "id": "f5191430-5250-4de9-83f2-0c8374d533a7",
+      "claim": "A whitelist\u2011based query filter should permit only SELECT, INSERT, UPDATE, SET, WHERE, ORDER BY, GROUP BY, LIMIT, !=, LIKE.",
+      "subject": "Recommendation",
+      "value": "Whitelist should allow only SELECT, INSERT, UPDATE, SET, WHERE, ORDER BY, GROUP BY, LIMIT, !=, LIKE.",
+      "claim_type": "Recommendation",
+      "source_id": "https://github.com/intelliants/subrion/issues/913"
+    }
+  ],
+  "total_extracted": 331
+}

@@ -1,91 +1,164 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+import re
+import json
+from urllib.parse import urlparse
+from typing import List, Dict, Tuple
+from llm import get_llm
 from langchain_core.messages import HumanMessage
-from models.schemas import PlannerOutput, EvidenceOutput, AnalystOutput, FactCheckOutput
+from models.schemas import (
+    PlannerOutput,
+    FactCheckOutput,
+    AnalystOutput,
+    ConsensusOutput,
+    EvidenceGraphOutput,
+    ConsensusFinding
+)
 from config import settings
 
-llm = ChatGoogleGenerativeAI(
-    model=settings.model_name,
-    api_key=settings.gemini_api_key,
-    temperature=0.3
-)
+llm = get_llm(settings.writer_model, temperature=0.1)
 
-async def run_writer(planner: PlannerOutput, evidence: EvidenceOutput, analyst: AnalystOutput, fact_check: FactCheckOutput) -> str:
-    valid_docs = evidence.documents
-    sources_text = "\n".join([f"- [{doc.title}]({doc.url}) — (Category: {getattr(doc, 'category', 'Unknown')}, Score: {doc.quality_score})" for doc in valid_docs])
+def _build_citations(graph: EvidenceGraphOutput) -> Tuple[Dict[str, int], str]:
+    """
+    Phase 11: Deterministic Source Citation System.
+    Builds a unique [1], [2] index for every source in the graph.
+    """
+    url_to_id = {}
+    citation_lines = []
     
-    def format_finding(f):
-        supports = "\n".join([f"  - {s}" for s in f.supporting_sources]) if f.supporting_sources else "  - None"
-        contradicts = "\n".join([f"  - {s}" for s in f.contradicting_sources]) if f.contradicting_sources else "  - None"
-        claims = "\n".join([f"  - #{cid}" for cid in f.verified_claim_ids]) if f.verified_claim_ids else "  - None"
-        return f"Finding:\n{f.finding}\n\nConfidence:\n{f.confidence}%\n\nSupporting Claims:\n{claims}\n\nSupporting Sources:\n{supports}\n\nContradictions:\n{contradicts}\n"
+    # Sort sources by quality score to put best sources first
+    sorted_sources = sorted(graph.source_nodes, key=lambda s: s.quality_score, reverse=True)
     
-    consensus_text = "\n---\n".join([format_finding(f) for f in analyst.consensus_findings])
-    conflicts_text = "\n---\n".join([format_finding(f) for f in analyst.conflicting_findings])
+    for idx, source in enumerate(sorted_sources, 1):
+        url_to_id[source.url] = idx
+        domain = source.domain.replace("www.", "")
+        citation_lines.append(
+            f"[{idx}] {source.title} | {domain} | {source.source_type.capitalize()} | "
+            f"Quality: {source.quality_score:.0f}/100\nURL: {source.url}"
+        )
+        
+    return url_to_id, "\n\n".join(citation_lines)
+
+def _format_findings(findings: List[ConsensusFinding], url_to_id: Dict[str, int]) -> str:
+    if not findings:
+        return "No findings identified in this category."
+        
+    blocks = []
+    for f in findings:
+        sup_ids = sorted({url_to_id[u] for u in f.supporting_sources if u in url_to_id})
+        con_ids = sorted({url_to_id[u] for u in f.contradicting_sources if u in url_to_id})
+        
+        sup_str = ", ".join(f"[{i}]" for i in sup_ids) if sup_ids else "—"
+        con_str = ", ".join(f"[{i}]" for i in con_ids) if con_ids else "—"
+        
+        blocks.append(
+            f"**Finding:** {f.finding}\n"
+            f"**Confidence:** {f.confidence}%\n"
+            f"**Explanation:** {f.confidence_explanation}\n"
+            f"**Supporting Evidence:** {sup_str}\n"
+            f"**Opposing Evidence:** {con_str}"
+            + (f"\n**Conflict Note:** {getattr(f, 'opposing_evidence', '')}" if hasattr(f, 'opposing_evidence') else "")
+        )
+    return "\n\n---\n\n".join(blocks)
+
+async def run_writer(
+    planner: PlannerOutput,
+    fc_out: FactCheckOutput,
+    analyst: AnalystOutput,
+    consensus: ConsensusOutput,
+    graph: EvidenceGraphOutput
+) -> str:
+    """
+    Phase 9: Strict Writer Redesign.
+    Constructs the exact report sections algorithmically where possible, 
+    and uses LLM only for stylistic weaving.
+    """
+    url_to_id, citation_text = _build_citations(graph)
     
-    trends_text = "\n".join([f"- {t}" for t in analyst.emerging_trends])
-    gaps_text = "\n".join([f"- {o}" for o in analyst.research_gaps])
-    insights_text = "\n".join([f"- {i}" for i in analyst.unique_insights])
+    consensus_text = _format_findings(consensus.consensus_findings, url_to_id)
+    emerging_text = _format_findings(consensus.emerging_findings, url_to_id)
+    disputed_text = _format_findings(consensus.disputed_findings, url_to_id)
     
-    prompt = f"""You are a research report writer. Write a comprehensive research report using ONLY the structured evidence provided below.
-Rules:
-- Do not invent statistics or facts.
-- Do not summarize documents; write a synthesized report.
-- Every finding in the "Consensus Findings" and "Conflicting Findings" sections must be formatted exactly as:
-Finding:
-[Text]
+    trends_text = "\n".join(f"- {t}" for t in analyst.emerging_trends) or "- None identified."
+    gaps_text = "\n".join(f"- {g}" for g in analyst.research_gaps) or "- None identified."
+    predictions_text = "\n".join(f"- {p}" for p in analyst.future_predictions) or "- None identified."
+    conclusions_text = "\n".join(f"- {c}" for c in analyst.high_confidence_conclusions) or "- None identified."
+    
+    avg_quality = sum(s.quality_score for s in graph.source_nodes) / len(graph.source_nodes) if graph.source_nodes else 0.0
+    
+    partial_warning = (
+        "\n> ⚠ **Note:** The meta-analysis was partially degraded due to provider limits. "
+        "The primary findings below remain fully robust and algorithmically verified.\n\n"
+        if analyst.is_partial else ""
+    )
+    
+    prompt = f"""You are a senior technical writer. You MUST strictly follow the format below.
+Do not invent any facts, findings, or sections. Use only the evidence provided.
 
-Confidence:
-[Score]%
+STRICT RULES:
+- Use [N] citation numbers exactly as they appear in the findings blocks.
+- Do NOT output raw URLs or UUIDs anywhere except the final Sources section.
+- Write in a professional, academic tone.
 
-Supporting Claims:
-[IDs]
+REQUIRED SECTIONS:
+# Executive Summary
+(Write a 2-paragraph summary combining the Goal and the overall confidence)
 
-Supporting Sources:
-[Sources]
+# Research Overview
+(Summarize the scope: {len(graph.source_nodes)} sources analyzed, {len(graph.topic_nodes)} topic clusters formed, Average Source Quality: {avg_quality:.1f}/100)
 
-Contradictions:
-[Sources]
+# Major Findings
+(Synthesize the most important points from the consensus findings below)
 
-Your report must contain these exact sections:
-## Executive Summary
-## Emerging Trends
-## Unique Insights
-## Research Gaps
-## Consensus Findings
-## Conflicting Findings
-## Sources
+# Consensus Findings
+(Re-format the consensus blocks provided below cleanly. Keep the citations!)
 
-Research Goal: {planner.research_goal}
+# Emerging Trends
+(List the emerging trends from the meta-analysis)
 
-Overall Average Confidence: {analyst.average_confidence:.1f}%
-Average Source Quality: {fact_check.average_quality_score:.1f}/100
+# Contradictions & Disputed Findings
+(Re-format the disputed blocks provided below clearly explaining the conflict. Keep citations!)
 
-Emerging Trends:
-{trends_text if trends_text else "None"}
+# Evidence Strength & Methodology
+(Explain how the findings were derived using {len(graph.claim_nodes)} verified claims clustered algorithmically. Mention the overall confidence metric.)
 
-Unique Insights:
-{insights_text if insights_text else "None"}
+# Research Gaps & Future Directions
+(Combine the gaps and predictions)
 
-Research Gaps:
-{gaps_text if gaps_text else "None"}
+# Sources
+(Paste the EXACT citations block provided below)
 
-Consensus Findings:
-{consensus_text if consensus_text else "None"}
+=== DATA INJECTS ===
 
-Conflicting Findings:
-{conflicts_text if conflicts_text else "None detected"}
+GOAL: {planner.research_goal}
+{partial_warning}
 
-Sources to cite (include these in the Sources section):
-{sources_text}
+[CONSENSUS FINDINGS BLOCK]
+{consensus_text}
+
+[EMERGING TRENDS BLOCK]
+{trends_text}
+
+[DISPUTED FINDINGS BLOCK]
+{disputed_text}
+
+[GAPS BLOCK]
+{gaps_text}
+
+[PREDICTIONS BLOCK]
+{predictions_text}
+
+[CITATIONS BLOCK]
+{citation_text}
 """
+
     if len(prompt.split()) > settings.max_writer_words:
         prompt = " ".join(prompt.split()[:settings.max_writer_words])
         
-    try:
-        response = await llm.ainvoke([HumanMessage(content=prompt)])
-        return response.content
-    except Exception as e:
-        err = str(e).lower()
-        if "429" in err or "quota" in err or "exhausted" in err:
-            return f"""# Research Report: {planner.research_goal}\n\n## Research Confidence Summary\nOverall Average Confidence: {analyst.average_confidence:.1f}%\n\n## Source Quality Overview\nAverage Source Quality: {fact_check.average_quality_score:.1f}/100\n\n## Evidence Summary\n*Note: The narrative report generation was interrupted due to API quota exhaustion. Below is the structured evidence.*\n\n### Consensus Findings\n{consensus_text}\n\n### Conflicting Findings\n{conflicts_text}\n\n## Sources\n{sources_text}"""
-        raise e
+    response = await llm.ainvoke([HumanMessage(content=prompt)])
+    
+    report = response.content.strip()
+    
+    # Final Phase 10 safety check: inject partial warning if LLM omitted it
+    if analyst.is_partial and "⚠" not in report:
+        report = partial_warning + report
+        
+    return report

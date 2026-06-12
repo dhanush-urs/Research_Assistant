@@ -17,17 +17,31 @@ export interface ProgressEvent {
   analysis_stats?: any;
   evidence_stats?: any;
   claim_stats?: any;
+  metrics?: {
+    duration?: number;
+    sources_found?: number;
+    sources_filtered?: number;
+    words_extracted?: number;
+    claims_extracted?: number;
+    claims_verified?: number;
+    docs_compressed?: number;
+  };
 }
 
 export function streamResearch(query: string, onEvent: (event: ProgressEvent) => void, onComplete: () => void) {
-  fetch("http://localhost:8000/api/research/stream", {
+  console.log("Frontend API: Fetching /api/research/stream with query:", query);
+  fetch("/api/research/stream", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ query }),
   }).then(async (response) => {
-    if (!response.body) return;
+    console.log("Frontend API: Received response headers, status:", response.status);
+    if (!response.body) {
+      console.error("Frontend API: Response body is null");
+      return;
+    }
     const reader = response.body.getReader();
     const decoder = new TextDecoder();
     
@@ -59,15 +73,15 @@ export function streamResearch(query: string, onEvent: (event: ProgressEvent) =>
 }
 
 export async function getSessions(): Promise<SessionRecord[]> {
-  const res = await fetch("http://localhost:8000/api/sessions");
+  const res = await fetch("/api/sessions");
   return res.json();
 }
 
 export async function getSession(id: string): Promise<SessionRecord> {
-  const res = await fetch(`http://localhost:8000/api/sessions/${id}`);
+  const res = await fetch(`/api/sessions/${id}`);
   return res.json();
 }
 
 export async function deleteSession(id: string): Promise<void> {
-  await fetch(`http://localhost:8000/api/sessions/${id}`, { method: "DELETE" });
+  await fetch(`/api/sessions/${id}`, { method: "DELETE" });
 }

@@ -1,0 +1,10 @@
+{
+  "research_goal": "Investigate the technical, economic, and societal implications of 6G network deployment to inform future research and policy decisions.",
+  "tasks": [
+    "Analyze emerging 6G technology enablers such as terahertz communication, AI-driven network management, and quantum key distribution.",
+    "Assess the potential spectrum requirements and regulatory challenges for 6G, including spectrum sharing and licensing models.",
+    "Model the energy consumption and sustainability impacts of large-scale 6G infrastructure compared to 5G.",
+    "Explore use\u2011case scenarios (e.g., holographic communications, autonomous vehicle coordination, smart city integration) and quantify performance gains over 5G.",
+    "Identify key research gaps and propose a roadmap for standardization, testing, and commercialization of 6G technologies."
+  ]
+}

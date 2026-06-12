@@ -1,39 +1,36 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from llm import get_llm
 from langchain_core.messages import HumanMessage
 from models.schemas import MapperOutput, IntentOutput
 from config import settings
 from typing import Callable
 
-llm = ChatGoogleGenerativeAI(
-    model=settings.model_name,
-    api_key=settings.gemini_api_key,
-    temperature=0.3
-)
+llm = get_llm(settings.planner_model, temperature=0.3)
 
 async def run_mapper(intent: IntentOutput, emit_cb: Callable) -> MapperOutput:
     emit_cb("info", f"Mapping research directions for: {intent.resolved_topic}", "log")
     
     scale_map = {
-        "small": 10,
-        "medium": 25,
-        "large": 50
+        "small": 15,     # ~75 sources
+        "medium": 35,    # ~175 sources
+        "large": 75,     # ~375 sources
+        "research": 150  # ~750 sources
     }
-    num_subtopics = scale_map.get(intent.scale, 25)
+    num_subtopics = scale_map.get(intent.scale, 35)
     
     prompt = f"""You are a senior research planner. Your task is to decompose a broad topic into EXACTLY {num_subtopics} major subtopics for deep research.
 Remove overlap, rank them by importance, and ensure they cover fundamental concepts, recent trends, applications, and challenges.
 
 Resolved Topic: {intent.resolved_topic}
-Domain: {intent.domain}
+Output valid JSON ONLY matching this schema:
+{{
+  "topic": "string",
+  "subtopics": ["string", "string"]
+}}
 """
-    structured_llm = llm.with_structured_output(MapperOutput)
-    try:
-        result = await structured_llm.ainvoke([HumanMessage(content=prompt)])
-        emit_cb("info", f"Decomposed into {len(result.subtopics)} subtopics", "log")
-        return result
-    except Exception as e:
-        emit_cb("error", f"Mapper failed, using procedural fallback: {e}", "log")
-        return MapperOutput(
-            topic=intent.resolved_topic,
-            subtopics=[f"{intent.resolved_topic} aspect {i}" for i in range(1, num_subtopics + 1)]
-        )
+    response = await llm.ainvoke([HumanMessage(content=prompt)])
+    content = response.content.replace("```json", "").replace("```", "").strip()
+    import json
+    data = json.loads(content)
+    result = MapperOutput(**data)
+    emit_cb("info", f"Decomposed into {len(result.subtopics)} subtopics", "log")
+    return result

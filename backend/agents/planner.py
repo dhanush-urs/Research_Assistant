@@ -1,17 +1,22 @@
-from langchain_google_genai import ChatGoogleGenerativeAI
+from llm import get_llm
+from langchain_core.messages import HumanMessage
 from models.schemas import PlannerOutput
 from config import settings
 
-llm = ChatGoogleGenerativeAI(
-    model=settings.model_name,
-    api_key=settings.gemini_api_key,
-    temperature=0.2
-)
+llm = get_llm(settings.planner_model, temperature=0.3)
 
 async def run_planner(query: str) -> PlannerOutput:
     prompt = f"""You are a senior research planner. Given a user query, break it down into a concrete research goal and exactly 5 actionable research tasks.
 User Query: {query}
+
+Output valid JSON ONLY matching this schema:
+{{
+  "research_goal": "string",
+  "tasks": ["string", "string"]
+}}
 """
-    structured_llm = llm.with_structured_output(PlannerOutput)
-    result = await structured_llm.ainvoke(prompt)
-    return result
+    response = await llm.ainvoke([HumanMessage(content=prompt)])
+    content = response.content.replace("```json", "").replace("```", "").strip()
+    import json
+    data = json.loads(content)
+    return PlannerOutput(**data)

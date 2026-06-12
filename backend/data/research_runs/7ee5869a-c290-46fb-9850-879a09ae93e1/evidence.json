@@ -1,0 +1,350 @@
+{
+  "documents": [
+    {
+      "title": "Retrieval-Augmented Generation (RAG) in Natural ...",
+      "url": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Retrieval-Augmented Generation (RAG) integrates retrieval-based techniques with generative models to enhance the quality and relevance of generated text.\n- RAG models have access to an external knowledge source, such as a pre\u2011trained language model or a specialized knowledge base.\n- RAG improves information retrieval by providing more relevant and comprehensive answers to user queries.\n- RAG enables deeper contextual understanding of user queries by retrieving background information from external sources.\n- RAG can synthesize information from diverse sources to generate high\u2011quality, contextually relevant content such as summaries, explanations, or recommendations.\n\nKey Sentences:\n- By retrieving relevant context or background information, RAG-powered insight engines can generate responses that are tailored to the specific needs and preferences of users, fostering more meaningful interactions and engagement.\n- By harnessing the power of retrieval-augmented generation, organizations can unlock new insights, enhance user experiences, and drive transformative change in the ever-expanding digital landscape."
+    },
+    {
+      "title": "What is Retrieval-Augmented Generation (RAG) - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- RAG reduces hallucinations in generative language models by retrieving relevant external information, improving factual reliability.\n- RAG eliminates the need to retrain the underlying model each time new data becomes available.\n- Key components of a RAG system include an external knowledge source, embedding model, vector database, retriever, prompt\u2011augmentation layer, and a large language model (LLM) generator.\n- Latency introduced by the retrieval step is a noted challenge for real\u2011time RAG deployments.\n- The quality of retrieved documents heavily influences overall RAG performance; poor retrieval leads to suboptimal generation.\n\nKey Sentences:\n- If a user asks a question, instead of giving a general answer, a RAG-based system can: - Search relevant articles from their dataset - Pick the most useful content - Generate an answer based on that specific information This way, the response is more accurate, aligned with the platform\u2019s content and actually helpful for the user.\n- What Problems does RAG solve - Hallucinations: Traditional generative models can produce incorrect information.\n- - Latency: The retrieval step can introduce latency making it challenging to deploy RAG models in real time applications.\n- Poor retrieval can lead to suboptimal generation, undermining the model\u2019s effectiveness.\n- - Bias and Fairness: It can inherit biases present in the training data or retrieved documents, necessitating ongoing efforts to ensure fairness and mitigate biases."
+    },
+    {
+      "title": "What Is Retrieval-Augmented Generation aka RAG - NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- RAG can be implemented with as few as five lines of code, making it faster and less expensive than full model retraining.\n- The term \u201cRetrieval\u2011Augmented Generation\u201d was coined in a 2020 paper led by Patrick Lewis.\n- RAG enables models to cite sources, similar to footnotes, which helps build user trust.\n- Companies adopting RAG include AWS, IBM, Google, Microsoft, NVIDIA, Oracle, Pinecone, and others.\n- RAG can be used across domains such as healthcare, finance, customer support, employee training, and developer productivity without extensive retraining.\n\nKey Sentences:\n- Sometimes a case \u2014 like a malpractice suit or a labor dispute \u2014 requires special expertise, so judges send court clerks to a law library, looking for precedents and specific cases they can cite.\n- Like a good judge, large language models (LLMs) can respond to a wide variety of human queries.\n- How It Got Named \u2018RAG\u2019 Patrick Lewis, lead author of the 2020 paper that coined the term, apologized for the unflattering acronym that now describes a growing family of methods across hundreds of papers and dozens of commercial services he believes represent the future of generative AI.\n- However, when users need authoritative, source-grounded answers rather than broad knowledge alone, RAG can provide the necessary depth and accuracy.\n- The paper, with coauthors from the former Facebook AI Research (now Meta AI), University College London and New York University, called RAG \u201ca general-purpose fine-tuning recipe\u201d because it can be used by nearly any LLM to connect with practically any external resource."
+    },
+    {
+      "title": "Retrieval Augmented Generation (RAG)",
+      "url": "https://www.deeplearning.ai/courses/retrieval-augmented-generation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Retrieval Augmented Generation (RAG) Instructor: Zain Hasan DeepLearning.AI Earn a certificate with PRO Also available on Coursera - Intermediate - 24h33m - 49 Video Lessons - 9 Code Examples - 10 Graded Assignments PRO - Earn a certificate with PRO - Instructor: Zain Hasan - DeepLearning.AI - Learn more aboutMembership PRO Plan Also available on Coursera What you'll learn - Search techniques and vector databases: Use techniques like keyword search, semantic search, hybrid search, chunking, and query parsing to support RAG applications across domains like healthcare and e-commerce.\n- - Implement and compare retrieval methods like semantic search, BM25, and Reciprocal Rank Fusion to see how each impacts LLM responses.\n- Frequently Asked Questions The course is designed to be completed in about a month, with an estimated commitment of 5 hours per week.\n- There is a limit of 180 days of certificate eligibility, after which you must re-purchase the course to obtain a certificate.\n- Yes, Coursera provides financial aid to learners who cannot afford the cost of a subscription."
+    },
+    {
+      "title": "The Official DevOps Learning Center | Cycle.io",
+      "url": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Trained on massive datasets and built with billions of parameters, they provide a flexible base that can be adapted to many domains.\n- Models like GPT, BERT, and T5 are no longer limited to research\u2014they underpin everything from code generation to enterprise search.\n- When asked for up-to-date or domain-specific knowledge, they can produce confident but incorrect answers.\n- Instead of relying on static training data, the model has a dynamic memory it can consult.\n- The goal is not just to understand what these systems are, but to see how they can be applied in practice and where their boundaries lie."
+    },
+    {
+      "title": "Retrieval-Augmented Generation: A Comprehensive Survey ... - arXiv",
+      "url": "https://arxiv.org/html/2506.00054v1",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The survey in Document\u202f2 identifies that RAG addresses critical limitations of parametric knowledge storage, such as factual inconsistency and domain inflexibility, but introduces new challenges in retrieval quality, grounding fidelity, pipeline efficiency, and robustness against noisy or adversarial inputs.\n- The survey presents a taxonomy that categorizes RAG architectures into retriever\u2011centric, generator\u2011centric, hybrid, and robustness\u2011oriented designs.\n- Enhancements across retrieval optimization, context filtering, decoding control, and efficiency improvements are systematically analyzed, with comparative performance analyses on short\u2011form and multi\u2011hop question answering tasks.\n- The survey highlights recurring trade\u2011offs between retrieval precision and generation flexibility, efficiency and faithfulness, and modularity and coordination.\n- Open challenges identified include adaptive retrieval architectures, real\u2011time retrieval integration, structured reasoning over multi\u2011hop evidence, and privacy\u2011preserving retrieval mechanisms.\n\nKey Sentences:\n- This restricts their ability to handle queries requiring up-to-date, verifiable, or domain-specific information, often resulting in hallucinations or factual inconsistencies (Gao et al., 2023; Lewis et al., 2020b).\n- However, integrating retrieval with generation introduces unique challenges: retrieval noise and redundancy can degrade output quality; misalignment between retrieved evidence and generated text can lead to hallucinations; and pipeline inefficiencies and latency make deployment costly at scale.\n- In this survey, we first present a high-level taxonomy of RAG architectures based on where core innovations occur\u2014within the retriever, the generator, or through their joint coordination (Section 3).\n- We begin with a background on RAG\u2019s mathematical formulation and components (Section 2.2), and then explore advances in retrieval strategies, filtering, and control mechanisms (Section 4).\n- We further analyze how RAG systems are benchmarked (Section 6), compare prominent frameworks (Section 5), and conclude with open research challenges and future directions (Section 7)."
+    },
+    {
+      "title": "Dense Vectors: Capturing Meaning with Code | Pinecone",
+      "url": "https://www.pinecone.io/learn/series/nlp/dense-vector-embeddings-nlp",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The meteoric rise of NLP was ignited with the introduction of word2vec in 2013 [1].\n- Word2vec is one of the most iconic and earliest examples of dense vectors representing text.\n- But since the days of word2vec, developments in representing language have advanced at ludicrous speeds.\n- Vectors are naturally good candidates for this format.\n- Sparse vectors can be stored more efficiently and allow us to perform syntax-based comparisons of two sequences."
+    },
+    {
+      "title": "What are dense and sparse embeddings? - Milvus",
+      "url": "https://milvus.io/ai-quick-reference/what-are-dense-and-sparse-embeddings",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- These are typically generated by neural networks like Word2Vec, BERT, or GPT, which map words, phrases, or documents into a lower-dimensional space (e.g., 300 dimensions) where similar items are closer together.\n- For instance, in a one-hot encoded sparse vector for a text corpus, the word \u201capple\u201d might occupy a unique dimension with a value of 1 if present in a document and 0 otherwise."
+    },
+    {
+      "title": "Embeddings in Machine Learning: An Overview",
+      "url": "https://www.lightly.ai/blog/embeddings",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- A simple version: Word2Vec assigns each word in a corpus an embedding vector of floating point numbers.\n- They cannot read raw text, parse images, or analyze audio signals directly.\n- Embeddings bridge that gap by converting real-world objects into dense numerical vectors that ml algorithms can process, compare, and learn from.\n- One-hot encoding represents each word as a sparse vector with a single 1 and zeros everywhere else.\n- These sparse representations scale poorly: a vocabulary of 100,000 words produces a vector with 100,000 dimensions, almost all empty."
+    },
+    {
+      "title": "Sparse Retrieval and BM25: When Lexical Search Wins | Ailog RAG",
+      "url": "https://app.ailog.fr/en/blog/guides/sparse-retrieval-bm25",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Sparse Retrieval and BM25: When Lexical Search Wins Discover sparse retrieval and BM25 for precise lexical search.\n- Sparse Retrieval and BM25: When Lexical Search Wins Sparse retrieval, embodied by the BM25 algorithm, remains a dominant force in information retrieval.\n- From TF-IDF to BM25 The evolution of sparse retrieval algorithms: TF-IDF (1972) \u2192 BM25 (1994) \u2192 BM25+ (2011) Score = TF \u00d7 IDF TF saturation Short document Length normalization bias correction How BM25 Works BM25 (Best Matching 25) calculates a relevance score based on the frequency of query terms in documents, with intelligent adjustments.\n- The BM25 Formula Score(D, Q) = \u03a3 IDF(qi) \u00d7 (f(qi, D) \u00d7 (k1 + 1)) / (f(qi, D) + k1 \u00d7 (1 - b + b \u00d7 |D|/avgdl)) Where: - f(qi, D): frequency of term qi in document D - |D|: document length - avgdl: average document length - k1: saturation parameter (typically 1.2-2.0) - b: length normalization parameter (typically 0.75) Intuition Behind BM25 DEVELOPERpythondef bm25_score_explained(query_terms, document, corpus_stats): \"\"\" Intuitive explanation of BM25 scoring \"\"\" score = 0 doc_length = len(document) avg_length = corpus_stats['average_length'] for term in query_terms: # 1.\n- IDF: rare terms = more important # \"algorithm\" in 5% of docs > \"the\" in 95% idf = compute_idf(term, corpus_stats) # 2."
+    },
+    {
+      "title": "RAG with Hybrid Search: How Does Keyword Search Work?",
+      "url": "https://datacream.substack.com/p/rag-with-hybrid-search-how-does-keyword",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Understanding keyword search, TF-IDF and BM25 In my previous posts, I\u2019ve talked a lot about Reterival Augmented Generation (RAG).\n- Happily, this issue can be easily tackled by utilising an older keyword-based searching technique, like BM25 (Best Matching 25).\n- Then, by combining the results of the similarity search and BM25 search, we can essentially get the best of both worlds and significantly improve the results of our RAG pipeline.\n- In information retrieval systems, BM25 is a ranking function used to evaluate how relevant a document is to a search query.\n- Unlike similarity search, BM25 evaluates the document\u2019s relevance to the user\u2019s query, not based on the semantic meaning of the document, but rather on the actual words it contains."
+    },
+    {
+      "title": "From BM25 to Corrective RAG: Benchmarking Retrieval Strategies for Text-and-Table Documents",
+      "url": "https://arxiv.org/html/2604.01733v1",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The benchmark in Document\u202f3 evaluates ten retrieval strategies on a financial QA corpus of 23,088 queries over 7,318 documents containing mixed text and table content.\n- The best two\u2011stage pipeline combining hybrid retrieval with neural reranking achieves Recall@5 of 0.816 and MRR@3 of 0.605, outperforming all single\u2011stage methods by a large margin.\n- BM25 outperforms state\u2011of\u2011the\u2011art dense retrieval on financial documents, challenging the assumption that semantic search universally dominates.\n- Query expansion methods such as HyDE and multi\u2011query, as well as adaptive retrieval, provide limited benefit for precise numerical queries, whereas contextual retrieval yields consistent gains.\n- The benchmark uses multi\u2011dimensional evaluation metrics including Recall@, MRR, nDCG, MAP for retrieval quality and Number Match for end\u2011to\u2011end generation quality, with paired bootstrap significance testing.\n\nKey Sentences:\n- From BM25 to Corrective RAG: Benchmarking Retrieval Strategies for Text-and-Table Documents Abstract Retrieval-Augmented Generation (RAG) systems critically depend on retrieval quality, yet no systematic comparison of modern retrieval methods exists for heterogeneous documents containing both text and tabular data.\n- We benchmark ten retrieval strategies spanning sparse, dense, hybrid fusion, cross-encoder reranking, query expansion, index augmentation, and adaptive retrieval on a challenging financial QA benchmark of 23,088 queries over 7,318 documents with mixed text-and-table content.\n- We evaluate retrieval quality via Recall@, MRR, and nDCG, and end-to-end generation quality via Number Match, with paired bootstrap significance testing.\n- Our results show that (1) a two-stage pipeline combining hybrid retrieval with neural reranking achieves Recall@5 of 0.816 and MRR@3 of 0.605, outperforming all single-stage methods by a large margin; (2) BM25 outperforms state-of-the-art dense retrieval on financial documents, challenging the common assumption that semantic search universally dominates; and (3) query expansion methods (HyDE, multi-query) and adaptive retrieval provide limited benefit for precise numerical queries, while contextual retrieval yields consistent gains.\n- I Introduction The introduction of the Transformer architecture [1] and subsequently pretrained language models [2] fundamentally changed how machines process and reason over text."
+    },
+    {
+      "title": "Combining Lexical and Embedding-Based Retrieval in RAG Systems | CodeSignal Learn",
+      "url": "https://codesignal.com/learn/courses/beyond-basic-rag-improving-our-pipeline/lessons/combining-lexical-and-embedding-based-retrieval-in-rag-systems",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- In this lesson, you will learn how to merge a lexical-based retrieval approach (using Okapi BM25) with your existing embedding-based retrieval mechanism, creating a powerful hybrid retrieval pipeline.\n- By the end of this lesson, you should be able to: - Grasp the intuition behind Okapi BM25 for lexical retrieval.\n- - Combine BM25scores with embedding-based retrieval scores using a configurable weight parameter, alpha.\n- Within the category of lexical-based search methods, Okapi BM25 is a popular choice.\n- A few core ideas behind BM25: - Term Frequency (TF): More keyword matches in a chunk can signal higher relevance."
+    },
+    {
+      "title": "Dense\u2013Sparse Hybrid Retrieval",
+      "url": "https://www.emergentmind.com/topics/dense-sparse-hybrid-retrieval",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- - It leverages complementary strengths by combining BM25-like sparse matching for precision with transformer-based dense encoders for semantic similarity, enhancing overall retrieval performance.\n- Dense\u2013Sparse Hybrid Retrieval refers to a class of information retrieval methods that integrate high-dimensional sparse lexical representations (such as bag-of-words, TF\u2013IDF, BM25, or learned token weights) with low-dimensional dense semantic embeddings (from deep neural encoders), combining their complementary strengths for document and passage search.\n- Theoretical Foundations and Motivations Sparse retrieval methods (BM25, TF\u2013IDF, learned sparse models such as SPLADE, DeepCT, UniCOIL) encode documents and queries as extremely high-dimensional, sparse vectors in vocabulary space, scoring candidates via exact or weighted lexical overlap.\n- Empirical and theoretical results demonstrate that, while each paradigm has advantages, they tend to retrieve complementary sets of relevant items: sparse methods are precise for rare tokens, entities, and phrase matches, while dense methods surface semantically similar documents, generalize better to paraphrases, and cross vocabulary gaps (Luan et al., 2020).\n- The margin theory outlined in (Luan et al., 2020) shows that for dense encoders to faithfully mimic sparse systems, especially on long documents, the vector dimension must increase substantially."
+    },
+    {
+      "title": "Hybrid RAG: Dense and Sparse Retrieval for Better AI Answers - Atlan",
+      "url": "https://atlan.com/know/hybrid-rag",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This guide walks through the four-layer architecture from metadata foundation to agent orchestration, with practical implementation steps for 2026.\n- Real-world enterprise corpora contain two fundamentally different query types that no single retrieval method handles well: - Semantic queries \u2014 \u201cexplain data lineage,\u201d \u201cwhat does this pipeline do,\u201d \u201cwhy is my dashboard wrong\u201d \u2014 these require understanding meaning, synonyms, and context - Exact-term queries \u2014 \u201cGDPR Article 17 compliance,\u201d \u201cerror code ORA-00942,\u201d \u201ccustomer_id column\u201d \u2014 these require precise keyword matching against specific identifiers, codes, and names Pure dense vector search scores approximately 0.72 NDCG@10 on mixed-query benchmarks across benchmark studies.\n- It is strong on semantic questions, but degrades significantly on product codes, error strings, and identifiers.\n- Pure sparse retrieval (BM25) scores approximately 0.58 NDCG@10 on the same mixed-query corpora.\n- Research shows that reaching recall@1,000 of 0.98 requires both sparse and dense retrieval."
+    },
+    {
+      "title": "Improving End-to-End Training of Retrieval-Augmented Generation Models via Joint Stochastic Approximation | OpenReview",
+      "url": "https://openreview.net/forum?id=8qEsBsncPm",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Extensive experiments are conducted on five datasets for two tasks (open-domain question answering, knowledge-grounded dialogs) and show that JSA-RAG significantly outperforms both vanilla RAG and VRAG.\n- Supplementary Material: zip Primary Area: unsupervised, self-supervised, semi-supervised, and supervised representation learning Submission Number: 19005 Loading"
+    },
+    {
+      "title": "Joint Retrieval and Generation Training for Grounded Text Generation",
+      "url": "https://community.openai.com/t/joint-retrieval-and-generation-training-for-grounded-text-generation/3190",
+      "quality_score": 90,
+      "category": "Major Tech Company",
+      "summary": "Verified Claims in Document:\n- Grounded generation models rely on rarely available parallel data where corresponding documents are provided for context.\n- The proposed framework jointly trains a grounded generator and document retriever on the language model signal.\n- The model learns to retrieve documents with the highest utility in generation and attentively combines them in the output.\n- Using external references can produce more informative and interesting text in both prose and dialogue generation.\n- The /answers endpoint in OpenAI\u2019s API provides external knowledge to GPT\u20113 by adding relevant information to the prompt from uploaded documents.\n\nKey Sentences:\n- Recent advances in large-scale pre training such as GPT-3 allow seemingly high quality text to be generated from a given prompt.However, such generation systems often suffer from problems of hallucinated facts, and are not inherently designed to incorporate useful external information.\n- We demonstrate that by taking advantage of external references our approach can produce more informative and interesting text in both prose and dialogue generation.\n- This provides a way to provide external knowledge to gpt-3.\n- while people outside train retriever+generator together for a specific application, with GPT-3 we have a general purpose model that can work with novel context without requiring fine-tuning for that specific application.\n- /answers basically exploits this aspect to make GPT-3 more accurate by providing relevant information in the prompt I actually think \u2018hallucinated facts\u2019 is a bit unkind."
+    },
+    {
+      "title": "What is retrieval augmented generation (RAG) [examples included]",
+      "url": "https://www.superannotate.com/blog/rag-explained",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- But as good as they are, these models often struggle with accuracy and relevance, which can be a big problem when details matter.\n- 2020, Meta, RAG In 2020, Meta researchers came up with a paper introducing one of such \"assisting\" techniques \u2013 retrieval augmented generation (RAG).\n- Deploying LLMs as initial evaluators can delegate routine judgment tasks to the generative AI, reserving more complex decision-making for human experts.\n- It's worth to mention that RAG and fine-tuning can also be used together to improve LLMs performance.\n- Particularly, if a component of a RAG system has defects, fine-tuning can be used to tackle that issue."
+    },
+    {
+      "title": "Introduction to LLM RAG - Retrieval Augmented Generation Explained",
+      "url": "https://weaviate.io/blog/introduction-to-rag",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This lack of specialized knowledge can lead to issues like hallucinations, where the model generates inaccurate or fabricated information.\n- So how can we leverage their broad knowledge while also making them work for our specific use cases?\n- As a result, these models can generate human-like text, respond to diverse questions, and assist with tasks like answering, summarizing, and creative writing.\n- This tendency to generate incorrect or fabricated information in a convincing manner is known as hallucination, and can cause real reputational damage in client-facing AI applications.\n- External data sources can include internal databases, files, and repositories, as well as publicly available data such as news articles, websites, or other online content."
+    },
+    {
+      "title": "Data Indexing Techniques",
+      "url": "https://www.meegle.com/en_us/topics/nosql/data-indexing-techniques",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Whether you're working with relational databases, NoSQL systems, or big data platforms, understanding and implementing effective data indexing strategies can significantly enhance performance and reduce operational costs.\n- Much like an index in a book, a database index provides a roadmap to locate specific data without scanning the entire dataset.\n- Indexes can take various forms, including B-trees, hash indexes, and bitmap indexes, each suited for different types of queries and data structures.\n- Key Features of Data Indexing - Speed Optimization: Indexes significantly reduce the time required to execute queries by minimizing the amount of data scanned.\n- - Scalability: Proper indexing ensures that databases can handle increasing volumes of data without compromising performance."
+    },
+    {
+      "title": "Database Indexing Guide: Techniques and Best Practices (2026)",
+      "url": "https://www.vtnetzwelt.com/web-development-blog/optimizing-data-through-indexing-unlocking-the-power-of-efficient-data-retrieval",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Indexing is a robust database method that can significantly enhance query performance and increase overall system efficiency.\n- This enables the database system to conduct focused searches based on the indexed columns rather than scanning the full dataset while performing queries.\n- A secondary index, as opposed to a clustered index, which specifies the physical order of data rows, enables effective retrieval based on one or more specified columns without requiring a full table scan distinct structure is created by the secondary index to link the indexed column(s) to the relevant data location(s) inside the table.\n- Reduced disc I/O and quicker response times can benefit queries that use the indexed column(s).\n- Understanding Different Scan Types in Database Queries Indexes are fundamental components of databases that improve query performance and data retrieval efficiency."
+    },
+    {
+      "title": "Indexing in Databases - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- - Stores copies of selected column (search key) values - Maintains pointers to the actual data rows in the main table - Allows faster searching without scanning the entire table Attributes of Indexing Several important attributes of indexing affect the performance and efficiency of database operations: - Access Types: This refers to the type of access, such as value-based search, range access, etc.\n- - Handling Fragmentation: Regular defragmentation can help maintain optimal performance.\n- The following are the common types of file organizations used in indexing: 1.\n- Access Cost = \\log_2(n) + 1 , where n is the number of blocks involved in the index file.\n- If the indexed column isn't unique, multiple columns can be combined to form a unique key."
+    },
+    {
+      "title": "What is a Knowledge Source? - Azure AI Search | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-overview",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- You can try signing in or changing directories.\n- Note Some agentic retrieval features are generally available in the 2026-04-01 REST API via programmatic access.\n- If you choose to use a preview REST API, you can access agentic retrieval capabilities that aren't yet generally available.\n- Important These features and functionality are part of the 2026-05-01-preview REST API.\n- The 2026-05-01-preview is licensed to you as part of your Azure subscription and is subject to the terms applicable to \"Previews\" in the Microsoft Product Terms, the Microsoft Products and Services Data Protection Addendum (\"DPA\"), and the Supplemental Terms of Use for Microsoft Azure Previews."
+    },
+    {
+      "title": "Query of CC: Unearthing Large Scale Domain-Specific Knowledge ...",
+      "url": "https://arxiv.org/html/2401.14624v3",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- Query of CC is an automatic data collection method that bootstraps seed information through a large language model and retrieves related data from public corpora.\n- The Knowledge Pile dataset curated with Query of CC covers four major domains: STEM, humanities, social sciences, and medical sciences, plus general knowledge.\n- Continuing learning on LLaMA and Mistral models with Knowledge Pile yields significant performance improvements on benchmarks for mathematics, knowledge assessments, professional examinations, and complex reasoning tasks.\n- Traditional domain\u2011specific data collection requires several months of collaboration between multiple domain experts and engineers.\n- Query of CC expands initial seed information through two stages: Question Extension (breadth) and Thought Generation (depth).\n\nKey Sentences:\n- Query of CC: Unearthing Large Scale Domain-Specific Knowledge from Public Corpora Abstract Large language models have demonstrated remarkable potential in various tasks, however, there remains a significant scarcity of open-source models and data for specific domains.\n- Previous works have primarily focused on manually specifying resources and collecting high-quality data on specific domains, which significantly consume time and effort.\n- Experimental results demonstrate that Knowledge Pile significantly improves the performance of large language models in mathematical and knowledge-related reasoning ability tests.\n- Query of CC: Unearthing Large Scale Domain-Specific Knowledge from Public Corpora Zhaoye Fei1,2\u2020\u2020\u2020*\u2660, Yunfan Shao1,2\u2660, Linyang Li1,2\u2660, Zhiyuan Zeng1,2 Conghui He2, Hang Yan2, Dahua Lin2 and Xipeng Qiu1 School of Computer Science, Fudan University, Shanghai, China Shanghai AI Laboratory {zyfei20, yfshao19, xpqiu}@fudan.edu.cn {lilinyang, yanhang}@pjlab.org.cn 1 Introduction Large language models (LLMs) are becoming the new trend not only in natural language processing but also in the entire AI community, pioneered by OpenAI ChatGPT and GPT-4 OpenAI (2023).\n- (2023) are widely studied by the community since they serve as general base models for building LLM applications."
+    },
+    {
+      "title": "BeyondWeb: Lessons from Scaling Synthetic Data for Trillion-scale Pretraining",
+      "url": "https://www.datologyai.com/blog/beyondweb",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- BeyondWeb: Lessons from Scaling Synthetic Data for Trillion-scale Pretraining *NOTE: If you prefer a PDF, the ArXiv version of this post can be found here.\n- The success of synthetic data methods has led research organizations to pour substantial compute resources into creating ever larger corpora of synthetic data [1, 2, 3], a trend most recently highlighted as a key innovation in GPT-5's development [4].\n- While we know that synthetic pretraining data can work, we still lack a comprehensive scientific understanding of the factors that determine when and how synthetic pretraining data works.\n- BeyondWeb: A Scalable Framework for State-of-the-Art Synthetic Pretraining Data We trained models from 1B to 8B parameters on datasets up to 1 trillion tokens, and BeyondWeb consistently outperformed even the strongest public synthetic pretraining datasets, allowing us to: - Train better.\n- At the 8B scale, BeyondWeb exceeds HuggingFace's Cosmopedia and NVIDIA's Nemotron-CC high-quality synthetic subset by 5.1 percentage points (pp) and 2.6pp, respectively, when averaged across a suite of 14 benchmark evaluations."
+    },
+    {
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "url": "https://learnprompting.org/docs/retrieval_augmented_generation/rag",
+      "quality_score": 100,
+      "category": "Official Documentation",
+      "summary": "Verified Claims in Document:\n- Retrieval-Augmented Generation (RAG) is a hybrid approach that enhances large pre\u2011trained language models by combining parametric memory (a seq2seq transformer such as BART or T5) with non\u2011parametric memory (a retriever that fetches relevant documents from an external knowledge base).\n- RAG retrieves relevant passages at inference time and conditions generation on this external knowledge, leading to more accurate, interpretable, and factually grounded outputs.\n- Key features of RAG include: dynamic retrieval of top\u2011K documents, end\u2011to\u2011end joint fine\u2011tuning of retriever and generator, reduced hallucinations, knowledge updating via swapping the document index, and applicability to multiple NLP tasks such as question answering, fact verification, and text generation.\n- Unlike static large language models that rely solely on pre\u2011trained knowledge, RAG dynamically retrieves relevant facts during inference.\n- Unlike DPR (Retriever\u2011Reader), which extracts answers from retrieved documents, RAG generates fluent, contextual responses conditioned on retrieved evidence.\n\nKey Sentences:\n- Retrieval-Augmented Generation (RAG) Retrieval-Augmented Generation (RAG) is a hybrid approach that enhances large pre-trained language models by combining: - Parametric memory: A pre-trained sequence-to-sequence (seq2seq) transformer (e.g., BART or T5) that generates responses.\n- - Allows knowledge updating: By swapping the document index, RAG can update its knowledge without retraining the model.\n- RAG follows a retrieval-generation pipeline that can be fine-tuned end-to-end.\n- - Condition on retrieved knowledge: - The seq2seq generator (BART) takes both the query and retrieved documents as input.\n- Valeriia previously grew a 60K+ follower AI-focused social media account, earning reposts from Stanford NLP, Amazon Research, Hugging Face, and AI researchers."
+    },
+    {
+      "title": "Emulating Retrieval Augmented Generation via Prompt Engineering ...",
+      "url": "https://arxiv.org/html/2502.12462v1",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- Emulating Retrieval\u2011Augmented Generation (RAG) via prompt engineering treats the LLM as both retriever and reasoner, tagging relevant segments and applying stepwise chain\u2011of\u2011thought reasoning.\n- Recent LLMs support context windows exceeding 100,000 tokens, but larger windows alone do not guarantee robust multi\u2011hop reasoning when key details are scattered.\n- On the BABILong benchmark, the prompt\u2011engineering approach outperforms both a baseline with no retrieval and a naive RAG pipeline on multi\u2011fact tasks such as object location tracking, counting, and indefinite knowledge.\n- Prompt structure\u2014including the order of the question, relevant\u2011text tags, and overall instructions\u2014significantly affects performance on long\u2011context tasks.\n\nKey Sentences:\n- While recent LLMs support over 100,000 tokens in a single prompt, simply enlarging context windows has not guaranteed robust multi-hop reasoning when key details are scattered across massive input.\n- Furthermore, we analyze how prompt structure, including the order of question, relevant-text tags, and overall instructions, significantly affects performance.\n- These findings underscore that optimized prompt engineering, combined with guided reasoning, can enhance LLMs\u2019 long-context comprehension and serve as a lightweight alternative to traditional retrieval pipelines.\n- 1 Introduction Large Language Models (LLMs) have demonstrated remarkable progress in understanding and generating human language, scaling from initial architectures capable of handling a few hundred tokens to recent systems supporting context windows exceeding 100,000 tokens.\n- Despite this progress, LLMs still face critical challenges when dealing with very long inputs containing dispersed, multi-faceted information (Kuratov et al., 2024; Li et al., 2024; Wang et al., 2024)."
+    },
+    {
+      "title": "Prompt engineering with Retrieval Augmented Generation systems - tread with caution!",
+      "url": "https://aarontay.substack.com/p/prompt-engineering-with-retrieval",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Listen to a 7 min autogenerated podcast discussing this blogpost from Google LLM Notebook I recently watched a librarian give a talk about their experiments teaching prompt engineering.\n- How has the academic publishing industry changed over the last 5 years?\n- I want a five paragraph response I can quote from during a webinar.\n- I am not qualified enough to weigh in this debate (though my reading is the later camp is winning out with prompt genarators being produced that gives reasonable results and newer GPT4 class models not needing as much tricks such as role prompting) but back then I was not considering users trying prompt engineering on RAG systems!\n- GPT4o vs Claude Sonnet 3.5), or even move between the same company (e.g GP4 vs GPT4o)."
+    },
+    {
+      "title": "Prompt engineering for RAG - OpenAI Developer Community",
+      "url": "https://community.openai.com/t/prompt-engineering-for-rag/621495",
+      "quality_score": 90,
+      "category": "Major Tech Company",
+      "summary": "Verified Claims in Document:\n- ChatGPT can be prompted to explicitly indicate that retrieved documents may not all be useful and to limit the answer to facts contained in the documents.\n- A recommended prompt format is: DOCUMENT: (text) QUESTION: (user question) INSTRUCTIONS: Answer the QUESTION using the DOCUMENT text above. Keep your answer grounded in the facts of the DOCUMENT. If the DOCUMENT doesn\u2019t contain the facts to answer the QUESTION return {NONE}.\n- Placing instructions at the end of the prompt yields better results with GPT\u20113.5 due to its bias for recency.\n- The attention problem in GPT models places the most reliable content in the bottom 50% of the prompt.\n- Negative instructions in prompts are generally avoided because the model naturally favors positive instructions.\n\nKey Sentences:\n- So, the reason why you likely don\u2019t see as much about what happens after retrieval is because it\u2019s often a case-by-case basis with which RAG is used, and the uses can very widely.\n- These can be interesting prompts, but note it requires the conversation maintains itself after the retrieval.\n- Not that it makes that much difference, but my reasoning is that the entire time it\u2019s reading the DOCUMENT it understands what it\u2019s actual goal is going to be doing, so there\u2019s no chance it can interpret that as part of the question for example.\n- With GPT-4 it tends to not really matter where you put the instructions.\n- The reason I moved to putting them at the end is that I found GPT-3.5 tends to have a bias for recency."
+    },
+    {
+      "title": "Contrastive Fine-Tuning \u2014 Grokipedia",
+      "url": "https://grokipedia.com/page/Contrastive_Fine-Tuning",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- In the context of generative tasks, this approach plays a key role in mitigating hallucinations\u2014fabricated or incorrect responses\u2014by encouraging the model to prioritize representations aligned with accurate, relevant data over unfaithful ones.[1] For instance, in retrieval-augmented generation (RAG) systems, contrastive fine-tuning improves the quality of retrieved contexts, reducing the risk of generating responses based on noisy or irrelevant information.\n- The seminal work, SimCLR (Simple Framework for Contrastive Learning of Visual Representations), introduced in 2020 by Chen et al., proposed a framework that learns visual features by contrasting positive pairs of augmented images while repelling negative ones, achieving state-of-the-art results on downstream tasks without labels.[3] This approach laid the groundwork for applying contrastive objectives beyond vision, influencing subsequent adaptations in natural language processing (NLP).\n- In NLP, an early adaptation appeared with Sentence-BERT in 2019, which fine-tuned BERT models using siamese networks and contrastive loss to produce semantically meaningful sentence embeddings, improving efficiency for tasks like semantic similarity.\n- The emergence of contrastive fine-tuning in the context of large language models (LLMs) gained momentum around 2021-2022, coinciding with the rapid scaling of transformer-based models and the need for more robust post-pretraining refinement.\n- As LLMs like GPT-3 demonstrated impressive generative capabilities, researchers began incorporating contrastive losses during fine-tuning to enhance representation quality and task-specific performance, building on the self-supervised principles from SimCLR and Sentence-BERT.[7] This period marked a shift from general pretraining to targeted fine-tuning strategies that leveraged contrastive objectives to align model representations more closely with downstream requirements, particularly in handling diverse data distributions."
+    },
+    {
+      "title": "Supervised Fine-Tuning or Contrastive Learning? Towards Better Multimodal LLM Reranking | OpenReview",
+      "url": "https://openreview.net/forum?id=1Mh2q7L0eY",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- For BERT-style encoders, various studies have shown that contrastive learning (CL) can be more effective than discriminative (classification) learning.\n- Supplementary Material: zip Primary Area: applications to computer vision, audio, language, and other modalities Submission Number: 356 Loading"
+    },
+    {
+      "title": "Improving Dense Retrieval with Cross-Encoder Listwise Distillation ...",
+      "url": "https://arxiv.org/html/2505.19274v1",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- Fine\u2011tuning dense retrievers with the conventional InfoNCE contrastive loss often reduces retrieval effectiveness on corpus\u2011specific tasks.\n- Cross\u2011encoder listwise distillation consistently improves retrieval effectiveness across multiple datasets, outperforming contrastive learning alone.\n- Synthetic queries of diverse types (claims, keywords, questions, titles, natural web queries) provide greater retrieval effectiveness than any single query type alone, regardless of evaluation query type.\n- Synthetic queries offer comparable utility to human\u2011written queries for training retrieval models.\n- The authors released a BERT\u2011base embedding model (cadet\u2011embed\u2011base\u2011v1) that achieves state\u2011of\u2011the\u2011art effectiveness among BERT\u2011based retrievers.\n\nKey Sentences:\n- Prior work has shown that fine-tuning with queries generated using a dataset\u2019s retrieval corpus can boost retrieval effectiveness for the dataset.\n- To overcome this, we revisit cross-encoder listwise distillation and demonstrate that, unlike using contrastive learning alone, listwise distillation can help more consistently improve retrieval effectiveness across multiple datasets.\n- We release our model111https://huggingface.co/manveertamber/cadet-embed-base-v1 and both query generation and training code to facilitate further research.222https://github.com/manveertamber/cadet-dense-retrieval 1 Introduction Fine-tuning dense retrievers remains a challenging problem.\n- To address these limitations, we revisit cross-encoder listwise distillation Yang and Seo (2020); Ren et al.\n- (2021), which we argue is a relatively underused training method in recent work."
+    },
+    {
+      "title": "Generative Retrieval for End-to-End Search Systems - Sumit's Diary",
+      "url": "https://blog.reachsumit.com/posts/2023/09/generative-retrieval",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- These methods employ autoregressive Seq2Seq models to directly map each query to the relevant document.\n- For the indexing and retrieval stage, the existing approaches can be divided into the following two categories with respect to the type of representation and mode of indexing.\n- To measure this term relevance and weights for different terms, it uses classical techniques like TF-IDF, BM25, and some graph-based approaches that employ term frequencies and precise word matching.\n- For example, word embedding techniques like word2vec are used to get a better measure of semantic similarity between query and document terms, pre-trained models like BERT and DeepCT are used to predict term weights (\u201cimportance\u201d) instead of traditional term frequency, and term expansion methods are used to improve recall.\n- Techniques like Approximate Nearest Neighbor Search (ANNS) and Product Quantization (PQ) can be used to improve the retrieval efficiency."
+    },
+    {
+      "title": "Differentiable Geometric Indexing for End-to-End Generative Retrieval",
+      "url": "https://arxiv.org/html/2603.10409v1",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- Generative Retrieval (GR) suffers from an Optimization Blockage due to the non-differentiable nature of discrete indexing, which decouples index construction from the downstream retrieval objective.\n- Standard unnormalized inner\u2011product objectives in GR cause a Geometric Conflict that leads to norm\u2011inflation instability and popularity bias toward hub items.\n- Differentiable Geometric Indexing (DGI) uses Soft Teacher Forcing via Gumbel\u2011Softmax to create a fully differentiable pathway between indexing and retrieval.\n- DGI applies Symmetric Weight Sharing to align the quantizer\u2019s indexing space with the retriever\u2019s decoding space.\n- DGI replaces inner\u2011product logits with scaled cosine similarity on the unit hypersphere to achieve isotropic geometric optimization.\n\nKey Sentences:\n- However, existing approaches suffer from two intrinsic conflicts: (1) an Optimization Blockage, where the non-differentiable nature of discrete indexing creates a gradient blockage, decoupling index construction from the downstream retrieval objective; and (2) a Geometric Conflict, where standard unnormalized inner-product objectives induce norm-inflation instability, causing popular \u201chub\u201d items to geometrically overshadow relevant long-tail items.\n- In the initial retrieval stage, a sparse (Karpukhin et al., 2020; Huang et al., 2013; Ni et al., 2022) or dense (Robertson et al., 2009; Nogueira et al., 2019) retriever identifies a coarse candidate set from a massive corpus, which is subsequently refined by a ranking model.\n- Consequently, it is impossible to jointly optimize the retrieval and ranking stages end-to-end, as this non-learnable index blocks the propagation of optimization signals(Khandagale et al., 2025; Zheng et al., 2024).\n- Recent advances in Large Language Models (LLMs) have motivated a pathbreaking attempt toward Generative Retrieval (GR) (Liu et al., 2025b; Chen et al., 2025b), which casts retrieval as a unified sequence generation problem by predicting item IDs autoregressively.\n- A large body of work has been proposed to construct semantically rich IDs of candidate items."
+    },
+    {
+      "title": "RAG Evaluation Metrics: Assessing Answer Relevancy, Faithfulness ...",
+      "url": "https://www.confident-ai.com/blog/rag-evaluation-metrics-answer-relevancy-faithfulness-and-more",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Sure, 2025 is the year of AI agents, but let\u2019s face it: most agentic system still has a RAG pipeline somewhere in their AI workflow, and it\u2019s vital that you\u2019re about to secure the quality of that too.\n- - DeepEval (100% OS \u2b50 https://github.com/confident-ai/deepeval) allows anyone to implement SOTA RAG metrics in 5 lines of code.\n- RAG evaluation is the process of using metrics such as answer relevancy, faithfulness, and contextual relevancy to test the quality of a RAG pipeline\u2019s \u201cretriever\u201d and the \u201cgenerator\u201d separately to measure each component\u2019s contribution to the final response quality To do this, RAG evaluation involves 5 key industry-standard metrics: - Answer Relevancy: How relevant the generated response is to the given input.\n- A RAG pipeline can only produce a helpful, factually correct response if it: - Has access to the right context.\n- Think of it as a product, not a sum: if either the retriever or the generator performs poorly (or fails entirely), the overall quality of the output can drop to zero, regardless of how well the other performs."
+    },
+    {
+      "title": "How to evaluate your RAG pipeline with Braintrust - Articles",
+      "url": "https://www.braintrust.dev/articles/rag-evaluation-metrics",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- If your model invents facts despite having correct source documents, users cannot trust your system.\n- Groundedness evaluation verifies that every claim in your answer can be traced back to retrieved context.\n- A response might be 90% grounded with one hallucinated sentence that undermines trust completely.\n- Retrieving 20 documents increases recall but decreases precision.\n- Retrieving 3 documents increases precision but risks missing relevant information."
+    },
+    {
+      "title": "Optimizing RAG Evaluation: Key Techniques and Metrics - Galileo AI",
+      "url": "https://galileo.ai/blog/rag-evaluation-techniques-metrics-optimization",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- RAG Evaluation Method #1 - Use Precision@k and Recall@k Precision@k and Recall@k serve as key evals metrics that measure relevance and coverage, ensuring that the system prioritizes the most useful content and retrieves a complete set of necessary information.\n- That way, your system can adaptively respond to different types of user queries with appropriate retrieval strategies.\n- RAG Evaluation Method #2 - Apply Chunk Attribution Chunk Attribution measures how much of the retrieved content contributes to the final output, highlighting cases where the model ignores key information.\n- RAG Evaluation Method #3 - Fine-Tune Generation Models Even with high-quality retrieval, a model can still generate responses that deviate from the retrieved content or introduce hallucinations.\n- RAG Evaluation Method #4 - Measure Context Adherence Context adherence measures how well the model's output aligns with retrieved documents, ensuring responses are relevant and factually supported rather than relying on pre-trained knowledge."
+    },
+    {
+      "title": "RAG evaluation guide: metrics, frameworks & infrastructure - Redis",
+      "url": "https://redis.io/blog/rag-system-evaluation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- When answers go wrong, you'll need to know whether retrieval grabbed irrelevant documents, the LLM hallucinated despite good context, or ranking buried critical information at position 47.\n- You can't optimize what you don't measure RAG systems have multiple stages (chunking, retrieval, reranking, generation).\n- For example, your retrieval might achieve 0.85 precision but bury critical documents at position 15 where the LLM never sees them.\n- Unmonitored costs scale faster than usage Production deployments can spend significant money on LLM API calls, with a substantial portion of queries being similar to previous requests.\n- Manual testing can't keep pace with production scale Your RAG system handles thousands of queries daily across different user types, domains, and edge cases."
+    },
+    {
+      "title": "Evaluation of Retrieval-Augmented Generation: A Survey - arXiv",
+      "url": "https://arxiv.org/html/2405.07437v2",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- RAG reduces hallucinations in generative language models by retrieving relevant external information, improving factual reliability.\n- RAG systems consist of two primary components: a retrieval component (indexing and searching) and a generation component (prompting and inference).\n- Indexing for retrieval can use either inverted indexes for sparse retrieval or dense vector encoding for dense retrieval.\n- Prompting methods such as Chain of Thought (CoT), Tree of Thought, and Rephrase and Respond (RaR) improve generation quality in RAG systems.\n- Evaluating RAG systems requires metrics that capture both retrieval accuracy (e.g., relevance) and generative quality (e.g., faithfulness).\n\nKey Sentences:\n- University of Science and Technology of China 33email: hao.yu2@mail.mcgill.ca 33email: gar@mail.ustc.edu.cn 33email: {shiweitong\u2020,zhaofengliu}@tencent.com 33email: {kkzhang08,qiliuql}@ustc.edu.cn Evaluation of Retrieval-Augmented Generation: A Survey Abstract Retrieval-Augmented Generation (RAG) has recently gained traction in natural language processing.\n- 1 Introduction Retrieval-Augmented Generation (RAG) [34] efficiently enhances the performance of generative language models through integrating information retrieval techniques.\n- By retrieving relevant information from external sources, RAG significantly reduces the incidence of hallucinations [23] or factually incorrect outputs, thereby improving the content\u2019s reliability and richness.\n- [73] This fusion of retrieval and generation capabilities enables the creation of responses that are not only contextually appropriate but also informed by the most current and accurate information available, making RAG a development in the pursuit of more intelligent and versatile language models [73, 64].\n- Numerous studies of RAG systems have emerged from various perspectives since the advent of Large Language Models (LLMs) [55, 45, 59, 42, 41, 69, 16]."
+    },
+    {
+      "title": "What benchmarks exist for multimodal search and RAG?",
+      "url": "https://milvus.io/ai-quick-reference/what-benchmarks-exist-for-multimodal-search-and-rag",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The COCO Captions and Flickr30k datasets are also used to test image-text alignment, measuring how well models match descriptions to visuals.\n- Tools like BEIR (Benchmarking IR Systems) provide modular frameworks to evaluate retrieval components, which can be adapted for multimodal use cases."
+    },
+    {
+      "title": "Benchmarking Retrieval-Augmented Generation (RAG) Systems",
+      "url": "https://amirkabbara.substack.com/p/benchmarking-retrieval-augmented",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- As of this writing papr.ai is ranked 1st on Stanford\u2019s STARK benchmark - MAG 10% sample.\n- The HF leaderboard integration means you can evaluate your system\u2019s output easily against ground truth.\n- It consists of 4,409 QA pairs covering 5 domains (Finance, Sports, Music, Movies, and Open-domain) and 8 question categories (e.g.\n- Crucially, it provides \u201cmock retrieval APIs\u201d: a simulated web search (with 5 or 50 HTML pages per question) and a large Knowledge Graph, which models the retrieval sources.\n- CRAG tests whether RAG systems can find correct answers in a variety of scenarios: popular vs long-tail entities, static facts vs time-sensitive facts, single-hop vs multi-hop reasoning, even cases with misleading or false premises."
+    },
+    {
+      "title": "Synthetic QA Datasets for RAG - Emergent Mind",
+      "url": "https://www.emergentmind.com/topics/synthetic-qa-datasets-for-rag",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- - Synthetic Question Generation: Employing LLMs to generate questions per document chunk, often using advanced prompting (e.g., few-shot, role-based conditioning, taxonomy-driven templates) and incorporating diverse user or query types (Rackauckas et al., 2024, Filice et al., 22 Jan 2025, Lee et al., 23 Aug 2025).\n- - Answer Extraction or Generation: Producing answers via LLMs, often by conditioning on retrieved context or synthesized claims, with quality control ranging from explicit answer grounding to citation verification (Wu et al., 2024, Shen et al., 16 May 2025).\n- - Quality Assurance: Filtering QA pairs by several techniques\u2014statistical measures, LLM-based judgment, NLI verification, perplexity-based answer filtering, or round-trip consistency checks (Xu et al., 2024, Lin et al., 9 Jun 2025, Wu et al., 2024).\n- - Privacy and Ethical Compliance: For sensitive corpora, automated privacy agents mask or pseudonymize personal/sensitive information before QA curation (Driouich et al., 26 Aug 2025, Ryan et al., 1 May 2025).\n- Frameworks may further introduce semantic clustering for topical diversity, agent-based summarization for contextual realism, and multi-stage/iterative data refinement strategies (Dong et al., 30 Apr 2025, Driouich et al., 26 Aug 2025, Xu et al., 2024)."
+    },
+    {
+      "title": "7 RAG benchmarks - Evidently AI",
+      "url": "https://www.evidentlyai.com/blog/rag-benchmarks",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- We put together database of 250+ LLM benchmarks and datasets you can use to evaluate the performance of language models.\n- It tests whether a model can successfully retrieve a small, planted piece of information (the \u201cneedle\u201d) hidden in an extensive collection of irrelevant data (the \u201chaystack\u201d).\n- The model is asked a question that can only be answered correctly by finding and using that specific information.\n- Evaluation is straightforward: whether the model can retrieve it accurately.\n- You can also iterate over various document depths, where the needle is placed, and context lengths to measure performance."
+    },
+    {
+      "title": "Explainable Benchmark for Retrieval-Augmented Generation Systems",
+      "url": "https://arxiv.org/html/2407.11005v2",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- RAGBench provides a large\u2011scale dataset of 100,000 examples covering five industry\u2011specific domains for RAG evaluation.\n- RAGBench introduces the TRACe evaluation framework, which includes explainable metrics such as context relevance, answer faithfulness, context utilization, and answer completeness.\n- Finetuned RoBERTa models outperform LLM\u2011based RAG evaluation methods on the RAGBench evaluation task.\n- Existing RAG benchmarks (e.g., RGB, AttributionBench, RAGTruth) are small in size and target disjoint label sets, limiting cross\u2011domain generalization.\n- Automated RAG evaluation systems such as RAGAS and TruLens use zero\u2011shot LLM prompts to predict curated RAG metrics, but suffer from lack of unified benchmarks.\n\nKey Sentences:\n- RAG systems are characterized by (1) a document retriever that queries a domain-specific corpus for context information relevant to an input query, and (2) an LLM that generates a response based on the provided query and context.\n- In response, we introduce RAGBench: the first comprehensive, large-scale RAG benchmark dataset of 100k examples.\n- 1 Introduction Despite remarkable reasoning and conversational abilities, out-of-the-box pre-trained Large Language Models (LLMs) struggle to reason about out-of-domain, knowledge-intensive queries [20, 13].\n- In response, Retriever-Augmented Generation (RAG) systems [20, 19] are becoming increasingly popular in user-facing dialogue applications [34].\n- The additional context helps ground the LLM in factual information and has been shown to boost performance on knowledge-intensive tasks [20]."
+    },
+    {
+      "title": "LLM Hallucination Detection and Mitigation: Best Techniques",
+      "url": "https://www.getmaxim.ai/articles/llm-hallucination-detection-and-mitigation-best-techniques",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- LLM Hallucination Detection and Mitigation: Best Techniques Large language models can generate fluent, convincing responses, even when they're factually wrong.\n- TruthfulQA benchmarks demonstrate that larger models can actually be less truthful on certain question categories.\n- The Promise and Limitations of Retrieval-Augmented Generation Retrieval-Augmented Generation (RAG) significantly improves specificity and faithfulness by grounding model outputs in retrieved evidence.\n- The original NeurIPS 2020 paper established RAG's effectiveness for knowledge-intensive tasks, with updated methodologies detailed in comprehensive RAG surveys.\n- Models can misinterpret correct sources, merge conflicting evidence without proper attribution, or fail to acknowledge when retrieved documents don't contain the answer."
+    },
+    {
+      "title": "Grounded Retrieval Generation Framework for VideoLLM ...",
+      "url": "https://openreview.net/forum?id=ute23q1vNG",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Evaluated on three benchmarks\u2014VidHalluc, EventHallusion, and VideoHallucer\u2014GRAVITI improves overall accuracy by 6\u201314% and substantially lowers hallucination rates compared to strong baselines."
+    },
+    {
+      "title": "Hallucination Mitigation: RAG, Decoding, and Training - Interactive",
+      "url": "https://mbrenndoerfer.com/writing/hallucination-mitigation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This chapter is about what you can actually do to reduce hallucination in deployed systems.\n- The core intuition is simple: if a model lacks reliable factual knowledge from training, you can supply that knowledge at inference time by retrieving relevant documents and placing them in the context window.\n- RAG improves factuality by: - Grounding answers in verifiable sources: The model cannot assert something the retrieved document contradicts without the user noticing.\n- - Enabling attribution: When the answer comes from a retrieved document, the model can cite the source.\n- - Making freshness tractable: A model's training data has a cutoff, but a retrieval index can be updated continuously."
+    },
+    {
+      "title": "How to Prevent AI Hallucinations with Retrieval Augmented ...",
+      "url": "https://www.itconvergence.com/blog/how-to-overcome-ai-hallucinations-using-retrieval-augmented-generation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- By using up-to-date and accurate information from trusted sources, the likelihood of hallucinations is significantly reduced.\n- If hallucinations are detected, the model\u2019s retrieval and generation components can be fine-tuned.\n- Use Structured Data for Retrieval Structured data, like databases or well-organized knowledge graphs, can be used as retrieval sources.\n- Using outdated or incorrect data sources can lead to hallucinations, so maintaining up-to-date repositories is crucial.\n- Humans can review and validate the AI\u2019s outputs, especially in cases where accuracy is important."
+    },
+    {
+      "title": "Mitigating Hallucination in Large Language Models (LLMs) - arXiv",
+      "url": "https://arxiv.org/html/2510.24476v1",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- Hallucination is defined as the generation of content that appears plausible but is inconsistent with real\u2011world facts or user instructions.\n- Hallucination remains one of the key obstacles to the reliable deployment of large language models (LLMs).\n- Retrieval\u2011Augmented Generation (RAG) and reasoning enhancement are the two most effective and widely adopted approaches for mitigating hallucinations.\n- RAG expands the knowledge boundaries of models by introducing external knowledge sources, enabling them to access up\u2011to\u2011date, accurate, and domain\u2011specific information during inference.\n- Reasoning techniques focus on enhancing models\u2019 capabilities in multi\u2011step tasks, complex logical deduction, and problem decomposition, helping to prevent logic\u2011based hallucinations.\n\nKey Sentences:\n- I Introduction Hallucination [1, 2, 3], defined as the generation of content that appears plausible but is inconsistent with real-world facts or user instructions, has emerged as one of the most critical challenges in the deployment of Large Language Models (LLMs) [4].\n- In high-stakes applications such as medical diagnosis, legal analysis, and scientific research, even minor factual or logical errors can lead to severe consequences [5], including the spread of misinformation and the erosion of public trust in AI systems [4].\n- Existing studies have shown that hallucinations remain widespread across models of all scales [6], from trillion-parameter systems such as ChatGPT-4 [7], and DeepSeek-R1 [8] to smaller models like LLaMA 7B [9] and Mistral [10], underscoring the urgency and necessity of addressing this issue.\n- In recent years, the growing deployment of LLMs has revealed a practical dilemma: how to effectively suppress hallucinations while preserving generative capabilities and creativity has become a key challenge for both performance optimization and real-world adoption [11].\n- Existing hallucination mitigation methods [1, 2] span multiple stages of the LLM lifecycle, including data processing and alignment strategies [12] during pre-training, fine-tuning [13] and reinforcement learning methods based on human feedback and preferences, and inference-stage intervention techniques [14] such as Retrieval-Augmented Generation (RAG) [15] and Chain-of-Thought (CoT) [16] reasoning."
+    }
+  ],
+  "words_compressed": 8112,
+  "original_words": 78509,
+  "compression_ratio": 89.66742666445884
+}

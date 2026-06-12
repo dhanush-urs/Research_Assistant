@@ -1,0 +1,2084 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "attribution-based-explanation-methods-achieve-a-spearman-ran",
+      "subject": "Attribution\u2011based explanation methods achieve a Spearman rank correlation of 0.8",
+      "representative_claim": "Attribution\u2011based explanation methods achieve a Spearman rank correlation of 0.86 for stable feature rankings in static (non\u2011agentic) settings.",
+      "all_claims": [
+        "Attribution\u2011based explanation methods achieve a Spearman rank correlation of 0.86 for stable feature rankings in static (non\u2011agentic) settings."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841",
+        "https://huggingface.co/papers/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 88.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-longitudinal-goal-setting-model-in-mental-health-is-a-th",
+      "subject": "The Longitudinal Goal Setting Model in mental health is a three\u2011stage model.",
+      "representative_claim": "The Longitudinal Goal Setting Model in mental health is a three\u2011stage model.",
+      "all_claims": [
+        "The Longitudinal Goal Setting Model in mental health is a three\u2011stage model."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-model-describes-how-clients-and-therapists-select-among",
+      "subject": "The model describes how clients and therapists select among multiple complex pro",
+      "representative_claim": "The model describes how clients and therapists select among multiple complex problems, simplify complex problems to specific goals, and adjust goals to help people address complex issues.",
+      "all_claims": [
+        "The model describes how clients and therapists select among multiple complex problems, simplify complex problems to specific goals, and adjust goals to help people address complex issues."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-study-involved-semi-structured-interviews-with-11-client",
+      "subject": "The study involved semi\u2011structured interviews with 11 clients and 7 therapists.",
+      "representative_claim": "The study involved semi\u2011structured interviews with 11 clients and 7 therapists.",
+      "all_claims": [
+        "The study involved semi\u2011structured interviews with 11 clients and 7 therapists."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-interviews-covered-nine-weeks-of-therapy-sessions",
+      "subject": "The interviews covered nine weeks of therapy sessions.",
+      "representative_claim": "The interviews covered nine weeks of therapy sessions.",
+      "all_claims": [
+        "The interviews covered nine weeks of therapy sessions."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "collaboration-between-clients-and-therapists-can-support-tra",
+      "subject": "Collaboration between clients and therapists can support transformative reflecti",
+      "representative_claim": "Collaboration between clients and therapists can support transformative reflection practices.",
+      "all_claims": [
+        "Collaboration between clients and therapists can support transformative reflection practices."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "transformative-reflection-practices-include-seeing-problems",
+      "subject": "Transformative reflection practices include seeing problems through new perspect",
+      "representative_claim": "Transformative reflection practices include seeing problems through new perspectives, questioning and changing practices, and addressing avoided issues.",
+      "all_claims": [
+        "Transformative reflection practices include seeing problems through new perspectives, questioning and changing practices, and addressing avoided issues."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "effective-evidence-based-psychosocial-therapies-involve-sett",
+      "subject": "Effective evidence\u2011based psychosocial therapies involve setting goals and planni",
+      "representative_claim": "Effective evidence\u2011based psychosocial therapies involve setting goals and planning out activities for the client.",
+      "all_claims": [
+        "Effective evidence\u2011based psychosocial therapies involve setting goals and planning out activities for the client."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "setting-goals-and-planning-helps-people-engage-in-everyday-a",
+      "subject": "Setting goals and planning helps people engage in everyday activities that they ",
+      "representative_claim": "Setting goals and planning helps people engage in everyday activities that they typically disengage from when depressed, and lowers depression.",
+      "all_claims": [
+        "Setting goals and planning helps people engage in everyday activities that they typically disengage from when depressed, and lowers depression."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "mental-health-goals-can-be-particularly-difficult-for-client",
+      "subject": "Mental health goals can be particularly difficult for clients to manage because ",
+      "representative_claim": "Mental health goals can be particularly difficult for clients to manage because people may not know how to address the problems, may not recognize the problem right away, and the problems may change in significance or difficulty over time.",
+      "all_claims": [
+        "Mental health goals can be particularly difficult for clients to manage because people may not know how to address the problems, may not recognize the problem right away, and the problems may change in significance or difficulty over time."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-study-contributes-an-understanding-of-how-goal-setting-m",
+      "subject": "The study contributes an understanding of how goal setting manifests in mental h",
+      "representative_claim": "The study contributes an understanding of how goal setting manifests in mental health and the strategies used by clients and therapists to address complex issues.",
+      "all_claims": [
+        "The study contributes an understanding of how goal setting manifests in mental health and the strategies used by clients and therapists to address complex issues."
+      ],
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 80,
+      "evidence_strength": 85.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-proposed-inverse-dual-loss-idl-boosts-true-label-learnin",
+      "subject": "The proposed Inverse Dual Loss (IDL) boosts true label learning and prevents fal",
+      "representative_claim": "The proposed Inverse Dual Loss (IDL) boosts true label learning and prevents false label learning.",
+      "all_claims": [
+        "The proposed Inverse Dual Loss (IDL) boosts true label learning and prevents false label learning."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-proposed-inverse-gradient-ig-method-explores-the-correct",
+      "subject": "The proposed Inverse Gradient (IG) method explores the correct updating gradient",
+      "representative_claim": "The proposed Inverse Gradient (IG) method explores the correct updating gradient and adjusts the updating based on meta\u2011learning.",
+      "all_claims": [
+        "The proposed Inverse Gradient (IG) method explores the correct updating gradient and adjusts the updating based on meta\u2011learning."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-meta-learning-method-annotates-unlabeled-data-from-loss",
+      "subject": "The meta\u2011learning method annotates unlabeled data from loss and gradient perspec",
+      "representative_claim": "The meta\u2011learning method annotates unlabeled data from loss and gradient perspectives, considering noise in both positive and negative instances.",
+      "all_claims": [
+        "The meta\u2011learning method annotates unlabeled data from loss and gradient perspectives, considering noise in both positive and negative instances."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "experiments-on-benchmark-and-industrial-datasets-show-the-pr",
+      "subject": "Experiments on benchmark and industrial datasets show the proposed method improv",
+      "representative_claim": "Experiments on benchmark and industrial datasets show the proposed method improves AUC by 9.25% against state\u2011of\u2011the\u2011art methods.",
+      "all_claims": [
+        "Experiments on benchmark and industrial datasets show the proposed method improves AUC by 9.25% against state\u2011of\u2011the\u2011art methods."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-inverse-learning-framework-is-model-agnostic-and-can-imp",
+      "subject": "The inverse learning framework is model\u2011agnostic and can improve a variety of re",
+      "representative_claim": "The inverse learning framework is model\u2011agnostic and can improve a variety of recommendation backbones.",
+      "all_claims": [
+        "The inverse learning framework is model\u2011agnostic and can improve a variety of recommendation backbones."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-paper-was-submitted-on-14-november-2023-and-last-revised",
+      "subject": "The paper was submitted on 14 November 2023 and last revised on 20 November 2023",
+      "representative_claim": "The paper was submitted on 14 November 2023 and last revised on 20 November 2023.",
+      "all_claims": [
+        "The paper was submitted on 14 November 2023 and last revised on 20 November 2023."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-source-code-and-best-hyper-parameter-settings-are-availa",
+      "subject": "The source code and best hyper\u2011parameter settings are available at the provided ",
+      "representative_claim": "The source code and best hyper\u2011parameter settings are available at the provided link.",
+      "all_claims": [
+        "The source code and best hyper\u2011parameter settings are available at the provided link."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2311.08302"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-learning-decomposition-models-for-hierarchical-planning",
+      "subject": "The Learning Decomposition Models for Hierarchical Planning study is hosted on t",
+      "representative_claim": "The Learning Decomposition Models for Hierarchical Planning study is hosted on the Drexel University Research Discovery platform.",
+      "all_claims": [
+        "The Learning Decomposition Models for Hierarchical Planning study is hosted on the Drexel University Research Discovery platform."
+      ],
+      "supporting_sources": [
+        "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-decomposition-models-for-hierarchical-planning/991014870644504721"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-research-is-part-of-a-doctoral-dissertation",
+      "subject": "The research is part of a doctoral dissertation.",
+      "representative_claim": "The research is part of a doctoral dissertation.",
+      "all_claims": [
+        "The research is part of a doctoral dissertation."
+      ],
+      "supporting_sources": [
+        "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-decomposition-models-for-hierarchical-planning/991014870644504721"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-dissertation-is-indexed-in-the-clarivate-esploro-databas",
+      "subject": "The dissertation is indexed in the Clarivate Esploro database.",
+      "representative_claim": "The dissertation is indexed in the Clarivate Esploro database.",
+      "all_claims": [
+        "The dissertation is indexed in the Clarivate Esploro database."
+      ],
+      "supporting_sources": [
+        "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-decomposition-models-for-hierarchical-planning/991014870644504721"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-dissertation-is-available-through-the-drexel-university",
+      "subject": "The dissertation is available through the Drexel University Research Discovery p",
+      "representative_claim": "The dissertation is available through the Drexel University Research Discovery portal.",
+      "all_claims": [
+        "The dissertation is available through the Drexel University Research Discovery portal."
+      ],
+      "supporting_sources": [
+        "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-decomposition-models-for-hierarchical-planning/991014870644504721"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "hierarchical-goal-network-hgn-planning-formalism-combines-as",
+      "subject": "Hierarchical Goal Network (HGN) Planning Formalism combines aspects of Classical",
+      "representative_claim": "Hierarchical Goal Network (HGN) Planning Formalism combines aspects of Classical Planning and Hierarchical Task Network (HTN) Planning.",
+      "all_claims": [
+        "Hierarchical Goal Network (HGN) Planning Formalism combines aspects of Classical Planning and Hierarchical Task Network (HTN) Planning."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "hgn-planning-algorithms-retain-the-efficiency-and-scalabilit",
+      "subject": "HGN planning algorithms retain the efficiency and scalability advantages of HTNs",
+      "representative_claim": "HGN planning algorithms retain the efficiency and scalability advantages of HTNs while allowing incorporation of heuristics from Classical Planning.",
+      "all_claims": [
+        "HGN planning algorithms retain the efficiency and scalability advantages of HTNs while allowing incorporation of heuristics from Classical Planning."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "goal-decomposition-planner-gdp-and-goal-decomposition-with-l",
+      "subject": "Goal Decomposition Planner (GDP) and Goal Decomposition with Landmarks (GoDeL) a",
+      "representative_claim": "Goal Decomposition Planner (GDP) and Goal Decomposition with Landmarks (GoDeL) are HGN planning algorithms.",
+      "all_claims": [
+        "Goal Decomposition Planner (GDP) and Goal Decomposition with Landmarks (GoDeL) are HGN planning algorithms."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "gdp-and-godel-combine-hierarchical-decomposition-with-classi",
+      "subject": "GDP and GoDeL combine hierarchical decomposition with classical planning heurist",
+      "representative_claim": "GDP and GoDeL combine hierarchical decomposition with classical planning heuristics to outperform state\u2011of\u2011the\u2011art HTN planners like SHOP and SHOP2.",
+      "all_claims": [
+        "GDP and GoDeL combine hierarchical decomposition with classical planning heuristics to outperform state\u2011of\u2011the\u2011art HTN planners like SHOP and SHOP2."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "combined-hgn-and-motion-planning-champ-integrates-godel-with",
+      "subject": "Combined HGN and Motion Planning (CHaMP) integrates GoDeL with low\u2011level motion ",
+      "representative_claim": "Combined HGN and Motion Planning (CHaMP) integrates GoDeL with low\u2011level motion and manipulation planning algorithms in robotics.",
+      "all_claims": [
+        "Combined HGN and Motion Planning (CHaMP) integrates GoDeL with low\u2011level motion and manipulation planning algorithms in robotics."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "champ-generates-plans-directly-executable-by-robots",
+      "subject": "CHaMP generates plans directly executable by robots.",
+      "representative_claim": "CHaMP generates plans directly executable by robots.",
+      "all_claims": [
+        "CHaMP generates plans directly executable by robots."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-thesis-addresses-inadequacies-in-current-planning-framew",
+      "subject": "The thesis addresses inadequacies in current planning frameworks for open\u2011world,",
+      "representative_claim": "The thesis addresses inadequacies in current planning frameworks for open\u2011world, dynamic, partially observable environments.",
+      "all_claims": [
+        "The thesis addresses inadequacies in current planning frameworks for open\u2011world, dynamic, partially observable environments."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-thesis-proposes-a-new-planning-formalism-and-a-suite-of",
+      "subject": "The thesis proposes a new planning formalism and a suite of planning and acting ",
+      "representative_claim": "The thesis proposes a new planning formalism and a suite of planning and acting algorithms.",
+      "all_claims": [
+        "The thesis proposes a new planning formalism and a suite of planning and acting algorithms."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-thesis-aims-to-equip-robots-to-operate-with-minimal-huma",
+      "subject": "The thesis aims to equip robots to operate with minimal human intervention in di",
+      "representative_claim": "The thesis aims to equip robots to operate with minimal human intervention in diverse scenarios such as manufacturing plants, homes, and hospitals.",
+      "all_claims": [
+        "The thesis aims to equip robots to operate with minimal human intervention in diverse scenarios such as manufacturing plants, homes, and hospitals."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-thesis-may-provide-unique-insights-into-realizing-autono",
+      "subject": "The thesis may provide unique insights into realizing autonomous agents in real\u2011",
+      "representative_claim": "The thesis may provide unique insights into realizing autonomous agents in real\u2011world open, dynamic, and unstructured environments.",
+      "all_claims": [
+        "The thesis may provide unique insights into realizing autonomous agents in real\u2011world open, dynamic, and unstructured environments."
+      ],
+      "supporting_sources": [
+        "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "volkswagen-was-caught-lying-to-customers-and-regulators-abou",
+      "subject": "Volkswagen was caught lying to customers and regulators about the performance of",
+      "representative_claim": "Volkswagen was caught lying to customers and regulators about the performance of its diesel engines and programmed cars to give misleading emissions information.",
+      "all_claims": [
+        "Volkswagen was caught lying to customers and regulators about the performance of its diesel engines and programmed cars to give misleading emissions information."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "in-2017-details-emerged-about-uber-s-project-greyball-a-syst",
+      "subject": "In 2017, details emerged about Uber\u2019s Project Greyball, a systematic effort to e",
+      "representative_claim": "In 2017, details emerged about Uber\u2019s Project Greyball, a systematic effort to evade law enforcement officials where the ride\u2011hailing service was banned.",
+      "all_claims": [
+        "In 2017, details emerged about Uber\u2019s Project Greyball, a systematic effort to evade law enforcement officials where the ride\u2011hailing service was banned."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "both-volkswagen-and-uber-favored-profitable-choices-despite",
+      "subject": "Both Volkswagen and Uber favored profitable choices despite the consequences of ",
+      "representative_claim": "Both Volkswagen and Uber favored profitable choices despite the consequences of their actions.",
+      "all_claims": [
+        "Both Volkswagen and Uber favored profitable choices despite the consequences of their actions."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "ethics-is-based-on-standards-of-right-and-wrong-that-dictate",
+      "subject": "Ethics is based on standards of right and wrong that dictate what humans should ",
+      "representative_claim": "Ethics is based on standards of right and wrong that dictate what humans should do, usually in terms of rights, obligations, benefits to society, fairness, or specific virtues.",
+      "all_claims": [
+        "Ethics is based on standards of right and wrong that dictate what humans should do, usually in terms of rights, obligations, benefits to society, fairness, or specific virtues."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-blanchard-peale-framework-consists-of-three-questions-fi",
+      "subject": "The Blanchard\u2011Peale Framework consists of three questions first described in the",
+      "representative_claim": "The Blanchard\u2011Peale Framework consists of three questions first described in their 1988 book \u201cThe Power of Ethical Management.\u201d",
+      "all_claims": [
+        "The Blanchard\u2011Peale Framework consists of three questions first described in their 1988 book \u201cThe Power of Ethical Management.\u201d"
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-markkula-center-identifies-five-ethical-approaches-utili",
+      "subject": "The Markkula Center identifies five ethical approaches: Utilitarianism, Rights, ",
+      "representative_claim": "The Markkula Center identifies five ethical approaches: Utilitarianism, Rights, Fairness/Justice, Common Good, and Virtue.",
+      "all_claims": [
+        "The Markkula Center identifies five ethical approaches: Utilitarianism, Rights, Fairness/Justice, Common Good, and Virtue."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "utilitarianism-states-the-most-ethical-action-is-the-one-tha",
+      "subject": "Utilitarianism states the most ethical action is the one that provides the great",
+      "representative_claim": "Utilitarianism states the most ethical action is the one that provides the greatest good for the largest number of people or the least harm.",
+      "all_claims": [
+        "Utilitarianism states the most ethical action is the one that provides the greatest good for the largest number of people or the least harm."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-rights-approach-dictates-that-the-best-decision-preserve",
+      "subject": "The Rights approach dictates that the best decision preserves and protects human",
+      "representative_claim": "The Rights approach dictates that the best decision preserves and protects human dignity and moral rights, treating people as ends, not means.",
+      "all_claims": [
+        "The Rights approach dictates that the best decision preserves and protects human dignity and moral rights, treating people as ends, not means."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-fairness-or-justice-approach-says-all-humans-should-be-t",
+      "subject": "The Fairness or Justice approach says all humans should be treated equally, or i",
+      "representative_claim": "The Fairness or Justice approach says all humans should be treated equally, or if not feasible, a standard of fairness applies to everyone.",
+      "all_claims": [
+        "The Fairness or Justice approach says all humans should be treated equally, or if not feasible, a standard of fairness applies to everyone."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-common-good-approach-promotes-actions-that-benefit-publi",
+      "subject": "The Common Good approach promotes actions that benefit public life and welfare o",
+      "representative_claim": "The Common Good approach promotes actions that benefit public life and welfare of all.",
+      "all_claims": [
+        "The Common Good approach promotes actions that benefit public life and welfare of all."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-virtue-approach-is-based-on-characteristics-such-as-comp",
+      "subject": "The Virtue approach is based on characteristics such as compassion and honesty, ",
+      "representative_claim": "The Virtue approach is based on characteristics such as compassion and honesty, asking what kind of person one would be if taking an action.",
+      "all_claims": [
+        "The Virtue approach is based on characteristics such as compassion and honesty, asking what kind of person one would be if taking an action."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "thomas-m-jones-introduced-the-issue-contingent-model-of-ethi",
+      "subject": "Thomas M. Jones introduced the Issue\u2011Contingent Model of Ethical Decision Making",
+      "representative_claim": "Thomas M. Jones introduced the Issue\u2011Contingent Model of Ethical Decision Making in 1991, adding the variable moral intensity.",
+      "all_claims": [
+        "Thomas M. Jones introduced the Issue\u2011Contingent Model of Ethical Decision Making in 1991, adding the variable moral intensity."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "moral-intensity-considers-magnitude-of-consequences-social-c",
+      "subject": "Moral intensity considers magnitude of consequences, social consensus, probabili",
+      "representative_claim": "Moral intensity considers magnitude of consequences, social consensus, probability of effect, temporal immediacy, and concentration of effect.",
+      "all_claims": [
+        "Moral intensity considers magnitude of consequences, social consensus, probability of effect, temporal immediacy, and concentration of effect."
+      ],
+      "supporting_sources": [
+        "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-designai-studio-at-cornell-is-led-by-qian-yang",
+      "subject": "The DesignAI studio at Cornell is led by Qian Yang.",
+      "representative_claim": "The DesignAI studio at Cornell is led by Qian Yang.",
+      "all_claims": [
+        "The DesignAI studio at Cornell is led by Qian Yang."
+      ],
+      "supporting_sources": [
+        "https://designai.cis.cornell.edu"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "designai-focuses-on-human-ai-interaction-research-studying-r",
+      "subject": "DesignAI focuses on human\u2011AI interaction research, studying real\u2011world contexts ",
+      "representative_claim": "DesignAI focuses on human\u2011AI interaction research, studying real\u2011world contexts and prototyping interactive systems.",
+      "all_claims": [
+        "DesignAI focuses on human\u2011AI interaction research, studying real\u2011world contexts and prototyping interactive systems."
+      ],
+      "supporting_sources": [
+        "https://designai.cis.cornell.edu"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "designai-aims-to-produce-generalizable-design-knowledge-for",
+      "subject": "DesignAI aims to produce generalizable design knowledge for shaping human\u2011AI int",
+      "representative_claim": "DesignAI aims to produce generalizable design knowledge for shaping human\u2011AI interaction.",
+      "all_claims": [
+        "DesignAI aims to produce generalizable design knowledge for shaping human\u2011AI interaction."
+      ],
+      "supporting_sources": [
+        "https://designai.cis.cornell.edu"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "designai-hosts-events-such-as-uist-2025-workshop-in-new-busa",
+      "subject": "DesignAI hosts events such as UIST 2025 Workshop in New Busan, Korea, and CHI 20",
+      "representative_claim": "DesignAI hosts events such as UIST 2025 Workshop in New Busan, Korea, and CHI 2023 Workshop in Hamburg, Germany.",
+      "all_claims": [
+        "DesignAI hosts events such as UIST 2025 Workshop in New Busan, Korea, and CHI 2023 Workshop in Hamburg, Germany."
+      ],
+      "supporting_sources": [
+        "https://designai.cis.cornell.edu"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "designai-also-organizes-workshops-like-everyday-ai-mental-he",
+      "subject": "DesignAI also organizes workshops like Everyday AI & Mental Health Thought Summi",
+      "representative_claim": "DesignAI also organizes workshops like Everyday AI & Mental Health Thought Summit in New Ithaca, NY 2025.",
+      "all_claims": [
+        "DesignAI also organizes workshops like Everyday AI & Mental Health Thought Summit in New Ithaca, NY 2025."
+      ],
+      "supporting_sources": [
+        "https://designai.cis.cornell.edu"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-paper-human-ai-interaction-design-standards-was-first-su",
+      "subject": "The paper \"Human-AI Interaction Design Standards\" was first submitted on 2 March",
+      "representative_claim": "The paper \"Human-AI Interaction Design Standards\" was first submitted on 2 March 2025 (v1) and revised on 24 March 2025 (v2).",
+      "all_claims": [
+        "The paper \"Human-AI Interaction Design Standards\" was first submitted on 2 March 2025 (v1) and revised on 24 March 2025 (v2)."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "human-ai-interaction-haii-design-standards-aim-to-provide-cl",
+      "subject": "Human-AI interaction (HAII) design standards aim to provide clear principles, re",
+      "representative_claim": "Human-AI interaction (HAII) design standards aim to provide clear principles, requirements, and guidelines for designing, developing, deploying, and using AI systems.",
+      "all_claims": [
+        "Human-AI interaction (HAII) design standards aim to provide clear principles, requirements, and guidelines for designing, developing, deploying, and using AI systems."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "key-challenges-to-creating-hcai-based-interaction-design-sta",
+      "subject": "Key challenges to creating HCAI\u2011based interaction design standards include the a",
+      "representative_claim": "Key challenges to creating HCAI\u2011based interaction design standards include the absence of universal frameworks, the inherent complexity of HAII, and emerging ethical dilemmas.",
+      "all_claims": [
+        "Key challenges to creating HCAI\u2011based interaction design standards include the absence of universal frameworks, the inherent complexity of HAII, and emerging ethical dilemmas."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-chapter-compares-haii-with-traditional-human-computer-in",
+      "subject": "The chapter compares HAII with traditional human\u2011computer interaction (HCI) and ",
+      "representative_claim": "The chapter compares HAII with traditional human\u2011computer interaction (HCI) and outlines guiding principles for HCAI\u2011based design.",
+      "all_claims": [
+        "The chapter compares HAII with traditional human\u2011computer interaction (HCI) and outlines guiding principles for HCAI\u2011based design."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "international-regional-national-and-industry-standards-relat",
+      "subject": "International, regional, national, and industry standards related to HAII design",
+      "representative_claim": "International, regional, national, and industry standards related to HAII design are surveyed from an HCAI perspective.",
+      "all_claims": [
+        "International, regional, national, and industry standards related to HAII design are surveyed from an HCAI perspective."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "design-guidelines-released-by-microsoft-google-and-apple-are",
+      "subject": "Design guidelines released by Microsoft, Google, and Apple are examined as examp",
+      "representative_claim": "Design guidelines released by Microsoft, Google, and Apple are examined as examples of corporate HAII standards.",
+      "all_claims": [
+        "Design guidelines released by Microsoft, Google, and Apple are examined as examples of corporate HAII standards."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "case-studies-in-the-chapter-cover-haii-applications-in-healt",
+      "subject": "Case studies in the chapter cover HAII applications in healthcare, autonomous ve",
+      "representative_claim": "Case studies in the chapter cover HAII applications in healthcare, autonomous vehicles, and customer service.",
+      "all_claims": [
+        "Case studies in the chapter cover HAII applications in healthcare, autonomous vehicles, and customer service."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-authors-stress-the-need-for-ongoing-collaboration-betwee",
+      "subject": "The authors stress the need for ongoing collaboration between AI designers, deve",
+      "representative_claim": "The authors stress the need for ongoing collaboration between AI designers, developers, and human\u2011factors/HCI experts to advance HCAI\u2011based interaction design standards.",
+      "all_claims": [
+        "The authors stress the need for ongoing collaboration between AI designers, developers, and human\u2011factors/HCI experts to advance HCAI\u2011based interaction design standards."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-paper-was-authored-by-wei-xu",
+      "subject": "The paper was authored by Wei Xu.",
+      "representative_claim": "The paper was authored by Wei Xu.",
+      "all_claims": [
+        "The paper was authored by Wei Xu."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2503.16472"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-study-from-features-to-actions-explainability-in-traditi",
+      "subject": "The study \"From Features to Actions: Explainability in Traditional and Agentic A",
+      "representative_claim": "The study \"From Features to Actions: Explainability in Traditional and Agentic AI Systems\" was first submitted on 6 February 2026 (v1) and last revised on 31 May 2026 (v4).",
+      "all_claims": [
+        "The study \"From Features to Actions: Explainability in Traditional and Agentic AI Systems\" was first submitted on 6 February 2026 (v1) and last revised on 31 May 2026 (v4)."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "attribution-methods-cannot-be-reliably-applied-to-diagnose-e",
+      "subject": "Attribution methods cannot be reliably applied to diagnose execution\u2011level failu",
+      "representative_claim": "Attribution methods cannot be reliably applied to diagnose execution\u2011level failures in agentic trajectories.",
+      "all_claims": [
+        "Attribution methods cannot be reliably applied to diagnose execution\u2011level failures in agentic trajectories."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "trace-grounded-rubric-evaluation-consistently-localizes-beha",
+      "subject": "Trace\u2011grounded rubric evaluation consistently localizes behaviour breakdowns in ",
+      "representative_claim": "Trace\u2011grounded rubric evaluation consistently localizes behaviour breakdowns in agentic settings.",
+      "all_claims": [
+        "Trace\u2011grounded rubric evaluation consistently localizes behaviour breakdowns in agentic settings."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-authors-propose-shifting-toward-trajectory-level-explain",
+      "subject": "The authors propose shifting toward trajectory\u2011level explainability for evaluati",
+      "representative_claim": "The authors propose shifting toward trajectory\u2011level explainability for evaluating and diagnosing autonomous AI behaviour in agentic systems.",
+      "all_claims": [
+        "The authors propose shifting toward trajectory\u2011level explainability for evaluating and diagnosing autonomous AI behaviour in agentic systems."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-paper-s-code-and-evaluation-framework-are-open-sourced-o",
+      "subject": "The paper\u2019s code and evaluation framework are open\u2011sourced on GitHub (https://gi",
+      "representative_claim": "The paper\u2019s code and evaluation framework are open\u2011sourced on GitHub (https://github.com/VectorInstitute/unified-xai-evaluation-framework).",
+      "all_claims": [
+        "The paper\u2019s code and evaluation framework are open\u2011sourced on GitHub (https://github.com/VectorInstitute/unified-xai-evaluation-framework)."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 78,
+      "evidence_strength": 83.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-authors-introduce-a-minimal-explanation-packet-mep-frame",
+      "subject": "The authors introduce a \"Minimal Explanation Packet (MEP)\" framework for structu",
+      "representative_claim": "The authors introduce a \"Minimal Explanation Packet (MEP)\" framework for structured, verifiable agent auditing.",
+      "all_claims": [
+        "The authors introduce a \"Minimal Explanation Packet (MEP)\" framework for structured, verifiable agent auditing."
+      ],
+      "supporting_sources": [
+        "https://huggingface.co/papers/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 76,
+      "evidence_strength": 81.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "experiments-were-conducted-on-the-tau-bench-airline-and-assi",
+      "subject": "Experiments were conducted on the TAU\u2011bench Airline and AssistantBench benchmark",
+      "representative_claim": "Experiments were conducted on the TAU\u2011bench Airline and AssistantBench benchmarks to compare static attribution and trace\u2011based diagnostics.",
+      "all_claims": [
+        "Experiments were conducted on the TAU\u2011bench Airline and AssistantBench benchmarks to compare static attribution and trace\u2011based diagnostics."
+      ],
+      "supporting_sources": [
+        "https://huggingface.co/papers/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 76,
+      "evidence_strength": 81.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "traditional-feature-attribution-methods-such-as-shap-and-lim",
+      "subject": "Traditional feature\u2011attribution methods such as SHAP and LIME are deemed insuffi",
+      "representative_claim": "Traditional feature\u2011attribution methods such as SHAP and LIME are deemed insufficient for diagnosing failures in tool\u2011using LLM agents.",
+      "all_claims": [
+        "Traditional feature\u2011attribution methods such as SHAP and LIME are deemed insufficient for diagnosing failures in tool\u2011using LLM agents."
+      ],
+      "supporting_sources": [
+        "https://huggingface.co/papers/2602.06841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 76,
+      "evidence_strength": 81.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "state-tracking-inconsistency-reduces-the-success-probability",
+      "subject": "State\u2011tracking inconsistency reduces the success probability of agentic runs by ",
+      "representative_claim": "State\u2011tracking inconsistency reduces the success probability of agentic runs by 49%.",
+      "all_claims": [
+        "State\u2011tracking inconsistency reduces the success probability of agentic runs by 49%.",
+        "State\u2011tracking inconsistency is 2.7 times more prevalent in failed agentic runs than in successful runs."
+      ],
+      "supporting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "contradicting_sources": [
+        "https://arxiv.org/abs/2602.06841"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "has_contradiction": true,
+      "avg_confidence": 78,
+      "evidence_strength": 75.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-is-a-software-system-designed-to-interact-with-da",
+      "subject": "Agentic AI is a software system designed to interact with data and tools with mi",
+      "representative_claim": "Agentic AI is a software system designed to interact with data and tools with minimal human intervention.",
+      "all_claims": [
+        "Agentic AI is a software system designed to interact with data and tools with minimal human intervention."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-can-autonomously-create-a-list-of-steps-and-perfo",
+      "subject": "Agentic AI can autonomously create a list of steps and perform them to accomplis",
+      "representative_claim": "Agentic AI can autonomously create a list of steps and perform them to accomplish goals.",
+      "all_claims": [
+        "Agentic AI can autonomously create a list of steps and perform them to accomplish goals."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-combines-automation-with-the-creative-abilities-o",
+      "subject": "Agentic AI combines automation with the creative abilities of a large language m",
+      "representative_claim": "Agentic AI combines automation with the creative abilities of a large language model (LLM).",
+      "all_claims": [
+        "Agentic AI combines automation with the creative abilities of a large language model (LLM)."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-systems-communicate-with-tools-through-orchestrat",
+      "subject": "Agentic AI systems communicate with tools through orchestration, using flows or ",
+      "representative_claim": "Agentic AI systems communicate with tools through orchestration, using flows or graphs.",
+      "all_claims": [
+        "Agentic AI systems communicate with tools through orchestration, using flows or graphs."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-can-adapt-its-strategy-in-real-time-based-on-new",
+      "subject": "Agentic AI can adapt its strategy in real time based on new or changing informat",
+      "representative_claim": "Agentic AI can adapt its strategy in real time based on new or changing information.",
+      "all_claims": [
+        "Agentic AI can adapt its strategy in real time based on new or changing information."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-workflows-can-move-forward-and-backward-allowing",
+      "subject": "Agentic AI workflows can move forward and backward, allowing backtracking and er",
+      "representative_claim": "Agentic AI workflows can move forward and backward, allowing backtracking and error correction.",
+      "all_claims": [
+        "Agentic AI workflows can move forward and backward, allowing backtracking and error correction."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-can-independently-manage-and-complete-tasks-often",
+      "subject": "Agentic AI can independently manage and complete tasks, often referred to as aut",
+      "representative_claim": "Agentic AI can independently manage and complete tasks, often referred to as autonomous AI.",
+      "all_claims": [
+        "Agentic AI can independently manage and complete tasks, often referred to as autonomous AI."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-possesses-a-chaining-ability-to-perform-a-sequenc",
+      "subject": "Agentic AI possesses a \u201cchaining\u201d ability to perform a sequence of actions from ",
+      "representative_claim": "Agentic AI possesses a \u201cchaining\u201d ability to perform a sequence of actions from a single request.",
+      "all_claims": [
+        "Agentic AI possesses a \u201cchaining\u201d ability to perform a sequence of actions from a single request."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "benefits-of-agentic-ai-include-increased-productivity-reduce",
+      "subject": "Benefits of agentic AI include increased productivity, reduced cost, improved de",
+      "representative_claim": "Benefits of agentic AI include increased productivity, reduced cost, improved decision\u2011making, and better user experience.",
+      "all_claims": [
+        "Benefits of agentic AI include increased productivity, reduced cost, improved decision\u2011making, and better user experience."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-can-process-massive-amounts-of-real-time-data-mor",
+      "subject": "Agentic AI can process massive amounts of real\u2011time data more than any human cou",
+      "representative_claim": "Agentic AI can process massive amounts of real\u2011time data more than any human could, enabling better predictions and strategies.",
+      "all_claims": [
+        "Agentic AI can process massive amounts of real\u2011time data more than any human could, enabling better predictions and strategies."
+      ],
+      "supporting_sources": [
+        "https://www.redhat.com/en/topics/ai/what-is-agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-enables-agents-to-act-autonomously-to-pursue-goal",
+      "subject": "Agentic AI enables agents to act autonomously to pursue goals and handle complex",
+      "representative_claim": "Agentic AI enables agents to act autonomously to pursue goals and handle complex, decision\u2011intensive workflows.",
+      "all_claims": [
+        "Agentic AI enables agents to act autonomously to pursue goals and handle complex, decision\u2011intensive workflows."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-reaches-enterprise-scale-through-boat-business-or",
+      "subject": "Agentic AI reaches enterprise scale through BOAT (Business Orchestration and Aut",
+      "representative_claim": "Agentic AI reaches enterprise scale through BOAT (Business Orchestration and Automation Technologies).",
+      "all_claims": [
+        "Agentic AI reaches enterprise scale through BOAT (Business Orchestration and Automation Technologies)."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "analysts-predict-agentic-ai-will-unlock-trillions-of-dollars",
+      "subject": "Analysts predict agentic AI will unlock trillions of dollars in global economic ",
+      "representative_claim": "Analysts predict agentic AI will unlock trillions of dollars in global economic value as adoption spreads.",
+      "all_claims": [
+        "Analysts predict agentic AI will unlock trillions of dollars in global economic value as adoption spreads."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "critical-capabilities-for-scalable-agentic-ai-include-orches",
+      "subject": "Critical capabilities for scalable agentic AI include orchestration frameworks, ",
+      "representative_claim": "Critical capabilities for scalable agentic AI include orchestration frameworks, contextual memory, dynamic tool integration, and NLP interfaces.",
+      "all_claims": [
+        "Critical capabilities for scalable agentic AI include orchestration frameworks, contextual memory, dynamic tool integration, and NLP interfaces."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-systems-operate-in-a-continuous-loop-of-perceptio",
+      "subject": "Agentic AI systems operate in a continuous loop of perception, planning, action,",
+      "representative_claim": "Agentic AI systems operate in a continuous loop of perception, planning, action, and learning.",
+      "all_claims": [
+        "Agentic AI systems operate in a continuous loop of perception, planning, action, and learning."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "agentic-ai-agents-maintain-short-and-long-term-memory-to-ref",
+      "subject": "Agentic AI agents maintain short\u2011 and long\u2011term memory to refine approaches and ",
+      "representative_claim": "Agentic AI agents maintain short\u2011 and long\u2011term memory to refine approaches and improve future decisions.",
+      "all_claims": [
+        "Agentic AI agents maintain short\u2011 and long\u2011term memory to refine approaches and improve future decisions."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "human-in-the-loop-controls-are-required-for-judgment-critica",
+      "subject": "Human\u2011in\u2011the\u2011loop controls are required for judgment\u2011critical steps in agentic A",
+      "representative_claim": "Human\u2011in\u2011the\u2011loop controls are required for judgment\u2011critical steps in agentic AI workflows.",
+      "all_claims": [
+        "Human\u2011in\u2011the\u2011loop controls are required for judgment\u2011critical steps in agentic AI workflows."
+      ],
+      "supporting_sources": [
+        "https://www.uipath.com/ai/agentic-ai"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "mindful-goal-setting-starts-by-asking-what-s-actually-happen",
+      "subject": "Mindful goal setting starts by asking \u201cWhat\u2019s actually happening right now?\u201d rat",
+      "representative_claim": "Mindful goal setting starts by asking \u201cWhat\u2019s actually happening right now?\u201d rather than \u201cWhat should I be doing differently?\u201d.",
+      "all_claims": [
+        "Mindful goal setting starts by asking \u201cWhat\u2019s actually happening right now?\u201d rather than \u201cWhat should I be doing differently?\u201d."
+      ],
+      "supporting_sources": [
+        "https://kkjpsych.com/mindful-intentional-goal-setting"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "mindfulness-involves-noticing-thoughts-emotions-body-sensati",
+      "subject": "Mindfulness involves noticing thoughts, emotions, body sensations, and patterns ",
+      "representative_claim": "Mindfulness involves noticing thoughts, emotions, body sensations, and patterns without judgment.",
+      "all_claims": [
+        "Mindfulness involves noticing thoughts, emotions, body sensations, and patterns without judgment."
+      ],
+      "supporting_sources": [
+        "https://kkjpsych.com/mindful-intentional-goal-setting"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "goals-set-without-self-awareness-often-stem-from-comparison",
+      "subject": "Goals set without self\u2011awareness often stem from comparison, guilt, or exhaustio",
+      "representative_claim": "Goals set without self\u2011awareness often stem from comparison, guilt, or exhaustion.",
+      "all_claims": [
+        "Goals set without self\u2011awareness often stem from comparison, guilt, or exhaustion."
+      ],
+      "supporting_sources": [
+        "https://kkjpsych.com/mindful-intentional-goal-setting"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "mindful-goal-setting-emphasizes-small-present-moment-steps-t",
+      "subject": "Mindful goal setting emphasizes small, present\u2011moment steps that meet individual",
+      "representative_claim": "Mindful goal setting emphasizes small, present\u2011moment steps that meet individuals where they are.",
+      "all_claims": [
+        "Mindful goal setting emphasizes small, present\u2011moment steps that meet individuals where they are."
+      ],
+      "supporting_sources": [
+        "https://kkjpsych.com/mindful-intentional-goal-setting"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "goal-setting-theory-was-first-formally-introduced-in-1990-by",
+      "subject": "Goal-setting theory was first formally introduced in 1990 by Gary Latham of the ",
+      "representative_claim": "Goal-setting theory was first formally introduced in 1990 by Gary Latham of the University of Toronto and Edwin Locke of the University of Maryland.",
+      "all_claims": [
+        "Goal-setting theory was first formally introduced in 1990 by Gary Latham of the University of Toronto and Edwin Locke of the University of Maryland."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-s-m-a-r-t-model-predates-goal-setting-theory-having-been",
+      "subject": "The S.M.A.R.T model predates Goal-setting theory, having been introduced by Dora",
+      "representative_claim": "The S.M.A.R.T model predates Goal-setting theory, having been introduced by Doran, Miller, and Cunninghan in a 1981 article titled \u201cThere\u2019s a S.M.A.R.T. way to write management goals and objectives.\u201d",
+      "all_claims": [
+        "The S.M.A.R.T model predates Goal-setting theory, having been introduced by Doran, Miller, and Cunninghan in a 1981 article titled \u201cThere\u2019s a S.M.A.R.T. way to write management goals and objectives.\u201d"
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "specific-and-difficult-but-not-too-difficult-goals-are-more",
+      "subject": "Specific and difficult (but not too difficult) goals are more helpful than vague",
+      "representative_claim": "Specific and difficult (but not too difficult) goals are more helpful than vague \u201cDo your best!\u201d goals in improving performance.",
+      "all_claims": [
+        "Specific and difficult (but not too difficult) goals are more helpful than vague \u201cDo your best!\u201d goals in improving performance."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "goal-setting-provides-both-a-target-to-work-towards-and-a-st",
+      "subject": "Goal-setting provides both a target to work towards and a standard by which to e",
+      "representative_claim": "Goal-setting provides both a target to work towards and a standard by which to evaluate performance.",
+      "all_claims": [
+        "Goal-setting provides both a target to work towards and a standard by which to evaluate performance."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "goal-setting-theory-identifies-four-mechanisms-by-which-goal",
+      "subject": "Goal-setting theory identifies four mechanisms by which goals enhance performanc",
+      "representative_claim": "Goal-setting theory identifies four mechanisms by which goals enhance performance: focusing attention (direction), regulating time (duration), regulating effort (intensity), and providing feedback and training in self-regulation.",
+      "all_claims": [
+        "Goal-setting theory identifies four mechanisms by which goals enhance performance: focusing attention (direction), regulating time (duration), regulating effort (intensity), and providing feedback and training in self-regulation."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "moderators-of-goal-setting-effectiveness-include-an-individu",
+      "subject": "Moderators of goal-setting effectiveness include an individual\u2019s skill or abilit",
+      "representative_claim": "Moderators of goal-setting effectiveness include an individual\u2019s skill or ability, self-efficacy, anticipated satisfaction (valence), and perceived instrumentality.",
+      "all_claims": [
+        "Moderators of goal-setting effectiveness include an individual\u2019s skill or ability, self-efficacy, anticipated satisfaction (valence), and perceived instrumentality."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "research-consistently-shows-that-individuals-must-be-committ",
+      "subject": "Research consistently shows that individuals must be committed to achieving a go",
+      "representative_claim": "Research consistently shows that individuals must be committed to achieving a goal for the goal to be an effective tool.",
+      "all_claims": [
+        "Research consistently shows that individuals must be committed to achieving a goal for the goal to be an effective tool."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "goal-setting-theory-explains-how-goal-attributes-and-moderat",
+      "subject": "Goal-setting theory explains how goal attributes and moderators interact to impa",
+      "representative_claim": "Goal-setting theory explains how goal attributes and moderators interact to impact human performance.",
+      "all_claims": [
+        "Goal-setting theory explains how goal attributes and moderators interact to impact human performance.",
+        "Goal-setting theory posits that goals are strongly associated with human performance."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-decision-lab-s-content-creator-brett-crowley-previously",
+      "subject": "The Decision Lab\u2019s content creator Brett Crowley previously created content for ",
+      "representative_claim": "The Decision Lab\u2019s content creator Brett Crowley previously created content for The Decision Lab and continues to provide valuable insights.",
+      "all_claims": [
+        "The Decision Lab\u2019s content creator Brett Crowley previously created content for The Decision Lab and continues to provide valuable insights."
+      ],
+      "supporting_sources": [
+        "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "monroe-et-al-2015-found-that-low-level-behaviors-are-perceiv",
+      "subject": "Monroe et al. (2015) found that low-level behaviors are perceived as intentional",
+      "representative_claim": "Monroe et al. (2015) found that low-level behaviors are perceived as intentional regardless of mental state information, supporting an intentionality bias.",
+      "all_claims": [
+        "Monroe et al. (2015) found that low-level behaviors are perceived as intentional regardless of mental state information, supporting an intentionality bias."
+      ],
+      "supporting_sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "high-level-behaviors-intentionality-judgments-vary-depending",
+      "subject": "High-level behaviors\u2019 intentionality judgments vary depending on social context ",
+      "representative_claim": "High-level behaviors\u2019 intentionality judgments vary depending on social context and mental states, supporting a systematic view of intentionality.",
+      "all_claims": [
+        "High-level behaviors\u2019 intentionality judgments vary depending on social context and mental states, supporting a systematic view of intentionality."
+      ],
+      "supporting_sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-study-by-monroe-et-al-2015-involved-five-experiments-to",
+      "subject": "The study by Monroe et al. (2015) involved five experiments to support the disti",
+      "representative_claim": "The study by Monroe et al. (2015) involved five experiments to support the distinction between low-level and high-level intentionality judgments.",
+      "all_claims": [
+        "The study by Monroe et al. (2015) involved five experiments to support the distinction between low-level and high-level intentionality judgments."
+      ],
+      "supporting_sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "intentionality-judgments-are-influenced-by-the-agent-s-belie",
+      "subject": "Intentionality judgments are influenced by the agent\u2019s beliefs and desires, as p",
+      "representative_claim": "Intentionality judgments are influenced by the agent\u2019s beliefs and desires, as part of a folk concept comprising five distinct criteria.",
+      "all_claims": [
+        "Intentionality judgments are influenced by the agent\u2019s beliefs and desires, as part of a folk concept comprising five distinct criteria."
+      ],
+      "supporting_sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-authors-declared-no-competing-interests-and-no-funding-s",
+      "subject": "The authors declared no competing interests and no funding support for the study",
+      "representative_claim": "The authors declared no competing interests and no funding support for the study.",
+      "all_claims": [
+        "The authors declared no competing interests and no funding support for the study."
+      ],
+      "supporting_sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "the-study-was-accepted-on-february-3-2015-and-published-on-m",
+      "subject": "The study was accepted on February 3, 2015 and published on March 17, 2015.",
+      "representative_claim": "The study was accepted on February 3, 2015 and published on March 17, 2015.",
+      "all_claims": [
+        "The study was accepted on February 3, 2015 and published on March 17, 2015."
+      ],
+      "supporting_sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "autonomous-decision-making-is-a-capability-in-ai-systems-tha",
+      "subject": "Autonomous Decision Making is a capability in AI systems that allows robots or d",
+      "representative_claim": "Autonomous Decision Making is a capability in AI systems that allows robots or drones to make decisions without human input, based on real-time data and predefined rules.",
+      "all_claims": [
+        "Autonomous Decision Making is a capability in AI systems that allows robots or drones to make decisions without human input, based on real-time data and predefined rules."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "real-time-data-processing-enables-ai-systems-to-analyze-and",
+      "subject": "Real-time data processing enables AI systems to analyze and react to data instan",
+      "representative_claim": "Real-time data processing enables AI systems to analyze and react to data instantly, allowing for immediate decision-making.",
+      "all_claims": [
+        "Real-time data processing enables AI systems to analyze and react to data instantly, allowing for immediate decision-making."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "predefined-rules-or-algorithms-guide-how-an-ai-system-should",
+      "subject": "Predefined rules or algorithms guide how an AI system should respond to various ",
+      "representative_claim": "Predefined rules or algorithms guide how an AI system should respond to various situations or stimuli.",
+      "all_claims": [
+        "Predefined rules or algorithms guide how an AI system should respond to various situations or stimuli."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "learning-and-adaptation-allow-ai-systems-to-improve-decision",
+      "subject": "Learning and adaptation allow AI systems to improve decision-making over time th",
+      "representative_claim": "Learning and adaptation allow AI systems to improve decision-making over time through machine learning techniques that refine algorithms based on past experiences.",
+      "all_claims": [
+        "Learning and adaptation allow AI systems to improve decision-making over time through machine learning techniques that refine algorithms based on past experiences."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "autonomy-levels-range-from-basic-automation-where-human-inpu",
+      "subject": "Autonomy levels range from basic automation, where human input is still required",
+      "representative_claim": "Autonomy levels range from basic automation, where human input is still required, to full autonomy, where no human interaction is necessary.",
+      "all_claims": [
+        "Autonomy levels range from basic automation, where human input is still required, to full autonomy, where no human interaction is necessary."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "applications-of-autonomous-decision-making-include-autonomou",
+      "subject": "Applications of Autonomous Decision Making include autonomous vehicles, delivery",
+      "representative_claim": "Applications of Autonomous Decision Making include autonomous vehicles, delivery drones, industrial robotics, and search and rescue operations.",
+      "all_claims": [
+        "Applications of Autonomous Decision Making include autonomous vehicles, delivery drones, industrial robotics, and search and rescue operations."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "safety-and-reliability-are-significant-challenges-for-autono",
+      "subject": "Safety and reliability are significant challenges for Autonomous Decision Making",
+      "representative_claim": "Safety and reliability are significant challenges for Autonomous Decision Making, especially in life-or-death situations.",
+      "all_claims": [
+        "Safety and reliability are significant challenges for Autonomous Decision Making, especially in life-or-death situations."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "ethical-implications-such-as-biased-or-harmful-decisions-rai",
+      "subject": "Ethical implications, such as biased or harmful decisions, raise questions about",
+      "representative_claim": "Ethical implications, such as biased or harmful decisions, raise questions about accountability and governance in Autonomous Decision Making.",
+      "all_claims": [
+        "Ethical implications, such as biased or harmful decisions, raise questions about accountability and governance in Autonomous Decision Making."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "complex-environments-pose-a-challenge-because-predefined-rul",
+      "subject": "Complex environments pose a challenge because predefined rules may not cover all",
+      "representative_claim": "Complex environments pose a challenge because predefined rules may not cover all eventualities for autonomous systems.",
+      "all_claims": [
+        "Complex environments pose a challenge because predefined rules may not cover all eventualities for autonomous systems."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "data-privacy-is-a-concern-in-autonomous-decision-making-due",
+      "subject": "Data privacy is a concern in Autonomous Decision Making due to the collection an",
+      "representative_claim": "Data privacy is a concern in Autonomous Decision Making due to the collection and processing of real-time data.",
+      "all_claims": [
+        "Data privacy is a concern in Autonomous Decision Making due to the collection and processing of real-time data."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    },
+    {
+      "cluster_id": "future-trends-in-autonomous-decision-making-include-enhanced",
+      "subject": "Future trends in Autonomous Decision Making include enhanced neural networks, co",
+      "representative_claim": "Future trends in Autonomous Decision Making include enhanced neural networks, collaborative AI, ethical AI development, and regulatory frameworks.",
+      "all_claims": [
+        "Future trends in Autonomous Decision Making include enhanced neural networks, collaborative AI, ethical AI development, and regulatory frameworks."
+      ],
+      "supporting_sources": [
+        "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "has_contradiction": false,
+      "avg_confidence": 60,
+      "evidence_strength": 65.0,
+      "claim_type": "fact"
+    }
+  ],
+  "total_clusters": 115,
+  "high_strength_clusters": 115,
+  "contradicted_clusters": 1,
+  "total_claims_processed": 117,
+  "total_sources_processed": 15
+}

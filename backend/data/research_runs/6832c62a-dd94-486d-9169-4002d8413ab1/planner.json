@@ -1,0 +1,10 @@
+{
+  "research_goal": "Investigate the state-of-the-art methods, challenges, and applications of Retrieval-Augmented Generation (RAG) for improving large language model performance.",
+  "tasks": [
+    "Conduct a literature review of recent (2022\u20112024) papers on RAG architectures, focusing on retrieval mechanisms, indexing strategies, and integration with LLMs.",
+    "Compare open-source RAG frameworks (e.g., LangChain, Haystack, LlamaIndex) by setting up benchmark pipelines and evaluating retrieval latency, relevance, and generation quality on standard datasets.",
+    "Design and run experiments to assess the impact of different knowledge sources (structured databases, web corpora, domain\u2011specific documents) on RAG output accuracy and factuality.",
+    "Identify and analyze common failure modes (e.g., hallucination, outdated information, retrieval bias) and prototype mitigation techniques such as re\u2011ranking, query expansion, and post\u2011generation verification.",
+    "Synthesize findings into a technical report outlining best practices, open challenges, and recommendations for deploying RAG in real\u2011world applications."
+  ]
+}

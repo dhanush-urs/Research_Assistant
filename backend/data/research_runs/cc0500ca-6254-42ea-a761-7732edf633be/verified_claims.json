@@ -1,0 +1,1233 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "the-terahertz-thz-band-spans-frequencies-from-0-1-to-10-thz",
+      "claim": "The terahertz (THz) band spans frequencies from 0.1 to 10 THz.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255358"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "thz-technology-is-considered-a-promising-candidate-for-futur",
+      "claim": "THz technology is considered a promising candidate for future 6G and beyond wireless communication networks.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255358"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "5g-networks-significantly-improved-data-throughput-latency-n",
+      "claim": "5G networks significantly improved data throughput, latency, network dependability, energy efficiency, and ultra\u2011massive connectivity compared with previous generations.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255358"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "1g-cellular-technology-introduced-in-the-1980s-was-analog-ba",
+      "claim": "1G cellular technology, introduced in the 1980s, was analog\u2011based, offered only basic voice communication, and used frequency\u2011division multiple access (FDMA).",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255358"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "2g-announced-in-the-1990s-added-voice-calls-and-basic-data-s",
+      "claim": "2G, announced in the 1990s, added voice calls and basic data services such as text messaging.",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255358"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "3g-launched-in-the-2000s-provided-high-speed-data-services-l",
+      "claim": "3G, launched in the 2000s, provided high\u2011speed data services like web browsing and employed code\u2011division multiple access (CDMA).",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10255358"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "6g-networks-are-expected-to-be-offered-to-industrial-users-w",
+      "claim": "6G networks are expected to be offered to industrial users within ten years.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2206.00868v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "6g-will-rely-heavily-on-terahertz-based-wireless-links-to-sa",
+      "claim": "6G will rely heavily on terahertz\u2011based wireless links to satisfy massive future data traffic demands.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2206.00868v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "key-enabling-technologies-for-6g-include-software-defined-ne",
+      "claim": "Key enabling technologies for 6G include software\u2011defined networking (SDN), network functions virtualization (NFV), cloud/fog computing, and artificial intelligence (AI).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2206.00868v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "potential-6g-use-cases-highlighted-in-the-survey-are-virtual",
+      "claim": "Potential 6G use cases highlighted in the survey are virtual reality, smart healthcare, and Industry\u202f5.0.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2206.00868v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "quantum-technologies-are-identified-as-critical-enablers-for",
+      "claim": "Quantum technologies are identified as critical enablers for overcoming limits of classical computing and cryptography in 6G networks.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2504.17133v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "quantum-key-distribution-qkd-quantum-secure-direct-communica",
+      "claim": "Quantum Key Distribution (QKD), Quantum Secure Direct Communication (QSDC), and quantum\u2011resistant algorithms are highlighted as quantum security solutions for 6G.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2504.17133v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "quantum-technologies-can-enhance-6g-radio-access-networks-ra",
+      "claim": "Quantum technologies can enhance 6G Radio Access Networks (RAN), core and edge network optimization, and overall security.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2504.17133v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "energy-aware-6g-design-must-address-increased-overhead-from",
+      "claim": "Energy\u2011aware 6G design must address increased overhead from gathering and exposing energy\u2011related information and user consent management.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.11289"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "key-research-topics-for-energy-aware-6g-include-energy-harve",
+      "claim": "Key research topics for energy\u2011aware 6G include energy harvesting, energy models/parameters, classification of energy\u2011aware services, and AI/ML\u2011based optimization.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.11289"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "standardization-efforts-related-to-energy-aware-6g-are-ongoi",
+      "claim": "Standardization efforts related to energy\u2011aware 6G are ongoing in 3GPP, ITU, and IEEE.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.11289"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "the-monte-carlo-based-thz-channel-simulator-models-propagati",
+      "claim": "The Monte Carlo\u2011based THz channel simulator models propagation at 0.3\u202fTHz and includes free\u2011space path loss, molecular absorption, log\u2011normal shadowing, and Rician multipath fading.",
+      "supporting_sources": [
+        "https://wiredwhite.com/thz-6g-channel-modeling-molecular-absorption-beamforming"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74
+    },
+    {
+      "claim_id": "the-simulator-also-accounts-for-directional-beamforming-effe",
+      "claim": "The simulator also accounts for directional beamforming effects and antenna misalignment to reflect practical 6G transceiver deployments.",
+      "supporting_sources": [
+        "https://wiredwhite.com/thz-6g-channel-modeling-molecular-absorption-beamforming"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74
+    },
+    {
+      "claim_id": "thz-communications-operate-in-the-0-1-10-thz-range-and-can-p",
+      "claim": "THz communications operate in the 0.1\u201310\u202fTHz range and can provide data rates far beyond those achievable with millimeter\u2011wave technologies.",
+      "supporting_sources": [
+        "https://wiredwhite.com/thz-6g-channel-modeling-molecular-absorption-beamforming"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74
+    },
+    {
+      "claim_id": "numerical-results-from-the-simulator-show-severe-attenuation",
+      "claim": "Numerical results from the simulator show severe attenuation and high variability in THz channels, affecting path loss, received power, and SNR distributions.",
+      "supporting_sources": [
+        "https://wiredwhite.com/thz-6g-channel-modeling-molecular-absorption-beamforming"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74
+    },
+    {
+      "claim_id": "6g-is-the-successor-to-5g-cellular-technology",
+      "claim": "6G is the successor to 5G cellular technology",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-is-expected-to-be-globally-available-by-around-2030",
+      "claim": "6G is expected to be globally available by around 2030",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-networks-will-use-higher-frequencies-than-5g-networks",
+      "claim": "6G networks will use higher frequencies than 5G networks",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-will-provide-substantially-higher-capacity-and-much-lower",
+      "claim": "6G will provide substantially higher capacity and much lower latency than 5G",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-aims-to-support-communications-with-one-microsecond-laten",
+      "claim": "6G aims to support communications with one\u2011microsecond latency",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "one-microsecond-latency-is-1-000-times-faster-than-one-milli",
+      "claim": "One\u2011microsecond latency is 1,000 times faster than one millisecond throughput",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-technology-market-is-expected-to-improve-imaging-presence",
+      "claim": "6G technology market is expected to improve imaging, presence technology, and location awareness",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-computational-infrastructure-will-automatically-identify",
+      "claim": "6G computational infrastructure will automatically identify optimal computing location using AI",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-will-be-based-on-3gpp-standards",
+      "claim": "6G will be based on 3GPP standards",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "industry-specifications-for-6g-enabled-network-products-rema",
+      "claim": "Industry specifications for 6G\u2011enabled network products remain years away",
+      "supporting_sources": [
+        "https://www.techtarget.com/searchnetworking/definition/6G"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-physical-layer-phy-protocol-governs-fundamental-transmis",
+      "claim": "The physical layer (PHY) protocol governs fundamental transmission and reception of data in 6G",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/6G/6G_Research_Phy.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "phy-layer-challenges-directly-impact-performance-efficiency",
+      "claim": "PHY layer challenges directly impact performance, efficiency, and feasibility of 6G networks",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/6G/6G_Research_Phy.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "phy-layer-challenges-aim-to-deliver-unprecedented-speeds-ult",
+      "claim": "PHY layer challenges aim to deliver unprecedented speeds, ultra\u2011low latency, and massive connectivity",
+      "supporting_sources": [
+        "https://www.sharetechnote.com/html/6G/6G_Research_Phy.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "terahertz-thz-band-spans-0-1-10-thz",
+      "claim": "Terahertz (THz) band spans 0.1\u201310 THz",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/terahertz-sensing-communication"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "thz-enables-ultra-high-user-data-rates-in-the-order-of-terab",
+      "claim": "THz enables ultra\u2011high user data rates in the order of terabits per second (Tbit/s)",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/terahertz-sensing-communication"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "thz-imaging-resolution-is-equivalent-to-optics-about-100-mic",
+      "claim": "THz imaging resolution is equivalent to optics, about 100 microns",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/terahertz-sensing-communication"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "thz-photons-are-low-energy-1-thz-4-mev-and-not-harmful-to-pe",
+      "claim": "THz photons are low energy (1 THz \u2248 4\u202fmeV) and not harmful to people",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/terahertz-sensing-communication"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "statistical-channel-modeling-is-widely-used-in-mobile-commun",
+      "claim": "Statistical channel modeling is widely used in mobile communication standards such as the 3GPP standard channel model",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/terahertz-sensing-communication"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-terahertz-band-has-been-identified-as-the-most-promising",
+      "claim": "The Terahertz band has been identified as the most promising to address spectrum scarcity and capacity limitations for 6G",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/channel-modeling-and-signal-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "millimetre-wave-communications-have-been-officially-adopted",
+      "claim": "Millimetre\u2011wave communications have been officially adopted in recent 5G cellular systems",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/channel-modeling-and-signal-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "channel-modeling-and-signal-processing-for-terahertz-communi",
+      "claim": "Channel modeling and signal processing for Terahertz communications is a call for papers topic for 2023",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/channel-modeling-and-signal-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "terahertz-band-communication-is-envisioned-to-satisfy-the-de",
+      "claim": "Terahertz band communication is envisioned to satisfy the demand for wireless Terabit\u2011per\u2011second links",
+      "supporting_sources": [
+        "https://link.springer.com/rwe/10.1007/978-3-319-78262-1_228"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "thz-band-communication-aims-to-alleviate-spectrum-scarcity",
+      "claim": "THz band communication aims to alleviate spectrum scarcity",
+      "supporting_sources": [
+        "https://link.springer.com/rwe/10.1007/978-3-319-78262-1_228"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-chapter-references-multiple-studies-on-millimeter-wave-a",
+      "claim": "The chapter references multiple studies on millimeter\u2011wave and terahertz channel modeling",
+      "supporting_sources": [
+        "https://link.springer.com/rwe/10.1007/978-3-319-78262-1_228"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "intelligent-reflecting-surfaces-irs-can-proactively-address",
+      "claim": "Intelligent Reflecting Surfaces (IRS) can proactively address security concerns in 6G networks.",
+      "supporting_sources": [
+        "https://cci-cvn.org/intelligent-reflecting-surfaces-a-game-changer-for-6g-and-beyond"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "irs-can-create-a-more-robust-reliable-and-secure-network-inf",
+      "claim": "IRS can create a more robust, reliable, and secure network infrastructure for the 6G era and beyond.",
+      "supporting_sources": [
+        "https://cci-cvn.org/intelligent-reflecting-surfaces-a-game-changer-for-6g-and-beyond"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-upcoming-6g-wireless-communication-aims-to-deliver-extre",
+      "claim": "The upcoming 6G wireless communication aims to deliver extremely fast networks.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/irs-intelligent-reflecting-surface-in-6g/32364"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-aims-to-provide-minimal-delays-in-wireless-communication",
+      "claim": "6G aims to provide minimal delays in wireless communication.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/irs-intelligent-reflecting-surface-in-6g/32364"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-will-enable-seamless-connectivity-everywhere",
+      "claim": "6G will enable seamless connectivity everywhere.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/irs-intelligent-reflecting-surface-in-6g/32364"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-will-support-smart-integration-of-devices",
+      "claim": "6G will support smart integration of devices.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/irs-intelligent-reflecting-surface-in-6g/32364"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "increasing-the-size-of-an-irs-increases-received-power-snr-a",
+      "claim": "Increasing the size of an IRS increases received power, SNR, and spectral efficiency in a 6G system.",
+      "supporting_sources": [
+        "https://www.nature.com/articles/s41598-025-03468-9"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "increasing-the-ap-irs-horizontal-distance-decreases-received",
+      "claim": "Increasing the AP-IRS horizontal distance decreases received power, SNR, and spectral efficiency.",
+      "supporting_sources": [
+        "https://www.nature.com/articles/s41598-025-03468-9"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "irs-can-be-used-to-improve-spectral-efficiency-in-6g-wireles",
+      "claim": "IRS can be used to improve spectral efficiency in 6G wireless communication.",
+      "supporting_sources": [
+        "https://www.nature.com/articles/s41598-025-03468-9"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-special-issue-on-ai-native-ran-aims-to-explore-new-ai-dr",
+      "claim": "The Special Issue on AI-native RAN aims to explore new AI-driven approaches to enhance RAN capabilities in 5G-Advanced and beyond.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/ai-native-radio-access-network"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-special-issue-provides-a-comprehensive-overview-of-the-l",
+      "claim": "The Special Issue provides a comprehensive overview of the latest research, innovations, and future directions in AI-native RAN.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/ai-native-radio-access-network"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-guest-editor-received-the-ieee-comsoc-asia-pacific-outst",
+      "claim": "The guest editor received the IEEE ComSoc Asia\u2013Pacific Outstanding Young Researcher Award in 2023.",
+      "supporting_sources": [
+        "https://www.nature.com/collections/jabgadbjig/guest-editors"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "integrated-sensing-and-communication-isac-is-based-on-the-re",
+      "claim": "Integrated sensing and communication (ISAC) is based on the requirements of 6G for environmental sensing.",
+      "supporting_sources": [
+        "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/integrated-sensing-and-communication-isac/integrated-sensing-and-communication-isac_257028.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "isac-has-emerged-as-an-important-technology-candidate-in-the",
+      "claim": "ISAC has emerged as an important technology candidate in the mobile industry.",
+      "supporting_sources": [
+        "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/integrated-sensing-and-communication-isac/integrated-sensing-and-communication-isac_257028.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "huawei-s-6g-research-team-includes-authors-alireza-bayesteh",
+      "claim": "Huawei\u2019s 6G research team includes authors Alireza Bayesteh, Jia He, Yan Chen, Peiying Zhu, Jianglei Ma, Ahmed Wagdy Shaban, Ziming Yu, Yunhao Zhang, Zhi Zhou, and Guangjian Wang.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3gpp-has-initiated-preliminary-studies-on-isac-use-cases-and",
+      "claim": "3GPP has initiated preliminary studies on ISAC use cases and potential requirements using the 5G advanced air interface.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "future-6g-isac-systems-will-be-fully-integrated-and-will-not",
+      "claim": "Future 6G ISAC systems will be fully integrated and will not be constrained by the limitations of the current 5G system.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sensing-use-cases-for-future-6g-isac-systems-will-include-ul",
+      "claim": "Sensing use cases for future 6G ISAC systems will include ultra\u2011high accuracy localization and tracking.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sensing-use-cases-will-also-include-simultaneous-imaging-map",
+      "claim": "Sensing use cases will also include simultaneous imaging, mapping, and localization.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sensing-use-cases-will-include-augmented-human-sensing-gestu",
+      "claim": "Sensing use cases will include augmented human sensing, gesture and activity recognition.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "general-sensing-beyond-positioning-will-become-a-new-functio",
+      "claim": "General sensing, beyond positioning, will become a new function integrated into the 6G mobile communication system.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "wireless-sensing-has-historically-been-a-separate-technology",
+      "claim": "Wireless sensing has historically been a separate technology developed in parallel with mobile communication systems.",
+      "supporting_sources": [
+        "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "sustainability-is-an-essential-requirement-for-all-imt-2030",
+      "claim": "Sustainability is an essential requirement for all IMT 2030 systems.",
+      "supporting_sources": [
+        "https://www.interdigital.com/post/understanding-integrated-sensing-and-communications-benefits-and-challenges"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "energy-efficiency-is-a-key-value-and-performance-indicator-f",
+      "claim": "Energy efficiency is a key value and performance indicator for ISAC.",
+      "supporting_sources": [
+        "https://www.interdigital.com/post/understanding-integrated-sensing-and-communications-benefits-and-challenges"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "nearly-69-of-all-internet-traffic-is-accounted-for-by-global",
+      "claim": "Nearly 69% of all internet traffic is accounted for by global video consumption.",
+      "supporting_sources": [
+        "https://www.interdigital.com/post/understanding-integrated-sensing-and-communications-benefits-and-challenges"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "emerging-6g-and-future-wireless-systems-require-new-approach",
+      "claim": "Emerging 6G and future wireless systems require new approaches to support massive connectivity, ultra\u2011low latency, and enhanced security.",
+      "supporting_sources": [
+        "https://www.frontiersin.org/research-topics/81071/quantum-networking-and-quantum-enhanced-communication-for-6g-and-future-wireless-systems"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "pqc-and-quantum-communication-technologies-are-critical-to-p",
+      "claim": "PQC and quantum communication technologies are critical to protecting the integrity, confidentiality, and availability of 6G data and services.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-networks-are-expected-to-support-a-wide-range-of-resource",
+      "claim": "6G networks are expected to support a wide range of resource\u2011constrained devices and energy\u2011intensive applications.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-special-issue-focuses-on-the-intersection-of-pqc-quantum",
+      "claim": "The Special Issue focuses on the intersection of PQC, quantum communication, and standardization within the context of 6G.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "quantum-key-distribution-qkd-is-a-key-component-discussed-fo",
+      "claim": "Quantum Key Distribution (QKD) is a key component discussed for 6G networks.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "energy-efficient-pqc-is-a-research-area-highlighted-for-6g",
+      "claim": "Energy\u2011efficient PQC is a research area highlighted for 6G.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "quantum-cryptography-for-edge-and-fog-computing-is-identifie",
+      "claim": "Quantum cryptography for edge and fog computing is identified as a use case for 6G.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "distributed-mimo-d-mimo-and-cell-free-massive-mimo-cf-mmimo",
+      "claim": "Distributed MIMO (D-MIMO) and Cell-Free massive MIMO (CF-mMIMO) can significantly improve capacity and coverage in dense urban environments for 5G+ and 6G networks.",
+      "supporting_sources": [
+        "https://pepr-futurenetworks.fr/en/2025/03/10/communication-systems-based-on-distributed-mimo-and-cell-free-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "cf-mmimo-can-optimize-vehicle-to-everything-v2x-communicatio",
+      "claim": "CF-mMIMO can optimize Vehicle\u2011to\u2011Everything (V2X) communications to enhance coordination and safety of autonomous vehicles.",
+      "supporting_sources": [
+        "https://pepr-futurenetworks.fr/en/2025/03/10/communication-systems-based-on-distributed-mimo-and-cell-free-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "research-projects-such-as-pepr-nf-perseus-are-investigating",
+      "claim": "Research projects such as PEPR NF\u2011PERSEUS are investigating the integration of reconfigurable intelligent surfaces (RIS) with D\u2011MIMO and CF\u2011mMIMO architectures for future 6G networks.",
+      "supporting_sources": [
+        "https://pepr-futurenetworks.fr/en/2025/03/10/communication-systems-based-on-distributed-mimo-and-cell-free-massive-mimo"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-number-of-published-articles-on-cell-free-massive-mimo-s",
+      "claim": "The number of published articles on cell\u2011free massive MIMO systems and techniques has been tracked annually across all publications.",
+      "supporting_sources": [
+        "https://www.nature.com/nature-index/topics/l4/cell-free-massive-mimo-systems-and-techniques"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "cell-free-massive-mimo-is-a-practical-scalable-version-of-ne",
+      "claim": "Cell\u2011Free massive MIMO is a practical, scalable version of network MIMO (cooperative multipoint joint processing).",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/what-is-the-difference-between-mimo-massive-mimo-and-cell-free-massive-mimo/16032"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "cell-free-massive-mimo-differs-from-distributed-massive-mimo",
+      "claim": "Cell\u2011Free massive MIMO differs from distributed massive MIMO.",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/what-is-the-difference-between-mimo-massive-mimo-and-cell-free-massive-mimo/16032"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "for-remote-control-of-process-automation-urllc-requires-a-re",
+      "claim": "For remote control of process automation, URLLC requires a reliability of 99.9999% (six nines).",
+      "supporting_sources": [
+        "https://www.3gpp.org/technologies/urlcc-2022"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "urllc-targets-a-user-experienced-data-rate-up-to-100-mbps-an",
+      "claim": "URLLC targets a user\u2011experienced data rate up to 100\u202fMbps and an end\u2011to\u2011end latency of 50\u202fms.",
+      "supporting_sources": [
+        "https://www.3gpp.org/technologies/urlcc-2022"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "prior-to-release-14-early-2014-5g-reliability-and-latency-we",
+      "claim": "Prior to Release\u202f14 (early 2014), 5G reliability and latency were treated independently, but Release\u202f14 began addressing them jointly.",
+      "supporting_sources": [
+        "https://www.3gpp.org/technologies/urlcc-2022"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "goal-oriented-semantic-communication-aims-to-transmit-only-t",
+      "claim": "Goal\u2011oriented semantic communication aims to transmit only the most significant fraction of information, reducing energy and channel resource consumption without sacrificing effectiveness.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-network/cfp/goal-oriented-semantic-communication-and-networking"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-paradigm-shift-toward-6g-includes-leveraging-iot-cyber-p",
+      "claim": "The paradigm shift toward 6G includes leveraging IoT, cyber\u2011physical systems, edge computing, and AI/ML within goal\u2011oriented semantic communication frameworks.",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-network/cfp/goal-oriented-semantic-communication-and-networking"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-paper-a-survey-on-goal-oriented-semantic-communication-w",
+      "claim": "The paper \"A Survey on Goal-Oriented Semantic Communication\" was published in IEEE Access in 2024, volume 12, pages 51223\u201151274, with DOI 10.1109/ACCESS.2024.3381967.",
+      "supporting_sources": [
+        "https://espace2.etsmtl.ca/id/eprint/28578/1/Kaddoum-G-2024-28578.pdf"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "goal-oriented-semantic-communication-semcom-is-identified-as",
+      "claim": "Goal\u2011oriented semantic communication (SemCom) is identified as a research area focusing on techniques, challenges, and future directions for 6G networks.",
+      "supporting_sources": [
+        "https://espace2.etsmtl.ca/id/eprint/28578/1/Kaddoum-G-2024-28578.pdf"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-survey-highlights-that-goal-oriented-semcom-aims-to-tran",
+      "claim": "The survey highlights that goal\u2011oriented SemCom aims to transmit only the information necessary to achieve a specific communication goal, rather than raw data.",
+      "supporting_sources": [
+        "https://espace2.etsmtl.ca/id/eprint/28578/1/Kaddoum-G-2024-28578.pdf"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "6g-networks-are-expected-to-incorporate-goal-oriented-semant",
+      "claim": "6G networks are expected to incorporate goal\u2011oriented semantic communication as a core component to improve efficiency.",
+      "supporting_sources": [
+        "https://espace2.etsmtl.ca/id/eprint/28578/1/Kaddoum-G-2024-28578.pdf"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "energy-saving-architecture-for-6g-targets-a-power-reduction",
+      "claim": "Energy\u2011saving architecture for 6G targets a power reduction of 30\u202f% or more compared with 5G networks.",
+      "supporting_sources": [
+        "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-nr-introduced-the-rrc-inactive-state-as-a-low-power-mode",
+      "claim": "5G NR introduced the RRC_INACTIVE state as a low\u2011power mode to improve user equipment (UE) power efficiency.",
+      "supporting_sources": [
+        "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "5g-nr-supports-both-short-and-long-discontinuous-reception-d",
+      "claim": "5G NR supports both short and long Discontinuous Reception (DRX) cycles to balance latency and energy efficiency.",
+      "supporting_sources": [
+        "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "on-demand-sib1-od-sib1-transmission-was-introduced-in-later",
+      "claim": "On\u2011Demand SIB1 (OD\u2011SIB1) transmission was introduced in later releases of 5G to further strengthen energy\u2011saving capabilities.",
+      "supporting_sources": [
+        "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "federated-learning-fl-removes-the-need-to-transmit-sensitive",
+      "claim": "Federated Learning (FL) removes the need to transmit sensitive data to a centralized server by distributing model training to edge devices.",
+      "supporting_sources": [
+        "https://deepscienceresearch.com/dsr/catalog/book/4/chapter/38"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "integrating-blockchain-with-federated-learning-can-improve-s",
+      "claim": "Integrating blockchain with federated learning can improve security and auditability in distributed AI systems.",
+      "supporting_sources": [
+        "https://deepscienceresearch.com/dsr/catalog/book/4/chapter/38"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "blockchain-based-incentive-mechanisms-can-promote-user-parti",
+      "claim": "Blockchain\u2011based incentive mechanisms can promote user participation in federated learning while preserving data privacy.",
+      "supporting_sources": [
+        "https://deepscienceresearch.com/dsr/catalog/book/4/chapter/38"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "a-preprint-related-to-federated-learning-was-posted-on-arxiv",
+      "claim": "A preprint related to federated learning was posted on arXiv with identifier arXiv:1902.01046.",
+      "supporting_sources": [
+        "https://www.comet.com/site/blog/the-magical-world-of-edge-ai-and-federated-learning-unleashing-the-power-of-smart-devices-and-protecting-data-privacy"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "the-increased-demand-for-internet-of-things-iot-applications",
+      "claim": "The increased demand for Internet of Things (IoT) applications is expected to facilitate the introduction of 5G networks.",
+      "supporting_sources": [
+        "https://www.xenonstack.com/blog/edge-ai-vs-federated-learning"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "our-projects-have-ranged-in-size-from-a-single-volunteer-dow",
+      "claim": "Our projects have ranged in size from a single volunteer downloading the data to a small-but-critical site, to over 100 volunteers stepping forward to acquire terabytes of user-created data to save for future generations.",
+      "supporting_sources": [
+        "https://elib.dlr.de/202380/1/Terahertz_Sources_and_Receivers_From_the_Past_to_the_Future.pdf"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "products-infrared-ir-solutions-ultraviolet-uv-solutions-ter",
+      "claim": "- Products - Infrared (IR) Solutions >> - Ultraviolet (UV) Solutions >> - Terahertz (THz) Solutions - Beam Profilers - In-Depth 3D Modular THz NDT Scanner - Photon Counting (TCSPC) Solutions - Instruments - Blackbodies, Laser Power Sensors, Beam Profilers, etc.",
+      "supporting_sources": [
+        "https://shop.boselec.com/collections/thz-sources-and-detectors"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "thz-radiation-is-a-part-of-the-electromagnetic-spectrum-that",
+      "claim": "THz radiation is a part of the electromagnetic spectrum that lies between microwaves and the distant Infrared (frequencies 0.1 \u2013 10THz or wavelengths 3 \u2013 0.03mm).",
+      "supporting_sources": [
+        "https://www.acalbfi.com/technologies/photonics/laser-and-light-sources/laser-diodes/terahertz-sources-and-detectors"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "skin-cancer-detection-moisture-content-in-consumer-goods-con",
+      "claim": "skin cancer detection) - Moisture content in consumer goods - Control of the tempering or epoxy curing process Features - THz source up to 3THz - Waveguide coupled or an antenna type What\u2019s in this range?",
+      "supporting_sources": [
+        "https://www.acalbfi.com/technologies/photonics/laser-and-light-sources/laser-diodes/terahertz-sources-and-detectors"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "fronthaul-learn-about-fronthaul-and-its-important-role-in-th",
+      "claim": "Fronthaul Learn about fronthaul and its important role in the advancement of 5G What Is Fronthaul?",
+      "supporting_sources": [
+        "https://www.viavisolutions.com/en-us/solutions/fronthaul"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "fronthaul-is-defined-as-the-fiber-based-connection-in-ran-in",
+      "claim": "Fronthaul is defined as the fiber-based connection in RAN infrastructure between the Baseband Unit (BBU) and Remote Radio Head (RRH).",
+      "supporting_sources": [
+        "https://www.viavisolutions.com/en-us/solutions/fronthaul"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "as-new-5g-use-cases-roll-out-flexible-fronthaul-configuratio",
+      "claim": "As new 5G use cases roll out, flexible fronthaul configurations have become an essential ingredient for balancing the latency, throughput and reliability demands of advanced 5G applications.",
+      "supporting_sources": [
+        "https://www.viavisolutions.com/en-us/solutions/fronthaul"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "this-has-placed-ecpri-fronthaul-among-the-most-important-5g",
+      "claim": "This has placed eCPRI fronthaul among the most important 5G technologies in operator surveys.",
+      "supporting_sources": [
+        "https://www.viavisolutions.com/en-us/solutions/fronthaul"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "prior-to-the-release-of-4g-fiber-was-used-primarily-for-tran",
+      "claim": "Prior to the release of 4G, fiber was used primarily for transport networks.",
+      "supporting_sources": [
+        "https://www.viavisolutions.com/en-us/solutions/fronthaul"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    }
+  ],
+  "conflicts": [
+    {
+      "claim_id": "at-a-bandwidth-of-5-mhz-a-6g-system-with-irs-achieves-nearly",
+      "claim": "At a bandwidth of 5\u202fMHz, a 6G system with IRS achieves nearly 3 times the spectral efficiency of a system without IRS.",
+      "supporting_sources": [
+        "https://www.nature.com/articles/s41598-025-03468-9"
+      ],
+      "contradicting_sources": [
+        "https://www.nature.com/articles/s41598-025-03468-9"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 20
+    },
+    {
+      "claim_id": "the-guest-editor-received-the-ieee-signal-processing-society",
+      "claim": "The guest editor received the IEEE Signal Processing Society Best Paper Award in 2022.",
+      "supporting_sources": [
+        "https://www.nature.com/collections/jabgadbjig/guest-editors"
+      ],
+      "contradicting_sources": [
+        "https://www.nature.com/collections/jabgadbjig/guest-editors"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 20
+    }
+  ],
+  "total_rejected": 0,
+  "duration": 0
+}

@@ -1,0 +1,12 @@
+{
+  "user_query": "rag",
+  "resolved_topic": "Retrieval-Augmented Generation (RAG) in natural language processing",
+  "domain": "Computer Science",
+  "aliases": [
+    "RAG",
+    "Retrieval\u2011augmented generation",
+    "Retrieval\u2011augmented language models",
+    "RAG models"
+  ],
+  "scale": "medium"
+}

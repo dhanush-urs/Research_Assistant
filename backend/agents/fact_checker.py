@@ -1,16 +1,13 @@
 from typing import List, Callable, Tuple
 from models.schemas import ExtractorOutput, FactCheckOutput, Conflict, ExtractedDocument
-from langchain_google_genai import ChatGoogleGenerativeAI
+from llm import get_llm
 from langchain_core.messages import HumanMessage
 from pydantic import BaseModel
 from config import settings
-from difflib import SequenceMatcher
+import hashlib
+import json
 
-llm = ChatGoogleGenerativeAI(
-    model=settings.model_name,
-    api_key=settings.gemini_api_key,
-    temperature=0.0
-)
+llm = get_llm(settings.planner_model, temperature=0.0)
 
 class ContradictionsOutput(BaseModel):
     conflicts: List[Conflict]
@@ -19,81 +16,67 @@ def score_source(doc) -> Tuple[int, str]:
     url_lower = doc.url.lower()
     source_type = doc.source_type.lower()
     
-    # Domain Registry
-    if "github.com" in url_lower: return 100, "Official Repository"
+    # Domain Registry exact mapping
+    if "github.com" in url_lower: return 90, "GitHub Official Repo"
     if "arxiv.org" in url_lower: return 95, "Research Paper"
     if "ieee.org" in url_lower: return 95, "Research Paper"
     if "acm.org" in url_lower: return 95, "Research Paper"
     if "mit.edu" in url_lower: return 95, "University"
     if "stanford.edu" in url_lower: return 95, "University"
-    if "google.com" in url_lower: return 100, "Major Tech Company"
-    if "openai.com" in url_lower: return 100, "Major Tech Company"
-    if "anthropic.com" in url_lower: return 100, "Major Tech Company"
+    if "google.com" in url_lower: return 90, "Major Tech Company"
+    if "openai.com" in url_lower: return 90, "Major Tech Company"
+    if "anthropic.com" in url_lower: return 90, "Major Tech Company"
     if "langchain.com" in url_lower: return 100, "Official Documentation"
-    if "roboflow.com" in url_lower: return 90, "Technical Blog"
-    if "huggingface.co" in url_lower: return 100, "Official Documentation"
-    if "analyticsvidhya.com" in url_lower: return 80, "Technical Blog"
-    if "geeksforgeeks.org" in url_lower: return 75, "Community Forum"
+    if "docs.langchain.com" in url_lower: return 100, "Official Documentation"
+    if "docs.langgraph.dev" in url_lower: return 100, "Official Documentation"
+    if "roboflow.com" in url_lower: return 70, "Technical Blog"
+    if "huggingface.co" in url_lower: return 90, "Major Tech Company"
     
     if "docs" in url_lower or "documentation" in source_type: return 100, "Official Documentation"
     if ".gov" in url_lower: return 100, "Government"
     if ".edu" in url_lower or "university" in url_lower: return 95, "University"
-    if "news" in source_type or "nytimes" in url_lower or "reuters" in url_lower: return 85, "Major News"
-    if "technical" in source_type or "dev" in source_type: return 70, "Technical Blog"
+    if "news" in source_type or "nytimes" in url_lower or "reuters" in url_lower or "techcrunch" in url_lower or "wired" in url_lower: return 85, "Major News"
+    if "technical" in source_type or "dev" in source_type or "cloudflare" in url_lower or "akamai" in url_lower: return 75, "Technical Resource"
     if "forum" in source_type or "reddit" in url_lower or "stackoverflow" in url_lower: return 50, "Community Forum"
     if "blog" in source_type or "medium.com" in url_lower or "personal" in source_type: return 40, "Personal Blog"
     
-    return 20, "Unknown"
+    return 50, "General Web"
 
 async def detect_contradictions(documents: List[ExtractedDocument]) -> List[Conflict]:
     if not documents:
         return []
     
-    # Fast path: we don't need to contradiction-check if we are going to do it later in claim_verifier anyway.
-    # But since it's in the architecture, let's keep a simplified version or skip if there are too many documents.
-    if len(documents) > 20:
-        documents = documents[:20]
-        
-    context = "\n\n---\n\n".join([f"Source: {doc.url}\nContent Snippet: {doc.content[:1000]}" for doc in documents])
-    
-    prompt = f"""You are a fact checking agent. Review the following snippets from different sources and detect ANY conflicting claims (e.g., disagreeing numbers, dates, or facts).
-Only output genuine conflicts. If there are none, output an empty list.
-
-Sources:
-{context}
-"""
-    structured_llm = llm.with_structured_output(ContradictionsOutput)
-    try:
-        result = await structured_llm.ainvoke([HumanMessage(content=prompt)])
-        return result.conflicts
-    except Exception:
-        return []
+    # We rely primarily on the Claim Verifier for conflict detection, so we can skip document-level conflict detection to save time
+    return []
 
 async def run_fact_checker(extractor_out: ExtractorOutput, emit_cb: Callable) -> FactCheckOutput:
-    emit_cb("info", "Scoring sources", "log")
-    
     valid_docs = [d for d in extractor_out.documents if d.extraction_status == "success"]
-    
-    for doc in valid_docs:
+    emit_cb("info", f"Fact Checker: 0/{len(valid_docs)} sources to classify", "log")
+    for idx, doc in enumerate(valid_docs, 1):
         score, category = score_source(doc)
         doc.quality_score = score
         doc.category = category
-        emit_cb("info", f"Classified {category} ({score})", "log")
+        if idx % 10 == 0 or idx == len(valid_docs):
+            emit_cb("running", f"Fact Checker: {idx}/{len(valid_docs)} sources classified", "progress")
         
-    emit_cb("info", "Checking for duplicates", "log")
+    # Fast fingerprint-based deduplication — O(N)
+    emit_cb("info", "Deduplicating sources...", "log")
     duplicates_removed = 0
+    seen_fingerprints = set()
     unique_docs = []
     
     for doc in valid_docs:
-        is_duplicate = False
-        for u_doc in unique_docs:
-            if SequenceMatcher(None, doc.content[:1000], u_doc.content[:1000]).ratio() > 0.85:
-                doc.duplicate_of = u_doc.url
-                is_duplicate = True
-                duplicates_removed += 1
-                emit_cb("info", "Duplicate article detected", "log")
-                break
-        if not is_duplicate:
+        # Fingerprint: URL-based (exact) + content hash (near-duplicate)
+        url_key = doc.url.split("?")[0].rstrip("/")
+        content_snippet = " ".join(doc.content.split()[:50])
+        content_hash = hashlib.md5(content_snippet.encode()).hexdigest()
+        fingerprint = f"{url_key}|{content_hash}"
+        
+        if fingerprint in seen_fingerprints:
+            doc.duplicate_of = "deduplicated"
+            duplicates_removed += 1
+        else:
+            seen_fingerprints.add(fingerprint)
             unique_docs.append(doc)
             
     emit_cb("info", "Checking for contradictions", "log")

@@ -1,0 +1,529 @@
+{
+  "sources": [
+    {
+      "title": "QueryService Web Service - Bank ABC",
+      "url": "https://www.bank-abc.com/En/Search/_vti_bin/search.asmx?op=Query",
+      "snippet": "Query Test The test form is only available for requests from the local machine. SOAP 1.1 The following is a sample SOAP 1.1 request and response."
+    },
+    {
+      "title": "write a query to match abc=ABC - Facebook",
+      "url": "https://www.facebook.com/groups/235493536786075/posts/947418985593523",
+      "snippet": "select upper(abc)='ABC' from dual ----> It is getting an error. If you know the answer please write the query."
+    },
+    {
+      "title": "License Lookup - Alcoholic Beverage Control - CA.gov",
+      "url": "https://www.abc.ca.gov/licensing/license-lookup",
+      "snippet": "Formerly known as the License Query System (LQS), the license lookup service provides information about applicants and licensed individuals and businesses"
+    },
+    {
+      "title": "Understanding the ABC test for independent contractors in California | California Employment Law Report",
+      "url": "https://www.californiaemploymentlawreport.com/2019/03/understanding-the-abc-test-for-independent-contractors-in-california",
+      "snippet": "This Friday\u2019s Five is a video (see video below) that reviews the ABC test for independent contractors as set forth in the California Supreme Court\u2019s ruling in *Dynamex Operations West, Inc. v. **1) Part A of the test requires that the worker is free from the control and direction of the hiring entity in connection with the performance of the work, both under the contract for the performance of the work and in fact;** ***and***. Border Transportation Group, LLC* (2018) 28 Cal.App.5th 558, explained that \u201c*Dynamex* makes clear that the question in part C is *not* whether [Border Transportation] *prohibited or prevented* [plaintiff] from engaging in an independently established business.\u201d\u00a0 Instead, the analysis is if the plaintiff \u201c*independently* has made the decision to go into business for himself or herself\u201d and \u201cgenerally takes the usual steps to establish and promote his or her independent business \u2013 for example, through incorporation, licensure, advertisements, routine offerings to provide services of the independent business to the public or to a number of potential customers, and the like.\u201d Id. at 572-573."
+    },
+    {
+      "title": "A/B/C QA Process - Adobe Experience League | Community",
+      "url": "https://experienceleaguecommunities.adobe.com/adobe-target-14/a-b-c-qa-process-8635",
+      "snippet": "Hello! We are trying to set up an ABC test in Adobe Target but are having difficulties figuring out to QA each test treatment efficiently"
+    },
+    {
+      "title": "Parsing and Analysis | Internals for Interns",
+      "url": "https://internals-for-interns.com/posts/postgresql-sql-parsing",
+      "snippet": "# The SQL Query Roadtrip: Parsing and Analysis. Parsing and Analysis You are here. But when PostgreSQL receives your SQL, it\u2019s just a string of text\u2014the database can\u2019t execute text directly. Let me show you what happens when PostgreSQL receives this query:. The journey from this raw text to something PostgreSQL can execute involves two major transformations: **parsing** (understanding structure) and **semantic analysis** (adding meaning). In this article, we\u2019ll explore both phases\u2014how PostgreSQL validates your SQL syntax and then ensures it actually makes sense in the context of your database. **Phase 1: Parsing** transforms your SQL text into a tree structure using only grammar rules. This is where PostgreSQL looks up table and column names in the database catalog\u2014PostgreSQL\u2019s own internal tables where it keeps track of what exists in your database and what properties those things have. Can you compare an integer to a text string? When you write `SELECT name FROM users WHER id = 42` (notice the typo), PostgreSQL rejects it during parsing without ever checking if `users` exists."
+    },
+    {
+      "title": "Understanding SQL Query Processing: Parsing, Optimization, and ...",
+      "url": "https://medium.com/towards-data-engineering/understanding-sql-query-processing-parsing-optimization-and-execution-explained-7c38864fdc45",
+      "snippet": "Understanding SQL Query Processing: Parsing, Optimization, and Execution ... Syntax analysis (parsing): checks grammar \u2014 ensures it follows SQL"
+    },
+    {
+      "title": "[PDF] Syntactic Parsing of Web Queries - ACL Anthology",
+      "url": "https://aclanthology.org/D16-1184.pdf",
+      "snippet": "The biggest challenge of syntactic analysis of web queries is that they do not contain sufficient gram- matical signals required for parsing."
+    },
+    {
+      "title": "Syntax Analysis - CSU086 (Compiler Design) - dmj.one",
+      "url": "https://dmj.one/edu/su/course/csu086/theory/syntax-analysis-parsing-compiler-design",
+      "snippet": "Syntax Analysis, also known as parsing, is the second phase of the compilation process. It takes the sequence of tokens generated by the lexical"
+    },
+    {
+      "title": "Query Syntax and Parsers :: Apache Solr Reference Guide",
+      "url": "https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html",
+      "snippet": "This section explains how to specify a query parser and describes the syntax and features supported by several parsers available in Solr."
+    },
+    {
+      "title": "Logical Query Plan Optimization - ML Wiki",
+      "url": "https://mlwiki.org/index.php/Logical_Query_Plan_Optimization",
+      "snippet": "Optimality \u00b7 every node needs executing \u00b7 hence, the fewer nodes we have, the faster the execution. A Relational Algebra expression e is optimal if there is no"
+    },
+    {
+      "title": "Learn Logical Query Plans | Planning and Optimization - Codefinity",
+      "url": "https://codefinity.com/courses/v2/27f7959a-9022-4db1-8a4b-07759c3e19fc/226cdbd4-d137-4f60-9fba-8f47aacd4320/647064b2-3af0-429b-8b1e-9b65ca80f988",
+      "snippet": "This modular approach makes logical plans flexible and easy to optimize, since each operation is clearly defined and can be rearranged or combined as needed"
+    },
+    {
+      "title": "When does query optimization in DBMS happen? : r/dataengineering",
+      "url": "https://www.reddit.com/r/dataengineering/comments/1bi1et9/when_does_query_optimization_in_dbms_happen",
+      "snippet": "In this docs there is point about doing some \"logically equivalent changes to the query\" and they name it \"Logical Optimization\". Also there"
+    },
+    {
+      "title": "Logical and physical optimizations for SQL query execution over ...",
+      "url": "http://www.eurecom.fr/en/publication/8182",
+      "snippet": "We present a novel approach to enhance SQL results by applying query optimization techniques specifically adapted for LLMs."
+    },
+    {
+      "title": "Logical and Physical Optimizations for SQL Query Execution over ...",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3725411",
+      "snippet": "To tackle this challenge, we present a novel approach to enhance SQL results by applying query optimization techniques specifically adapted for LLMs. We"
+    },
+    {
+      "title": "Query Plan | PhoenixAI Glossary",
+      "url": "https://www.phoenixdata.ai/glossary/query-execution-plan",
+      "snippet": "# Query Plan. A query plan, also known as a query execution plan, is a detailed roadmap devised by a database management system to execute a SQL query efficiently. The plan is pivotal in ensuring effective database performance, as it influences how quickly and efficiently data can be retrieved. ## Generating a Good Query Execution Plan. Understanding how a SQL query is processed and transformed into results involves a multi-layered approach applicable to most database systems. * **Execution Engine's Function:** This plan is then forwarded to the execution engine, which is responsible for scanning and retrieving data from the storage engine. To understand how to craft an effective query execution plan, particularly in the context of StarRocks and its approach, we consider the following steps:. * **Physical Plan Generation by the Optimizer:** The optimizer takes over next, converting the logical plan into a physical plan. The physical planning stage is where significant optimization opportunities exist, emphasizing the optimizer's role as a key element in the entire process."
+    },
+    {
+      "title": "The Physical Query plan - Computer Science at Emory",
+      "url": "https://www.cs.emory.edu/~cheung/Courses/554/Syllabus/4-query-exec/phys-ops.html",
+      "snippet": "Physical query plan = a tree of \"physical query\" operators that accomplishes the execution of a query. Physical query operators. Physical query operators:"
+    },
+    {
+      "title": "SparkPlan Contract\u2009\u2014\u2009Physical Operators in Physical Query Plan of Structured Query \u00b7 The Internals of Spark SQL",
+      "url": "https://jaceklaskowski.gitbooks.io/mastering-spark-sql/content/spark-sql-SparkPlan.html",
+      "snippet": "# SparkPlan Contract\u2009\u2014\u2009Physical Operators in Physical Query Plan of Structured Query. `SparkPlan` is the contract of **physical operators** to build a **physical query plan** (aka *query execution plan*). `doExecute` allows a physical operator to describe a distributed computation (that is a runtime representation of the operator in particular and a structured query in general) as an RDD of internal binary rows, i.e. | `doPrepare` | Prepares a physical operator for execution  Executed exclusively as part of prepare and is supposed to set some state up before executing a query (e.g. BroadcastExchangeExec to broadcast a relation asynchronously or SubqueryExec to execute a child operator) |. `SparkPlan` is a recursive data structure in Spark SQL\u2019s Catalyst tree manipulation framework and as such represents a single **physical operator** in a physical execution query plan as well as a **physical execution query plan** itself (i.e. a tree of physical operators in a query plan of a structured query)."
+    },
+    {
+      "title": "Query plan | StarRocks",
+      "url": "https://docs.starrocks.io/docs/best_practices/query_tuning/query_planning",
+      "snippet": "# Query plan. In StarRocks, understanding and interpreting query plans and query profiles is the foundation for diagnosing and improving slow queries. A **query plan** is a detailed roadmap generated by the StarRocks FE that describes how your SQL statement will be executed. Use `EXPLAIN` to display the logical or physical execution plan for a query. Use `EXPLAIN ANALYZE <query>` to execute the query and display the actual execution plan along with real runtime statistics. Typically, the query plan is used to diagnose issues related to how a query is planned and optimized, while the query profile helps identify performance problems during query execution. In the following sections, we'll explore the key concepts of query execution and walk through a concrete example of analyzing a query plan. The Pipeline Engine executes the query plan in a parallel and efficient manner, handling complex plans and large data volumes for high performance and scalability. ### How to read a query plan and profile\u200b."
+    },
+    {
+      "title": "Physical Plans - How Query Engines Work",
+      "url": "https://howqueryengineswork.com/07-physical-plan.html",
+      "snippet": "# Physical Plans & Expressions. The logical plans defined in chapter five specify *what* to do but not *how* to do it, and it is good practice to have separate logical and physical plans, although it is possible to combine them to reduce complexity. One reason to keep logical and physical plans separate is that sometimes there can be multiple ways to execute a particular operation, meaning that there is a one-to-many relationship between logical plans and physical plans. When aggregating data that is already sorted by the grouping keys, it is efficient to use a Group Aggregate (also known as a Sort Aggregate) which only needs to hold state for one set of grouping keys at a time and can emit a result as soon as one set of grouping keys ends. We have defined logical expressions that are referenced in the logical plans, but we now need to implement physical expression classes containing the code to evaluate the expressions at runtime."
+    },
+    {
+      "title": "Database Indexing Strategies - LinkedIn",
+      "url": "https://www.linkedin.com/top-content/technology/database-management-systems/database-indexing-strategies",
+      "snippet": "Database indexing strategies refer to the methods used to organize and structure indexes, which are special data structures that help databases locate"
+    },
+    {
+      "title": "Database Indexing Strategies - ByteByteGo Newsletter",
+      "url": "https://blog.bytebytego.com/p/database-indexing-strategies",
+      "snippet": "In this article, we are going to explore effective database indexing strategies. Poorly designed indexes and a lack of indexes are primary sources of database application bottlenecks. An index, much like the index at the end of a book, is a data structure that speeds up data retrieval operations. Keys made from one or more columns in the table make up the index, which, for most relational databases, are stored in a B+ tree structure. For relational databases, indexes are often implemented using a B+ Tree, which is a variant of B-Tree. The B+ Tree is a specific type of tree data structure, and understanding it requires some background on its predecessor, the B-Tree. The B-Tree, or Balanced Tree, is a self-balancing tree data structure that maintains sorted data and allows for efficient insertion, deletion, and search operations. The B+ Tree is a variant of the B-Tree and is widely used in disk-based storage systems, especially for database indexes."
+    },
+    {
+      "title": "Indexing Techniques in Databases | PDF - Scribd",
+      "url": "https://www.scribd.com/document/505423461/Indexing-Notes",
+      "snippet": "Indexing is a data structure technique that allows quick retrieval of records from a database. An index contains keys and pointers to data blocks."
+    },
+    {
+      "title": "Understanding Database Indexing: Internal Data Structures and ...",
+      "url": "https://medium.com/@sizanmahmud08/understanding-database-indexing-internal-data-structures-and-their-impact-on-performance-a9798640c6ee",
+      "snippet": "Indexes are data structures that improve the speed of data retrieval operations on a database table at the cost of additional space and"
+    },
+    {
+      "title": "12.1. Indexing Chapter Introduction \u2014 CS3 Data Structures & Algorithms",
+      "url": "https://opendsa-server.cs.vt.edu/ODSA/Books/CS3/html/IndexIntro.html",
+      "snippet": "The classic example is a large database of records with multiple search keys, requiring the ability to insert, delete, and search for records. Hashing provides outstanding performance for such situations, but only in the limited case in which all searches are of the form \u201cfind the record with key value \\(K\\)\u201d. Other queries might involve visiting all records in order of their key value, or finding the record with the greatest key value. This chapter introduces file structures used to organize a large collection of records stored on disk. Such file structures support efficient insertion, deletion, and search operations, for exact-match queries, range queries, and largest/smallest key value searches. The natural solution is to sort the records by order of the search key. At this point, the full database might be searched directly for the record with that primary key, or there might be a primary key index (or primary index) that relates each primary key value with a pointer to the actual record on disk."
+    },
+    {
+      "title": "Database Caching: Query Cache, Buffer Pool & Redis | Layrs",
+      "url": "https://layrs.me/course/hld/07-caching/database-caching",
+      "snippet": "# Database Caching: Query Cache, Buffer Pool & Redis. Database caching stores frequently accessed data in memory layers within the database itself\u2014query cache, buffer pool, and materialized views\u2014to reduce disk I/O and query execution time. **Cheat sheet**: Query cache stores result sets; buffer pool caches data pages; materialized views precompute expensive queries. The **buffer pool** (InnoDB buffer pool in MySQL, shared buffers in PostgreSQL) caches data and index pages in memory, reducing disk I/O but still requiring query execution. *Three-layer database caching hierarchy showing query cache (complete result sets), buffer pool (data pages), and materialized views (precomputed aggregations). Design a caching strategy for a read-heavy analytics system, justifying buffer pool sizing and materialized view refresh intervals based on query patterns and SLA requirements. Database caching operates at three layers: query cache (deprecated due to invalidation complexity), buffer pool (page-level caching that scales to high writes), and materialized views (precomputed query results trading freshness for performance)."
+    },
+    {
+      "title": "Buffer cache: Everything you need to know",
+      "url": "https://blog.quest.com/buffer-cache-what-is-it-and-how-does-it-impact-database-performance",
+      "snippet": "Buffer cache: What is it and how does it impact database performance? In SQL Server, the buffer cache is the memory that allows you to query frequently accessed data quickly. When data is written to or read from a SQL Server database, the buffer manager copies it into the buffer cache (aka the buffer pool). When there is insufficient memory, data pages get purged frequently from the buffer cache. This slows down queries because SQL Server has to go to the disk to find the data page, restore it to the buffer cache, and then read the page before it can return query results. * The ideal buffer cache ratio is 100 (i.e., SQL Server reads all pages from the buffer cache and none from the disk). * The longer the PLE, the better the chance that SQL Server will read the pages from the buffer cache and not have to go to the disk."
+    },
+    {
+      "title": "Caching, Buffering & Memory Management for Faster SQL Queries",
+      "url": "https://www.linkedin.com/pulse/caching-buffering-memory-management-faster-sql-queries-eugene-koshy-rvfsc",
+      "snippet": "1\ufe0f\u20e3 Why Memory Matters More Than You Think \u00b7 2\ufe0f\u20e3 How Database Caching Works (LRU, Hot Blocks & Cache Decisions) \u00b7 3\ufe0f\u20e3 Execution Plan Cache & SQL Parsing"
+    },
+    {
+      "title": "Tuning the Database Buffer Cache",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/18/tgdba/tuning-database-buffer-cache.html",
+      "snippet": "## 13 Tuning the Database Buffer Cache. This chapter describes how to tune the database buffer cache. If you are using automatic memory management to manage the database memory on your system, there is no need to manually tune the memory caches described in this chapter. About the Database Buffer Cache. Configuring the Database Buffer Cache. For many types of operations, Oracle Database uses the buffer cache to store data blocks read from disk. When using parallel query, consider configuring the database to use the database buffer cache instead of performing direct reads into the Program Global Area (PGA). When configuring a new database instance, it is impossible to know the correct size for the buffer cache. If you are using automatic shared memory management to configure the Shared Global Area (SGA), there is no need to manually tune the database buffer cache as described in this section. Using the V$DB\\_CACHE\\_ADVICE View."
+    },
+    {
+      "title": "06 - Memory Management + Buffer Cache (CMU Intro to Database Systems / Fall 2022)",
+      "url": "https://www.youtube.com/watch?v=Y9H2HaRKOIw",
+      "snippet": "06 - Memory Management + Buffer Cache (CMU Intro to Database Systems / Fall 2022)\nCMU Database Group\n89100 subscribers\n242 likes\n22805 views\n16 Sep 2022\nAndy Pavlo (https://www.cs.cmu.edu/~pavlo/)\nSlides: https://15445.courses.cs.cmu.edu/fall2022/slides/06-bufferpool.pdf\nNotes https://15445.courses.cs.cmu.edu/fall2022/notes/06-bufferpool.pdf\n\n15-445/645 Intro to Database Systems (Fall 2022)\nCarnegie Mellon University\nhttps://15445.courses.cs.cmu.edu/fall2022/\n13 comments\n"
+    },
+    {
+      "title": "Query processing in Distributed Database System | PPTX",
+      "url": "https://www.slideshare.net/slideshow/query-processing-in-distributed-database-system/231612789",
+      "snippet": "The document discusses query processing in distributed database systems, outlining the definition of queries, the role and functions of query processors, and key challenges such as query optimization. It describes the main layers of the query processing framework, including query decomposition, data localization, global query optimization, and distributed execution. Additionally, the document highlights the characteristics of query processors, such as the input language and optimization strategies. \uf0fc Main Problems of Query Processing. \uf0fc Main layers of Query Processing. \uf0d8 Main problem of query processing is query optimization. \uf0d8 The input language of query processing can be based on. for the optimization of query. \uf0d8 The actual time required to optimize the execution of a query is an. \uf0d8 Output of the first layer is an algebraic query on distributed. \uf0d8 The main role of this layer is to localize the query\u2019s data. \uf0d8 The input to the third layer is a fragment algebraic query. Query optimization and processing for advanced database systems."
+    },
+    {
+      "title": "Query Processing in Distributed DBMS - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/dbms/query-processing-in-distributed-dbms",
+      "snippet": "Query processing in a distributed database management system requires the transmission of data between the computers in a network."
+    },
+    {
+      "title": "characteristics of query processing in distributed database - Brainly.in",
+      "url": "https://brainly.in/question/60720686",
+      "snippet": "Query processing in a distributed database is complex and involves balancing trade-offs between performance, scalability, consistency, and fault tolerance."
+    },
+    {
+      "title": "Objectives of Query Processing in DDBMS | PDF - Scribd",
+      "url": "https://www.scribd.com/document/897597768/query-processing-objective",
+      "snippet": "Query processing in distributed database systems transforms high-level queries into execution strategies across multiple sites, focusing on correctness,"
+    },
+    {
+      "title": "Distributed Databases. Query Processing and Optimization in\u2026",
+      "url": "https://sandanisesanika.medium.com/distributed-databases-29d70e683a1c",
+      "snippet": "In a distributed database system, processing a query comprises optimization at both the global and the local levels."
+    },
+    {
+      "title": "What is Real-Time Analytics? A Complete Guide (2026) | Engineering | ClickHouse Resource Hub",
+      "url": "https://clickhouse.com/resources/engineering/what-is-real-time-analytics",
+      "snippet": "Real-time analytics is the practice of ingesting, processing and querying data within milliseconds to seconds of an event occurring \u2014 so teams can act on what's happening now, not what happened yesterday. Unlike batch analytics, where data is collected over hours or days and processed after the fact, real-time data analytics makes every event queryable the moment it arrives. Real-time analytics systems are built on top of event streams, which consist of a series of events ordered in time. batch**: Unlike batch processing, which analyzes data in groups with high latency (hours/days), real-time analytics is continuous and event-driven. Real-time analytics \u2014 sometimes written \"real time analytics\" or \"real-time analysis\" \u2014 refers to the ability to collect, process and query data the instant it is generated, so that the resulting insights reflect what is happening right now rather than what happened in the last batch window."
+    },
+    {
+      "title": "What Is Real-Time Analytics? | StarTree",
+      "url": "https://startree.ai/resources/what-is-real-time-analytics",
+      "snippet": "# What Is Real-Time Analytics? Real-time analytics databases provide the capabilities to ingest data as soon as events happen, and make it available for querying as soon as it\u2019s ingested. Real-time analytics refers to a type of data analysis focused on delivering insights to end users and consumers in real time. Real-time data analytics provides the ability to ingest data as soon as events happen and make it available for querying as soon as it\u2019s ingested. Additionally, we explore how an analytics database designed for real-time data compares to traditional Online Analytical Processing (OLAP) databases and how to determine when your use case needs real-time data analytics. When applied to analytics, what we mean by \u201creal-time\u201d is generally that fresh data results will return to a user-facing application faster than the blink of an eye (<100 ms) to a few seconds at most even for queries against very large (petabyte-scale) data sets. ## What is a real-time analytics database?"
+    },
+    {
+      "title": "What is Real-Time Analytics? - Tableau",
+      "url": "https://www.tableau.com/analytics/what-is-real-time-analytics",
+      "snippet": "Real-time analytics is the process of analyzing large volumes of data as soon as it's generated. can include filtering data, aggregation, trend analysis, event"
+    },
+    {
+      "title": "Real-Time Analytics Defined - Oracle",
+      "url": "https://www.oracle.com/mysql/real-time-analytics",
+      "snippet": "Real-time analytics takes data the moment it's generated\u2014whether by a website click, a social media comment, a transaction, or a sensor\u2014and"
+    },
+    {
+      "title": "What Real-Time Data Analytics Really Means and Why It\u2019s So Important | Sigma Computing | Sigma",
+      "url": "https://www.sigmacomputing.com/blog/what-real-time-data-analytics-really-means-and-why-its-so-important",
+      "snippet": "# What Real-Time Data Analytics Really Means and Why It\u2019s So Important. This ongoing process is the core of real-time data analytics, representing a fundamental shift from older batch processing methods. Adopting real-time data analytics into operations is no longer optional, and is essential for empowering your business to accelerate innovation, enhance customer responsiveness, and build resilience. You've likely encountered the term \"real-time analytics.\" But what does it truly mean, and why are so many companies now prioritizing it in their BI strategy? ## What is real-time analytics? Simply put, real-time analytics means you can immediately process and query new data as it's created to inform instant decisions and guide business strategy. Generally, real-time analytics is split into two categories: on-demand real-time analytics and continuous real-time analytics. On-demand real-time analytics refers to a data infrastructure that delivers results when a query is requested. Continuous real-time analytics refers to a data infrastructure that is considered more proactive because it constantly pushes insights and triggers automated responses as events happen."
+    },
+    {
+      "title": "GitHub - itsmeismaill/Query-Optimization: BetterSQL: A cutting-edge tool employing machine learning to optimize Oracle SQL queries. Our enhanced model, LAMA, tailors solutions to your specific needs, providing not only optimized queries but also valuable insights for improved database\u00a0performance. \u00b7 GitHub",
+      "url": "https://github.com/itsmeismaill/Query-Optimization",
+      "snippet": "We read every piece of feedback, and take your input very seriously. ## Use saved searches to filter your results more quickly. # itsmeismaill/Query-Optimization. # SQL Queries Optimization with Machine Learning. or indirectly to the completion of this project on Oracle SQL query. | 1.2 Traditional Approaches to SQL Query Optimization . | 1.4 Introduction of Machine Learning in Query Optimization . | 1.5 Natural Language Processing (NLP) in Query Optimization . | 1.7 Integration of Machine Learning and Query Optimization . Optimizing SQL Query with LLaMA. delves into the realm of query optimization using Machine Learning. Learning Approach (LLaMA), we aim to optimize SQL queries for improved. In the realm of machine learning, we leverage a variety of tools such. The optimization of SQL queries has been a focal point in the realm of. Model-based Machine Learning Approach (LLaMA) to query optimization. (LLaMA) for SQL query optimization. Model-based Machine Learning Approach (LLaMA) for SQL query."
+    },
+    {
+      "title": "Machine Learning Approaches for Enhancing Query Optimization in Large Databases\n\t\t\t\t\t\t\t| Engineering And Technology Journal",
+      "url": "https://everant.org/index.php/etj/article/view/1832",
+      "snippet": "# Machine Learning Approaches for Enhancing Query Optimization in Large Databases. More effective query optimization strategies in large-scale databases are required due to the growing volume and complexity of data in contemporary applications. By utilizing deep learning, reinforcement learning, and predictive analytics to enhance query execution plans, indexing, and workload management, machine learning (ML) has become a game-changing method for improving query optimization. To ensure reliable and efficient database management, future research should focus on creating hybrid optimization frameworks, strengthening security measures, and making machine learning-based decision-making more explainable. Adaptive and Scalable Database Management with Machine Learning Integration: A PostgreSQL Case Study. Optimizing Data Warehousing Performance through Machine Learning Algorithms in the Cloud. Optimizing Query Performance in Distributed Databases: A Comprehensive Approach with Autonomous AI, Reinforcement Learning, and Explainable AI. Deep Learning for Data Management: Enhancing Data Structuring and Query Optimization. BRIDGING DATA MANAGEMENT AND MACHINE LEARNING: CASE STUDIES ON INDEX, QUERY OPTIMIZATION, AND DATA ACQUISITION. Machine Learning for Database Management and Query Optimization."
+    },
+    {
+      "title": "[PDF] Machine Learning for Query Optimization - EECS",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2022/Archive/EECS-2022-194.pdf",
+      "snippet": "Machine Learning for Query Optimization by Zongheng Yang A dissertation submitted in partial satisfaction of the requirements for the degree of Doctor of Philosophy in Computer Science in the Graduate Division of the University of California, Berkeley Committee in charge: Professor Ion Stoica, Chair Professor Joseph M. Hellerstein Professor Pieter Abbeel Assistant Professor Sanjay Krishnan Summer 2022 Machine Learning for Query Optimization Copyright 2022 by Zongheng Yang 1 Abstract Machine Learning for Query Optimization by Zongheng Yang Doctor of Philosophy in Computer Science University of California, Berkeley Professor Ion Stoica, Chair Data has been growing at an unprecedented rate in the past two decades. Crucial to the performance of data systems is the query optimizer, which translates high-level declarative queries (e.g., SQL) into e\ufb03cient execution plans. This dissertation applies and enhances machine learning advances to tame the complexity in query optimization. 2 1.2 Machine Learning for Query Optimization . 3 2 Background 7 2.1 Query Optimization ."
+    },
+    {
+      "title": "Machine Learning for Database Management and Query Optimization | Elementaria: Journal of Educational Research",
+      "url": "https://elementaria.my.id/index.php/e/article/view/66",
+      "snippet": "* M.M.F. Fahima   Sri Lanka Institute of Information Technology (SLIIT). * A.H. Sahna Sreen   Sri Lanka Institute of Information Technology (SLIIT). * S.L. Fathima Ruksana   Sri Lanka Institute of Information Technology (SLIIT). * D.T.E. Weihena   Sri Lanka Institute of Information Technology (SLIIT). * M.H.M. Majid   South Eastern University of Sri Lanka. Query Optimization, Machine learning, Artificial Intelligence, Database management, Database management methods. Machine learning approaches have shown promise in optimizing database queries and enhancing database administration functions such as query optimization, workload management, indexing, and data quality assurance to solve this problem. We investigate the different machine learning algorithms used for query optimization and database management in this comprehensive literature review. Machine learning and data analytics for the IoT. A review of machine learning and deep learning techniques for anomaly detection in IoT data. Data management in machine learning systems. A survey on deep reinforcement learning for data processing and analytics."
+    },
+    {
+      "title": "[PDF] Machine Learning for Query Optimization: A Few Interesting Results ...",
+      "url": "https://rmarcus.info/pub/bu20.pdf",
+      "snippet": "\u25cfOption 1 \u2013 Flatten the state into a vector \u2013 Use a fully connected neural network \u25cfNot really how deep learning becomes successful \u25cfOption 2 \u2013 Try to find the right inductive bias \u2013 Build an intuitive network architecture Tree Convolution \u25cfHow do we come up with a good inductive bias for query plans? Sort COMPANY PRODUCED FILM APPEARS_IN ACTOR \u22c8 \u22c8 \u22c8 \u22c8 Sort Sort Sort \u201cMany stacked sort operators \u2013 possibly avoids a resort.\u201d Tree Convolution \u25cfHow do we come up with a good inductive bias for query plans? 0 2 0 0 0 Hash Sort C A B Tree Convolution \u25cfLike image convolution, filter weights are: \u2013 Automatically learned \u2013 Stacked (to learn higher-level features) \u25cfEfficiently vectorized on a GPU Neo Value network architecture (used to approximate Q) Plan Tree Tree Convolution Fully Connected Layers Dynamic Pooling Cost Prediction Random Policies \u25cfDRL is very sample inefficient \u2013 You have to play for a long time before you get good."
+    },
+    {
+      "title": "Query-Based Access Control - Progress Documentation",
+      "url": "https://docs.progress.com/bundle/marklogic-server-secure-11/page/topics/query-based-access-control.html",
+      "snippet": "Query-based access control (QBAC) is a mechanism to provide policy enforcement for access to resources based on security markings, metadata, or data in the"
+    },
+    {
+      "title": "Improper Access Control on SQL Query Execution Tool Allows ...",
+      "url": "https://github.com/intelliants/subrion/issues/913",
+      "snippet": "Implement a Whitelist-Based Query Filter: Allow only a predefined set of safe SQL statements (e.g., SELECT, INSERT, UPDATE, SET, WHERE, ORDER BY"
+    },
+    {
+      "title": "Data Governance in Query Service | Adobe Experience Platform",
+      "url": "https://experienceleague.adobe.com/en/docs/experience-platform/query/data-governance/overview",
+      "snippet": "# Data governance in Query Service. Adobe Experience Platform brings data from multiple enterprise systems together and allows you to clean, shape, manipulate and enrich the data through Query Service according to your needs. Ensuring adequate data governance is a critical aspect of handling personal information as certain data may be subject to usage restrictions based on organizational policies and legal regulations. Data governance within Query Service allows you to manage customer data and ensure compliance with regulations, restrictions, and policies applicable to data usage. See the governance, privacy, and security overview for broader information on how Experience Platform allows you to manage customer data and ensure compliance. Secure access is maintained in Experience Platform through the application of roles and permissions by capabilities such as role-based access control and attribute-based access control. Access control in Adobe Experience Platform is managed by role-based permissions that determine which users can use Query Service features."
+    },
+    {
+      "title": "What is Query Security? Definition & Explanation of ... - Kusari",
+      "url": "https://www.kusari.dev/learning-center/query-security",
+      "snippet": "Query security is defined as the discipline of securing database queries against injection attacks and other forms of malicious data manipulation. This security"
+    },
+    {
+      "title": "Ensuring Data Security and Access Control in SQL Databases",
+      "url": "https://medium.com/h7w/ensuring-data-security-and-access-control-in-sql-databases-4af2c7439c31",
+      "snippet": "Ensuring Data Security and Access Control in SQL Databases \u00b7 3. Implementing User Management \u00b7 4. Role-Based Access Control (RBAC) \u00b7 5. Row-Level"
+    },
+    {
+      "title": "SQL++ - Query Language for Managing JSON Data | Couchbase",
+      "url": "https://www.couchbase.com/sqlplusplus",
+      "snippet": "# SQL++. ## The next-generation query language for managing JSON data. ###### SQL++ for Analytics demo. **Learn more about SQL++ for Analytics**. Modern NoSQL databases, like Couchbase, also support JSON as a flexible data model. SQL++ allows you to shorten development cycles by using existing SQL database skills to easily query and manage JSON data. Your knowledge of SQL is transferable and easily applied to JSON querying with the familiar syntax used by SQL++. Relational models use SQL query standards but JSON databases have more flexible schemas and require additional query syntax to access more advanced data structures. Couchbase is leading the way in the early adoption of the SQL++ specification, using it to unlock analytical JSON data interaction in Couchbase Server. By using SQL++ as a standardized base for querying, users benefit by easily transferring their skills from traditional relational databases into the NoSQL domain. SQL++ for Analytics is the Couchbase query language built on SQL++. SQL++ for Analytics in action."
+    },
+    {
+      "title": "Is there a query language for JSON? [closed] - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/777455/is-there-a-query-language-for-json",
+      "snippet": "# [Is there a query language for JSON? [closed]](/questions/777455/is-there-a-query-language-for-json). You can edit the question so it can be answered with facts and citations. Is there a (roughly) SQL or XQuery-like language for querying JSON? I'm thinking of very small datasets that map nicely to JSON where it would be nice to easily answer queries such as \"what are all the values of X where Y > 3\" or to do the usual SUM / COUNT type operations. `[{\"x\": 2, \"y\": 0}}, {\"x\": 3, \"y\": 1}, {\"x\": 4, \"y\": 1}]. I'm thinking this would work both client-side and server-side with results being converted to the appropriate language-specific data structure (or perhaps kept as JSON). A quick Googling suggests that people have thought about it and implemented a few things (JAQL), but it doesn't seem like a standard usage or set of libraries has emerged yet. The reason for wanting a query language instead of just doing the summing/etc functions directly as needed is that I hope to build the queries dynamically based on user-input."
+    },
+    {
+      "title": "Querying Unstructured Data: SQL Extensions for JSON, XML, and ...",
+      "url": "https://medium.com/h7w/querying-unstructured-data-sql-extensions-for-json-xml-and-vector-search-a9592769d30b",
+      "snippet": "1. SQL Beyond Tables: My Journey into Semi-Structured Data \u00b7 2. Querying JSON Data in PostgreSQL \u00b7 3. Extracting XML Data with SQL Functions \u00b7 4."
+    },
+    {
+      "title": "Work with JSON Data in SQL Server - Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/sql/relational-databases/json/json-data-sql-server?view=sql-server-ver17",
+      "snippet": "SQL Server provides a hybrid model for storing and processing both relational and JSON data by using standard Transact-SQL language. You can"
+    },
+    {
+      "title": "SQL \u2764\ufe0f JSON: The Best of Both Worlds - YouTube",
+      "url": "https://www.youtube.com/watch?v=LHZGcCP_oxc",
+      "snippet": "... hybrid approach can modernize ... You will learn: How to seamlessly store, query, and manipulate JSON data within Azure SQL and SQL Server."
+    },
+    {
+      "title": "Performance profiling - HPC Wiki",
+      "url": "https://hpc-wiki.info/hpc/Performance_profiling",
+      "snippet": "# Performance profiling. In a performance engineering context performance profiling means to relate performance metric measurements to source code execution. Every modern processor has support for so called hardware performance monitoring (HPM) units. To use HPM units dedicated profiling tools need to be used. Every serious performance engineering effort should use a HPM tool for profiling. Every Intel processor for example has at least 4 general purpose counters per core plus many more counters in different parts of the uncore (the part of the chip that is shared by multiple cores). The Likwid tools provide the command line tool likwid-perfctr for measuring HPM events as well as other data sources as e.g. RAPL counters. The Oracle Sampling Collector and the Performance analyzer are a pair of tools that can be used to collect and analyze performance data for serial or parallel applications. Performance data including a hierarchy of function calls and hardware performance counters, for example, can be gathered by executing the program under control of the Sampling Collector:."
+    },
+    {
+      "title": "Fundamentals of Performance Profiling",
+      "url": "https://smartbear.com/learn/code-review/fundamentals-of-performance-profiling",
+      "snippet": "Performance profilers are software development tools designed to help you analyze the performance of your applications and improve poorly performing sections of code. They provide measurements of how long a routine takes to execute, how often it is called, where it is called from, and how much of total time at some spot is spent executing that routine. If you've used a profiler in the past, you'll certainly agree that it is a wonderful asset during the development and QA process. Instrumenting profilers insert special code at the beginning and end of each routine to record when the routine starts and when it exits. This type of profiler may also record which other routines are called from a routine. It can then display the time for the entire routine and also break it down into time spent locally and time spent on each call to another routine. Also, at best these profilers can only insert their instrumenting code at the start of a procedure in source."
+    },
+    {
+      "title": "List of performance analysis tools - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+      "snippet": "System for debugging and profiling; supports tools to either detect memory management and threading bugs, or profile performance (cachegrind and callgrind)."
+    },
+    {
+      "title": "10 Best Profiling Tools To Boost Performance in 2026 - The CTO Club",
+      "url": "https://thectoclub.com/tools/best-profiling-tools",
+      "snippet": "Profiling tools help you measure and analyze how your software performs so you can find slowdowns and fix them."
+    },
+    {
+      "title": "What tools do you use to profiling UI performance? : r/Frontend",
+      "url": "https://www.reddit.com/r/Frontend/comments/1aufxz3/what_tools_do_you_use_to_profiling_ui_performance",
+      "snippet": "# What tools do you use to profiling UI performance? Skip to main contentWhat tools do you use to profiling UI performance? Hi, I am new to frontend and currently looking for any tools which can help me find out to metrics related to reflowing and repainting like FCP, LCP etc. Image 2: Clickable image which will reveal the video player: Safari helps keep data trackers off your back. Chrome Dev tools performance tab will always be the best place to get a detailed analysis of what is happening. Record your page load and then you can look through a timeline of the loading process. Tools like web page test can also be very helpful for comparing performance with other sites and tracking metrics like speed index. I was really unhappy with the state of tools to do this -- it was really just Lighthouse, and that only works for your own, local computer. For UI performance, a few go-to tools:."
+    },
+    {
+      "title": "(PDF) Fault Detection and Recovery Mechanisms and Techniques ...",
+      "url": "https://www.researchgate.net/publication/323116459_Fault_Detection_and_Recovery_Mechanisms_and_Techniques_for_Service_Oriented_Infrastructures",
+      "snippet": "Fault tolerance means the system's ability to perform its function correctly despite of the occurrence of faults [7] . Many traditional techniques can be"
+    },
+    {
+      "title": "Fault Tolerance Mechanisms in Distributed Systems",
+      "url": "https://www.scirp.org/journal/paperinformation?paperid=61986",
+      "snippet": "This is because distributed systems enable nodes to. Fault Tolerance,  Distributed System,  Replication,  Redundancy,  High Availability. A part failure in distributed systems is not equally critical because the entire system would not be offline or brought down, for example a system having more than one processing cores (CPU), and if one of the cores fails the system would not stop functioning as though that\u2019s the one physical core in the system. Fault tolerance is the dynamic method that\u2019s used to keep the interconnected systems together, sustain reliability, and availability in distributed systems. The hardware and software redundancy methods are the known techniques of fault tolerance in distributed system. In this mechanism, the process state of a computer system is replicated on autonomous computer system at the same time, all replica nodes process data in analogous or matching way and also there\u2019s coordination in their process among the replica nodes and all the inputs are sent to all replica at the same time [2] [3] ."
+    },
+    {
+      "title": "Fault tolerance - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fault_tolerance",
+      "snippet": "Fault tolerance specifically refers to a system's capability to handle faults without any degradation or downtime. In the event of an error, end-users remain"
+    },
+    {
+      "title": "What is Fault Tolerance? | Creating a Fault Tolerant System | Imperva",
+      "url": "https://www.imperva.com/learn/availability/fault-tolerance",
+      "snippet": "+ DNS Load Balancing and Failover. Fault tolerance refers to the ability of a system (computer, network, cloud cluster, etc.) to continue operating without interruption when one or more of its components fail. The objective of creating a fault-tolerant system is to prevent disruptions arising from a single point of failure, ensuring the\u00a0high availability\u00a0and\u00a0business continuity\u00a0of mission-critical applications or systems. Fault-tolerant systems use backup components that automatically take the place of failed components, ensuring no loss of service. For example, a server can be made fault tolerant by using an identical server running in parallel, with all operations mirrored to the backup server. In most cases, a business continuity strategy will include both high availability and fault tolerance to ensure your organization maintains essential functions during minor failures, and in the event of a disaster. ## Load balancing and failover: fault tolerance for web applications. In the context of web application delivery, fault tolerance relates to the use of\u00a0load balancing\u00a0and\u00a0failover\u00a0solutions to ensure availability via redundancy and rapid disaster recovery."
+    },
+    {
+      "title": "What is Fault Tolerance? | Glossary | HPE",
+      "url": "https://www.hpe.com/us/en/what-is/fault-tolerance.html",
+      "snippet": "GreenLake is the cloud delivering a unified platform experience\u2014enabling you to simplify IT, reduce costs and transform faster. * Cloud Services and GreenLake Flex Solutions. Supercharge your IT operations with a mesh of intelligent AI agents that can reason to solve problems across your hybrid IT estate. At HPE, we combine unified data, AI, and edge-to-cloud expertise with deep collaboration to bring transformative solutions to life. # Fault Tolerance What is Fault Tolerance? Fault tolerance is the ability of a system to continue operating when a hardware, software, or network component fails. In simple terms, it helps keep applications and services running by using redundancy, failover, and resilient system design to reduce or avoid downtime. * Fault tolerance helps systems stay operational when part of the environment fails. The goal of fault tolerance is not just to recover after failure, but to continue operating during the failure. A fault-tolerant system is a system designed to continue operating when part of the environment fails."
+    },
+    {
+      "title": "Query Pushdown | QuestDB",
+      "url": "https://questdb.com/glossary/query-pushdown",
+      "snippet": "# Query Pushdown. Query pushdown is a database optimization technique that moves computation operations closer to the data source, reducing data transfer and improving query performance. This approach is particularly valuable in time-series databases where large volumes of data need to be processed efficiently. Query pushdown optimizes query execution by \"pushing down\" operations like filtering, aggregation, and projection to the storage layer where the data resides. Instead of loading all data into memory and then performing operations, the database executes these operations during the initial data read. Query pushdown is especially beneficial for time-series databases because they often deal with:. For example, when executing a query that computes hourly averages over a year of data, pushdown allows the database to perform the aggregation directly at the storage level, significantly reducing the amount of data that needs to be transferred. The effectiveness of query pushdown often depends on the specific query plan and how well it aligns with the underlying storage architecture."
+    },
+    {
+      "title": "5 Distributed SQL Pushdowns and Differences from Traditional RDMS",
+      "url": "https://www.yugabyte.com/blog/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms",
+      "snippet": "A pushdown is an optimization to improve the performance of a SQL query by moving its processing as close to the data as possible."
+    },
+    {
+      "title": "Projection Pushdown Optimization in Data Access Patterns | Dev3lop",
+      "url": "https://dev3lop.com/blog/projection-pushdown-optimization-in-data-access-patterns",
+      "snippet": "# Projection Pushdown Optimization in Data Access Patterns. In the fast-paced world of data analytics, decision-makers face an ever-growing challenge: extracting actionable insights quickly and efficiently from... In the fast-paced world of data analytics, decision-makers face an ever-growing challenge: extracting actionable insights quickly and efficiently from expanding datasets. This powerful optimization is a secret weapon for unlocking efficiency and performance gains by intelligently controlling data retrieval at its most granular level\u2014projecting and selecting only the essential columns and fields needed for a given analysis. With insightful strategies and strategic implementations, projection pushdown not only optimizes query speeds but also significantly reduces data processing overhead. Let\u2019s dive deeper to explore how projection pushdown optimization can systematically revolutionize your data access patterns. Projection pushdown is a query processing optimization technique that filters out unnecessary data at the earliest possible stage of data retrieval. Traditionally, when a data query executes, database engines may pull entire records from storage\u2014even if just a fraction of that information is needed by the end-user."
+    },
+    {
+      "title": "Exploring Distance Query Processing in Edge Computing ... - arXiv",
+      "url": "https://arxiv.org/html/2403.11246v1",
+      "snippet": "Our experiments demonstrate that our solution surpasses other methods in terms of both indexing time and query speed across various road network"
+    },
+    {
+      "title": "Use Aggregation Pushdown to Speed Up Query Execution",
+      "url": "https://cloudberry.apache.org/docs/performance/optimize-queries/use-aggre-pushdown-to-speed-up-queries",
+      "snippet": "Aggregation pushdown is an optimization technique that moves the aggregation operation closer to the data source. Apache Cloudberry supports pushing down"
+    },
+    {
+      "title": "Ethical considerations and bias mitigation in AI",
+      "url": "https://portkey.ai/blog/ethical-considerations-and-bias-mitigation-in-ai",
+      "snippet": "# Ethical considerations and bias mitigation in AI. Discover how to address ethical issues through better data practices, algorithm adjustments, and system-wide governance to build AI that works fairly for everyone. AI systems now play a big role in decisions that affect our lives. When bias creeps into AI, it can create unfair outcomes for certain groups, operate as a black box where decisions can't be explained, and sometimes cause real harm to people. Taking steps to spot and fix these problems isn't just good practice\u2014it's essential if we want AI to work for everyone. Bias in AI shows up when models produce unfair results that are a disadvantage to specific groups of people. Bias isn't the only ethical issue we need to watch for. ### How Portkey\u2019s AI Gateway helps with bias mitigation. You need to watch your data sources, rethink your algorithms, and build governance into your systems from the ground up."
+    },
+    {
+      "title": "Ethical Concerns in AI Search Technology - LinkedIn",
+      "url": "https://www.linkedin.com/top-content/artificial-intelligence/ethical-ai-principles/ethical-concerns-in-ai-search-technology",
+      "snippet": "Explore ethical concerns in AI, focusing on privacy, bias, and transparency in hiring and content. Understand risks posed by autonomous AI agents."
+    },
+    {
+      "title": "2022 Volume 4 Bias and Ethical Concerns in Machine Learning",
+      "url": "https://www.isaca.org/resources/isaca-journal/issues/2022/volume-4/bias-and-ethical-concerns-in-machine-learning",
+      "snippet": "Bias and Ethical Concerns in ML. A decade ago, AI was just a concept with few real-world applications, but today it is one of the fastest-growing technologies, attracting widespread adoption. AI is used in many ways, from suggesting products to add to shopping carts to analyzing complex information from multiple data sources to guide investment and trading decisions. in AI, but due to the technology\u2019s rapid pace of growth,. One of the main areas for concern is bias in AI. AI in favor of certain data sets; therefore, it is important. ## What Is Bias in AI? Bias in AI occurs when two data sets are not. process or built-in prejudices in the training data. Data input and algorithm design are the two main entry gates for bias in the AI process. External factors include biased real-world data, lack of detailed guidance or frameworks for bias identification, and biased third-party AI systems. to the AI system because it uses the real-world data."
+    },
+    {
+      "title": "Ethical Considerations and Bias Mitigation in Generative AI Development | [x]cube LABS",
+      "url": "https://www.xcubelabs.com/blog/ethical-considerations-and-bias-mitigation-in-generative-ai-development",
+      "snippet": "# Ethical Considerations and Bias Mitigation in Generative AI Development. **Ethical Considerations and the Shadow of Bias**. Ensuring the ethical consideration development and deployment of Generative AI is crucial. The potential for bias mitigation to creep into these models is a serious worry. This underscores the importance of our role in ensuring the ethical consideration of using Generative AI. This section has highlighted the immense potential of Ethical consideration in generative AI while acknowledging the ethical consideration concerns surrounding bias. ## Ethical Considerations in Generative AI Development. Bias Mitigation in Training Data:**. By understanding these ethical considerations in AI, developers, and users of Generative AI can work towards creating a future where this powerful technology is used responsibly and ethically. ## Case Studies: Ethical Considerations and Bias Mitigation in Generative AI Development. By fostering open dialogue about ethical considerations and bias mitigation, we can harness the power of Generative AI for a more equitable and prosperous future."
+    },
+    {
+      "title": "Ethical and Bias Considerations in Artificial Intelligence/Machine ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0893395224002667",
+      "snippet": "Three broad factors are responsible for biases in AI models: (1) data bias, which is the use of unrepresentative data; (2) development bias, which is the result"
+    },
+    {
+      "title": "Today's Vehicle Engines: Advanced Technologies and Future Trends",
+      "url": "https://www.matcarrental.com/en/blog/today-s-vehicle-engines-advanced-technologies-and-future-trends",
+      "snippet": "# Today\u2019s Vehicle Engines: Advanced Technologies and Future Trends The automotive industry is rapidly evolving due to technological advancements and growing environmental awareness. Vehicle engines are also benefiting from this transformation, showing significant progress in both efficiency and environmental sustainability. Electric motors, unlike internal combustion engines, operate without fuel consumption, produce zero emissions, and offer great energy efficiency. * **High Efficiency:** Electric motors offer much more efficient energy usage compared to internal combustion engines. Hybrid Engines: Balancing Two Worlds Hybrid vehicles combine an internal combustion engine and an electric motor, utilizing the advantages of both technologies. * **Better Fuel Efficiency:** The combination of electric and internal combustion engines significantly reduces fuel consumption. In the future, further evolution of hybrid technology will make hybrid engines more efficient and environmentally friendly. Turbocharged Engines: The Perfect Combination of Power and Efficiency Turbocharging is an important technology used to increase power in vehicle engines. These technologies can continuously adjust the engine's operating conditions, optimizing fuel consumption, reducing emissions, and enhancing performance. As these engine control systems become more widespread, vehicles will become smarter and more efficient. These engines combine hydrogen gas with oxygen to produce electricity, which is used to power the vehicle. **Advantages of Hydrogen Fuel Cell Engines:** * **Zero Emissions:** They only produce water vapor, making them environmentally friendly. Autonomous Vehicles and Engine Technology Autonomous driving technologies also aim to make vehicle engines more efficient. This can more accurately adjust the power the engine needs, improving fuel efficiency. **Impact of Autonomous Vehicles on Engine Technology:** * **Smarter Engine Control:** Autonomous vehicles continuously collect and analyze data to make the engine run more efficiently. In the future, as autonomous vehicles become more widespread, engine technologies will advance even further. ### Conclusion: More Efficient and Environmentally Friendly Engines Today\u2019s vehicle engines are evolving to provide more environmentally friendly solutions and higher performance. Technologies such as electric, hybrid, turbocharged, and hydrogen engines will transform the automotive industry in the future. Additionally, AI and autonomous driving technologies will make engines more efficient and reduce environmental impacts. These revolutionary changes in engine technology will ensure that cars of the future are smarter, more efficient, and more sustainable."
+    },
+    {
+      "title": "Types Of Search Engines: Mechanisms, Uses And Future Trends",
+      "url": "https://www.odigma.ooo/blog/types-of-search-engines-a-comprehensive-guide-to-their-mechanisms-uses-and-future-trends-in-2025",
+      "snippet": "Title: Types Of Search Engines: Mechanisms, Uses And Future Trends\n# Types of Search Engines: A Comprehensive Guide to Their Mechanisms, Uses, and Future Trends in 2025. How do you find a needle in a haystack? \u2013 Tony Stark, the genius character from the MCU wasn\u2019t talking about search engines, but he might as well have been. Without search engines, the internet would be a never-ending haystack of dispersed information, with billions of pages waiting to be found in cyberspace. Thankfully, search engines serve as that potent magnet, scanning pages, locating content, and remembering it so that users can quickly retrieve the most pertinent results when they search for a certain subject. For consumers to receive results that are not only relevant but also reliable, authoritative, and helpful, search engines rely on complex algorithms, indexing strategies, and ranking considerations. As a leading digital marketing agency in Bangalore, we at ODigMa have witnessed firsthand how different search engines shape the way brands connect with their audiences. Search engines influence how we obtain and disseminate information, whether you\u2019re a person searching for answers, or an SEO agencyoptimising websites for increased visibility. How do they decide which information appears on the first page and which is lost in the abyss of page ten? In this blog, we\u2019ll explore the different types of search engines, their inner workings, and the exciting trends shaping the next era of digital search. Fundamentally, search engines are advanced information retrieval tools that assist users in locating the precise content they seek among billions of web pages. Knowing how various search engines operate is essential for success, whether you\u2019re using keywords or performing content research and analysis**.**. An advanced software program called a search engine is made to assist people in finding information on the internet. In order to provide the most pertinent results depending on a user\u2019s query, it crawls, indexes, and ranks billions of web pages. They are essentially the internet\u2019s digital librarians, sifting through vast amounts of data to provide the most insightful information in a matter of seconds. Search engines can now anticipate user demands, customize results, and combine voice and visual search features, thanks to Google\u2019s RankBrain and BERT as well as ChatGPT Search, which is powered by AI."
+    },
+    {
+      "title": "Fast Track to Driverless: Today\u2019s Trends and the Future of Autonomous Vehicles | TaskUs",
+      "url": "https://www.taskus.com/insights/future-trends-autonomous-vehicles",
+      "snippet": "# Fast Track to Driverless: Today\u2019s Trends and the Future of Autonomous Vehicles. The future of autonomous vehicles is a rapidly evolving landscape. On the fast lane to growth, it\u2019s projected to reach $5 trillion in 2031, with a CAGR of 36.3%. Now, it\u2019s a race to the top\u2014with household names like Tesla, Toyota, and Ford maneuvering to a larger market share and shaping the future of autonomous vehicles. To get a clearer picture of what the future of autonomous cars will look like, take a close look at today\u2019s autonomous vehicle trends. AI is one of the significant drivers of level-4 and level-5 autonomous vehicle development. * The future of autonomous vehicles will experience all kinds of Advanced Driving Assistance Systems to aid motorists in maximizing driving safety. Industry leaders believe these partnerships are necessary for the industry\u2019s success and the development of several crucial technologies for the widespread production and distribution of autonomous vehicles in the future."
+    },
+    {
+      "title": "NVIDIA AI Query Engines: Powering The Future Of Agentic AI",
+      "url": "http://52.7.79.76/nvidia-ai-query-engines-the-future-of-agentic-ai",
+      "snippet": "To improve generative AI model inputs, **AI query engines** effectively analyze, store, and retrieve massive amounts of data. An **AI query engine** is built on AI agents, which can collect data and perform tasks to support human workers. An AI query engine processes, stores and retrieves data connecting AI agents to insights. ## AI Query Engines Unlock Intelligence in Unstructured Data. Knowledge stored in a variety of formats will be accessible to an enterprise\u2019s AI query engine, but one of the most important developments it makes possible is the ability to extract insight from unstructured data. For instance, businesses such as DataStax and NetApp are developing AI data platforms that provide their clients access to an **AI query engine** for their apps of the future. Businesses can fully utilize AI agents\u2019 capabilities by using AI query engines to process and use previously untapped data sources, improve the accuracy and relevance of AI-generated responses, connect their workforces to vast amounts of enterprise knowledge, and develop data-driven AI flywheels that continuously enhance their Artificial Intelligence applications."
+    },
+    {
+      "title": "Hybrid Cars , Autonomous Cars and future trends and Technologies  | PPTX",
+      "url": "https://www.slideshare.net/slideshow/hybrid-cars-autonomous-cars-and-future-trends-and-technologies/57143212",
+      "snippet": "Title: Hybrid Cars , Autonomous Cars and future trends and Technologies  | PPTX\n# Hybrid Cars , Autonomous Cars and future trends and Technologies. Hybrid and autonomous vehicles are becoming more common. Hybrid vehicles use both an electric motor and gasoline engine, with the electric motor handling lower speeds for improved fuel efficiency and environmental friendliness. Fully autonomous vehicles can drive themselves using sensors and computer systems. Technologies like adaptive cruise control, lane departure warning, and automatic emergency braking are improving safety and autonomy. While autonomous vehicles promise benefits, cybersecurity risks require addressing to ensure safe operation. Hybrid Cars, Autonomous Cars and There. \uf075 Hybrid car are becoming more popular and common. \uf075 Hybrid car is one which uses 2 or more engines. \uf075 The electric power engine works at lower speed and gasoline engine. \uf075 Hybrid engine automatically off while car is stopped and restart. hybrid, the first gasoline hybrid motor in the world. 3.Less dependence of fossil fuel:-it requires less fuel to. run which means less dependence of fossil fuel. there is higher demand of hybrid cars in market. 3.Poorer handling:-a lighter electric engine and pack of heavy batteries take. 4.Can be expensive:-the prices of hybrid cars are much more than normal. \uf075 It is a vehicle that can drive itself from one point to. \uf075 A sensor \u201cactinometer \u201c is used to detect the. \uf075 Which will be detected by the sensor. by applying the brakes to. over the throttle of the car. \uf075 It also maintain a set distance between it and the car in. \uf075 increases a vehicle driver's perception and seeing distance in. \uf075 System uses sensors all around the car to guide it into a. \uf075 The driver has to find a parking space,. \uf075 Position the car next to it, and use the in-cabin navigation. \uf075 Therefore, the technology for a computer to control all. From the hackers point of view in some cases the vehicle can. \uf075 Hackers can change the rout which is plotted in the system(in. \uf075 In case of failure of main sensor and backup sensors the. Hybrid Cars , Autonomous Cars and future trends and Technologies. A comparison of performance and specification of electric cars available in E... ELECTRIC VEHICLES AND IT'S FUTURE PROSPECT."
+    },
+    {
+      "title": "JSON Schema Adherence Confirmation: Strict Output Compliance",
+      "url": "https://www.linkedin.com/posts/abdulraheemalick_json-schema-adherence-confirmation-activity-7403350229326159873-TNSd",
+      "snippet": "JSON Schema Adherence Confirmation The output now strictly adheres to the provided JSON Schema. It is a JSON object containing a single 'output"
+    },
+    {
+      "title": "Learning to Generate Structured Output with Schema Reinforcement ...",
+      "url": "https://arxiv.org/html/2502.18878v1",
+      "snippet": "If the string is valid, we then use the Python jsonschema library to verify if the generated JSON string strictly adheres to the provided schema"
+    },
+    {
+      "title": "How To Ensure LLM Output Adheres to a JSON Schema | Modelmetry",
+      "url": "https://modelmetry.com/blog/how-to-ensure-llm-output-adheres-to-a-json-schema",
+      "snippet": "# How To Ensure LLM Output Adheres to a JSON Schema. Understand how to make sure LLM outputs are valid JSON, and valid against a specific JSON schema. Valid JSON simply confirms correct syntax, while schema adherence ensures the data conforms to a predefined structure, validating data types, required fields, and other constraints. As a useful fallback solution, tool/function calling provides another avenue for structured data exchange when available with the model used as tools and functions allow for schemas to define their input parameters. You then have to encourage the model to call your specific function and parse the arguments provided by the model. This allows you to define a JSON Schema that the model's output will conform to. Function calling allows the model to interact with these tools, and Structured Outputs ensures that the data exchanged between the model and your application adheres to predefined schemas. * **Schema Definition:** You define a JSON Schema to dictate the structure of the model's output."
+    },
+    {
+      "title": "OpenAI Structured JSON Output With Adherence | by Cobus Greyling",
+      "url": "https://cobusgreyling.medium.com/openai-structured-json-output-with-adherence-a685776aa4bc",
+      "snippet": "While both guarantee the production of valid JSON, only Structured Outputs ensure strict adherence to the defined schema. Get Cobus Greyling's"
+    },
+    {
+      "title": "[llm] Strict JSON validation is not compatible with LiteLLM / OpenAI ...",
+      "url": "https://github.com/ray-project/ray/issues/54670",
+      "snippet": "I believe the issue here is that the strict JSON validation is occurring on the wrong level of the JSON schema of the structured output"
+    },
+    {
+      "title": "Large Language Models Are Better Logical Fallacy ...",
+      "url": "https://aclanthology.org/2025.findings-naacl.384.pdf",
+      "snippet": "\u2013 Goal Query: What does this text reveal 6945 LLM Method PROPAGANDA ARGOTARIO LOGIC COVID-19 CLIMATE ACC F1 ACC F1 ACC F1 ACC F1 ACC F1 Llama2-7b-hf Zero-shot 0.08 0.04 0.20 0.16 0.14 0.07 0.07 0.05 0.23 0.10 ZCoT (Kojima et al., 2022) 0.10 0.05 0.15 0.12 0.15 0.07 0.14 0.06 0.13 0.03 DEF (Hong et al., 2024) 0.10 0.05 0.26 0.08 0.15 0.07 0.14 0.06 0.13 0.03 Counterargument 0.10 0.05 0.25 0.20 0.20 0.16 0.21 0.14 0.14 0.10 Explanation 0.15 0.08 0.36 0.29 0.37 0.32 0.29 0.24 0.41 0.32 Goal 0.13 0.07 0.35 0.29 0.31 0.26 0.29 0.16 0.34 0.24 Prompt Ranking (Ours) 0.21 0.06 0.26 0.20 0.23 0.19 0.29 0.13 0.24 0.16 Llama2-13b-hf Zero-shot 0.08 0.03 0.22 0.18 0.16 0.08 0.14 0.03 0.17 0.05 ZCoT (Kojima et al., 2022) 0.13 0.05 0.22 0.18 0.16 0.08 0.07 0.05 0.14 0.05 DEF (Hong et al., 2024) 0.29 0.05 0.27 0.17 0.18 0.05 0.07 0.02 0.24 0.08 Counterargument 0.14 0.07 0.25 0.19 0.21 0.14 0.29 0.15 0.21 0.10 Explanation 0.22 0.10 0.43 0.34 0.38 0.32 0.21 0.11 0.35 0.26 Goal 0.20 0.08 0.40 0.32 0.37 0.27 0.36 0.29 0.28 0.20 Prompt Ranking (Ours) 0.34 0.08 0.27 0.20 0.26 0.21 0.14 0.03 0.29 0.19 Llama3-8B Zero-shot 0.13 0.05 0.21 0.13 0.25 0.13 0.07 0.02 0.14 0.08 ZCoT (Kojima et al., 2022) 0.23 0.04 0.19 0.13 0.20 0.09 0.07 0.07 0.13 0.06 DEF (Hong et al., 2024) 0.28 0.06 0.25 0.13 0.23 0.11"
+    },
+    {
+      "title": "DL-ReasonSuite: A Benchmark for Evaluating Description Logic ...",
+      "url": "https://www.mdpi.com/2076-3417/16/4/1821",
+      "snippet": "ProofWriter further extends this line of work by evaluating a model's ability to generate logical implications, constructed proofs and abductive explanations"
+    },
+    {
+      "title": "[PDF] W.K. Kellogg Foundation Logic Model Development Guide - NACCHO",
+      "url": "https://www.naccho.org/uploads/downloadable-resources/Programs/Public-Health-Infrastructure/KelloggLogicModelGuide_161122_162808.pdf",
+      "snippet": "W.K. KELLOGG FOUNDATION Introduction..........................................................................................................III Chapter 1 Introduction to Logic Models ........................................................................................1 The What and Why of the Logic Model ........................................................................1 Logic Model Definition ............................................................................................1 Logic Model Purpose ................................................................................................3 Trip Planning Logic Model Example..........................................................................3 Why Use a Logic Model?................................................................................................5 Program Success..........................................................................................................5 Program Investments ..................................................................................................6 Simple Logic Model Basics ............................................................................................7 Logic Model Development..........................................................................................7 Reading a Logic Model ..............................................................................................7 Other Logic Model Examples ........................................................................................8 Theory Model ..........................................................................................................10 Outcomes Model ......................................................................................................11 Activities Model ........................................................................................................12 Chapter 2 Developing a Basic Logic Model for Your Program ......................................................15 Demonstrating Progress Toward Change ......................................................................16 Exercise 1 \u2013 Describing Results ....................................................................................16 Exercise 1 Checklist......................................................................................................20 Exercise 2 \u2013 Describing Actions....................................................................................21 Exercise 2 Checklist......................................................................................................23 Program Implementation Template \u2013 Exercise 1 & 2 ..................................................25 Chapter 3 Developing a Theory-of-Change Logic Model for Your Program..................................27 Exercise 3 - Constructing a Program Theory ................................................................28 Program Planning ......................................................................................................28 Exercise 3 Checklist....................................................................................................33 Program Planning Template \u2013 Exercise 3....................................................................34 Logic Model Development Guide Page I Contents Chapter 4 Using Your Logic Model to Plan for Evaluation ..........................................................35 Exercise 4 \u2013 Posing Evaluation Questions ....................................................................35 Formative/Summative Evaluation Questions ............................................................35 Evaluation Vantage Points Context, Implementation, Outcomes ..............................36 Focus Areas, Audiences, Questions, Information Use................................................38 Audiences and Evaluation..........................................................................................42 Exercise 4 Checklist ..................................................................................................43 Evaluation Planning Template \u2013 Exercise 4 ..................................................................44 Exercise 5 \u2013 Establishing Indicators..............................................................................45 Indicators of Success..................................................................................................45 Exercise 5 Checklist ..................................................................................................47 Indicators Development Template \u2013 Exercise 5 ........................................................48 Resource Appendix ........................................................................................49 Forms Appendix ................................................................................................53 Logic Model Development Guide Page II Introduction If you don\u2019t know where you\u2019re going, how are you gonna\u2019 know when you get there?"
+    },
+    {
+      "title": "Evaluating the Goal-Directedness of Large Language Models - arXiv",
+      "url": "https://arxiv.org/html/2504.11844v1",
+      "snippet": "For example, most models are reasonably good at estimating the height of a block from noisy measurements when this is their only task, but much worse at it when it\u2019s part of a larger task (see [Figure\u00a01](https://arxiv.org/html/2504.11844v1#S1.F1 \"In 1 Introduction \u2023 Evaluating the Goal-Directedness of Large Language Models\")). The goal-directedness of each model on each task is shown in [Figure\u00a03](https://arxiv.org/html/2504.11844v1#S3.F3 \"In 3.5 Experimental Parameters and Statistical Measures \u2023 3 Method \u2023 Evaluating the Goal-Directedness of Large Language Models\"), averaged over all seeds and number of blocks. [Figure\u00a04](https://arxiv.org/html/2504.11844v1#S4.F4 \"In 4.1 Lack of goal-directedness \u2023 4 Results \u2023 Evaluating the Goal-Directedness of Large Language Models\") compares the average number of measurements taken in the Height Estimation task, where the model\u2019s sole goal is to figure out the height of a block, with the number of measurements it takes when height assessment is the first step of a larger task."
+    },
+    {
+      "title": "[PDF] On the Use of GPT-4 for Creating Goal Models: An Exploratory Study",
+      "url": "https://www.site.uottawa.ca/~damyot/pub/MoDRE2023-GRL-ChatGPT-preprint.pdf",
+      "snippet": "The quantitative assessment of Experiment S is more limited than for Experiment K due to a lack of recognized ground truth, but follows the same evaluation categories as Experiment TABLE IX: Content Elements for Prompts for Experiment S Single Sentence Using the textual grammar for the Goal-oriented Requirement Language (GRL), please provide a goal model for a social housing application meant to support business intelligence and decision making for different actors such as the City of Ottawa, shelters, and the federal and provincial governments."
+    },
+    {
+      "title": "Generative AI for Research: Paradigms, Tasks, Evaluation, and Best ...",
+      "url": "https://www.preprints.org/manuscript/202511.0421",
+      "snippet": "Sample Quality: Assesses the fidelity, coherence, and realism of generated ... In contrast, GANs are renowned for their ability to generate high-"
+    },
+    {
+      "title": "Evaluating coherence in AI-generated text | Request PDF",
+      "url": "https://www.researchgate.net/publication/382309150_Evaluating_coherence_in_AI-generated_text",
+      "snippet": "This study examines the role of coherence in AI-generated online reviews and its effect on perceived authenticity and consumer trust."
+    },
+    {
+      "title": "AI Guardrails: Coherence scorers | Generative-AI - Wandb",
+      "url": "https://wandb.ai/byyoung3/Generative-AI/reports/AI-Guardrails-Coherence-scorers--VmlldzoxMDg3OTQxNQ",
+      "snippet": "This article explores what coherence means in AI, introduces advanced tools like the Weave CoherenceScorer, and offers actionable strategies to evaluate and"
+    },
+    {
+      "title": "[PDF] Evaluating coherence in AI-generated text - RiuNet",
+      "url": "https://riunet.upv.es/server/api/core/bitstreams/32d0eb50-7421-4705-8b55-b758b7928d62/content",
+      "snippet": "Abstract. This study examines the role of coherence in AI-generated online reviews and its effect on perceived authenticity and consumer"
+    },
+    {
+      "title": "Evaluation of ChatGPT feedback on ELL writers\u2019 coherence and cohesion",
+      "url": "https://arxiv.org/html/2310.06505",
+      "snippet": "# Evaluation of ChatGPT feedback on ELL writers\u2019 coherence and cohesion. This includes using ChatGPT as a tool for writing teachers to grade and generate feedback on students\u2019 essays. In this study, we evaluated the quality of the feedback generated by ChatGPT regarding the coherence and cohesion of the essays written by English Language Learners (ELLs) students. We selected 50 argumentative essays and generated feedback on coherence and cohesion using the ELLIPSE rubric. During the feedback evaluation, we used a two-step approach: first, each sentence in the feedback was classified into subtypes based on its function (e.g., positive reinforcement, problem statement). Both the analysis of feedback types and the evaluation of accuracy and usability revealed that most feedback sentences were highly abstract and generic, failing to provide concrete suggestions for improvement. In conclusion, ChatGPT, without specific training for the feedback generation task, does not offer effective feedback on ELL students\u2019 coherence and cohesion."
+    },
+    {
+      "title": "LLM evaluation techniques for JSON outputs | Promptfoo",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-json",
+      "snippet": "Getting an LLM to output valid JSON can be a difficult task. This guide explains some eval techniques for testing your model's JSON quality output by ensuring that specific fields are present in the outputted object. It's useful for tweaking your prompt and model to ensure that it outputs valid JSON that conforms to your desired specification. ## Ensuring that outputs are valid JSON\u200b. To ensure that your language model's output is valid JSON, you can use the `is-json` assertion type. This assertion will check that the output is a valid JSON string and optionally validate it against a JSON schema if provided. Here's an example of how to use the `is-json` assertion without a schema:. Here's an example of using the `is-json` assertion with a schema that requires `color` to be a string and `countries` to be a list of strings:. To assert on specific fields of a JSON output, use the `javascript` assertion type."
+    },
+    {
+      "title": "How to make jq ignore invalid JSON and keep the original (non ...",
+      "url": "https://github.com/jqlang/jq/issues/1547",
+      "snippet": "I want jq to parse the JSON lines and leave the non-JSON output untouched. First, I have tried using --seq : $ echo 'test {\"context\":{"
+    },
+    {
+      "title": "How to Handle Non-JSON Responses from HTTP Clients in Boomi.",
+      "url": "https://community.boomi.com/s/article/How-to-Handle-Non-JSON-Responses-from-HTTP-Clients-in-Boomi",
+      "snippet": "To handle this situation, implement a decision step to verify the format of the data returned by the HTTP Client before proceeding with the JSON"
+    },
+    {
+      "title": "javascript - How to check if a string is a valid JSON string? - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/3710204/how-to-check-if-a-string-is-a-valid-json-string",
+      "snippet": "# How to check if a string is a valid JSON string? I'm looking for a solution that doesn't use `try`/`catch` because I have my debugger set to \"break on all errors\" and that causes it to break on invalid JSON strings. Here's a function that uses `JSON.parse` to return a bool indicating whether the JSON string can be successfully parsed:. Here's a similar function that will either return the parsed object, or null if it couldn't be parsed. While Gumbo's solution works great, it doesn't handle a few cases where no exception is raised for `JSON.parse({something that isn't JSON})`. `JSON.parse({something that isn't JSON})`. I also prefer to return the parsed JSON at the same time, so the calling code doesn't have to call `JSON.parse(jsonString)` a second time. * This function will return `false` for any valid json primitive. var o = JSON.parse(jsonString);. There is a regexp that check for a valid JSON, something like:. `var input='This is not a JSON string.';."
+    },
+    {
+      "title": "SQL/JSON Conditions IS JSON and IS NOT JSON",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/adjsn/conditions-is-json-and-is-not-json.html",
+      "snippet": "## 5 SQL/JSON Conditions IS JSON and IS NOT JSON. `is json` in a check constraint. If the argument is syntactically correct then `is json`. If an error occurs during parsing then the error is not raised, and the. data is considered to not be well-formed: `is json` returns. to as strict and lax syntax. Oracle Database SQL Language Reference for information about `is json` and `is not json`. But you can specify that particular JSON data is to be considered well-formed only if none of its objects have duplicate field names. You can specify that particular JSON data is to be considered well-formed only if all of the objects it contains have unique field names, that is, no object has duplicate field names. Whether duplicate field names are allowed in well-formed JSON data is orthogonal to whether Oracle uses strict or lax syntax to determine well-formedness. The Oracle default syntax for JSON is lax."
+    },
+    {
+      "title": "Master Your Task Management: How the 1-3-5 Rule Revolutionizes ...",
+      "url": "https://www.monitask.com/blog/master-your-task-management-how-the-1-3-5-rule-revolutionizes-to-do-lists",
+      "snippet": "The 1-3-5 Rule's strength lies in its straightforward structure: one big task, three medium tasks, and five small tasks. This contrasts with"
+    },
+    {
+      "title": "System-Generated Tasks and Reminders - VaCMS",
+      "url": "https://vacms-training.dss.virginia.gov/vacmsTraining/WebHelp/QuickReferenceGuides/QRGs/Understanding_System_Generated_Tasks_and_Reminders.htm",
+      "snippet": "There are two types of alerts in the VaCMS: System-generated tasks / reminders. Manually created tasks / reminders. This QRG highlights system-generated alerts"
+    },
+    {
+      "title": "Oracle Warehouse Management Implementation Guide",
+      "url": "https://docs.oracle.com/cd/E18727-01/doc.121/e13434/T210618T211203.htm",
+      "snippet": "# System Task Management. It is used for material transfers required for sales order picking, replenishment, picking for manufacturing, and requisition move orders. It is also used for cycle count tasks. The following table outlines which of the task management features are applicable for each of these different types of tasks, and how the features differ for different task types. | **Task Type** | **Sales Order** | **Internal Order** | **Replen.** | **Move Order Issue** | **Move Order Transfer** | **WIP Picking** | **Cycle Count** | **Putaway**| Task Create Process Pick Release  Cycle Count Workflow Pick Release  Cycle Count Workflow Move Order Pick Slip Report  N Step putaway workflow Move Order Pick Slip Report Move Order Pick Slip Report Comp."
+    },
+    {
+      "title": "Generating content and performing tasks with Foundation Models | Apple Developer Documentation",
+      "url": "https://developer.apple.com/documentation/FoundationModels/generating-content-and-performing-tasks-with-foundation-models",
+      "snippet": "# Generating content and performing tasks with Foundation Models | Apple Developer Documentation. ## Explore Platforms. ## Explore Technologies. 34 of 35 symbols inside <root> containing 4 symbolsLanguageModelFeedback. 32 of 35 symbols inside <root> containing 6 symbolsSystemLanguageModel.UseCase. 31 of 35 symbols inside <root>Categorizing and organizing data with content tags. 27 of 35 symbols inside <root>Supporting languages and locales with Foundation Models. 24 of 35 symbols inside <root>Improving the safety of generative model output. 21 of 35 symbols inside <root>Generate dynamic game content with guided generation and tools. 20 of 35 symbols inside <root>Expanding generation with tool calling. 17 of 35 symbols inside <root>Generating Swift data structures with guided generation. 10 of 35 symbols inside <root>Analyzing the runtime performance of your Foundation Models app. 7 of 35 symbols inside <root>Prompting an on-device foundation model. 3 of 35 symbols inside <root>Generating content and performing tasks with Foundation Models. The on-device model supports text generation and understanding that you can use to:."
+    },
+    {
+      "title": "Introducing AI-Powered Tasks and Lists - Nines",
+      "url": "https://ninesliving.com/ai-tasks-lists-estate-management",
+      "snippet": "Get AI-generated suggestions for tasks and lists to help you care for and maintain assets like cars, appliances, jewelry, art and more. Check out the first"
+    }
+  ]
+}

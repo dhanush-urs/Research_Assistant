@@ -19,8 +19,13 @@ export default function Home() {
   const [reportData, setReportData] = useState<{ factCheck?: any; analysis?: any; duration?: number } | null>(null);
 
   const handleResearch = () => {
-    if (!query.trim() || query.length < 3) return;
+    console.log("Frontend: Button clicked. Query length:", query.length);
+    if (!query.trim() || query.length < 3) {
+      console.log("Frontend: Query too short, aborting.");
+      return;
+    }
     
+    console.log("Frontend: Setting isGenerating=true and clearing state.");
     setIsGenerating(true);
     setEvents([]);
     setLogs([]);
@@ -30,14 +35,16 @@ export default function Home() {
     
     const start = Date.now();
     
+    console.log("Frontend: Calling streamResearch API function...");
     streamResearch(
       query,
       (event) => {
+        console.log("Frontend: Received event:", event.type, event.agent, event.status);
         if (event.type === "progress" || event.type === "error") {
           setEvents(prev => [...prev, event]);
           
           if (event.agent === "extractor" && event.status === "complete") {
-            const match = event.message.match(/— (\d+)\/\d+ pages successful, ([\d,]+) words extracted, (\d+)s time/);
+            const match = event.message?.match(/— (\d+)\/\d+ pages successful, ([\d,]+) words extracted, (\d+)s time/);
             if (match) {
               setExtractionStats({
                 sources: parseInt(match[1]),
@@ -86,14 +93,14 @@ export default function Home() {
             onKeyDown={(e) => e.key === "Enter" && handleResearch()}
             disabled={isGenerating}
           />
-          <Button 
+          <button 
             onClick={handleResearch} 
             disabled={isGenerating || query.length < 3}
-            className="px-8 text-md rounded-lg"
+            className="px-8 py-2 text-md rounded-lg bg-black text-white disabled:opacity-50"
           >
-            <Search className="w-4 h-4 mr-2" />
+            <Search className="w-4 h-4 mr-2 inline" />
             Research
-          </Button>
+          </button>
         </div>
 
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 h-[calc(100vh-280px)] min-h-[600px]">

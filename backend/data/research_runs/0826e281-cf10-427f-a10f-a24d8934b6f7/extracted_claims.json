@@ -1,0 +1,782 @@
+{
+  "claims": [
+    {
+      "id": "8176ac3d-b0c0-4077-9450-f18c6c0623ac",
+      "claim": "A knowledge source specifies the content used for agentic retrieval.",
+      "subject": "knowledge source",
+      "value": "specifies content for agentic retrieval",
+      "claim_type": "definition",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "69961d94-1a0e-46b6-b750-1b34f712cca3",
+      "claim": "A knowledge source can either encapsulate a search index populated by external data or be a direct connection to a remote target such as Bing or SharePoint.",
+      "subject": "knowledge source",
+      "value": "encapsulates search index or connects to remote target",
+      "claim_type": "capability",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "c581c649-daf7-4ed8-88b2-10a747a8e9af",
+      "claim": "A knowledge source is a required definition in a knowledge base.",
+      "subject": "knowledge source",
+      "value": "required in knowledge base",
+      "claim_type": "requirement",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "5d82e108-f74a-43c1-bd9b-a56b6fe897aa",
+      "claim": "Each knowledge source points to exactly one data structure, either a search index that meets the criteria for agentic retrieval or a supported external resource.",
+      "subject": "knowledge source",
+      "value": "points to one data structure",
+      "claim_type": "constraint",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "939e97d4-9d9a-4044-8dab-3df6ed6d8961",
+      "claim": "In an agentic retrieval pipeline, you can query against multiple knowledge sources in a single request, with subqueries generated for each source.",
+      "subject": "agentic retrieval pipeline",
+      "value": "supports multi-source querying with subqueries",
+      "claim_type": "functionality",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "938c3c67-04e3-42ac-9322-edd1a29351c5",
+      "claim": "For certain knowledge sources, a knowledge source definition can generate a full indexer pipeline (data source, skillset, indexer, and index) that works for agentic retrieval.",
+      "subject": "knowledge source definition",
+      "value": "can generate full indexer pipeline",
+      "claim_type": "capability",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "25c070af-7c9a-44db-bb0c-cf4d59b5af5b",
+      "claim": "A knowledge source, its index, and the knowledge base must all exist on the same search service.",
+      "subject": "knowledge source, index, knowledge base",
+      "value": "must share same search service",
+      "claim_type": "constraint",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "e3ba2d84-8dcd-44de-9660-5a1226ff5afb",
+      "claim": "Supported knowledge sources in preview include indexed knowledge sources that point to a target index on Azure AI Search and remote knowledge sources accessed at query time via Bing or SharePoint APIs.",
+      "subject": "supported knowledge sources",
+      "value": "indexed and remote via Bing/SharePoint",
+      "claim_type": "listing",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "bb1b6e54-4cda-429e-9646-261e8266ad47",
+      "claim": "Keyword, vector, and hybrid query capabilities are used for retrieving data from indexed knowledge sources.",
+      "subject": "query capabilities",
+      "value": "keyword, vector, hybrid for indexed sources",
+      "claim_type": "functionality",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "7bf5a9d0-05fe-4b98-b08f-ad7aa4b0961c",
+      "claim": "The knowledge source definition can include an alwaysQuery flag to force the source to be used on every query.",
+      "subject": "knowledge source definition",
+      "value": "alwaysQuery flag forces usage",
+      "claim_type": "configuration",
+      "source_id": "https://docs.azure.cn/en-us/search/agentic-knowledge-source-overview"
+    },
+    {
+      "id": "674deabd-5b54-4fff-b6bb-a1d9afb8814b",
+      "claim": "The choice of fusion technique for building multimodal representation is crucial to obtain the highest possible model performance.",
+      "subject": "fusion technique choice",
+      "value": "crucial for highest model performance",
+      "claim_type": "conclusion",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "20224779-fe04-4f2b-a18e-db0b9df2651d",
+      "claim": "The paper explores three common multimodal fusion techniques: late fusion, early fusion, and sketch.",
+      "subject": "fusion techniques",
+      "value": "late, early, sketch",
+      "claim_type": "listing",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "5b9cc37d-07ee-4bc9-ae5f-fec4097ce626",
+      "claim": "Experiments were conducted on Amazon Reviews, MovieLens25M, and Movie-Lens1M datasets.",
+      "subject": "datasets used",
+      "value": "Amazon Reviews, MovieLens25M, Movie-Lens1M",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "8bbae898-e636-460a-b3ea-77392e446839",
+      "claim": "Late fusion learns all modalities independently and combines them right before the model makes a decision.",
+      "subject": "late fusion",
+      "value": "independent learning, combine before decision",
+      "claim_type": "definition",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "33b1686a-c97f-4589-8410-c004548363c1",
+      "claim": "Early fusion combines all modalities first and then learns the model.",
+      "subject": "early fusion",
+      "value": "combine modalities first, then learn",
+      "claim_type": "definition",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "eb7c455d-3f40-45b0-b18d-1fd9771767a2",
+      "claim": "Sketch transforms modalities into a common space instead of concatenating them.",
+      "subject": "sketch",
+      "value": "transforms to common space",
+      "claim_type": "definition",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "ba778756-35db-49c7-8e5a-d7ff1c2e22f2",
+      "claim": "The paper defines criteria for choosing the optimal data fusion technique based on modality impact, task type, and memory usage.",
+      "subject": "criteria for fusion choice",
+      "value": "modality impact, task type, memory usage",
+      "claim_type": "conclusion",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10007548"
+    },
+    {
+      "id": "3c5d5a40-fcce-4470-9770-e64bbd6cce91",
+      "claim": "The primary performance challenge for RAG applications is time to first token (TTFT).",
+      "subject": "RAG performance challenge",
+      "value": "time to first token (TTFT)",
+      "claim_type": "fact",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "6e0c1c5c-c9fe-4551-a06d-4260960da0c1",
+      "claim": "Prefix caching stores the LLM's internal state after processing a shared initial sequence of tokens, allowing reuse for subsequent requests with the same prefix.",
+      "subject": "prefix caching",
+      "value": "stores internal state for reuse",
+      "claim_type": "functionality",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "02c4f6c7-af8a-4c36-b09e-f7a177559523",
+      "claim": "The vLLM inference engine integrated with Ray Serve enables automatic prefix caching.",
+      "subject": "vLLM inference engine",
+      "value": "enables automatic prefix caching",
+      "claim_type": "capability",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "dbb2b249-9ae8-4d35-b741-2cea4c5cce0a",
+      "claim": "Ray Data is a distributed data processing library that orchestrates the ingestion workflow across a cluster of CPU and GPU workers.",
+      "subject": "Ray Data",
+      "value": "distributed processing across CPU/GPU cluster",
+      "claim_type": "description",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "de9f9d8a-860c-4bf9-829f-d88c91cf9f43",
+      "claim": "CPU workers are used for text processing and chunking, while GPU workers are used for embedding generation.",
+      "subject": "compute allocation",
+      "value": "CPU for text, GPU for embeddings",
+      "claim_type": "best practice",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "682a5f25-2455-4a4c-bfff-b17541ce7938",
+      "claim": "Decoupling the embedding generation pipeline from the vector database improves fault tolerance by allowing independent retries of the database ingestion step.",
+      "subject": "decoupled architecture",
+      "value": "improves fault tolerance, independent retries",
+      "claim_type": "benefit",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "840dba1f-505e-434f-abe3-8f1b4e13249a",
+      "claim": "Ray Serve's PrefixCacheAffinityRouter is a stateful, cache-aware router that routes requests to the replica with the longest matching prefix.",
+      "subject": "PrefixCacheAffinityRouter",
+      "value": "stateful, cache-aware routing to longest prefix",
+      "claim_type": "functionality",
+      "source_id": "https://docs.anyscale.com/rag/production-scalability"
+    },
+    {
+      "id": "b6dc6ff0-37fd-4846-b55f-79ac0d34e829",
+      "claim": "The multi-vector retriever decouples documents used for answer synthesis from reference documents used for retrieval.",
+      "subject": "multi-vector retriever",
+      "value": "decouples documents for synthesis from reference documents for retrieval",
+      "claim_type": "definition",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "d9207302-0ff5-49bd-a25e-840954c25df2",
+      "claim": "Three cookbooks are released to showcase the multi-vector retriever for RAG on semi-structured, multi-modal, and private multi-modal data.",
+      "subject": "cookbooks",
+      "value": "three cookbooks for semi-structured, multi-modal, and private multi-modal RAG",
+      "claim_type": "fact",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "ce91056a-7114-49f0-9c1d-83f0a302dc9b",
+      "claim": "RAG improves factual recall by combining LLM reasoning with external data sources.",
+      "subject": "RAG",
+      "value": "improves factual recall by marrying LLM reasoning with external data",
+      "claim_type": "capability",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "20fa3477-9cfc-4ee0-abf7-5059a2aa5b98",
+      "claim": "Top\u2011K retrieval on embedded document chunks is a base case technique for improving RAG.",
+      "subject": "Top\u2011K retrieval",
+      "value": "retrieves embedded document chunks for LLM context window",
+      "claim_type": "technique",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "cae0ec08-2036-4a80-91b1-9f2536d9e540",
+      "claim": "Embedding summaries and returning full documents for LLM context is a LangChain multi\u2011vector retriever technique.",
+      "subject": "embedding summaries",
+      "value": "retrieves summaries but returns full documents for context",
+      "claim_type": "technique",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "a3e1d4fa-678c-4e32-91c8-109abd1c2545",
+      "claim": "Windowing retrieves embedded chunks or sentences and returns an expanded window or full document.",
+      "subject": "windowing",
+      "value": "retrieves chunks/sentences and expands window or returns full doc",
+      "claim_type": "technique",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "8389fc20-7e35-4f86-bee5-0087175c83e0",
+      "claim": "Fine\u2011tuning the embedding model on domain data is a 2\u2011stage RAG technique.",
+      "subject": "fine\u2011tuning embeddings",
+      "value": "fine\u2011tunes embedding model on data for improved retrieval",
+      "claim_type": "technique",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "bae3d666-7e73-45b0-aeb1-e65ca0911167",
+      "claim": "Unstructured is an ELT tool that partitions PDFs by removing embedded images, detecting tables with YOLOX, and aggregating text under titles.",
+      "subject": "Unstructured",
+      "value": "parses PDFs, removes images, uses YOLOX for tables, aggregates text by title",
+      "claim_type": "fact",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "281beee1-66b4-4474-981e-7176e19dbdd1",
+      "claim": "Table summaries are generated and retrieved via semantic similarity, while the raw table is passed to the LLM for synthesis.",
+      "subject": "table summarization",
+      "value": "retrieves summary, passes raw table to LLM for answer synthesis",
+      "claim_type": "capability",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "d74b4b7e-fef4-4622-9288-b45bec0594f7",
+      "claim": "Three options exist for multimodal RAG: (1) multimodal embeddings with CLIP, (2) multimodal LLMs generating text summaries, and (3) multimodal LLMs generating image summaries with raw image references.",
+      "subject": "multimodal RAG options",
+      "value": "three approaches using embeddings, text summaries, or image summaries",
+      "claim_type": "comparison",
+      "source_id": "https://www.langchain.com/blog/semi-structured-multi-modal-rag"
+    },
+    {
+      "id": "b9c5343d-5b04-4ce1-847a-a39e09403926",
+      "claim": "JSA\u2011RAG is a joint stochastic approximation method for end\u2011to\u2011end training of RAG models.",
+      "subject": "JSA\u2011RAG",
+      "value": "uses JSA algorithm, a stochastic EM extension, for training RAG",
+      "claim_type": "definition",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "a792f189-7b02-440a-9827-2c3a5156def9",
+      "claim": "JSA\u2011RAG outperforms vanilla RAG and VRAG on five datasets for open\u2011domain QA and knowledge\u2011grounded dialog tasks.",
+      "subject": "JSA\u2011RAG performance",
+      "value": "significantly outperforms vanilla RAG and VRAG on five datasets",
+      "claim_type": "statistic",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "0b778dbb-d03d-4724-bb14-36771d81ce1d",
+      "claim": "RAG models consist of two serial components: a retriever that obtains relevant passages and a generator that produces responses.",
+      "subject": "RAG architecture",
+      "value": "retriever + generator in series",
+      "claim_type": "definition",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "203509ff-9361-4ca7-bd76-42ec334827b9",
+      "claim": "Training retrievers and generators separately is sub\u2011optimal because the retriever never improves as the generator learns.",
+      "subject": "separate training",
+      "value": "retriever does not improve when generator learns",
+      "claim_type": "limitation",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "803e2920-c3ee-4f3e-8cb8-ae96c85da7df",
+      "claim": "Top\u2011K marginalization (TKM) is the original approximation used for end\u2011to\u2011end RAG training.",
+      "subject": "TKM",
+      "value": "approximates marginal log\u2011likelihood in vanilla RAG",
+      "claim_type": "technique",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "67025ad8-f6b3-4caf-83ee-73edf04945d8",
+      "claim": "VRAG introduces an auxiliary inference model acting as a posterior retriever for variational learning of RAG.",
+      "subject": "VRAG",
+      "value": "uses auxiliary inference model for posterior retriever",
+      "claim_type": "technique",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "010b0347-1951-495a-8271-ff9006b5d26f",
+      "claim": "The JSA algorithm provides low\u2011variance gradient estimates for discrete latent variable models.",
+      "subject": "JSA algorithm",
+      "value": "delivers low\u2011variance gradient estimates",
+      "claim_type": "capability",
+      "source_id": "https://arxiv.org/html/2508.18168v3"
+    },
+    {
+      "id": "ba548e48-2dd8-4b74-acb1-3c44c6580631",
+      "claim": "The proposed prompt\u2011engineering method emulates RAG by having the LLM tag relevant segments within a long passage.",
+      "subject": "prompt\u2011engineering method",
+      "value": "tags relevant segments and then reasons via chain\u2011of\u2011thought",
+      "claim_type": "definition",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "2aedeee5-405d-40ae-af5e-48a81677bd66",
+      "claim": "The method reduces reliance on an external retriever while maintaining focus on crucial segments.",
+      "subject": "prompt\u2011engineering method",
+      "value": "single\u2011pass approach that tags and reasons within the same model",
+      "claim_type": "capability",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "08e98988-6aec-4cea-b3e9-ae3bf3a48115",
+      "claim": "Experimental results show the method outperforms baseline no\u2011retrieval and naive RAG pipelines on multi\u2011fact tasks such as object location tracking and counting.",
+      "subject": "experimental results",
+      "value": "outperforms baseline on multi\u2011fact tasks in BABILong dataset",
+      "claim_type": "statistic",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "63aa8b39-37aa-4a31-b6cf-211527ed3e79",
+      "claim": "Prompt structure, including the order of question, relevant\u2011text tags, and overall instructions, significantly affects performance.",
+      "subject": "prompt structure",
+      "value": "order of elements influences performance",
+      "claim_type": "conclusion",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "b56c0afe-57d9-4073-a3a5-002397b59447",
+      "claim": "Large LLMs now support context windows exceeding 100,000 tokens, enabling processing of entire novels or legal contracts in a single prompt.",
+      "subject": "LLM context windows",
+      "value": "exceed 100,000 tokens",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "bdfaaff5-1132-4834-bdc8-2f0d88fea6e0",
+      "claim": "Simply increasing context size does not guarantee accurate retrieval and combination of distant information.",
+      "subject": "context size",
+      "value": "does not ensure accurate multi\u2011hop reasoning",
+      "claim_type": "limitation",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "af97b73d-b3a7-4c2d-a984-29b125e144f4",
+      "claim": "RAG excels at pinpointing factual snippets in long contexts but struggles with multi\u2011hop or compositional reasoning.",
+      "subject": "RAG limitations",
+      "value": "struggles with multi\u2011hop reasoning when evidence is dispersed",
+      "claim_type": "limitation",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "29213207-7335-4fec-a80d-03a6ab1b3acd",
+      "claim": "Chain\u2011of\u2011Thought prompting guides LLMs through explicit intermediate reasoning steps, improving problem decomposition.",
+      "subject": "CoT prompting",
+      "value": "provides stepwise reasoning to improve decomposition",
+      "claim_type": "capability",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "a8cdb0fc-54f2-4088-8244-87226a4f9dd7",
+      "claim": "When crucial facts are buried in large swaths of irrelevant content, CoT alone may lead to hallucinated or incomplete reasoning.",
+      "subject": "CoT limitations",
+      "value": "may hallucinate or omit facts in large contexts",
+      "claim_type": "limitation",
+      "source_id": "https://arxiv.org/html/2502.12462v1"
+    },
+    {
+      "id": "96f12386-8401-4835-8518-e5d19935185b",
+      "claim": "Hallucination is defined as the generation of content that appears plausible but is inconsistent with real-world facts or user instructions.",
+      "subject": "Hallucination (LLMs)",
+      "value": "generation of plausible but factually inconsistent content",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "fb5844e9-08c5-4894-a8b5-86841902ab53",
+      "claim": "Hallucinations are widespread across models of all scales, from trillion\u2011parameter systems such as ChatGPT\u20114 and DeepSeek\u2011R1 to smaller models like LLaMA\u202f7B and Mistral.",
+      "subject": "Prevalence of hallucinations",
+      "value": "observed in both very large and smaller LLMs",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "26398dd3-2585-4c82-b133-37ef3518e652",
+      "claim": "Retrieval\u2011Augmented Generation (RAG) expands the knowledge boundaries of models by introducing external knowledge sources, enabling access to up\u2011to\u2011date, accurate and domain\u2011specific information during inference.",
+      "subject": "RAG capability",
+      "value": "provides external, current, domain\u2011specific knowledge at inference time",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "ae89c420-41ab-444b-a444-fba92a9eb9d9",
+      "claim": "Reasoning techniques such as Chain\u2011of\u2011Thought (CoT) focus on enhancing models\u2019 capabilities in multi\u2011step tasks, complex logical deduction, and problem decomposition, helping to prevent logic\u2011based hallucinations.",
+      "subject": "Reasoning enhancement",
+      "value": "improves multi\u2011step reasoning and reduces logical errors",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "9ac03b60-492c-4e56-8ba4-65775f0c791d",
+      "claim": "Commercial LLMs including Grok\u202f4, ChatGPT\u20114, and Gemini have integrated RAG and reasoning\u2011based modules as core components.",
+      "subject": "Adoption of RAG/reasoning in products",
+      "value": "core modules in Grok\u202f4, ChatGPT\u20114, Gemini",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "3f8e6d1e-91ec-4012-8377-8daad9ae5a91",
+      "claim": "RAG combines traditional information retrieval systems (search and databases) with generative LLMs to produce grounded generation that is more accurate, up\u2011to\u2011date, and relevant.",
+      "subject": "RAG purpose",
+      "value": "improves accuracy, recency, and relevance of LLM output",
+      "claim_type": "Definition",
+      "source_id": "https://cloud.google.com/use-cases/retrieval-augmented-generation"
+    },
+    {
+      "id": "c651dca3-ab5c-4e93-a035-7ecf58237db2",
+      "claim": "Vector databases store documents as embeddings in a high\u2011dimensional space, allowing fast and accurate retrieval based on semantic similarity.",
+      "subject": "Vector database function",
+      "value": "semantic similarity retrieval via high\u2011dimensional embeddings",
+      "claim_type": "Fact",
+      "source_id": "https://cloud.google.com/use-cases/retrieval-augmented-generation"
+    },
+    {
+      "id": "0c5fdec4-94b2-498f-b21a-1de599a23672",
+      "claim": "Hybrid search combines semantic search and keyword search, and a re\u2011ranker scores results to ensure the most relevant documents are returned.",
+      "subject": "Hybrid search in Gemini Enterprise Agent Platform",
+      "value": "uses both semantic and keyword search plus re\u2011ranking",
+      "claim_type": "Capability",
+      "source_id": "https://cloud.google.com/use-cases/retrieval-augmented-generation"
+    },
+    {
+      "id": "ef17eb85-bb3e-4fec-b84c-e48cb3fcdcc2",
+      "claim": "Gemini Enterprise Agent Platform evaluates generated text and retrieved chunks on metrics such as coherence, fluency, groundedness, safety, instruction_following, and question_answering_quality.",
+      "subject": "Evaluation metrics for RAG",
+      "value": "coherence, fluency, groundedness, safety, instruction_following, QA quality",
+      "claim_type": "Fact",
+      "source_id": "https://cloud.google.com/use-cases/retrieval-augmented-generation"
+    },
+    {
+      "id": "2142496d-13d6-4ac7-9b88-96a199e47553",
+      "claim": "A common prompt format for RAG is: DOCUMENT: <text> QUESTION: <user query> INSTRUCTIONS: Answer the QUESTION using the DOCUMENT, stay grounded in the facts, and return {NONE} if the DOCUMENT lacks the needed information.",
+      "subject": "Suggested RAG prompt structure",
+      "value": "DOCUMENT, QUESTION, INSTRUCTIONS sections with grounding rule",
+      "claim_type": "Best practice",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "b60f0660-4ac1-4d04-9574-e34257fa05f2",
+      "claim": "Negative instructions (e.g., \u201cIf the answer isn\u2019t contained here, say you don\u2019t know\u201d) are less effective than positive instructions because models naturally favor positive directives.",
+      "subject": "Instruction style effectiveness",
+      "value": "positive instructions outperform negative ones",
+      "claim_type": "Conclusion",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "691a5d69-58ab-4e32-bf8f-533ab32b75fc",
+      "claim": "For GPT\u20113.5, placing instructions immediately before the assistant\u2019s response yields better adherence due to a recency bias, whereas GPT\u20114 is less sensitive to instruction placement.",
+      "subject": "Instruction placement impact",
+      "value": "recency bias in GPT\u20113.5; GPT\u20114 less affected",
+      "claim_type": "Observation",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "2fd8363d-1cc2-498d-805e-8b5b30d7f843",
+      "claim": "Hard negative pairs are sentence pairs that share superficial similarity but are unrelated in meaning.",
+      "subject": "Hard negative pairs",
+      "value": "share superficial similarity but are unrelated in meaning",
+      "claim_type": "Definition",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "d5092c1a-89c8-42ac-81a6-678136589dea",
+      "claim": "SimCSE sparked a wave of sentence\u2011embedding approaches based on contrastive learning.",
+      "subject": "SimCSE",
+      "value": "sparked a wave of sentence\u2011embedding approaches based on contrastive learning",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "42791f08-4a79-41e5-b0b3-9d52b6a6363b",
+      "claim": "In contrastive learning, positive pairs are pulled together in embedding space while negative pairs are pushed apart.",
+      "subject": "Contrastive learning",
+      "value": "positive pairs pulled together, negative pairs pushed apart",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "ccf1ca9c-9dd5-4201-bd19-51b197d4bc5a",
+      "claim": "Easy negatives, such as random sentence pairs, provide minimal training signal because the model easily recognizes them as unrelated.",
+      "subject": "Easy negatives",
+      "value": "provide minimal training signal",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "5ea30938-fa06-41b0-94aa-258f43dd2465",
+      "claim": "RocketQA found that nearly 70% of BM25\u2011based hard negatives on MS\u2011MARCO were actually positives upon manual inspection.",
+      "subject": "BM25\u2011based hard negatives on MS\u2011MARCO",
+      "value": "nearly 70% were actually positives",
+      "claim_type": "Statistic",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "67c15161-c8dd-4183-8476-d0b4f440bb4d",
+      "claim": "NV\u2011Retriever uses a positive\u2011aware negative mining approach where each query\u2019s positive similarity guides the maximum negative similarity threshold.",
+      "subject": "NV\u2011Retriever",
+      "value": "positive\u2011aware negative mining approach with threshold guided by positive similarity",
+      "claim_type": "Definition",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "b13b082d-ffbc-4147-b209-1c9623438f8d",
+      "claim": "In NV\u2011Retriever\u2019s best experiments, the teacher model was Mistral and the mining method was TopK\u2011PercPos with a margin of 0.95.",
+      "subject": "NV\u2011Retriever best experiment configuration",
+      "value": "teacher model Mistral, mining method TopK\u2011PercPos, margin 0.95",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "23184f6f-0b1b-4f8e-a4be-268205a765fd",
+      "claim": "The Korean financial domain experiments used the KURE\u2011v1 model, a Korean\u2011finetuned version of bge\u2011m3, as the teacher model.",
+      "subject": "Korean financial domain experiments",
+      "value": "KURE\u2011v1 used as teacher model",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "26d6ecb4-8651-4de5-bc2d-830e730a514a",
+      "claim": "The dataset for the Korean experiments included QA pairs from BCCard/BCCard\u2011Finance\u2011Kor\u2011QnA and non\u2011QA pairs from Naver finance news crawled in 2024.",
+      "subject": "Dataset for Korean experiments",
+      "value": "QA pairs from BCCard/BCCard\u2011Finance\u2011Kor\u2011QnA and non\u2011QA pairs from 2024 Naver finance news",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "608b2023-3317-475b-9e6e-265b99b9b3b4",
+      "claim": "Each query in the Korean experiments could retrieve up to four hard negatives using the TopK\u2011PercPos method with a percentage margin of 0.95.",
+      "subject": "Hard negative retrieval in Korean experiments",
+      "value": "up to four hard negatives per query, TopK\u2011PercPos, margin 0.95",
+      "claim_type": "Fact",
+      "source_id": "https://huggingface.co/blog/Albertmade/nvretriever-into-financial-text"
+    },
+    {
+      "id": "f0d7c561-ff5a-433d-9403-5abda2d68681",
+      "claim": "Retrieval\u2011Augmented Generation (RAG) combines retrieval\u2011based techniques with generative models to enhance the quality and relevance of generated text.",
+      "subject": "Retrieval\u2011Augmented Generation (RAG)",
+      "value": "combines retrieval\u2011based techniques with generative models to enhance quality and relevance",
+      "claim_type": "Definition",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "d461fca8-b407-472a-a54c-91b984c31694",
+      "claim": "RAG models have access to an external knowledge source, such as a pre\u2011trained language model or a specialized knowledge base.",
+      "subject": "RAG models",
+      "value": "access external knowledge source",
+      "claim_type": "Fact",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "0ac3f1c1-0893-4144-a5cd-afab8ca2d643",
+      "claim": "RAG improves information retrieval by providing more relevant and comprehensive answers to user queries.",
+      "subject": "Impact of RAG on insight engines",
+      "value": "improves information retrieval with more relevant and comprehensive answers",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "15644be8-d7b2-4c69-a2e5-f95fae8885a5",
+      "claim": "RAG enables deeper contextual understanding of user queries by retrieving relevant background information.",
+      "subject": "RAG contextual understanding",
+      "value": "retrieves relevant background information for deeper understanding",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "39062b56-b29e-41b3-9acd-e3bcebb163db",
+      "claim": "RAG revolutionizes content generation by synthesizing information from diverse sources to produce high\u2011quality, contextually relevant text.",
+      "subject": "RAG content generation",
+      "value": "synthesizes information from diverse sources for high\u2011quality text",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "13d04e95-23e4-4866-a775-c8d7a4f91be7",
+      "claim": "RAG provides decision support by synthesizing relevant information from disparate sources to facilitate informed decision\u2011making.",
+      "subject": "RAG decision support",
+      "value": "synthesizes relevant information for informed decision\u2011making",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "c850ddf7-0321-47c4-81f9-50dab695f0e0",
+      "claim": "RAG reduces hallucinations in generative models by retrieving verified external data to ground responses in factual knowledge.",
+      "subject": "RAG hallucination mitigation",
+      "value": "retrieves verified external data to ground responses",
+      "claim_type": "Fact",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "a77715d9-4873-4c00-9771-70b11055ad4f",
+      "claim": "RAG dynamically retrieves the latest information, ensuring relevance and accuracy in real time.",
+      "subject": "RAG information freshness",
+      "value": "dynamically retrieves latest information for real\u2011time relevance",
+      "claim_type": "Fact",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "e59506f6-5aed-4c53-b8f3-a7c678fff95e",
+      "claim": "RAG\u2019s main components include an external knowledge source, embedding model, vector database, retriever, prompt augmentation layer, and an LLM generator.",
+      "subject": "RAG components",
+      "value": "external knowledge source, embedding model, vector database, retriever, prompt augmentation layer, LLM generator",
+      "claim_type": "Definition",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "93a680e9-bf34-4e60-8228-68bb28f8d1a5",
+      "claim": "RAG\u2019s retrieval step can introduce latency, making real\u2011time deployment challenging.",
+      "subject": "RAG latency",
+      "value": "retrieval step introduces latency, challenging real\u2011time deployment",
+      "claim_type": "Limitation",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "220aee65-cfd7-4009-9e4d-85bfae9a4647",
+      "claim": "RAG\u2019s overall performance heavily depends on the quality of the retrieved documents.",
+      "subject": "RAG performance dependency",
+      "value": "depends heavily on quality of retrieved documents",
+      "claim_type": "Limitation",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "7b420849-f64f-4b0a-91c1-f11f70fbd3e3",
+      "claim": "RAG can inherit biases present in the training data or retrieved documents, necessitating ongoing fairness mitigation efforts.",
+      "subject": "RAG bias",
+      "value": "inherits biases from training data or retrieved documents",
+      "claim_type": "Limitation",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "ab979130-56b8-4ca3-a1d4-1bd3e1cb3f69",
+      "claim": "RAG is adaptable to diverse industries such as healthcare and finance without extensive retraining, making it highly scalable.",
+      "subject": "RAG scalability",
+      "value": "adaptable to diverse industries without extensive retraining",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "aa4cc751-b86d-4e3d-8dc0-1fc6cce0853c",
+      "claim": "Retrieval Augmented Generation (RAG) helps large language models generate more accurate and useful responses by retrieving relevant information from private, recent, or domain\u2011specific knowledge bases.",
+      "subject": "RAG",
+      "value": "Improves accuracy and usefulness of LLM responses by grounding them in external data",
+      "claim_type": "Definition",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "1d2e3b60-82bc-4087-b0f0-76a71001ace9",
+      "claim": "The DeepLearning.AI RAG course includes 49 video lessons, 9 code examples, and 10 graded assignments totaling 24 hours and 33 minutes of instruction.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "49 video lessons, 9 code examples, 10 graded assignments, 24h33m duration",
+      "claim_type": "Fact",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "78776d04-2ba1-4be0-87d8-3befaf423ffa",
+      "claim": "RAG systems can be built using vector databases such as Weaviate and can be monitored with tools like Phoenix from Arize.",
+      "subject": "RAG system components",
+      "value": "Vector database (Weaviate) and monitoring tool (Phoenix from Arize)",
+      "claim_type": "Capability",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "d28fe917-0c8f-4c28-8c84-c68219f8a711",
+      "claim": "RAG was first published in 2020 as a technique to enrich transformer inputs with external information.",
+      "subject": "Retrieval Augmented Generation",
+      "value": "First published in 2020",
+      "claim_type": "Date",
+      "source_id": "https://www.strong.io/blog/a-deep-dive-into-retrieval-augmented-generation-rag-vs-fine-tuning"
+    },
+    {
+      "id": "ad6579aa-fbe7-4107-988e-5576566df249",
+      "claim": "RAG models consist of two core components: a retriever that selects relevant documents and a generator that synthesizes the final output.",
+      "subject": "RAG architecture",
+      "value": "Retriever + Generator",
+      "claim_type": "Definition",
+      "source_id": "https://www.strong.io/blog/a-deep-dive-into-retrieval-augmented-generation-rag-vs-fine-tuning"
+    },
+    {
+      "id": "3346c981-1800-4e98-a7ab-8a363f023a07",
+      "claim": "When the vector database is large, RAG typically uses an approximate nearest\u2011neighbors search such as Hierarchical Navigable Small World (HNSW).",
+      "subject": "RAG retrieval method",
+      "value": "Approximate NN search (HNSW) for large vector stores",
+      "claim_type": "Capability",
+      "source_id": "https://www.strong.io/blog/a-deep-dive-into-retrieval-augmented-generation-rag-vs-fine-tuning"
+    },
+    {
+      "id": "848eb709-9e8e-4de7-b143-07b2c60543f9",
+      "claim": "A recent paper reported 98\u202f% factual accuracy in conversations about recent topics by grounding RAG in Wikipedia, a major improvement over GPT\u20114.",
+      "subject": "RAG factual accuracy",
+      "value": "98\u202f% factual accuracy when grounded in Wikipedia",
+      "claim_type": "Statistic",
+      "source_id": "https://www.strong.io/blog/a-deep-dive-into-retrieval-augmented-generation-rag-vs-fine-tuning"
+    },
+    {
+      "id": "cf452ab3-8a2a-406f-866c-5e0719b36c61",
+      "claim": "Fine\u2011tuning adjusts a pre\u2011trained transformer\u2019s weights on a smaller, task\u2011specific dataset, optionally using parameter\u2011efficient fine\u2011tuning (PEFT) methods such as LoRA or IA3.",
+      "subject": "Fine\u2011tuning",
+      "value": "Weight adjustment on task data; PEFT methods include LoRA, IA3",
+      "claim_type": "Capability",
+      "source_id": "https://www.strong.io/blog/a-deep-dive-into-retrieval-augmented-generation-rag-vs-fine-tuning"
+    },
+    {
+      "id": "d69ddf87-3ecf-48bc-ae16-908cb027e15b",
+      "claim": "In Copilot Studio, generative orchestration limits an agent to a maximum of 25 knowledge sources; additional sources are filtered by an internal GPT model.",
+      "subject": "Generative orchestration limit",
+      "value": "25 knowledge sources max; excess filtered by internal GPT",
+      "claim_type": "Limitation",
+      "source_id": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio"
+    },
+    {
+      "id": "bec280e6-da41-414e-9bba-33b15d2843da",
+      "claim": "Generative orchestration in Copilot Studio does not support custom data or Bing Custom Search as knowledge sources; they must be embedded inside a generative answers node.",
+      "subject": "Generative orchestration supported sources",
+      "value": "Custom data and Bing Custom Search not supported directly",
+      "claim_type": "Limitation",
+      "source_id": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio"
+    },
+    {
+      "id": "2510bdc8-d1fd-423b-9b85-f564af9d9a6e",
+      "claim": "Citations returned from a knowledge source in Copilot Studio cannot be used as inputs to other tools or actions.",
+      "subject": "Citation usage",
+      "value": "Citations not usable as inputs to other tools/actions",
+      "claim_type": "Limitation",
+      "source_id": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio"
+    },
+    {
+      "id": "727763b6-4248-4742-b4a6-ac23a3762926",
+      "claim": "When an agent is created in Copilot Studio, a default \"Conversational boosting system\" topic with a generative answers node is automatically added.",
+      "subject": "Default agent setup",
+      "value": "Conversational boosting system topic with generative answers node",
+      "claim_type": "Fact",
+      "source_id": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio"
+    }
+  ],
+  "total_extracted": 97,
+  "duration": 82
+}

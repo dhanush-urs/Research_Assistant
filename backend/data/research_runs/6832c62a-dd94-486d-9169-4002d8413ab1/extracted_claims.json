@@ -1,0 +1,798 @@
+{
+  "claims": [
+    {
+      "id": "2b33d44d-9cf8-419b-9a3f-a1e056218049",
+      "claim": "Retrieval-Augmented Generation (RAG) addresses factual inconsistency and domain inflexibility of large language models by conditioning generation on external evidence retrieved at inference time.",
+      "subject": "Retrieval-Augmented Generation",
+      "value": "mitigates factual inconsistency and domain inflexibility of LLMs",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "455c2706-cfeb-44fa-9690-c0722340af4b",
+      "claim": "RAG systems consist of three core modules: a query encoder, a retriever that selects top\u2011k documents, and a generator that produces the response conditioned on the retrieved documents.",
+      "subject": "RAG system architecture",
+      "value": "query encoder, retriever, generator",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "6985cf74-5a79-48a9-af5f-e21f603ec64c",
+      "claim": "The mathematical formulation of RAG models the conditional distribution p(y|x) as a sum over retrieved documents d_i, approximated by the top\u2011k retrieved passages.",
+      "subject": "RAG mathematical formulation",
+      "value": "p(y|x)=\u2211_i p(y|x,d_i)\u00b7p(d_i|x) approximated with top\u2011k",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "ac8af1ff-b02b-46a5-82ee-484401da84f0",
+      "claim": "RAG improves transparency and factual grounding because the retrieved documents can be inspected alongside the generated answer.",
+      "subject": "RAG benefit",
+      "value": "greater transparency and factual grounding",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "c51aed5d-08da-42f2-b971-4530e44e2116",
+      "claim": "A major limitation of RAG pipelines is retrieval noise and redundancy, which can degrade output quality and cause hallucinations.",
+      "subject": "RAG limitation",
+      "value": "retrieval noise and redundancy degrade quality",
+      "claim_type": "Limitation",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "096c1ee1-8528-4778-ba52-2f91dd1479c7",
+      "claim": "Dense Passage Retrieval (DPR) fine\u2011tunes pre\u2011trained networks to align query and passage embeddings, creating multiple access pathways to the same information within the model.",
+      "subject": "DPR training effect",
+      "value": "decentralizes knowledge storage, multiple access pathways",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2402.11035v1"
+    },
+    {
+      "id": "f428920e-483b-43ae-b107-b1776f5ea432",
+      "claim": "The internal knowledge of the pre\u2011trained model bounds what the DPR retrieval model can retrieve, limiting its ability to surface facts not already encoded in the base model.",
+      "subject": "DPR limitation",
+      "value": "retrieval bounded by pre\u2011trained model knowledge",
+      "claim_type": "Limitation",
+      "source_id": "https://arxiv.org/html/2402.11035v1"
+    },
+    {
+      "id": "d6f12607-18bf-41af-ba59-1f1617d0d7d9",
+      "claim": "Empirical studies show that LLMs primarily use information from the top\u20111 to top\u20115 retrieved passages, even though retrieval evaluation often reports top\u20115, top\u201120, top\u201150, and top\u2011100 metrics.",
+      "subject": "LLM usage of retrieved passages",
+      "value": "mostly top\u20111 to top\u20115 passages",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2402.11035v1"
+    },
+    {
+      "id": "90384ac4-2c88-47f1-b009-9f5f98d83bfd",
+      "claim": "Integrating a reranking model can improve the relevance of top\u2011ranked passages but adds computational cost and potential error sources to the RAG pipeline.",
+      "subject": "Reranking in RAG",
+      "value": "improves relevance; adds cost and error risk",
+      "claim_type": "Trade\u2011off",
+      "source_id": "https://arxiv.org/html/2402.11035v1"
+    },
+    {
+      "id": "2ab89ce2-0098-4585-8c42-348f05228283",
+      "claim": "Sparse retrieval methods encode queries and passages into sparse vectors based on term occurrence, whereas dense methods encode semantic information into dense vectors using language models.",
+      "subject": "Retrieval method categories",
+      "value": "sparse = term\u2011based vectors; dense = semantic vectors",
+      "claim_type": "Comparison",
+      "source_id": "https://arxiv.org/html/2402.11035v1"
+    },
+    {
+      "id": "5cc68389-c784-43e5-8737-592ebb210872",
+      "claim": "RAG has become central to tasks such as open\u2011domain question answering, biomedical reasoning, knowledge\u2011grounded dialogue, and long\u2011context summarization.",
+      "subject": "RAG application domains",
+      "value": "open\u2011domain QA, biomedical reasoning, dialogue, summarization",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "9c801132-c4a2-4b8f-9214-4bc821086eb3",
+      "claim": "The survey identifies recurring trade\u2011offs in RAG design: retrieval precision vs. generation flexibility, efficiency vs. faithfulness, and modularity vs. coordination.",
+      "subject": "RAG design trade\u2011offs",
+      "value": "precision vs. flexibility; efficiency vs. faithfulness; modularity vs. coordination",
+      "claim_type": "Conclusion",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "3409ffc4-1dc1-4bee-b08e-94ebc33da22b",
+      "claim": "Future research directions for RAG include adaptive retrieval architectures, real\u2011time retrieval integration, structured multi\u2011hop reasoning, and privacy\u2011preserving retrieval mechanisms.",
+      "subject": "RAG future challenges",
+      "value": "adaptive retrieval, real\u2011time integration, multi\u2011hop reasoning, privacy\u2011preserving retrieval",
+      "claim_type": "Future direction",
+      "source_id": "https://arxiv.org/html/2506.00054v1"
+    },
+    {
+      "id": "a7f661ca-f1ac-483f-8d42-3365af388bd2",
+      "claim": "RAG-DDR significantly outperforms the Supervised Fine\u2011Tuning (SFT) method on knowledge\u2011intensive tasks.",
+      "subject": "RAG-DDR",
+      "value": "outperforms SFT",
+      "claim_type": "Comparison",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "144577c4-b2da-4114-8cd2-403fa873f9a3",
+      "claim": "RAG-DDR is particularly effective for large language models with smaller\u2011scale parameters that rely more on retrieved knowledge.",
+      "subject": "RAG-DDR",
+      "value": "effective for small\u2011parameter LLMs",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "a19dd5f6-6d49-45d5-b392-af0ddff1c24c",
+      "claim": "RAG-DDR aligns data preferences between different RAG modules more strongly than SFT.",
+      "subject": "RAG-DDR",
+      "value": "stronger data\u2011preference alignment",
+      "claim_type": "Comparison",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "15e183d7-07c8-49c8-9663-ef25cde7a86a",
+      "claim": "RAG-DDR improves the generation module\u2019s ability to extract key information from documents.",
+      "subject": "RAG-DDR",
+      "value": "improved key\u2011information extraction",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "43703e3b-a224-48ad-9bd2-6c13caa5ee1f",
+      "claim": "RAG-DDR mitigates conflicts between parametric memory and external knowledge.",
+      "subject": "RAG-DDR",
+      "value": "conflict mitigation",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "745949d0-4a38-42ea-adf3-af3994aa2c89",
+      "claim": "The Differentiable Data Rewards (DDR) method uses a rollout technique to collect rewards from the entire RAG system for each agent.",
+      "subject": "DDR method",
+      "value": "rollout reward collection",
+      "claim_type": "Methodology",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "f97a048e-1ce8-4dd8-ba8b-2ec65dc09946",
+      "claim": "DDR optimizes each agent based on the reward from the whole system, enabling end\u2011to\u2011end training of RAG modules.",
+      "subject": "DDR",
+      "value": "end\u2011to\u2011end optimization",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "21b879a2-9af2-4644-98e5-2780cff912af",
+      "claim": "The code for RAG-DDR is publicly available on GitHub.",
+      "subject": "RAG-DDR",
+      "value": "code available at https://github.com/OpenMatch/RAG-DDR",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "86390b13-4451-4e25-8f8e-8b41df9630d2",
+      "claim": "Retrieval\u2011Augmented Generation (RAG) reduces hallucinations in large language models by retrieving knowledge from external resources.",
+      "subject": "RAG",
+      "value": "reduces hallucinations",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "5b0703eb-8c3d-4ad6-b167-4aa2bb824c84",
+      "claim": "Current SFT approaches train RAG modules to overfit training signals and ignore varying data preferences among agents.",
+      "subject": "SFT approaches",
+      "value": "overfitting and ignoring data preferences",
+      "claim_type": "Limitation",
+      "source_id": "https://arxiv.org/html/2410.13509v1"
+    },
+    {
+      "id": "10fa1787-bacd-4554-8627-f83bfcf6e534",
+      "claim": "RAG systems comprise a retrieval component that extracts relevant information from external knowledge sources.",
+      "subject": "RAG system",
+      "value": "retrieval component extracts information",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "72fad423-c409-4418-9c5e-204a40044e50",
+      "claim": "The retrieval component of a RAG system involves indexing and searching phases.",
+      "subject": "Retrieval component",
+      "value": "indexing and searching",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "e8464e41-77ee-4e4f-ac2b-51598cf0f0c1",
+      "claim": "The generation component of a RAG system uses retrieved content and the query to formulate coherent, contextually relevant responses.",
+      "subject": "Generation component",
+      "value": "uses retrieved content for responses",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "f214982f-1614-474b-81a2-0e1b9ecefa60",
+      "claim": "RAG reduces the incidence of hallucinations or factually incorrect outputs compared to standalone generative language models.",
+      "subject": "RAG",
+      "value": "reduces hallucinations",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "9371ad96-fb4f-4367-9536-180f5247748d",
+      "claim": "RAG evaluation is challenging due to the hybrid structure and reliance on dynamic knowledge sources.",
+      "subject": "RAG evaluation",
+      "value": "challenging due to hybrid structure",
+      "claim_type": "Limitation",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "cd686dbe-5783-468f-aa5b-4d2459d664ec",
+      "claim": "The AUEPORA framework provides a unified evaluation process for RAG systems.",
+      "subject": "AUEPORA",
+      "value": "unified evaluation process",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "c7625e70-35f5-47fd-b033-e2998bd34d1a",
+      "claim": "AUEPORA examines quantifiable metrics of retrieval and generation components such as relevance, accuracy, and faithfulness.",
+      "subject": "AUEPORA",
+      "value": "examines relevance, accuracy, faithfulness",
+      "claim_type": "Methodology",
+      "source_id": "https://arxiv.org/html/2405.07437v2"
+    },
+    {
+      "id": "744b7827-d965-4c0f-96a7-f6f1e926e2a1",
+      "claim": "RAG-KG-IL integrates Retrieval\u2011Augmented Generation, Knowledge Graphs, and Incremental Learning to reduce hallucinations and enhance reasoning.",
+      "subject": "RAG\u2011KG\u2011IL",
+      "value": "reduces hallucinations and enhances reasoning",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "d85c4e9e-ba58-49fb-9c5a-83eb031a1065",
+      "claim": "RAG\u2011KG\u2011IL employs a multi\u2011agent architecture that enables continuous knowledge updates.",
+      "subject": "RAG\u2011KG\u2011IL",
+      "value": "continuous knowledge updates via multi\u2011agent architecture",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "a122e0ed-f4cb-4d69-b843-f13cbe55dbaa",
+      "claim": "The Incremental Learning component of RAG\u2011KG\u2011IL allows dynamic updates to the knowledge base without full retraining, reducing computational overhead.",
+      "subject": "Incremental Learning in RAG\u2011KG\u2011IL",
+      "value": "dynamic updates without full retraining",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "01fdea0b-0422-477a-89cc-f43c08997e9c",
+      "claim": "Experimental results show that RAG\u2011KG\u2011IL significantly reduces hallucination rates compared to GPT\u20114o and a RAG\u2011only baseline.",
+      "subject": "RAG\u2011KG\u2011IL",
+      "value": "significantly reduces hallucinations",
+      "claim_type": "Conclusion",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "42a962e7-5300-441a-8e7a-ae889dee2230",
+      "claim": "RAG\u2011KG\u2011IL improves answer completeness and reasoning accuracy in health\u2011related query case studies.",
+      "subject": "RAG\u2011KG\u2011IL",
+      "value": "improved answer completeness and reasoning accuracy",
+      "claim_type": "Conclusion",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "3294c900-e2a6-4c7c-8d88-79c590e6d99a",
+      "claim": "Large language models rely primarily on unstructured text data and struggle to utilize structured knowledge effectively.",
+      "subject": "LLMs",
+      "value": "rely on unstructured text, struggle with structured knowledge",
+      "claim_type": "Limitation",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "f8a7982e-c347-44f6-ab38-15dc7a07de02",
+      "claim": "The static nature of LLM knowledge makes it difficult to incorporate new information without retraining or fine\u2011tuning.",
+      "subject": "LLM knowledge",
+      "value": "static, difficult to update",
+      "claim_type": "Limitation",
+      "source_id": "https://arxiv.org/html/2503.13514v1"
+    },
+    {
+      "id": "b5331f71-7fb6-47ad-9b5b-747b92688892",
+      "claim": "Hallucination is defined as the generation of content that appears plausible but is inconsistent with real-world facts or user instructions.",
+      "subject": "Hallucination",
+      "value": "generation of plausible but factually inconsistent content",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "0067e721-f525-4e45-b18d-e2c9ab85b14b",
+      "claim": "Hallucinations are a critical challenge in high\u2011stakes applications such as medical diagnosis, legal analysis, and scientific research.",
+      "subject": "Hallucination impact",
+      "value": "can cause severe consequences in medical, legal, and scientific domains",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "12ccc801-56e4-4ae1-ad66-f84864cd6bae",
+      "claim": "Hallucinations are widespread across models of all scales, from trillion\u2011parameter systems like ChatGPT\u20114 and DeepSeek\u2011R1 to smaller models such as LLaMA\u202f7B and Mistral.",
+      "subject": "Hallucination prevalence",
+      "value": "observed in both large and small LLMs",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "54c4cac9-31ab-4d71-9190-9cca641907df",
+      "claim": "Retrieval\u2011Augmented Generation (RAG) expands a model\u2019s knowledge boundaries by introducing external knowledge sources during inference.",
+      "subject": "RAG capability",
+      "value": "access to up\u2011to\u2011date, accurate, domain\u2011specific information",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "a1191583-1c71-4533-9239-63c9ff555e7a",
+      "claim": "Reasoning techniques such as Chain\u2011of\u2011Thought (CoT) aim to improve multi\u2011step tasks, logical deduction, and problem decomposition, thereby reducing logic\u2011based hallucinations.",
+      "subject": "Reasoning enhancement",
+      "value": "prevents broken or inconsistent reasoning chains",
+      "claim_type": "Capability",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "41e1bf34-abc8-49c5-ac9d-aa946fc2ff63",
+      "claim": "Both RAG and reasoning\u2011based approaches suppress hallucinations while preserving open\u2011domain generative capabilities.",
+      "subject": "RAG & reasoning comparison",
+      "value": "maintain creativity and breadth of generation",
+      "claim_type": "Comparison",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "44057153-361b-4e13-ac33-e2ae0f79e199",
+      "claim": "Commercial LLMs such as Grok\u202f4, ChatGPT\u20114, and Gemini have integrated RAG and reasoning modules as core components.",
+      "subject": "Commercial adoption",
+      "value": "RAG and reasoning are core modules in these products",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "0865300f-49f4-4523-bf26-b46a566d3646",
+      "claim": "Existing hallucination mitigation methods span pre\u2011training data processing, fine\u2011tuning, reinforcement learning from human feedback, and inference\u2011stage interventions.",
+      "subject": "Mitigation lifecycle stages",
+      "value": "include data processing, alignment, fine\u2011tuning, RLHF, and inference techniques",
+      "claim_type": "Fact",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "7047539c-d195-4a67-9f9e-b17a68087643",
+      "claim": "The survey proposes a taxonomy that distinguishes knowledge\u2011based hallucinations from logic\u2011based hallucinations.",
+      "subject": "Taxonomy",
+      "value": "knowledge\u2011based vs. logic\u2011based categories",
+      "claim_type": "Definition",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "b933276d-e9c5-4e97-86a1-5e3746383557",
+      "claim": "Agentic Systems are presented as a third capability\u2011oriented mitigation paradigm alongside RAG and reasoning enhancement.",
+      "subject": "Agentic Systems",
+      "value": "capability\u2011oriented hallucination mitigation approach",
+      "claim_type": "Conclusion",
+      "source_id": "https://arxiv.org/html/2510.24476v1"
+    },
+    {
+      "id": "48d664f0-0778-4bcf-8e68-3dec500661af",
+      "claim": "Prompt engineering for RAG often uses a simple format such as \u201cContext: ___\u201d or \u201cUse the following information about\u2026\u201d.",
+      "subject": "Typical RAG prompt format",
+      "value": "simple introductory phrases",
+      "claim_type": "Fact",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "8dfc1622-b5cc-4bda-9e4f-de95656070f7",
+      "claim": "The author recommends placing explicit instructions (e.g., \u201cAnswer the QUESTION using the DOCUMENT\u201d) at the top of the prompt to improve model compliance.",
+      "subject": "Prompt instruction placement",
+      "value": "top of prompt yields better adherence",
+      "claim_type": "Recommendation",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "1d18ab22-00ec-4cb1-bc00-a994c7b4818c",
+      "claim": "Negative instructions (e.g., \u201cIf the answer isn\u2019t contained here, say you don\u2019t know\u201d) are less effective because models naturally favor positive instructions.",
+      "subject": "Negative vs. positive instructions",
+      "value": "positive instructions work better",
+      "claim_type": "Observation",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "3baac740-357f-4f6d-b72a-6a89a2fd83ce",
+      "claim": "GPT\u20113.5 shows a bias for recency, making it less likely to follow instructions that appear farther back in the conversation history.",
+      "subject": "GPT\u20113.5 instruction bias",
+      "value": "recency bias reduces compliance for distant instructions",
+      "claim_type": "Fact",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "8d5ba185-7a6f-40ae-b6dd-283fffe04ad2",
+      "claim": "For GPT\u20114, the location of instructions (top vs. bottom) matters less, though placing them just before the assistant\u2019s response can still yield the best results.",
+      "subject": "GPT\u20114 instruction placement",
+      "value": "less sensitive but bottom placement may be optimal",
+      "claim_type": "Observation",
+      "source_id": "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+    },
+    {
+      "id": "0b33a24d-f88e-459a-94ec-1a0b944a0b1a",
+      "claim": "Retrieval\u2011Augmented Generation (RAG) combines retrieval\u2011based techniques with generative models to improve relevance and factuality of generated text.",
+      "subject": "RAG definition",
+      "value": "integration of retrieval and generation",
+      "claim_type": "Definition",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "0a7776b1-e0b9-434a-ad68-0298402111d4",
+      "claim": "RAG models have access to external knowledge sources such as pre\u2011trained language models or specialized knowledge bases, enabling incorporation of additional context, facts, or evidence.",
+      "subject": "RAG capability",
+      "value": "uses external knowledge to augment generation",
+      "claim_type": "Capability",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "9692d1ce-e948-43cb-9a16-2fe244c1a3b9",
+      "claim": "RAG enhances insight engines by improving information retrieval, providing deeper contextual understanding, enabling higher\u2011quality content generation, and supporting decision\u2011making.",
+      "subject": "RAG impact on insight engines",
+      "value": "enhances retrieval, context, content, and decision support",
+      "claim_type": "Fact",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "704448c4-973a-44c5-b4f0-64e5812e6e65",
+      "claim": "RAG\u2011powered insight engines can synthesize information from diverse sources to produce coherent, accurate, and persuasive content such as summaries, explanations, or recommendations.",
+      "subject": "RAG content generation",
+      "value": "produces high\u2011quality, context\u2011relevant text",
+      "claim_type": "Capability",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "45bdb59c-69cf-4542-b75a-ee345d54a795",
+      "claim": "The adoption of RAG is described as having \u201cboundless\u201d potential to unlock new opportunities in NLP innovation and advance insight engine capabilities.",
+      "subject": "RAG future outlook",
+      "value": "considered limitless for NLP advancement",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+    },
+    {
+      "id": "03acba0c-b848-4f61-9a71-7133e668f18b",
+      "claim": "Retrieval-Augmented Generation (RAG) combines searching for relevant information with generating a response to improve answer reliability.",
+      "subject": "RAG",
+      "value": "combines retrieval and generation",
+      "claim_type": "Definition",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "8ab84fec-d5bf-458e-a38c-14a062d67f40",
+      "claim": "RAG fetches up-to-date data and reduces incorrect or made-up answers.",
+      "subject": "RAG",
+      "value": "fetches up-to-date data and reduces hallucinations",
+      "claim_type": "Capability",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "813a528d-c0d8-486f-9515-b7a1b22dd40b",
+      "claim": "RAG works well with specialized data such as medical or legal content.",
+      "subject": "RAG",
+      "value": "effective for specialized domains",
+      "claim_type": "Capability",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "464393dd-bd87-4b95-8d2f-3084ee0eba28",
+      "claim": "RAG does not require retraining the model when new data is added.",
+      "subject": "RAG",
+      "value": "no retraining needed for new data",
+      "claim_type": "Limitation",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "b4fcfe92-28cc-44b8-a456-53f9d87548db",
+      "claim": "RAG can use user\u2011specific data to give more relevant responses.",
+      "subject": "RAG",
+      "value": "supports user\u2011specific data",
+      "claim_type": "Capability",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "c1c8ee09-7030-4fef-ba28-fdb524dc460c",
+      "claim": "The main components of a RAG system are: external knowledge source, text chunking and preprocessing, embedding model, vector database, query encoder, retriever, prompt augmentation layer, LLM generator, and optional updater.",
+      "subject": "RAG components",
+      "value": "list of eight core components",
+      "claim_type": "Definition",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "fd54a4ff-3409-46d8-a4a4-d6176c42f226",
+      "claim": "RAG reduces hallucinations by grounding responses in verified external data.",
+      "subject": "RAG",
+      "value": "reduces hallucinations",
+      "claim_type": "Benefit",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "e68d71c9-17ab-446a-b1d3-dd0fa7551336",
+      "claim": "RAG addresses outdated information by dynamically retrieving the latest data at query time.",
+      "subject": "RAG",
+      "value": "provides up\u2011to\u2011date information",
+      "claim_type": "Benefit",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "ee7dc8b4-ae1b-4374-b288-22c01672642f",
+      "claim": "RAG improves contextual relevance in multi\u2011turn conversations by retrieving relevant documents to enrich context.",
+      "subject": "RAG",
+      "value": "enhances contextual relevance",
+      "claim_type": "Benefit",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "265f6112-0666-432a-b2ea-fc59b9ebc28f",
+      "claim": "RAG eliminates the need for fine\u2011tuning large models for specific tasks, reducing cost and computational load.",
+      "subject": "RAG",
+      "value": "cost and efficiency advantage",
+      "claim_type": "Benefit",
+      "source_id": "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "0dd74171-73dc-428e-bba3-ef2dd9c80b3a",
+      "claim": "The course on Retrieval Augmented Generation by DeepLearning.AI is 24 hours and 33 minutes long, consisting of 49 video lessons, 9 code examples, and 10 graded assignments.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "24h33m, 49 videos, 9 code examples, 10 assignments",
+      "claim_type": "Fact",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "2e6048be-ee3b-484b-b166-30160de08bf5",
+      "claim": "The course teaches search techniques such as keyword search, semantic search, hybrid search, chunking, and query parsing for RAG applications.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "teaches specified search techniques",
+      "claim_type": "Content",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "52fc3346-452a-4ac1-bf1d-67f704c1399b",
+      "claim": "The course covers prompt design, evaluation, and deployment for RAG systems.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "covers prompt design, evaluation, deployment",
+      "claim_type": "Content",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "1020859d-ccc5-4f9e-b124-13f8444b6b2b",
+      "claim": "RAG helps large language models generate more accurate and useful responses by retrieving relevant information from knowledge bases they were not trained on.",
+      "subject": "RAG",
+      "value": "improves accuracy and usefulness",
+      "claim_type": "Benefit",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "c181b863-45c2-4f64-a1d5-beeca406c6f1",
+      "claim": "The course includes hands\u2011on programming assignments that guide students through building each core part of a RAG system, from simple prototypes to production\u2011ready components.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "hands\u2011on assignments for core RAG components",
+      "claim_type": "Content",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "7eabcce0-c630-491a-8e45-90796e8bf9e5",
+      "claim": "Students learn to implement and compare retrieval methods such as semantic search, BM25, and Reciprocal Rank Fusion to evaluate their impact on LLM responses.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "retrieval methods comparison",
+      "claim_type": "Content",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "608598ec-d4f4-46e5-ae23-a0e6beed65d6",
+      "claim": "The course teaches how to scale a RAG system using Weaviate and a real news dataset, including chunking, indexing, and retrieving documents with a vector database.",
+      "subject": "DeepLearning.AI RAG course",
+      "value": "scaling with Weaviate and news dataset",
+      "claim_type": "Content",
+      "source_id": "https://www.deeplearning.ai/courses/retrieval-augmented-generation"
+    },
+    {
+      "id": "b5394542-d40c-4dec-85b3-19b7d2d549d1",
+      "claim": "Foundation models are built on the idea of scale, exposing them to enormous datasets and billions of parameters to generalize across many tasks.",
+      "subject": "Foundation models",
+      "value": "scale\u2011based generalization",
+      "claim_type": "Definition",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "e1d39377-e5f0-410f-8519-9d0b33126562",
+      "claim": "Models such as GPT, BERT, and T5 underpin everything from code generation to enterprise search.",
+      "subject": "Foundation models",
+      "value": "used in code generation and enterprise search",
+      "claim_type": "Application",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "5ec4c0ae-9425-4531-be65-e7c8c0f3dbfb",
+      "claim": "Foundation models generate from what they've already seen, leading to confident but potentially incorrect answers when asked for up\u2011to\u2011date or domain\u2011specific knowledge.",
+      "subject": "Foundation models",
+      "value": "risk of incorrect answers for new info",
+      "claim_type": "Limitation",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "508eab83-6e4b-4b55-a550-9dc671285c50",
+      "claim": "Retrieval Augmented Generation (RAG) pairs a retriever that finds relevant documents with a generator that writes the answer using those documents as context.",
+      "subject": "RAG",
+      "value": "retriever + generator architecture",
+      "claim_type": "Definition",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "aa4bbdf5-2042-40cb-8f4d-f7daf8222bd3",
+      "claim": "RAG produces answers that are more factual, current, and auditable compared to traditional LLMs.",
+      "subject": "RAG",
+      "value": "improved factuality and auditability",
+      "claim_type": "Benefit",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "6b57d5f0-7b89-4ed1-82d5-4e6cfa430784",
+      "claim": "The retriever component of RAG searches a corpus or index for relevant passages.",
+      "subject": "RAG retriever",
+      "value": "searches corpus/index for passages",
+      "claim_type": "Component description",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "8f680efd-acab-4157-ab58-b01d270725df",
+      "claim": "The generator component of RAG conditions on the query and retrieved passages to produce a grounded response.",
+      "subject": "RAG generator",
+      "value": "conditions on query + passages",
+      "claim_type": "Component description",
+      "source_id": "https://cycle.io/learn/foundation-models-and-retrieval-augmented-generation"
+    },
+    {
+      "id": "6b88806e-e24d-4345-838e-b3e7c85cabc3",
+      "claim": "Dense Passage Retrieval (DPR) and Retrieval-Augmented Generation (RAG) were introduced in 2020 by researchers at Facebook AI Research (now Meta AI).",
+      "subject": "DPR and RAG",
+      "value": "2020, Facebook AI Research (Meta AI)",
+      "claim_type": "Fact",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "a42cb627-18c8-43e2-885f-728f3ed48179",
+      "claim": "DPR and RAG addressed the limitation that pre\u2011trained language models could not access external knowledge beyond what was encoded in their parameters during training.",
+      "subject": "DPR and RAG",
+      "value": "Addressed static knowledge limitation of pre\u2011trained language models",
+      "claim_type": "Fact",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "c4b98190-4d74-42b9-85fc-ed891c63e824",
+      "claim": "The combination of dense vector retrieval with neural language models enables systems to answer questions using external knowledge sources, generate more accurate and factual text, and adapt to new information without retraining.",
+      "subject": "Dense vector retrieval + neural language models",
+      "value": "Enables external knowledge usage, factual generation, and adaptation without retraining",
+      "claim_type": "Capability",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "6e9e0f24-c585-4a30-b20f-91289a26399d",
+      "claim": "Prior to 2020, information retrieval systems largely used sparse keyword\u2011based methods such as BM25 or neural approaches with learned query\u2011document representations.",
+      "subject": "Information retrieval before 2020",
+      "value": "Sparse keyword\u2011based methods (BM25) and neural query\u2011document representations",
+      "claim_type": "Fact",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "3a87caa5-316b-4e5c-97c5-c40a2b44c91b",
+      "claim": "Language models like BERT and GPT were closed systems with knowledge frozen at training time, unable to incorporate new information after training.",
+      "subject": "BERT and GPT",
+      "value": "Knowledge frozen at training time; cannot incorporate new information",
+      "claim_type": "Limitation",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "48eab9bc-7e74-45e5-9820-4803e0eb9795",
+      "claim": "DPR and RAG demonstrated that dense vector search can be seamlessly integrated with neural language models in an end\u2011to\u2011end trainable framework.",
+      "subject": "DPR and RAG",
+      "value": "Seamless integration of dense vector search with neural language models",
+      "claim_type": "Conclusion",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "18dbabbe-2fc5-4300-a175-7d21021ddad2",
+      "claim": "The introduction of DPR and RAG established retrieval\u2011augmented generation as a fundamental paradigm for building knowledge\u2011aware language systems.",
+      "subject": "Retrieval\u2011augmented generation",
+      "value": "Fundamental paradigm for knowledge\u2011aware language systems",
+      "claim_type": "Conclusion",
+      "source_id": "https://mbrenndoerfer.com/writing/dense-passage-retrieval-retrieval-augmented-generation-rag"
+    },
+    {
+      "id": "1e610612-15f7-4ee5-9bb2-3fdb2f7e4071",
+      "claim": "Dense retrieval methods can capture semantic relationships effectively but require significant computational resources and struggle with exact matching scenarios.",
+      "subject": "Dense retrieval methods",
+      "value": "Effective semantic capture; high computational cost; poor exact matching",
+      "claim_type": "Limitation",
+      "source_id": "https://mbrenndoerfer.com/writing/hybrid-retrieval-combining-sparse-dense-methods-effective-information-retrieval"
+    },
+    {
+      "id": "97b70913-271b-4c06-b26a-22882c633f44",
+      "claim": "Sparse retrieval methods like BM25 excel at precise term matching and efficient first\u2011stage retrieval, but struggle with semantic variations and synonymy.",
+      "subject": "Sparse retrieval methods",
+      "value": "Precise term matching; efficient first\u2011stage retrieval; poor semantic variation handling",
+      "claim_type": "Limitation",
+      "source_id": "https://mbrenndoerfer.com/writing/hybrid-retrieval-combining-sparse-dense-methods-effective-information-retrieval"
+    },
+    {
+      "id": "196c5851-217a-48dd-9a86-481f583a1359",
+      "claim": "Hybrid retrieval systems, emerging in 2024, combine sparse methods for fast candidate generation with dense methods for semantic reranking, achieving performance improvements over pure sparse or pure dense approaches.",
+      "subject": "Hybrid retrieval systems",
+      "value": "Fast candidate generation + semantic reranking; better performance than pure approaches",
+      "claim_type": "Conclusion",
+      "source_id": "https://mbrenndoerfer.com/writing/hybrid-retrieval-combining-sparse-dense-methods-effective-information-retrieval"
+    },
+    {
+      "id": "9bf79486-967a-4f88-ac7f-9b08d928810e",
+      "claim": "Hybrid search runs lexical (BM25) and dense vector retrieval side by side and fuses the two ranked lists into one.",
+      "subject": "Hybrid search",
+      "value": "Runs BM25 and dense retrieval in parallel; fuses ranked lists",
+      "claim_type": "Fact",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "9dce99c1-1f90-4c65-9500-28bf29b420f0",
+      "claim": "Hybrid search is the production default across OpenSearch, Elasticsearch, Weaviate, Vespa, and Qdrant.",
+      "subject": "Hybrid search",
+      "value": "Production default in OpenSearch, Elasticsearch, Weaviate, Vespa, Qdrant",
+      "claim_type": "Fact",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "aacd314b-6eb5-4126-b2ab-0e88e85af454",
+      "claim": "BM25 excels on exact\u2011match queries such as identifiers, SKUs, error codes, acronyms, and rare long\u2011tail terms that an embedding model never saw in training.",
+      "subject": "BM25",
+      "value": "Exact\u2011match queries: identifiers, SKUs, error codes, acronyms, rare long\u2011tail terms",
+      "claim_type": "Capability",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "71ffde04-0b2b-4fba-98c6-df297192c41c",
+      "claim": "Dense vectors win where lexical overlap disappears, such as paraphrase, synonymy, and long natural\u2011language questions.",
+      "subject": "Dense vectors",
+      "value": "Effective for paraphrase, synonymy, long natural\u2011language questions",
+      "claim_type": "Capability",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "b111ffb3-a117-4069-9c94-50a3de0f4ad3",
+      "claim": "The BEIR benchmark (Thakur et al., NeurIPS 2021) showed that dense retrievers trained on one domain frequently underperform BM25 when evaluated zero\u2011shot on another domain.",
+      "subject": "BEIR benchmark",
+      "value": "Dense retrievers underperform BM25 zero\u2011shot on other domains",
+      "claim_type": "Fact",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "152ee456-3d91-4242-9ceb-d6a491923d08",
+      "claim": "Hybrid search fuses ranked lists using either score\u2011based fusion (normalizing scores onto a common scale) or rank\u2011based fusion (e.g., Reciprocal Rank Fusion).",
+      "subject": "Hybrid search fusion methods",
+      "value": "Score\u2011based fusion and rank\u2011based fusion (RRF)",
+      "claim_type": "Fact",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "e71f3e95-10ce-4d68-8d87-10a8edb420f1",
+      "claim": "Score\u2011based fusion normalizes each retriever\u2019s scores onto a common scale, then combines them, usually as a weighted sum.",
+      "subject": "Score\u2011based fusion",
+      "value": "Normalization + weighted sum",
+      "claim_type": "Fact",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    },
+    {
+      "id": "f2713030-9ab0-4258-a459-9fcd1afd3a40",
+      "claim": "Rank\u2011based fusion ignores score magnitude and combines documents by their position in each list, with Reciprocal Rank Fusion being the dominant method.",
+      "subject": "Rank\u2011based fusion",
+      "value": "Ignores score magnitude; uses RRF",
+      "claim_type": "Fact",
+      "source_id": "https://bigdataboutique.com/blog/hybrid-search-explained"
+    }
+  ],
+  "total_extracted": 99,
+  "duration": 105
+}

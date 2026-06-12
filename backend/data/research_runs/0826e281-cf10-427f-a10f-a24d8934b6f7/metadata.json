@@ -1,0 +1,9 @@
+{
+  "session_id": "0826e281-cf10-427f-a10f-a24d8934b6f7",
+  "query": "rag",
+  "created_at": "2026-06-12T17:14:50.026257",
+  "total_documents": 64,
+  "total_words": 39614,
+  "successful_extractions": 26,
+  "failed_extractions": 38
+}

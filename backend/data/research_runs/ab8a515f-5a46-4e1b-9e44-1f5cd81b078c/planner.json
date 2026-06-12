@@ -1,0 +1,10 @@
+{
+  "research_goal": "Investigate the concept of agentic AI, including its definitions, theoretical foundations, practical implementations, ethical implications, and future research directions.",
+  "tasks": [
+    "Conduct a literature review to compile definitions and theoretical frameworks of agentic AI from academic papers, conference proceedings, and white papers.",
+    "Identify and analyze existing AI systems or prototypes that exhibit agentic characteristics, documenting their architectures, decision-making mechanisms, and levels of autonomy.",
+    "Examine the ethical, legal, and societal challenges associated with agentic AI, focusing on accountability, transparency, and alignment with human values.",
+    "Develop a comparative taxonomy that categorizes agentic AI approaches based on criteria such as goal-directedness, learning capability, and interaction modality.",
+    "Propose a roadmap for future research, outlining key technical milestones, interdisciplinary collaborations, and policy recommendations needed to responsibly advance agentic AI."
+  ]
+}

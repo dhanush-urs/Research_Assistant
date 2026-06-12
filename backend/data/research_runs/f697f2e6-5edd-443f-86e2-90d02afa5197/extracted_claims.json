@@ -1,0 +1,1869 @@
+{
+  "claims": [
+    {
+      "id": "03e04ad4-500d-40bb-a40a-2b9e1fc7b70b",
+      "claim": "With AI automation, businesses can simplify their processes and get more done by automatically executing a series of actions.",
+      "subject": "Fallback Extraction",
+      "value": "With AI automation, businesses can simplify their ",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/artificial-intelligence/ai-automation"
+    },
+    {
+      "id": "da53080e-c90e-43c6-a899-d6204d32a65d",
+      "claim": "It can take over repetitive or time-consuming work that would otherwise require human effort \u2014 whether it\u2019s simple data entry and customer invoicing or complex inventory management and dynamic pricing.",
+      "subject": "Fallback Extraction",
+      "value": "It can take over repetitive or time-consuming work",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/artificial-intelligence/ai-automation"
+    },
+    {
+      "id": "de075586-5832-4629-b25e-0b27329c5e8d",
+      "claim": "While computers are not yet capable of abstract reasoning or making moral judgments, agentic AI is technology that can be trained to mimic human decision-making and take autonomous actions.",
+      "subject": "Fallback Extraction",
+      "value": "While computers are not yet capable of abstract re",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/artificial-intelligence/ai-automation"
+    },
+    {
+      "id": "548bca55-1708-436a-9abe-3c2513bd3a23",
+      "claim": "With reinforcement learning or model retraining with human-in-the-loop (HITL) feedback, agentic AI can learn from experience and adjust its actions to deliver more relevant results.",
+      "subject": "Fallback Extraction",
+      "value": "With reinforcement learning or model retraining wi",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/artificial-intelligence/ai-automation"
+    },
+    {
+      "id": "7144dd53-9e3d-42d5-ad7c-50c77eb744c2",
+      "claim": "Machine learning (ML) provides AI with the ability to analyze data and then recognize and predict patterns so it can make decisions based on historical data.",
+      "subject": "Fallback Extraction",
+      "value": "Machine learning (ML) provides AI with the ability",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/artificial-intelligence/ai-automation"
+    },
+    {
+      "id": "7660a76b-d568-4f9a-93d4-d5f45c7c537e",
+      "claim": "In this guide, we\u2019ll cover everything you need to know about AI automation: - How to safely and effectively integrate AI technology into your automations - How large language models (LLMs) can enable an autonomous enterprise - The challenges of AI automation and how to overcome them - Benefits, examples and use cases for combining AI and automation - Survey results from global business leaders about how they\u2019re using/preparing for agentic AI An overwhelming 84% of business leaders recognize AI\u2019s potential to disrupt traditional practices and unlock innovative ways of working.",
+      "subject": "Fallback Extraction",
+      "value": "In this guide, we\u2019ll cover everything you need to ",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/ai-automation"
+    },
+    {
+      "id": "326090bb-956f-4258-a5ef-65d00f398699",
+      "claim": "Global Enterprise AI Survey 2025 , SS&C Blue Prism What Is AI Automation?",
+      "subject": "Fallback Extraction",
+      "value": "Global Enterprise AI Survey 2025 , SS&C Blue Prism",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/ai-automation"
+    },
+    {
+      "id": "c0d8e8a0-efdb-493e-ab57-5590df683f6c",
+      "claim": "If simple task automation isn\u2019t doing enough for your business \u2013 let\u2019s say you have huge volumes of data to work through or you want to automate multi-step, complex workflows \u2013 then adding AI can create smarter, more adaptable automations.",
+      "subject": "Fallback Extraction",
+      "value": "If simple task automation isn\u2019t doing enough for y",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/ai-automation"
+    },
+    {
+      "id": "b781cabd-8a8f-480e-a935-2de9f4f8210c",
+      "claim": "IA can also include natural language processing (NLP), gen AI, machine learning (ML) and other technologies.",
+      "subject": "Fallback Extraction",
+      "value": "IA can also include natural language processing (N",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/ai-automation"
+    },
+    {
+      "id": "0956759c-dce1-4908-b771-f2a984e68c06",
+      "claim": "With foundation models and large language models, systems can interpret unstructured text like emails or contracts through model inference and cognitive processing.",
+      "subject": "Fallback Extraction",
+      "value": "With foundation models and large language models, ",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/ai-automation"
+    },
+    {
+      "id": "67a4e550-15f7-4dad-8f32-81c431e69b57",
+      "claim": "AI can also work alongside and with humans to manage admin tasks in the background and reduce the cognitive load of all employees.",
+      "subject": "Fallback Extraction",
+      "value": "AI can also work alongside and with humans to mana",
+      "claim_type": "fact",
+      "source_id": "https://aws.amazon.com/what-is/ai-automation"
+    },
+    {
+      "id": "06709fa0-a59d-4b2e-b6e5-1fb861a85da1",
+      "claim": "Human resources AI automation can automate time-consuming human resource (HR) tasks like candidate screening, form submissions and processing, training, knowledge sharing, and ongoing leave and payment management.",
+      "subject": "Fallback Extraction",
+      "value": "Human resources AI automation can automate time-co",
+      "claim_type": "fact",
+      "source_id": "https://aws.amazon.com/what-is/ai-automation"
+    },
+    {
+      "id": "58c8c594-3d29-4745-b828-5262b168349c",
+      "claim": "Deriv achieved a 45% reduction in onboarding time and a 50% reduction in recruiting task time.",
+      "subject": "Fallback Extraction",
+      "value": "Deriv achieved a 45% reduction in onboarding time ",
+      "claim_type": "fact",
+      "source_id": "https://aws.amazon.com/what-is/ai-automation"
+    },
+    {
+      "id": "c410a856-20bb-4722-a51a-f5c3a045800f",
+      "claim": "AI automation can help accelerate media editing and processing, saving time in tedious tasks.",
+      "subject": "Fallback Extraction",
+      "value": "AI automation can help accelerate media editing an",
+      "claim_type": "fact",
+      "source_id": "https://aws.amazon.com/what-is/ai-automation"
+    },
+    {
+      "id": "2fb467b2-a32e-4856-81b4-b9fae2682b4f",
+      "claim": "AI can generate, integrate, filter, and polish media content as needed.",
+      "subject": "Fallback Extraction",
+      "value": "AI can generate, integrate, filter, and polish med",
+      "claim_type": "fact",
+      "source_id": "https://aws.amazon.com/what-is/ai-automation"
+    },
+    {
+      "id": "1be62f15-a622-4ee4-a7d0-075f40c8b479",
+      "claim": "Businesses are enthusiastically adopting artificial intelligence, with McKinsey reporting that 78% of companies now use at least one AI tool.",
+      "subject": "Fallback Extraction",
+      "value": "Businesses are enthusiastically adopting artificia",
+      "claim_type": "fact",
+      "source_id": "https://infinum.com/blog/ai-automation"
+    },
+    {
+      "id": "0c79f45e-144b-4e72-8006-aa5860e691c2",
+      "claim": "The specific technologies involved depend entirely on the business case: sometimes it\u2019s simple rules, sometimes it\u2019s document processing, and in certain cases it can include machine-learning or NLP models.",
+      "subject": "Fallback Extraction",
+      "value": "The specific technologies involved depend entirely",
+      "claim_type": "fact",
+      "source_id": "https://infinum.com/blog/ai-automation"
+    },
+    {
+      "id": "eabfc5d8-026a-4330-8a63-72f1872b526c",
+      "claim": "It can classify information, extract meaning from text or images, or surface relevant insights so that the system can follow the workflow the business has set.",
+      "subject": "Fallback Extraction",
+      "value": "It can classify information, extract meaning from ",
+      "claim_type": "fact",
+      "source_id": "https://infinum.com/blog/ai-automation"
+    },
+    {
+      "id": "4bb24eb7-d0db-4834-b20c-eba485d37f86",
+      "claim": "When conditions change, the model can adjust its behavior within those boundaries, which makes it more flexible than fixed, step-by-step scripting.",
+      "subject": "Fallback Extraction",
+      "value": "When conditions change, the model can adjust its b",
+      "claim_type": "fact",
+      "source_id": "https://infinum.com/blog/ai-automation"
+    },
+    {
+      "id": "324677e4-a8b8-461b-aace-ffcea08b8561",
+      "claim": "As the system is used, its components can be refined through controlled cycles of periodic updates or retraining based on new data.",
+      "subject": "Fallback Extraction",
+      "value": "As the system is used, its components can be refin",
+      "claim_type": "fact",
+      "source_id": "https://infinum.com/blog/ai-automation"
+    },
+    {
+      "id": "4c26e41e-be13-48c1-89ba-313377689eb6",
+      "claim": "With the introduction of virtual health assistants, more patients can gain access to mental health services and patient education.",
+      "subject": "Fallback Extraction",
+      "value": "With the introduction of virtual health assistants",
+      "claim_type": "fact",
+      "source_id": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-ai-in-automation.html"
+    },
+    {
+      "id": "5bdfe3d4-0882-4e13-bac7-899a9832e9c9",
+      "claim": "It can help financial organizations create opportunities, identify trends, deliver personalized financial services, as well as reduce costs by streamlining operations and reducing manual tasks, and manual mistakes.",
+      "subject": "Fallback Extraction",
+      "value": "It can help financial organizations create opportu",
+      "claim_type": "fact",
+      "source_id": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-ai-in-automation.html"
+    },
+    {
+      "id": "f0e67c75-ee2a-40f6-acdf-c4fffe4b2d20",
+      "claim": "It assists organizations in optimizing performance, identifying potential issues before they arise, delivering personalized solutions, and significantly reducing costs by streamlining operations and minimizing manual interventions and errors.",
+      "subject": "Fallback Extraction",
+      "value": "It assists organizations in optimizing performance",
+      "claim_type": "fact",
+      "source_id": "https://www.cisco.com/site/us/en/learn/topics/artificial-intelligence/what-is-ai-in-automation.html"
+    },
+    {
+      "id": "d9bbdc73-55ff-4244-86c2-e2297221bb9f",
+      "claim": "In this blog, we\u2019ll explore these two distinct approaches, their differences, and how each can drive innovation for your business.",
+      "subject": "Fallback Extraction",
+      "value": "In this blog, we\u2019ll explore these two distinct app",
+      "claim_type": "fact",
+      "source_id": "https://www.enkryptai.com/blog/ai-automation-vs-ai-agents"
+    },
+    {
+      "id": "fcf3265b-bfe5-4cc5-98ae-7066ddadef82",
+      "claim": "Examples of AI Agents AI agents represent a step toward building truly intelligent systems that can operate in dynamic and unstructured environments, including: - Virtual Assistants: AI systems like Siri or Alexa that adapt to user needs and provide intelligent assistance.",
+      "subject": "Fallback Extraction",
+      "value": "Examples of AI Agents AI agents represent a step t",
+      "claim_type": "fact",
+      "source_id": "https://www.enkryptai.com/blog/ai-automation-vs-ai-agents"
+    },
+    {
+      "id": "6815e216-f8c5-4727-9d57-972bccc96507",
+      "claim": "The Future of AI: Combining Automation and Intelligence The real power of AI lies in combining AI automation with AI agents to create intelligent systems that can streamline tasks and adapt to dynamic challenges.",
+      "subject": "Fallback Extraction",
+      "value": "The Future of AI: Combining Automation and Intelli",
+      "claim_type": "fact",
+      "source_id": "https://www.enkryptai.com/blog/ai-automation-vs-ai-agents"
+    },
+    {
+      "id": "704b0c5f-6606-48cd-ac9c-86269970cbc3",
+      "claim": "Artificial Intelligence (AI) and Machine Learning (ML) are revolutionizing automation and when combined, can add $15.7 trillion to the economy by 2030, making them indispensable for the expansion and productivity of the economy.",
+      "subject": "Fallback Extraction",
+      "value": "Artificial Intelligence (AI) and Machine Learning ",
+      "claim_type": "fact",
+      "source_id": "https://www.enkryptai.com/blog/ai-automation-vs-ai-agents"
+    },
+    {
+      "id": "6d3b3e19-13bd-4706-a4dd-790e319eb052",
+      "claim": "For example, in customer service, AI automation can answer routine queries, while AI agents solve complex issues and provide personalized recommendations.",
+      "subject": "Fallback Extraction",
+      "value": "For example, in customer service, AI automation ca",
+      "claim_type": "fact",
+      "source_id": "https://www.enkryptai.com/blog/ai-automation-vs-ai-agents"
+    },
+    {
+      "id": "32957bc2-cf8f-4cf3-a412-5193a2200f50",
+      "claim": "We're entering Phase 2 of AI Automation Agencies The summer peak is behind us.",
+      "subject": "Fallback Extraction",
+      "value": "We're entering Phase 2 of AI Automation Agencies T",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/nateherkelman_were-entering-phase-2-of-ai-automation-agencies-activity-7387114341151629312-K9hP"
+    },
+    {
+      "id": "34c380ba-e397-4dd3-8239-c830a253ae62",
+      "claim": "My golden rule of automation: 60-30-10 \u2192 60% fully automated \u2192 30% AI-assisted automation \u2192 10% stays human (approval, judgment, that final touch) The opportunity is massive for anyone willing to be a true partner instead of just another vendor.",
+      "subject": "Fallback Extraction",
+      "value": "My golden rule of automation: 60-30-10 \u2192 60% fully",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/nateherkelman_were-entering-phase-2-of-ai-automation-agencies-activity-7387114341151629312-K9hP"
+    },
+    {
+      "id": "31446b7a-edbe-4fd1-8ae1-994b7bf221f7",
+      "claim": "The clients don't buy templates (I have 100+ free ones available, n8n has thousands).",
+      "subject": "Fallback Extraction",
+      "value": "The clients don't buy templates (I have 100+ free ",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/nateherkelman_were-entering-phase-2-of-ai-automation-agencies-activity-7387114341151629312-K9hP"
+    },
+    {
+      "id": "f1f72631-d1f0-488f-a6ad-d5048215e045",
+      "claim": "In many cases, business leaders not having a mental model to understand what these 'new' systems can and can't do.",
+      "subject": "Fallback Extraction",
+      "value": "In many cases, business leaders not having a menta",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/nateherkelman_were-entering-phase-2-of-ai-automation-agencies-activity-7387114341151629312-K9hP"
+    },
+    {
+      "id": "745dcb21-3e29-48c4-a806-074e97c867c5",
+      "claim": "In your case, if you can give confidence to CxO's that they are solving the right problem, that you have the right solution to address it (regardless of whether its AI, deterministic automation or something else) -- and you have high confidence you can solve it -- and then you do it.",
+      "subject": "Fallback Extraction",
+      "value": "In your case, if you can give confidence to CxO's ",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/nateherkelman_were-entering-phase-2-of-ai-automation-agencies-activity-7387114341151629312-K9hP"
+    },
+    {
+      "id": "31e0c3e3-3fcd-4676-a35a-ab7060edf98e",
+      "claim": "Proven enterprise results across industries include 95%+ accuracy in high-volume email processing, 99% approval rates for AI-generated medical summaries, and 35% cost reductions in manufacturing quality control.",
+      "subject": "Fallback Extraction",
+      "value": "Proven enterprise results across industries includ",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/automation/ai-automation"
+    },
+    {
+      "id": "727e01e5-7768-4c2b-bc1b-fc8c61239378",
+      "claim": "Choose integrated platforms over point solutions: the platform should unify RPA, AI, governance, and orchestration capabilities, deliver 95-99% accuracy, and provide enterprise-grade security with SOC 2 certification and audit capabilities.",
+      "subject": "Fallback Extraction",
+      "value": "Choose integrated platforms over point solutions: ",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/automation/ai-automation"
+    },
+    {
+      "id": "51cddfe1-460a-48c5-a025-04523657ca98",
+      "claim": "The roots of AI automation can be traced back to early optical character recognition (OCR) solutions in the 1950s, but practical AI automation as we know it today began taking shape in the early 2010s, when several AI and automation technologies converged.",
+      "subject": "Fallback Extraction",
+      "value": "The roots of AI automation can be traced back to e",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/automation/ai-automation"
+    },
+    {
+      "id": "d45e3988-a131-4fb0-aa51-e960e8ace8c6",
+      "claim": "The first significant wave came around 2015-2020, when advances in machine learning, natural language processing, and computer vision made it possible to build automated systems that could understand unstructured documents.",
+      "subject": "Fallback Extraction",
+      "value": "The first significant wave came around 2015-2020, ",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/automation/ai-automation"
+    },
+    {
+      "id": "69832a57-03ec-46dc-85b4-0611dc6db999",
+      "claim": "When organizations saw they could go beyond the limits of traditional OCR to automate complex document workflows, intelligent document processing gained significant traction.",
+      "subject": "Fallback Extraction",
+      "value": "When organizations saw they could go beyond the li",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/automation/ai-automation"
+    },
+    {
+      "id": "1fccc9f2-65fd-4ae7-9fe4-afa9f0e450cd",
+      "claim": "This two-part webinar series will explore how individuals, organizations, and labor markets can navigate workforce transitions, focusing on both the technical aspects of reskilling and the broader human, social, and cultural dimensions of work.",
+      "subject": "Fallback Extraction",
+      "value": "This two-part webinar series will explore how indi",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/projects/CAST-CRTS-25-P-715"
+    },
+    {
+      "id": "67e0a860-3fb6-4fdc-a84e-5d1a603ef599",
+      "claim": "This two-part webinar series explores the future of work from two essential perspectives: - Session 1 focuses on individuals in the evolving workforce\u2014reskilling, upskilling, and adapting to new opportunities.",
+      "subject": "Fallback Extraction",
+      "value": "This two-part webinar series explores the future o",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/projects/CAST-CRTS-25-P-715"
+    },
+    {
+      "id": "9c1d7bbd-fb00-475c-b092-eb60aad958ec",
+      "claim": "- Session 2 examines workplace power dynamics in an AI-driven economy.",
+      "subject": "Fallback Extraction",
+      "value": "- Session 2 examines workplace power dynamics in a",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/projects/CAST-CRTS-25-P-715"
+    },
+    {
+      "id": "9de929fe-8f76-40a2-8225-77895833e8c1",
+      "claim": "Contributors Sponsors American Psychological Association Federal Aviation Administration\u2019s Office of Labor Analysis Human Factors and Ergonomics Society National Aeronautics and Space Administration Society for Human Resource Management Society for Industrial and Organizational Psychology Staff Emanuel Robinson Lead Shenae Bradley",
+      "subject": "Fallback Extraction",
+      "value": "Contributors Sponsors American Psychological Assoc",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/projects/CAST-CRTS-25-P-715"
+    },
+    {
+      "id": "4ef681ec-c91b-4952-ad4d-acb6609c2aec",
+      "claim": "Together, these technologies AI with automation can transform how your business operates \u2014 but only if you use them strategically.",
+      "subject": "Fallback Extraction",
+      "value": "Together, these technologies AI with automation ca",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/guide-to-ai-and-automation"
+    },
+    {
+      "id": "9e5f8b52-1c5f-4b07-87d4-24fe9ab3418b",
+      "claim": "Let\u2019s break it down and explore how AI and automation are reshaping the workplace, the ways they complement each other, and how you can take full advantage of their capabilities.",
+      "subject": "Fallback Extraction",
+      "value": "Let\u2019s break it down and explore how AI and automat",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/guide-to-ai-and-automation"
+    },
+    {
+      "id": "23f6abf7-6bb0-479a-a23a-9759a2bc3de2",
+      "claim": "For example, AI-powered chatbots can resolve employee IT issues in real time by understanding natural language, identifying the problem, and providing tailored answers.",
+      "subject": "Fallback Extraction",
+      "value": "For example, AI-powered chatbots can resolve emplo",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/guide-to-ai-and-automation"
+    },
+    {
+      "id": "936d3b79-40fd-4e5c-bc8f-11394fec90a7",
+      "claim": "To maximize the value of your AI investments, it\u2019s important to understand how AI and automation differ and where they can complement each other.",
+      "subject": "Fallback Extraction",
+      "value": "To maximize the value of your AI investments, it\u2019s",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/guide-to-ai-and-automation"
+    },
+    {
+      "id": "ea6289b1-0aae-4338-be1c-46013e4fdff2",
+      "claim": "Here\u2019s a breakdown of their key differences: Why AI and automation work better together AI and automation are powerful on their own, but combining them creates solutions that can scale with your business.",
+      "subject": "Fallback Extraction",
+      "value": "Here\u2019s a breakdown of their key differences: Why A",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/guide-to-ai-and-automation"
+    },
+    {
+      "id": "517ad4be-0575-4c4b-aa98-4c847478563c",
+      "claim": "Examples of AI automation use cases: - chatbots and virtual assistants - personalized recommendations - personalized messages - updating data across multiple systems without human intervention - predicting customer demand and market shifts - autonomous execution of end-to-end business processes The State of AI Agents & No-Code Learn how 560+ leaders across the world use AI and no-code to drive innovation today AI Automation - How Does it Work?",
+      "subject": "Fallback Extraction",
+      "value": "Examples of AI automation use cases: - chatbots an",
+      "claim_type": "fact",
+      "source_id": "https://www.creatio.com/glossary/ai-automation"
+    },
+    {
+      "id": "7e465a85-7eb5-40ec-9c75-d6d6cd4cb763",
+      "claim": "These are the key stages of AI automation: 1.",
+      "subject": "Fallback Extraction",
+      "value": "These are the key stages of AI automation: 1.",
+      "claim_type": "fact",
+      "source_id": "https://www.creatio.com/glossary/ai-automation"
+    },
+    {
+      "id": "212e2023-0283-4083-b951-ef42773cda66",
+      "claim": "Collecting data Firstly, AI automation tools gather data from various sources, including structured data (like internal and external databases), unstructured data (such as scanned documents, images, or videos), user interactions, social media, real-time market data, etc.",
+      "subject": "Fallback Extraction",
+      "value": "Collecting data Firstly, AI automation tools gathe",
+      "claim_type": "fact",
+      "source_id": "https://www.creatio.com/glossary/ai-automation"
+    },
+    {
+      "id": "08d34b07-407c-4785-9ae5-9d20e1a39db6",
+      "claim": "AI can analyze complex data and reveal connections that might go unnoticed by human workers.",
+      "subject": "Fallback Extraction",
+      "value": "AI can analyze complex data and reveal connections",
+      "claim_type": "fact",
+      "source_id": "https://www.creatio.com/glossary/ai-automation"
+    },
+    {
+      "id": "6adb1abd-aa63-4959-b2cb-60222ff681a8",
+      "claim": "For example, an AI-powered fraud detection system for financial institutions can quickly examine large amounts of transactions to identify unusual activities, like strange spending habits, helping detect fraud more effectively.",
+      "subject": "Fallback Extraction",
+      "value": "For example, an AI-powered fraud detection system ",
+      "claim_type": "fact",
+      "source_id": "https://www.creatio.com/glossary/ai-automation"
+    },
+    {
+      "id": "0287db89-c2fd-4820-b317-f7536ecfcfdf",
+      "claim": "About Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features \u00a9 2026 Google LLC",
+      "subject": "Fallback Extraction",
+      "value": "About Press Copyright Contact us Creator Advertise",
+      "claim_type": "fact",
+      "source_id": "https://www.youtube.com/watch?v=hqxvIju_yjs"
+    },
+    {
+      "id": "efb78a9f-97cf-40de-854b-63b5be417294",
+      "claim": "Updated on 1/9/2025 The age of artificial intelligence (AI) is here, and with it comes an abundance of potential for businesses to streamline processes, enhance customer experiences, and drive growth.",
+      "subject": "Fallback Extraction",
+      "value": "Updated on 1/9/2025 The age of artificial intellig",
+      "claim_type": "fact",
+      "source_id": "https://www.automaited.com/blog/5-things-to-look-out-for-when-implementing-an-ai-automation-solution"
+    },
+    {
+      "id": "4121fd34-1bd6-48df-8d91-d103ccac6745",
+      "claim": "By ensuring clarity of objectives, maintaining high data quality, addressing ethical concerns, ensuring seamless integration, and staying committed to ongoing adaptation, businesses can effectively harness the power of AI.",
+      "subject": "Fallback Extraction",
+      "value": "By ensuring clarity of objectives, maintaining hig",
+      "claim_type": "fact",
+      "source_id": "https://www.automaited.com/blog/5-things-to-look-out-for-when-implementing-an-ai-automation-solution"
+    },
+    {
+      "id": "eb016fdd-f8f4-434e-8401-dd5e3b9cae3e",
+      "claim": "With our intuitive and intelligent platform agents can be tailored to automate every task.",
+      "subject": "Fallback Extraction",
+      "value": "With our intuitive and intelligent platform agents",
+      "claim_type": "fact",
+      "source_id": "https://www.automaited.com/blog/5-things-to-look-out-for-when-implementing-an-ai-automation-solution"
+    },
+    {
+      "id": "f0837429-7ed1-499a-ad1b-ac554fd4d057",
+      "claim": "ISO/IEC 27001-certified ISMS \u00b7 automaited (aiConomix GmbH) \u00b7 Insight Assurance \u00a9 2025 automaited.",
+      "subject": "Fallback Extraction",
+      "value": "ISO/IEC 27001-certified ISMS \u00b7 automaited (aiConom",
+      "claim_type": "fact",
+      "source_id": "https://www.automaited.com/blog/5-things-to-look-out-for-when-implementing-an-ai-automation-solution"
+    },
+    {
+      "id": "ede55cc9-3035-48a0-aef3-6389c2e8e4b7",
+      "claim": "The Role of Robotic Process Automation (RPA) - 6.",
+      "subject": "Fallback Extraction",
+      "value": "The Role of Robotic Process Automation (RPA) - 6.",
+      "claim_type": "fact",
+      "source_id": "https://www.nice.com/info/harnessing-the-power-of-ai-automation-for-streamlined-business-operations"
+    },
+    {
+      "id": "bc8a9516-e3c9-4118-9a4b-68a20d4a1b51",
+      "claim": "The Impact of AI Automation on Business Workflows - 7.",
+      "subject": "Fallback Extraction",
+      "value": "The Impact of AI Automation on Business Workflows ",
+      "claim_type": "fact",
+      "source_id": "https://www.nice.com/info/harnessing-the-power-of-ai-automation-for-streamlined-business-operations"
+    },
+    {
+      "id": "1efad228-4324-4191-a7fc-ae98d0573df3",
+      "claim": "Revolutionizing Data Entry and Processing - 8.",
+      "subject": "Fallback Extraction",
+      "value": "Revolutionizing Data Entry and Processing - 8.",
+      "claim_type": "fact",
+      "source_id": "https://www.nice.com/info/harnessing-the-power-of-ai-automation-for-streamlined-business-operations"
+    },
+    {
+      "id": "f9a976e9-6e23-4b30-b1a2-3004841c5076",
+      "claim": "Enhancing Customer Experience Through Intelligent Automation - 9.",
+      "subject": "Fallback Extraction",
+      "value": "Enhancing Customer Experience Through Intelligent ",
+      "claim_type": "fact",
+      "source_id": "https://www.nice.com/info/harnessing-the-power-of-ai-automation-for-streamlined-business-operations"
+    },
+    {
+      "id": "0513a2fc-097b-42ba-b787-739ecc6d5309",
+      "claim": "Implementing AI Automation in Your Business - 10.",
+      "subject": "Fallback Extraction",
+      "value": "Implementing AI Automation in Your Business - 10.",
+      "claim_type": "fact",
+      "source_id": "https://www.nice.com/info/harnessing-the-power-of-ai-automation-for-streamlined-business-operations"
+    },
+    {
+      "id": "329ea478-a01d-438b-a5b3-be846e69af73",
+      "claim": "2023 was the year that Generative AI changed everything.",
+      "subject": "Fallback Extraction",
+      "value": "2023 was the year that Generative AI changed every",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/blog/automation/top-automation-and-ai-trends-2024"
+    },
+    {
+      "id": "92616f00-1d55-4489-abdf-e1cb1360fb64",
+      "claim": "I believe 2024 will be the year that reality hits and we see real examples of new productivity advantages for leading enterprises emerge.",
+      "subject": "Fallback Extraction",
+      "value": "I believe 2024 will be the year that reality hits ",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/blog/automation/top-automation-and-ai-trends-2024"
+    },
+    {
+      "id": "ea690c5f-5281-4db0-bfe1-0bf45b6256e6",
+      "claim": "Because I\u2019ve been looking at the trends in automation and AI, and they point to some big opportunities in 2024, for those of you who are ready to recognize and take advantage of them.",
+      "subject": "Fallback Extraction",
+      "value": "Because I\u2019ve been looking at the trends in automat",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/blog/automation/top-automation-and-ai-trends-2024"
+    },
+    {
+      "id": "09306ae7-e9b0-447d-80f3-a3561b58ac06",
+      "claim": "They\u2019re based on the insights we\u2019ve gained from talking to and working with well over 10,000 customers and prospects around the world.",
+      "subject": "Fallback Extraction",
+      "value": "They\u2019re based on the insights we\u2019ve gained from ta",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/blog/automation/top-automation-and-ai-trends-2024"
+    },
+    {
+      "id": "81d15aa3-367c-44f7-a6db-e70f990ff8d9",
+      "claim": "I\u2019ll be hosting a webinar covering these trends on January 18, joined by a leading expert in AI and automation, Bain & Company\u2019s Ted Shelton.",
+      "subject": "Fallback Extraction",
+      "value": "I\u2019ll be hosting a webinar covering these trends on",
+      "claim_type": "fact",
+      "source_id": "https://www.uipath.com/blog/automation/top-automation-and-ai-trends-2024"
+    },
+    {
+      "id": "cf8e54ac-1440-4ac5-bec5-413d59386959",
+      "claim": "AI AUTOMATION BLUEPRINT: 7-FIGURE SYSTEMS FOR MODERN BUSINESS GROWTH \ud83d\ude80 I spent the last 48 hours dissecting the automation strategies fueling the top 1% of digital businesses.",
+      "subject": "Fallback Extraction",
+      "value": "AI AUTOMATION BLUEPRINT: 7-FIGURE SYSTEMS FOR MODE",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/max-mat_ai-automation-blueprint-7-figure-systems-activity-7342491829147250689-76xW"
+    },
+    {
+      "id": "c449fa0b-791a-4ef7-96ee-6cff84359bc6",
+      "claim": "That\u2019s why I created a FREE, step-by-step blueprint covering: \u2705 Ultimate AI Automations Toolkit 1\ufe0f\u20e3 Lead Gen on Autopilot Collect, qualify, and route leads from LinkedIn & email \u2014 automatically.",
+      "subject": "Fallback Extraction",
+      "value": "That\u2019s why I created a FREE, step-by-step blueprin",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/max-mat_ai-automation-blueprint-7-figure-systems-activity-7342491829147250689-76xW"
+    },
+    {
+      "id": "9b58cde9-5abe-4367-9c06-591ba2f7bb38",
+      "claim": "2\ufe0f\u20e3 Sales Pipeline Management Never drop follow-ups again.",
+      "subject": "Fallback Extraction",
+      "value": "2\ufe0f\u20e3 Sales Pipeline Management Never drop follow-up",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/max-mat_ai-automation-blueprint-7-figure-systems-activity-7342491829147250689-76xW"
+    },
+    {
+      "id": "cb68de9f-ce42-4e37-8916-a2ab84d11ca9",
+      "claim": "3\ufe0f\u20e3 Content Engine Auto-generate and publish posts/blogs across LinkedIn, Twitter, and your website Max Matronin, how exciting to see innovative strategies decoded.",
+      "subject": "Fallback Extraction",
+      "value": "3\ufe0f\u20e3 Content Engine Auto-generate and publish posts",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/max-mat_ai-automation-blueprint-7-figure-systems-activity-7342491829147250689-76xW"
+    },
+    {
+      "id": "5aff261d-cb81-4850-bcc3-c2180652b07f",
+      "claim": "having SYSTEMS that work without you babysitting them 24/7.",
+      "subject": "Fallback Extraction",
+      "value": "having SYSTEMS that work without you babysitting t",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/max-mat_ai-automation-blueprint-7-figure-systems-activity-7342491829147250689-76xW"
+    },
+    {
+      "id": "4e5287b4-e948-4ecd-9750-6c78f8e89b72",
+      "claim": "Our comprehensive guide explores the seven essential types of AI agents that are revolutionizing workflow automation in 2026, with insights grounded in the latest research and real-world applications.",
+      "subject": "Fallback Extraction",
+      "value": "Our comprehensive guide explores the seven essenti",
+      "claim_type": "fact",
+      "source_id": "https://www.valoremreply.com/resources/insights/blog/7-types-of-ai-agents-to-automate-your-workflows"
+    },
+    {
+      "id": "1609876d-94ac-4621-9ce1-8229ddb4f4ab",
+      "claim": "What sets modern AI agents apart is their implementation of Retrieval Augmented Generation (RAG) architecture, a framework that significantly enhances their performance and reliability.",
+      "subject": "Fallback Extraction",
+      "value": "What sets modern AI agents apart is their implemen",
+      "claim_type": "fact",
+      "source_id": "https://www.valoremreply.com/resources/insights/blog/7-types-of-ai-agents-to-automate-your-workflows"
+    },
+    {
+      "id": "95c602aa-cbd6-4f90-9dd5-d5a6d95ba690",
+      "claim": "RAG-enhanced AI agents offer several distinct advantages: \u25cf Knowledge Recency: They access up-to-date information beyond their training data \u25cf Factual Grounding: Responses are anchored in verifiable source material \u25cf Domain Specificity: They can be tailored to industry-specific knowledge bases \u25cf Greater Transparency: Sources can be cited, building user trust \u25cf Reduced Hallucinations: External knowledge retrieval minimizes fabricated information For businesses implementing workflow automation, RAG-enhanced AI agents provide greater accuracy and reliability critical factors when automating mission-critical processes.",
+      "subject": "Fallback Extraction",
+      "value": "RAG-enhanced AI agents offer several distinct adva",
+      "claim_type": "fact",
+      "source_id": "https://www.valoremreply.com/resources/insights/blog/7-types-of-ai-agents-to-automate-your-workflows"
+    },
+    {
+      "id": "83e9c268-7fc8-4f22-a855-ce9e9ba79e0d",
+      "claim": "As Microsoft's research has shown, organizations implementing RAG-based systems report 37% higher satisfaction with AI outputs compared to traditional models.",
+      "subject": "Fallback Extraction",
+      "value": "As Microsoft's research has shown, organizations i",
+      "claim_type": "fact",
+      "source_id": "https://www.valoremreply.com/resources/insights/blog/7-types-of-ai-agents-to-automate-your-workflows"
+    },
+    {
+      "id": "ec3c52c1-65ed-40d1-ab78-9dac62116574",
+      "claim": "Chatbots: Understanding the Critical Distinction Enterprise leaders frequently use \"AI agent\" and \"chatbot\" interchangeably, but the distinction between these technologies has significant implications for automation strategy, investment allocation, and operational outcomes.",
+      "subject": "Fallback Extraction",
+      "value": "Chatbots: Understanding the Critical Distinction E",
+      "claim_type": "fact",
+      "source_id": "https://www.valoremreply.com/resources/insights/blog/7-types-of-ai-agents-to-automate-your-workflows"
+    },
+    {
+      "id": "ecbff9e5-004e-4b04-ad74-ec60f6accc9a",
+      "claim": "Instead, consider the ways that future developments of AI can work for your people.",
+      "subject": "Fallback Extraction",
+      "value": "Instead, consider the ways that future development",
+      "claim_type": "fact",
+      "source_id": "https://www.aspect.com/resources/the-role-of-ai-enhancing-employee-experience"
+    },
+    {
+      "id": "1a1783ee-203a-4088-bce5-df197f9a769e",
+      "claim": "Think about ways that AI can improve workdays for your team, saving time, minimizing frustration, and improving efficiency.",
+      "subject": "Fallback Extraction",
+      "value": "Think about ways that AI can improve workdays for ",
+      "claim_type": "fact",
+      "source_id": "https://www.aspect.com/resources/the-role-of-ai-enhancing-employee-experience"
+    },
+    {
+      "id": "2c2f7fec-7f74-42e7-a0db-0a345b9a25f4",
+      "claim": "Better quality management and protections for employees An unsung benefit of AI in improving the employee experience is the enhancement it can make to quality management processes.",
+      "subject": "Fallback Extraction",
+      "value": "Better quality management and protections for empl",
+      "claim_type": "fact",
+      "source_id": "https://www.aspect.com/resources/the-role-of-ai-enhancing-employee-experience"
+    },
+    {
+      "id": "e53d1a71-2ceb-4a6d-90a8-638318fa841a",
+      "claim": "AI can not only simplify the quality evaluation process for managers, but it can also provide benefits and protections for employees.",
+      "subject": "Fallback Extraction",
+      "value": "AI can not only simplify the quality evaluation pr",
+      "claim_type": "fact",
+      "source_id": "https://www.aspect.com/resources/the-role-of-ai-enhancing-employee-experience"
+    },
+    {
+      "id": "2fe38968-fa43-453b-b597-fd834ae07d50",
+      "claim": "AI features in voice and screen recordings can analyze customer behavior and how employee have responded.",
+      "subject": "Fallback Extraction",
+      "value": "AI features in voice and screen recordings can ana",
+      "claim_type": "fact",
+      "source_id": "https://www.aspect.com/resources/the-role-of-ai-enhancing-employee-experience"
+    },
+    {
+      "id": "2a5a9059-e21a-4ef0-ae19-ce8608ea1b42",
+      "claim": "The future of work 8 industries benefiting from AI automation AI automation has moved from boardroom buzzword to operational backbone.",
+      "subject": "Fallback Extraction",
+      "value": "The future of work 8 industries benefiting from AI",
+      "claim_type": "fact",
+      "source_id": "https://www.glean.com/perspectives/the-future-of-work-8-industries-benefiting-from-ai-automation"
+    },
+    {
+      "id": "dba19be0-3225-4306-932e-ad69a072a140",
+      "claim": "With the global AI market projected to exceed $3.4 trillion by 2033 and adoption rates climbing across industries from healthcare to logistics, the question for most organizations is no longer whether to adopt AI-driven automation but where to start.",
+      "subject": "Fallback Extraction",
+      "value": "With the global AI market projected to exceed $3.4",
+      "claim_type": "fact",
+      "source_id": "https://www.glean.com/perspectives/the-future-of-work-8-industries-benefiting-from-ai-automation"
+    },
+    {
+      "id": "48eaa271-db9b-4ac9-8a5e-814defbc70cb",
+      "claim": "Employees are freed from the heavy lifting of data analysis, pattern recognition, and routine execution so they can focus on higher-value thinking: strategy, creativity, relationship-building, and complex problem-solving.",
+      "subject": "Fallback Extraction",
+      "value": "Employees are freed from the heavy lifting of data",
+      "claim_type": "fact",
+      "source_id": "https://www.glean.com/perspectives/the-future-of-work-8-industries-benefiting-from-ai-automation"
+    },
+    {
+      "id": "dd18e31c-5996-4bbc-9d29-460ac9b2649c",
+      "claim": "Forecasts that place the global AI market above $3.4 trillion by 2033 reflect a broader enterprise reality: AI has moved into budget lines tied to operating performance, service quality, and margin protection.",
+      "subject": "Fallback Extraction",
+      "value": "Forecasts that place the global AI market above $3",
+      "claim_type": "fact",
+      "source_id": "https://www.glean.com/perspectives/the-future-of-work-8-industries-benefiting-from-ai-automation"
+    },
+    {
+      "id": "f4bbb83c-72aa-4c31-9aa6-17f8a3c426e9",
+      "claim": "What organizations gain first - Faster operational decisions: AI can assemble relevant business context in seconds, which cuts the lag between request, review, and response.",
+      "subject": "Fallback Extraction",
+      "value": "What organizations gain first - Faster operational",
+      "claim_type": "fact",
+      "source_id": "https://www.glean.com/perspectives/the-future-of-work-8-industries-benefiting-from-ai-automation"
+    },
+    {
+      "id": "b9a82f0d-7f3c-41ec-b42d-ca08c3b8121b",
+      "claim": "Instead of just repeating the same task no matter what, AI-powered automation can support complex decisions, adapt workflows, and help connected systems work with more speed, accuracy, and context than ever before.",
+      "subject": "Fallback Extraction",
+      "value": "Instead of just repeating the same task no matter ",
+      "claim_type": "fact",
+      "source_id": "https://www.infor.com/platform/what-is-ai-automation"
+    },
+    {
+      "id": "e3dc9e5f-79cc-446e-9418-44b1aacffcf3",
+      "claim": "This means that tasks can move forward with greater visibility and coordination.",
+      "subject": "Fallback Extraction",
+      "value": "This means that tasks can move forward with greate",
+      "claim_type": "fact",
+      "source_id": "https://www.infor.com/platform/what-is-ai-automation"
+    },
+    {
+      "id": "5a6b2192-984a-4153-b942-0f8050062a1a",
+      "claim": "When automated processes can adapt to new signals from across the business \u2013 as and when they come in \u2013 you can respond faster and operate with greater awareness.",
+      "subject": "Fallback Extraction",
+      "value": "When automated processes can adapt to new signals ",
+      "claim_type": "fact",
+      "source_id": "https://www.infor.com/platform/what-is-ai-automation"
+    },
+    {
+      "id": "387f20f0-7272-45aa-a945-e22efbbf6cc8",
+      "claim": "AI models can detect patterns and spot even previously unheard-of issues and initiate the best response.",
+      "subject": "Fallback Extraction",
+      "value": "AI models can detect patterns and spot even previo",
+      "claim_type": "fact",
+      "source_id": "https://www.infor.com/platform/what-is-ai-automation"
+    },
+    {
+      "id": "94e158d7-a372-4808-a615-df1eabedf7a2",
+      "claim": "Top 10 AI Automation Platforms to Transform Your Business in 2026 AI automation in 2026 has escaped the IT department.",
+      "subject": "Fallback Extraction",
+      "value": "Top 10 AI Automation Platforms to Transform Your B",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/learn/article/ai-automation-platforms"
+    },
+    {
+      "id": "c97a96c7-0b65-4eca-b7e5-2f479994ba49",
+      "claim": "This article covers how AI automation platforms differ from traditional automation, what features matter most when evaluating solutions, and profiles 10 platforms including Domo, ChatGPT, Moveworks, and Claude.",
+      "subject": "Fallback Extraction",
+      "value": "This article covers how AI automation platforms di",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/learn/article/ai-automation-platforms"
+    },
+    {
+      "id": "5084f52c-8bbd-47fb-80ad-79cfd4516c54",
+      "claim": "Key takeaways Here are the main points to keep in mind: - AI automation platforms combine machine learning, natural language processing (NLP), and workflow orchestration to automate tasks that traditional rule-based tools cannot handle: processing unstructured data, learning from patterns, and adapting in real time.",
+      "subject": "Fallback Extraction",
+      "value": "Key takeaways Here are the main points to keep in ",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/learn/article/ai-automation-platforms"
+    },
+    {
+      "id": "8f348f0d-d41d-44cf-baf5-bf5945729616",
+      "claim": "- Pricing models vary significantly across platforms (from free tiers to enterprise contracts) so match platform capabilities to your actual workflow complexity and total cost of ownership.",
+      "subject": "Fallback Extraction",
+      "value": "- Pricing models vary significantly across platfor",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/learn/article/ai-automation-platforms"
+    },
+    {
+      "id": "f5314d52-7a39-427d-add5-ad76a2d55beb",
+      "claim": "Moveworks can reduce IT ticket volume through natural language resolution, but Domo is a stronger fit when the workflow also depends on shared business data across systems.",
+      "subject": "Fallback Extraction",
+      "value": "Moveworks can reduce IT ticket volume through natu",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/learn/article/ai-automation-platforms"
+    },
+    {
+      "id": "7b177871-42cc-4437-8b41-c24e03a08168",
+      "claim": "AI is changing fast in 2026, with a massive push towards agentic AI that can take action across your entire tech stack.",
+      "subject": "Fallback Extraction",
+      "value": "AI is changing fast in 2026, with a massive push t",
+      "claim_type": "fact",
+      "source_id": "https://reclaim.ai/blog/ai-automation-tools"
+    },
+    {
+      "id": "0deb9f18-b9dd-4c28-88a8-d5f4ec4ead38",
+      "claim": "It's also the lens we used to rank these 11 AI workflow automation platforms in this article.",
+      "subject": "Fallback Extraction",
+      "value": "It's also the lens we used to rank these 11 AI wor",
+      "claim_type": "fact",
+      "source_id": "https://reclaim.ai/blog/ai-automation-tools"
+    },
+    {
+      "id": "879f9a54-db04-4187-8323-9d3ad2d729c9",
+      "claim": "The top 11 AI automation tools for 2026 What is AI automation?",
+      "subject": "Fallback Extraction",
+      "value": "The top 11 AI automation tools for 2026 What is AI",
+      "claim_type": "fact",
+      "source_id": "https://reclaim.ai/blog/ai-automation-tools"
+    },
+    {
+      "id": "7de808c1-7874-4717-a3e0-fb9efe9aaacd",
+      "claim": "Unlike rule-based automation, AI workflow tools can read messy stuff like emails, PDFs, voice notes, and images.",
+      "subject": "Fallback Extraction",
+      "value": "Unlike rule-based automation, AI workflow tools ca",
+      "claim_type": "fact",
+      "source_id": "https://reclaim.ai/blog/ai-automation-tools"
+    },
+    {
+      "id": "91c92eb6-fac3-4e16-b42d-af245b324814",
+      "claim": "The category has changed a lot between 2024 and 2026.",
+      "subject": "Fallback Extraction",
+      "value": "The category has changed a lot between 2024 and 20",
+      "claim_type": "fact",
+      "source_id": "https://reclaim.ai/blog/ai-automation-tools"
+    },
+    {
+      "id": "80a34bf9-a949-4ee6-8e59-06e8853ada33",
+      "claim": "Designed for Working Professionals - 1 Hour Daily Study This curriculum transforms you from beginner to proficient AI automation specialist in 12 weeks.",
+      "subject": "Fallback Extraction",
+      "value": "Designed for Working Professionals - 1 Hour Daily ",
+      "claim_type": "fact",
+      "source_id": "https://claude.ai/public/artifacts/348320ae-8235-4986-9df2-d173112f62c4"
+    },
+    {
+      "id": "7eeb4122-35a4-4573-b184-f63fbce93091",
+      "claim": "Each week focuses on practical skills you can immediately apply, with minimal time investment for maximum impact.",
+      "subject": "Fallback Extraction",
+      "value": "Each week focuses on practical skills you can imme",
+      "claim_type": "fact",
+      "source_id": "https://claude.ai/public/artifacts/348320ae-8235-4986-9df2-d173112f62c4"
+    },
+    {
+      "id": "426379ee-666c-4f4c-b1f9-768a2e45d98e",
+      "claim": "Daily Commitment: 1 hour (45 minutes core + 15 minutes practice) Total Time Investment: 84 hours over 12 weeks Optional Evening Sessions: 30 minutes for advanced practice Goal: Understand what AI automation is and identify opportunities Goal: Master the most popular no-code automation platform Goal: Learn visual workflow automation with more complex logic Goal: Integrate AI models into your automation workflows Goal: Automate document processing and data workflows Goal: Automate marketing and social media workflows Goal: Automate sales processes and e-commerce operations Goal: Build sophisticated AI agents and complex workflows Goal: Integrate custom APIs and build advanced solutions Goal: Master workflow monitoring and continuous improvement Goal: Apply automation to specific industries and use cases Goal: Complete a comprehensive automation project and plan your career This curriculum provides the most efficient path to AI automation proficiency while respecting your time constraints.",
+      "subject": "Fallback Extraction",
+      "value": "Daily Commitment: 1 hour (45 minutes core + 15 min",
+      "claim_type": "fact",
+      "source_id": "https://claude.ai/public/artifacts/348320ae-8235-4986-9df2-d173112f62c4"
+    },
+    {
+      "id": "75d18522-55de-4104-a677-c23f1d11a6e0",
+      "claim": "- Unlike traditional automation, AI automation can adapt to context, learn over time, and support more complex, multi-step workflows with less manual oversight.",
+      "subject": "Fallback Extraction",
+      "value": "- Unlike traditional automation, AI automation can",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/business-examples-and-uses-of-ai-automation"
+    },
+    {
+      "id": "70e38d0f-0d35-41d9-b280-128be4e3d2bb",
+      "claim": "You can ask Alexa to add groceries to your list, discover new music through Spotify playlists tailored to your taste, or get real-time directions without thinking twice.",
+      "subject": "Fallback Extraction",
+      "value": "You can ask Alexa to add groceries to your list, d",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/business-examples-and-uses-of-ai-automation"
+    },
+    {
+      "id": "4ac35eb8-4a78-42d2-bd07-754df7f72853",
+      "claim": "In fact, as many as 99% of Americans use AI-powered products each week, often without realizing it.",
+      "subject": "Fallback Extraction",
+      "value": "In fact, as many as 99% of Americans use AI-powere",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/business-examples-and-uses-of-ai-automation"
+    },
+    {
+      "id": "f03eeefc-9daa-486d-9962-9c7a8f24c2ce",
+      "claim": "Modern platforms can: - Interpret intent - Learn from context - Coordinate actions across business systems The latest evolution, agentic AI, takes this further by reasoning through requests and helping orchestrate end-to-end workflows, allowing work to get done with minimal human involvement.",
+      "subject": "Fallback Extraction",
+      "value": "Modern platforms can: - Interpret intent - Learn f",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/business-examples-and-uses-of-ai-automation"
+    },
+    {
+      "id": "4e890bf7-df0a-4d3a-b71a-9214a8ca9828",
+      "claim": "In this guide, you\u2019ll explore 13 practical AI automation examples across HR, IT, finance, marketing, and operations.",
+      "subject": "Fallback Extraction",
+      "value": "In this guide, you\u2019ll explore 13 practical AI auto",
+      "claim_type": "fact",
+      "source_id": "https://www.moveworks.com/us/en/resources/blog/business-examples-and-uses-of-ai-automation"
+    },
+    {
+      "id": "d63742b1-b1ef-4051-b6c9-2963aa2aa9b5",
+      "claim": "In this episode, Markus sits down with Manish Sood, CEO, Founder, and Chairman of Reltio, to explore how enterprises can modernize their architecture through data unification, intelligent automation, and AI readiness.",
+      "subject": "Fallback Extraction",
+      "value": "In this episode, Markus sits down with Manish Sood",
+      "claim_type": "fact",
+      "source_id": "https://podcasts.apple.com/us/podcast/the-new-automation-mindset-ai-automation-integration/id1716991903"
+    },
+    {
+      "id": "b47cdc1a-a3b4-4942-8dbe-c1400106ce67",
+      "claim": "Timestamps00:00 Episode Start 03:14 Founding vision and evolution of Reltio 09:36 API-first approach and data unification 14:13 The role of AI in modern business processes 19:13 Driving business transformation through integration 22:43 Future of applications and data strategy 28:08 How GenAI is affecting data quality 33:10 Envisioning the AI-driven center of excellence Episode Key TakeawaysUnify data to unlock its full value: Siloed systems hold back AI progress.",
+      "subject": "Fallback Extraction",
+      "value": "Timestamps00:00 Episode Start 03:14 Founding visio",
+      "claim_type": "fact",
+      "source_id": "https://podcasts.apple.com/us/podcast/the-new-automation-mindset-ai-automation-integration/id1716991903"
+    },
+    {
+      "id": "b56327a8-bc5e-400c-9623-11780c146eac",
+      "claim": "AI can go further by cleaning, disambiguating, and enriching data from unstructured sources.",
+      "subject": "Fallback Extraction",
+      "value": "AI can go further by cleaning, disambiguating, and",
+      "claim_type": "fact",
+      "source_id": "https://podcasts.apple.com/us/podcast/the-new-automation-mindset-ai-automation-integration/id1716991903"
+    },
+    {
+      "id": "24f7a6d0-fa63-401b-8385-5772a54bc66a",
+      "claim": "Tools like Reltio and Workato can help streamline these integrations.Prepare for an AI-first application future: Applications are moving toward prompt-based and AI-driven interactions.",
+      "subject": "Fallback Extraction",
+      "value": "Tools like Reltio and Workato can help streamline ",
+      "claim_type": "fact",
+      "source_id": "https://podcasts.apple.com/us/podcast/the-new-automation-mindset-ai-automation-integration/id1716991903"
+    },
+    {
+      "id": "0223237f-8bd3-478f-b27c-8865cccea518",
+      "claim": "When I started Reltio in 2011, the core thesis that informed the foundation was the fact that companies, enterprises in particular, will continue to see an explosion in applications and therefore data silos.\u201d \u201cI've never heard a business owner say they want to move slower.",
+      "subject": "Fallback Extraction",
+      "value": "When I started Reltio in 2011, the core thesis tha",
+      "claim_type": "fact",
+      "source_id": "https://podcasts.apple.com/us/podcast/the-new-automation-mindset-ai-automation-integration/id1716991903"
+    },
+    {
+      "id": "ae8de007-5c97-4b92-99ae-6fdfaec1dd16",
+      "claim": "In 2026 the most useful form of AI automation is no longer a workflow you maintain.",
+      "subject": "Fallback Extraction",
+      "value": "In 2026 the most useful form of AI automation is n",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/ai-automation-guide"
+    },
+    {
+      "id": "099413f4-f049-481c-92a7-ad3e831a22a9",
+      "claim": "These automations can be as simple as automatically saving email attachments to a cloud drive, or as complex as moving data between a dozen systems on a schedule.",
+      "subject": "Fallback Extraction",
+      "value": "These automations can be as simple as automaticall",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/ai-automation-guide"
+    },
+    {
+      "id": "d32edba9-302a-41be-9500-1a68ace72531",
+      "claim": "Instead of just moving data, it embeds AI into the process so the system can classify, summarize, decide, and act.",
+      "subject": "Fallback Extraction",
+      "value": "Instead of just moving data, it embeds AI into the",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/ai-automation-guide"
+    },
+    {
+      "id": "f9b5df9d-4bdd-414a-b9be-1daae203f349",
+      "claim": "The next step, and the one that has the highest ROI in 2026, removes the automation builder entirely.",
+      "subject": "Fallback Extraction",
+      "value": "The next step, and the one that has the highest RO",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/ai-automation-guide"
+    },
+    {
+      "id": "75392cbe-54e2-4fd9-bea7-5f137ef922a6",
+      "claim": "The hard AI truth Despite tens of billions of dollars of enterprise GenAI investment, 95% of AI initiatives fail to deliver measurable P&L impact, at least according to MIT NANDA's State of AI in Business 2025 [1].",
+      "subject": "Fallback Extraction",
+      "value": "The hard AI truth Despite tens of billions of doll",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/ai-automation-guide"
+    },
+    {
+      "id": "e5448a5a-7631-4986-bf02-e833001760b3",
+      "claim": "Jun 13, 2025 11 minutes read Defining AI automation: A new kind of workplace Learn how to develop an enterprise AI strategy with our step-by-step template and choose the best AI approach for your company.",
+      "subject": "Fallback Extraction",
+      "value": "Jun 13, 2025 11 minutes read Defining AI automatio",
+      "claim_type": "fact",
+      "source_id": "https://cohere.com/blog/ai-automation"
+    },
+    {
+      "id": "c2fb6925-f057-4465-8e58-7827bd54998d",
+      "claim": "Learn moreJun 13, 2025 11 minutes read Learn how to develop an enterprise AI strategy with our step-by-step template and choose the best AI approach for your company.",
+      "subject": "Fallback Extraction",
+      "value": "Learn moreJun 13, 2025 11 minutes read Learn how t",
+      "claim_type": "fact",
+      "source_id": "https://cohere.com/blog/ai-automation"
+    },
+    {
+      "id": "86c8a425-7f3d-4005-8856-10682e5bbd78",
+      "claim": "According to Gartner\u2019s Market Guide for AI-Augmented Software-Testing Tools, 80% of enterprises are expected to integrate AI-augmented testing tools into their workflows by 2027.",
+      "subject": "Fallback Extraction",
+      "value": "According to Gartner\u2019s Market Guide for AI-Augment",
+      "claim_type": "fact",
+      "source_id": "https://www.ranorex.com/blog/ai-automation-examples"
+    },
+    {
+      "id": "55df7ea4-1fed-4ae6-87d1-7da45281e22c",
+      "claim": "AI agents are intelligent, adaptive systems that can behave autonomously and make decisions on their own.",
+      "subject": "Fallback Extraction",
+      "value": "AI agents are intelligent, adaptive systems that c",
+      "claim_type": "fact",
+      "source_id": "https://www.ranorex.com/blog/ai-automation-examples"
+    },
+    {
+      "id": "62c40dda-9f70-443a-82c4-a72bbc28d6df",
+      "claim": "Unlike humans, however, they can work incredibly fast to supercharge workflow speeds.",
+      "subject": "Fallback Extraction",
+      "value": "Unlike humans, however, they can work incredibly f",
+      "claim_type": "fact",
+      "source_id": "https://www.ranorex.com/blog/ai-automation-examples"
+    },
+    {
+      "id": "fa47f784-8cf5-467f-8732-8f5d505f08e5",
+      "claim": "They can update tests on their own, maintaining test effectiveness, and dramatically decreasing maintenance time for automated tests.",
+      "subject": "Fallback Extraction",
+      "value": "They can update tests on their own, maintaining te",
+      "claim_type": "fact",
+      "source_id": "https://www.ranorex.com/blog/ai-automation-examples"
+    },
+    {
+      "id": "d884829e-4519-49d0-909f-d815c2f26134",
+      "claim": "Now, AI coding tools can do the heavy lifting.",
+      "subject": "Fallback Extraction",
+      "value": "Now, AI coding tools can do the heavy lifting.",
+      "claim_type": "fact",
+      "source_id": "https://www.ranorex.com/blog/ai-automation-examples"
+    },
+    {
+      "id": "27970adc-fb42-4e37-982b-db8300b92948",
+      "claim": "administration, the subcommittee suggests that up to 47% of jobs risk becoming irrelevant because of technological advancement and that 83% of jobs that pay under $20 an hour will most likely be automated within the next few years.",
+      "subject": "Fallback Extraction",
+      "value": "administration, the subcommittee suggests that up ",
+      "claim_type": "fact",
+      "source_id": "https://www.forbes.com/sites/forbesagencycouncil/2017/05/17/15-ways-artificial-intelligence-and-automation-can-help-us-get-better-at-work"
+    },
+    {
+      "id": "32b62d8e-b975-4bda-b68d-44ebd8c18b87",
+      "claim": "Whether that prediction comes true or not, the fact remains that widespread AI adoption can have multiple benefits for a business and its employees, such as higher quality work, improved reliability, increased and consistent output.",
+      "subject": "Fallback Extraction",
+      "value": "Whether that prediction comes true or not, the fac",
+      "claim_type": "fact",
+      "source_id": "https://www.forbes.com/sites/forbesagencycouncil/2017/05/17/15-ways-artificial-intelligence-and-automation-can-help-us-get-better-at-work"
+    },
+    {
+      "id": "b8d2245a-3403-4763-af94-4693790c3701",
+      "claim": "Automation of routine tasks can actually help workers spend more time on creative tasks that provide enhanced value to the company and its customers.",
+      "subject": "Fallback Extraction",
+      "value": "Automation of routine tasks can actually help work",
+      "claim_type": "fact",
+      "source_id": "https://www.forbes.com/sites/forbesagencycouncil/2017/05/17/15-ways-artificial-intelligence-and-automation-can-help-us-get-better-at-work"
+    },
+    {
+      "id": "b9e41599-e5a4-4bb5-9365-0b0a74386e1d",
+      "claim": "Below, 15 Forbes Agency Council members discuss ways in which artificial intelligence and automation can actually help workers become better at their jobs in the next few years.",
+      "subject": "Fallback Extraction",
+      "value": "Below, 15 Forbes Agency Council members discuss wa",
+      "claim_type": "fact",
+      "source_id": "https://www.forbes.com/sites/forbesagencycouncil/2017/05/17/15-ways-artificial-intelligence-and-automation-can-help-us-get-better-at-work"
+    },
+    {
+      "id": "6908687f-aa1d-44c5-86b4-08f4ee759290",
+      "claim": "The combination will help free up mind space so PR can think more strategically, creatively and high-level.",
+      "subject": "Fallback Extraction",
+      "value": "The combination will help free up mind space so PR",
+      "claim_type": "fact",
+      "source_id": "https://www.forbes.com/sites/forbesagencycouncil/2017/05/17/15-ways-artificial-intelligence-and-automation-can-help-us-get-better-at-work"
+    },
+    {
+      "id": "830e468d-e39b-4087-bfa7-98f0203ede91",
+      "claim": "\ud83d\ude80 \ud835\udc03\ud835\udc1a\ud835\udc32 \ud835\udfcf\ud835\udfd5 \u2013 \ud835\udc00\ud835\udc1d\ud835\udc2f\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e\ud835\udc1d \ud835\udc00\ud835\udc2e\ud835\udc2d\ud835\udc28\ud835\udc26\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27: \ud835\udc01\ud835\udc25\ud835\udc1e\ud835\udc27\ud835\udc1d\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc00\ud835\udc08 \ud835\udc30\ud835\udc22\ud835\udc2d\ud835\udc21 \ud835\udc01\ud835\udc2e\ud835\udc2c\ud835\udc22\ud835\udc27\ud835\udc1e\ud835\udc2c\ud835\udc2c \ud835\udc0f\ud835\udc2b\ud835\udc28\ud835\udc1c\ud835\udc1e\ud835\udc2c\ud835\udc2c\ud835\udc1e\ud835\udc2c As organizations mature in their \ud835\udc03\ud835\udc1a\ud835\udc2d\ud835\udc1a & \ud835\udc00\ud835\udc08 \ud835\udc23\ud835\udc28\ud835\udc2e\ud835\udc2b\ud835\udc27\ud835\udc1e\ud835\udc32\ud835\udc2c, the next frontier is \ud835\udc22\ud835\udc27\ud835\udc2d\ud835\udc1e\ud835\udc25\ud835\udc25\ud835\udc22\ud835\udc20\ud835\udc1e\ud835\udc27\ud835\udc2d \ud835\udc1a\ud835\udc2e\ud835\udc2d\ud835\udc28\ud835\udc26\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27,where AI doesn\u2019t just analyze data, but actively drives business execution.",
+      "subject": "Fallback Extraction",
+      "value": "\ud83d\ude80 \ud835\udc03\ud835\udc1a\ud835\udc32 \ud835\udfcf\ud835\udfd5 \u2013 \ud835\udc00\ud835\udc1d\ud835\udc2f\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e\ud835\udc1d \ud835\udc00\ud835\udc2e\ud835\udc2d\ud835\udc28\ud835\udc26\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27: \ud835\udc01\ud835\udc25\ud835\udc1e\ud835\udc27\ud835\udc1d\ud835\udc22\ud835\udc27\ud835\udc20 \ud835\udc00\ud835\udc08 \ud835\udc30\ud835\udc22\ud835\udc2d\ud835\udc21 \ud835\udc01",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/sharmili-tripathy-digital-transformationleader_aiautomation-processtransformation-dataai-activity-7397730333351305217-pVuZ"
+    },
+    {
+      "id": "fe3256a5-2680-4418-aa1b-f9b0851aad97",
+      "claim": "1\ufe0f\u20e3 \ud835\udc07\ud835\udc2e\ud835\udc26\ud835\udc1a\ud835\udc27 + \ud835\udc0c\ud835\udc1a\ud835\udc1c\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc1e \ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc25\ud835\udc1a\ud835\udc1b\ud835\udc28\ud835\udc2b\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27 AI handles extraction, prediction, and insight; people focus on judgment and innovation 2\ufe0f\u20e3 \ud835\udc00\ud835\udc1c\ud835\udc1c\ud835\udc1e\ud835\udc25\ud835\udc1e\ud835\udc2b\ud835\udc1a\ud835\udc2d\ud835\udc1e\ud835\udc1d \ud835\udc13\ud835\udc22\ud835\udc26\ud835\udc1e-\ud835\udc2d\ud835\udc28-\ud835\udc15\ud835\udc1a\ud835\udc25\ud835\udc2e\ud835\udc1e AI-driven workflows cut process cycles from days to minutes, unlocking new capacity.",
+      "subject": "Fallback Extraction",
+      "value": "1\ufe0f\u20e3 \ud835\udc07\ud835\udc2e\ud835\udc26\ud835\udc1a\ud835\udc27 + \ud835\udc0c\ud835\udc1a\ud835\udc1c\ud835\udc21\ud835\udc22\ud835\udc27\ud835\udc1e \ud835\udc02\ud835\udc28\ud835\udc25\ud835\udc25\ud835\udc1a\ud835\udc1b\ud835\udc28\ud835\udc2b\ud835\udc1a\ud835\udc2d\ud835\udc22\ud835\udc28\ud835\udc27 AI handles extra",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/sharmili-tripathy-digital-transformationleader_aiautomation-processtransformation-dataai-activity-7397730333351305217-pVuZ"
+    },
+    {
+      "id": "97142852-0f73-4597-86cf-12913d0692ca",
+      "claim": "3\ufe0f\u20e3 \ud835\udc01\ud835\udc2e\ud835\udc22\ud835\udc25\ud835\udc2d-\ud835\udc22\ud835\udc27 \ud835\udc02\ud835\udc28\ud835\udc26\ud835\udc29\ud835\udc25\ud835\udc22\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e \ud835\udc1a\ud835\udc27\ud835\udc1d \ud835\udc06\ud835\udc28\ud835\udc2f\ud835\udc1e\ud835\udc2b\ud835\udc27\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e Automated controls and audit-ready workflows strengthen trust and reduce risk.",
+      "subject": "Fallback Extraction",
+      "value": "3\ufe0f\u20e3 \ud835\udc01\ud835\udc2e\ud835\udc22\ud835\udc25\ud835\udc2d-\ud835\udc22\ud835\udc27 \ud835\udc02\ud835\udc28\ud835\udc26\ud835\udc29\ud835\udc25\ud835\udc22\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e \ud835\udc1a\ud835\udc27\ud835\udc1d \ud835\udc06\ud835\udc28\ud835\udc2f\ud835\udc1e\ud835\udc2b\ud835\udc27\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e Automated c",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/sharmili-tripathy-digital-transformationleader_aiautomation-processtransformation-dataai-activity-7397730333351305217-pVuZ"
+    },
+    {
+      "id": "51ff2a1a-a150-4a14-aa9f-6c48e600ea41",
+      "claim": "4\ufe0f\u20e3 \ud835\udc12\ud835\udc1c\ud835\udc1a\ud835\udc25\ud835\udc1a\ud835\udc1b\ud835\udc25\ud835\udc1e \ud835\udc08\ud835\udc27\ud835\udc2d\ud835\udc1e\ud835\udc25\ud835\udc25\ud835\udc22\ud835\udc20\ud835\udc1e\ud835\udc27\ud835\udc1c\ud835\udc1e \ud835\udc00\ud835\udc1c\ud835\udc2b\ud835\udc28\ud835\udc2c\ud835\udc2c \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc04\ud835\udc27\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc29\ud835\udc2b\ud835\udc22\ud835\udc2c\ud835\udc1e Once proven in one area, AI-powered workflows can be \ud835\udc2b\ud835\udc1e\ud835\udc2e\ud835\udc2c\ud835\udc1e\ud835\udc1d, \ud835\udc2c\ud835\udc1c\ud835\udc1a\ud835\udc25\ud835\udc1e\ud835\udc1d, \ud835\udc1a\ud835\udc27\ud835\udc1d \ud835\udc1a\ud835\udc1d\ud835\udc1a\ud835\udc29\ud835\udc2d\ud835\udc1e\ud835\udc1d,creating a network of continuously improving, self-learning processes.",
+      "subject": "Fallback Extraction",
+      "value": "4\ufe0f\u20e3 \ud835\udc12\ud835\udc1c\ud835\udc1a\ud835\udc25\ud835\udc1a\ud835\udc1b\ud835\udc25\ud835\udc1e \ud835\udc08\ud835\udc27\ud835\udc2d\ud835\udc1e\ud835\udc25\ud835\udc25\ud835\udc22\ud835\udc20\ud835\udc1e\ud835\udc27\ud835\udc1c\ud835\udc1e \ud835\udc00\ud835\udc1c\ud835\udc2b\ud835\udc28\ud835\udc2c\ud835\udc2c \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc04\ud835\udc27\ud835\udc2d\ud835\udc1e\ud835\udc2b\ud835\udc29\ud835\udc2b\ud835\udc22\ud835\udc2c\ud835\udc1e On",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/sharmili-tripathy-digital-transformationleader_aiautomation-processtransformation-dataai-activity-7397730333351305217-pVuZ"
+    },
+    {
+      "id": "bd9af78f-4585-4241-ba64-4dba08faa7c9",
+      "claim": "5\ufe0f\u20e3 \ud835\udc04\ud835\udc27\ud835\udc21\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e\ud835\udc1d \ud835\udc04\ud835\udc26\ud835\udc29\ud835\udc25\ud835\udc28\ud835\udc32\ud835\udc1e\ud835\udc1e \ud835\udc04\ud835\udc31\ud835\udc29\ud835\udc1e\ud835\udc2b\ud835\udc22\ud835\udc1e\ud835\udc27\ud835\udc1c\ud835\udc1e When repetitive work is automated, teams are freed to focus on value creation.",
+      "subject": "Fallback Extraction",
+      "value": "5\ufe0f\u20e3 \ud835\udc04\ud835\udc27\ud835\udc21\ud835\udc1a\ud835\udc27\ud835\udc1c\ud835\udc1e\ud835\udc1d \ud835\udc04\ud835\udc26\ud835\udc29\ud835\udc25\ud835\udc28\ud835\udc32\ud835\udc1e\ud835\udc1e \ud835\udc04\ud835\udc31\ud835\udc29\ud835\udc1e\ud835\udc2b\ud835\udc22\ud835\udc1e\ud835\udc27\ud835\udc1c\ud835\udc1e When repetitive w",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/sharmili-tripathy-digital-transformationleader_aiautomation-processtransformation-dataai-activity-7397730333351305217-pVuZ"
+    },
+    {
+      "id": "32f156f9-fd11-4e8f-b43a-7bff56780f76",
+      "claim": "The COVID-19 pandemic has changed the dynamics of business and how we work.",
+      "subject": "Fallback Extraction",
+      "value": "The COVID-19 pandemic has changed the dynamics of ",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/insights/ai-automation"
+    },
+    {
+      "id": "be3855e7-c4c1-424b-ab5c-a40acdb94c11",
+      "claim": "One example is YouTube, which serves over a billion hours of video daily for 2 billion logged-in users.",
+      "subject": "Fallback Extraction",
+      "value": "One example is YouTube, which serves over a billio",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/insights/ai-automation"
+    },
+    {
+      "id": "632b04fc-5d52-4e1f-9da8-0b9714ea0ad4",
+      "claim": "To meet this demand, we are turbocharging automation with artificial intelligence (AI) to enable enterprises to automate a broader set of tasks, as the following examples illustrate: To achieve these results, we are actively working to advance automation technology towards AI-powered automation, which we declare to be Automation 2.0.",
+      "subject": "Fallback Extraction",
+      "value": "To meet this demand, we are turbocharging automati",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/insights/ai-automation"
+    },
+    {
+      "id": "57c2136f-aad3-4af2-a282-25ff5de2f4d6",
+      "claim": "AI-powered automation is defined as a continuous closed-loop automation process where data patterns are discovered and analyzed, such that decisions on insights from the data can be translated into automated actions, with AI providing proactive optimizations during each stage of the process.",
+      "subject": "Fallback Extraction",
+      "value": "AI-powered automation is defined as a continuous c",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/insights/ai-automation"
+    },
+    {
+      "id": "32b1fd81-0347-4f66-b47b-0cb08a342148",
+      "claim": "Better understand and classify unstructured data and processes so you can lessen the burden of manually analyzing and orchestrating actions.",
+      "subject": "Fallback Extraction",
+      "value": "Better understand and classify unstructured data a",
+      "claim_type": "fact",
+      "source_id": "https://www.ibm.com/think/insights/ai-automation"
+    },
+    {
+      "id": "7b11d0b3-3df3-4079-a610-73c5fdbd9b1e",
+      "claim": "But scaling too quickly without the right foundations can lead to stalled pilots, compliance gaps, and operational risk.",
+      "subject": "Fallback Extraction",
+      "value": "But scaling too quickly without the right foundati",
+      "claim_type": "fact",
+      "source_id": "https://logic2020.com/insight/automation-readiness-agentic-ai-6-steps"
+    },
+    {
+      "id": "7298e953-ee8b-4bee-bddb-f94840cb6307",
+      "claim": "10-minute read Automation is evolving fast.",
+      "subject": "Fallback Extraction",
+      "value": "10-minute read Automation is evolving fast.",
+      "claim_type": "fact",
+      "source_id": "https://logic2020.com/insight/automation-readiness-agentic-ai-6-steps"
+    },
+    {
+      "id": "a0a17e19-4f66-457f-b0b8-67349f137b37",
+      "claim": "Table of contents (click to expand) - Step 1: Define goals and use cases - Step 2: Assess cultural and organizational readiness - Step 3: Evaluate technical and automation maturity - Step 4: Check data foundations - Step 5: Build in guardrails and governance from day one - Step 6: Pilot and scale responsibly - Final checklist - The path forward with agentic AI Created for CIOs, our playbook outlines 5 imperatives for scaling AI successfully\u2014and sustainably\u2014across the organization.",
+      "subject": "Fallback Extraction",
+      "value": "Table of contents (click to expand) - Step 1: Defi",
+      "claim_type": "fact",
+      "source_id": "https://logic2020.com/insight/automation-readiness-agentic-ai-6-steps"
+    },
+    {
+      "id": "c6ace68d-4615-485a-8073-0465f84ea54e",
+      "claim": "Step 1: Define goals and use cases The first step in getting ready for agentic AI is simple but often overlooked: Be clear about what you\u2019re trying to achieve.",
+      "subject": "Fallback Extraction",
+      "value": "Step 1: Define goals and use cases The first step ",
+      "claim_type": "fact",
+      "source_id": "https://logic2020.com/insight/automation-readiness-agentic-ai-6-steps"
+    },
+    {
+      "id": "731e6cd1-e9b2-4c5d-87f9-93d98448fa30",
+      "claim": "Agentic AI can unlock different kinds of value depending on the use case.",
+      "subject": "Fallback Extraction",
+      "value": "Agentic AI can unlock different kinds of value dep",
+      "claim_type": "fact",
+      "source_id": "https://logic2020.com/insight/automation-readiness-agentic-ai-6-steps"
+    },
+    {
+      "id": "097b57a4-f84a-4b20-9aa6-926220d49cbb",
+      "claim": "1 - Strategy-Led, Not Tool-Led Every engagement begins with a clear value hypothesis tied to business outcomes \u2014 not a technology demo.",
+      "subject": "Fallback Extraction",
+      "value": "1 - Strategy-Led, Not Tool-Led Every engagement be",
+      "claim_type": "fact",
+      "source_id": "https://www.plutus21.com/ai-robotics-and-automation"
+    },
+    {
+      "id": "85faebd6-9a2e-438f-8055-f2f5b90d8bb4",
+      "claim": "2 - Full-Stack Execution We operate across the entire AI lifecycle: data foundation, model development, agentic systems, and production deployment \u2014 eliminating the handoff gaps that stall most programs.",
+      "subject": "Fallback Extraction",
+      "value": "2 - Full-Stack Execution We operate across the ent",
+      "claim_type": "fact",
+      "source_id": "https://www.plutus21.com/ai-robotics-and-automation"
+    },
+    {
+      "id": "f415310c-108f-4cac-905b-f40d4c5d2bde",
+      "claim": "3 - Enterprise-Grade Governance Security, compliance, and auditability are embedded from day one.",
+      "subject": "Fallback Extraction",
+      "value": "3 - Enterprise-Grade Governance Security, complian",
+      "claim_type": "fact",
+      "source_id": "https://www.plutus21.com/ai-robotics-and-automation"
+    },
+    {
+      "id": "85a1f868-f593-480c-9d60-26319e957364",
+      "claim": "Ever since the advent of industrialization over 200 years ago, there\u2019ve been periodic fears about the impact of technology-based automation on jobs.",
+      "subject": "Fallback Extraction",
+      "value": "Ever since the advent of industrialization over 20",
+      "claim_type": "fact",
+      "source_id": "https://ide.mit.edu/insights/automation-and-employment-in-the-21st-century"
+    },
+    {
+      "id": "3c42bb68-9fee-4c83-8f41-902ff52fdb39",
+      "claim": "In the 1810s, for example, the so-called Luddites smashed the new machines that were threatening their textile jobs.",
+      "subject": "Fallback Extraction",
+      "value": "In the 1810s, for example, the so-called Luddites ",
+      "claim_type": "fact",
+      "source_id": "https://ide.mit.edu/insights/automation-and-employment-in-the-21st-century"
+    },
+    {
+      "id": "ca068ab9-5360-47c0-8428-2b04f3ed96f3",
+      "claim": "However, the scale of shifts in the labor force over many decades that automation technologies can unleash is not without precedent.",
+      "subject": "Fallback Extraction",
+      "value": "However, the scale of shifts in the labor force ov",
+      "claim_type": "fact",
+      "source_id": "https://ide.mit.edu/insights/automation-and-employment-in-the-21st-century"
+    },
+    {
+      "id": "143f3793-4f1b-42f8-860b-8eb9d451b9dc",
+      "claim": "It is of a similar order of magnitude to the long-term technology-enabled shifts away from agriculture in developed countries\u2019 workforces in the 20th century.",
+      "subject": "Fallback Extraction",
+      "value": "It is of a similar order of magnitude to the long-",
+      "claim_type": "fact",
+      "source_id": "https://ide.mit.edu/insights/automation-and-employment-in-the-21st-century"
+    },
+    {
+      "id": "24601504-7a82-423b-937c-47af737fcc83",
+      "claim": "We cannot definitively say whether things will be different this time.",
+      "subject": "Fallback Extraction",
+      "value": "We cannot definitively say whether things will be ",
+      "claim_type": "fact",
+      "source_id": "https://ide.mit.edu/insights/automation-and-employment-in-the-21st-century"
+    },
+    {
+      "id": "0300b5b6-0aa5-4252-aca6-78f0ddf53507",
+      "claim": "In this piece, we\u2019ll look at the 15 best automation tools on the market and compare pricing, ease-of-use, reliability, governance, use cases and more.",
+      "subject": "Fallback Extraction",
+      "value": "In this piece, we\u2019ll look at the 15 best automatio",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/what-is-automation-software/best"
+    },
+    {
+      "id": "d199f896-c2e6-497f-807b-eb1f14a9c778",
+      "claim": "The AI automation software providers we\u2019ll look at today: - SS&C Blue Prism - UiPath - Automation Anywhere - Microsoft Power Automate - Zapier - Make - n8n - Pega - Workato - Kofax Where To Start with Automation Software First, a quick understanding of what types of automation solutions are out there.",
+      "subject": "Fallback Extraction",
+      "value": "The AI automation software providers we\u2019ll look at",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/what-is-automation-software/best"
+    },
+    {
+      "id": "d4453c2f-d4c1-4ccb-bbd5-c68c061902bb",
+      "claim": "With so many definitions and varying capabilities in each, it can be difficult to know what exactly you\u2019re looking for.",
+      "subject": "Fallback Extraction",
+      "value": "With so many definitions and varying capabilities ",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/what-is-automation-software/best"
+    },
+    {
+      "id": "d3359da8-021e-4cdb-994e-0a73602a848c",
+      "claim": "- Hyperautomation: An approach to automating everything in an organization that can be automated, and can be accomplished with RPA, IA, AI, machine learning (ML) or other office automation tools.",
+      "subject": "Fallback Extraction",
+      "value": "- Hyperautomation: An approach to automating every",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/what-is-automation-software/best"
+    },
+    {
+      "id": "60c6e57c-74c3-49ff-86f6-a7eed230c32b",
+      "claim": "Some are AI-powered and can handle multi-step processes, whereas others are simplistic in their design and built for strict, rule-based automation.",
+      "subject": "Fallback Extraction",
+      "value": "Some are AI-powered and can handle multi-step proc",
+      "claim_type": "fact",
+      "source_id": "https://www.blueprism.com/guides/what-is-automation-software/best"
+    },
+    {
+      "id": "b543ee87-26c8-410a-8ef3-28998db8d613",
+      "claim": "In 2026, artificial intelligence automation solutions will redefine productivity, efficiency, and innovation across industries.",
+      "subject": "Fallback Extraction",
+      "value": "In 2026, artificial intelligence automation soluti",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/artificial-intelligence-automation-solutions"
+    },
+    {
+      "id": "f6d6237f-937b-4226-abee-bd50f3a1e364",
+      "claim": "By 2026, these technologies will be fundamentally different from their predecessors, offering adaptability, intelligence, and seamless integration into business operations.",
+      "subject": "Fallback Extraction",
+      "value": "By 2026, these technologies will be fundamentally ",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/artificial-intelligence-automation-solutions"
+    },
+    {
+      "id": "d02a4e5c-94e2-4e05-9621-262eee66353b",
+      "claim": "Defining AI Automation in 2026 Artificial intelligence automation solutions in 2026 will be defined by the convergence of machine learning, natural language processing, and robotic process automation.",
+      "subject": "Fallback Extraction",
+      "value": "Defining AI Automation in 2026 Artificial intellig",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/artificial-intelligence-automation-solutions"
+    },
+    {
+      "id": "c792ec88-6b37-498c-aee8-d826baeca3a6",
+      "claim": "As a result, businesses can automate complex tasks that previously required human judgement.",
+      "subject": "Fallback Extraction",
+      "value": "As a result, businesses can automate complex tasks",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/artificial-intelligence-automation-solutions"
+    },
+    {
+      "id": "20b920a3-2359-4903-9c98-da78f4a7679c",
+      "claim": "Key milestones in the evolution of artificial intelligence automation solutions from 2020 to 2026 include: - The transition from on-premises to cloud-native automation - The rise of low-code and no-code AI platforms - Widespread adoption of generative AI in enterprise software - Integration of AI with IoT devices for smarter operations These advancements have made artificial intelligence automation solutions more accessible, scalable, and impactful than ever before.",
+      "subject": "Fallback Extraction",
+      "value": "Key milestones in the evolution of artificial inte",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/artificial-intelligence-automation-solutions"
+    },
+    {
+      "id": "0a8afe4e-55e3-4f93-b7e5-83629a9de20c",
+      "claim": "The Complete AI Automation Guide Ginikachukwu Nwibe Jun 2, 202512 min read \"The best way to predict the future is to automate it.\" Okay, that's not exactly what Peter Drucker said, but I think he'd appreciate the sentiment if he saw how AI automation has evolved today.",
+      "subject": "Fallback Extraction",
+      "value": "The Complete AI Automation Guide Ginikachukwu Nwib",
+      "claim_type": "fact",
+      "source_id": "https://www.activepieces.com/blog/ai-automation-guide"
+    },
+    {
+      "id": "cd999e1f-c38b-4e6c-b263-f7114acb08b0",
+      "claim": "In this comprehensive AI automation guide, we'll explore everything you need to know about AI automation and how you can use it to transform your business operations without writing a single line of code.",
+      "subject": "Fallback Extraction",
+      "value": "In this comprehensive AI automation guide, we'll e",
+      "claim_type": "fact",
+      "source_id": "https://www.activepieces.com/blog/ai-automation-guide"
+    },
+    {
+      "id": "a6f99a50-9927-4120-b2fb-f59206045330",
+      "claim": "Think of AI automation as moving from simple \"if this then that\" automation to intelligent systems that can actually think, learn, and adapt.",
+      "subject": "Fallback Extraction",
+      "value": "Think of AI automation as moving from simple \"if t",
+      "claim_type": "fact",
+      "source_id": "https://www.activepieces.com/blog/ai-automation-guide"
+    },
+    {
+      "id": "5715eeb4-8e9c-46b6-9546-ff86751f04c4",
+      "claim": "AI-powered customer support agents handle 13.8% more inquiries per hour than traditional methods, according to Neilson Norman Group.",
+      "subject": "Fallback Extraction",
+      "value": "AI-powered customer support agents handle 13.8% mo",
+      "claim_type": "fact",
+      "source_id": "https://www.activepieces.com/blog/ai-automation-guide"
+    },
+    {
+      "id": "78e1582d-f85c-47f2-b8f8-680202eb92e5",
+      "claim": "Also, generative AI tools lead to an average performance improvement of 66% with even greater gains for complex, cognitive tasks.",
+      "subject": "Fallback Extraction",
+      "value": "Also, generative AI tools lead to an average perfo",
+      "claim_type": "fact",
+      "source_id": "https://www.activepieces.com/blog/ai-automation-guide"
+    },
+    {
+      "id": "e7423589-0412-4f08-acdd-9a620509b477",
+      "claim": "Take business process automation (BPA) and robotic process automation (RPA), for instance: they can efficiently process orders, manage customer accounts, and handle employee onboarding and payroll setup.",
+      "subject": "Fallback Extraction",
+      "value": "Take business process automation (BPA) and robotic",
+      "claim_type": "fact",
+      "source_id": "https://www.virtasant.com/ai-today/automation-ai-workflows-or-ai-agents-key-considerations"
+    },
+    {
+      "id": "657d039e-63d9-4234-8193-fe5220f0c5db",
+      "claim": "AI workflows represent significant advancement beyond basic automation, augmenting traditional systems with artificial intelligence capabilities.",
+      "subject": "Fallback Extraction",
+      "value": "AI workflows represent significant advancement bey",
+      "claim_type": "fact",
+      "source_id": "https://www.virtasant.com/ai-today/automation-ai-workflows-or-ai-agents-key-considerations"
+    },
+    {
+      "id": "11efbd00-bbe7-4578-819e-1f14a2a4fd7d",
+      "claim": "These systems can handle more nuanced tasks that require contextual understanding and adaptation.",
+      "subject": "Fallback Extraction",
+      "value": "These systems can handle more nuanced tasks that r",
+      "claim_type": "fact",
+      "source_id": "https://www.virtasant.com/ai-today/automation-ai-workflows-or-ai-agents-key-considerations"
+    },
+    {
+      "id": "ed352f73-7d22-4491-b8c3-68c1a1371c83",
+      "claim": "In customer service, companies like Camping World have achieved remarkable results, improving customer engagement by 40% while reducing wait times to just 33 seconds through AI-powered workflow optimization.",
+      "subject": "Fallback Extraction",
+      "value": "In customer service, companies like Camping World ",
+      "claim_type": "fact",
+      "source_id": "https://www.virtasant.com/ai-today/automation-ai-workflows-or-ai-agents-key-considerations"
+    },
+    {
+      "id": "f7998c7c-c784-4209-ae22-baf107826d76",
+      "claim": "By augmenting traditional automation with AI capabilities, Toyota achieved a 50% reduction in downtime and an 80% reduction in equipment breakdowns.",
+      "subject": "Fallback Extraction",
+      "value": "By augmenting traditional automation with AI capab",
+      "claim_type": "fact",
+      "source_id": "https://www.virtasant.com/ai-today/automation-ai-workflows-or-ai-agents-key-considerations"
+    },
+    {
+      "id": "b435116f-eeb7-4476-bcd3-15e6b71cecdd",
+      "claim": "Aspect (YC F25) gives post-production teams AI agents to handle the non-creative work from ingest to review to final delivery.",
+      "subject": "Fallback Extraction",
+      "value": "Aspect (YC F25) gives post-production teams AI age",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/y-combinator_aspect-yc-f25-gives-post-production-teams-activity-7389375493977993216-Xos4"
+    },
+    {
+      "id": "5b9a291d-3226-4326-9c2f-33749584672a",
+      "claim": "After spending 10,000+ hours experiencing broken workflows, they are now building the autonomous layer for post-production and in-house video teams.",
+      "subject": "Fallback Extraction",
+      "value": "After spending 10,000+ hours experiencing broken w",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/y-combinator_aspect-yc-f25-gives-post-production-teams-activity-7389375493977993216-Xos4"
+    },
+    {
+      "id": "7057c85a-fa1a-45e8-94b1-b4e8bcf81bc7",
+      "claim": "\ud83c\udfac\u26a1 This is a perfect example of how AI can enhance\u2014not replace\u2014creative workflows.",
+      "subject": "Fallback Extraction",
+      "value": "\ud83c\udfac\u26a1 This is a perfect example of how AI can enhance",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/y-combinator_aspect-yc-f25-gives-post-production-teams-activity-7389375493977993216-Xos4"
+    },
+    {
+      "id": "0781e626-458a-42b9-ba6a-c0bf50573971",
+      "claim": "At Designkast \u2013 Global UX UI & Branding Agency for SaaS, Startups & Web Apps, we\u2019ve seen how intuitive product design combined with automation can drastically improve user efficiency and creative output.",
+      "subject": "Fallback Extraction",
+      "value": "At Designkast \u2013 Global UX UI & Branding Agency for",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/y-combinator_aspect-yc-f25-gives-post-production-teams-activity-7389375493977993216-Xos4"
+    },
+    {
+      "id": "d9bb0d98-4c29-41eb-99f8-cc46336ebe59",
+      "claim": "By automating the manual \"plumbing\" of post-production, Aspect allows creative talent to focus on high-value artistic decisions, potentially accelerating content cycles significantly.",
+      "subject": "Fallback Extraction",
+      "value": "By automating the manual \"plumbing\" of post-produc",
+      "claim_type": "fact",
+      "source_id": "https://www.linkedin.com/posts/y-combinator_aspect-yc-f25-gives-post-production-teams-activity-7389375493977993216-Xos4"
+    },
+    {
+      "id": "9fe38213-26a6-4c02-b0ca-dc1a7540bd31",
+      "claim": "UiPath Fusion 25 \u2013 lessons from Deluxe on scaling AI automation in regulated industries - Summary: - Deluxe\u2019s journey from paper-based processes to cognitive automation with UiPath shows how established enterprises can evolve systematically - from simple RPA tasks to AI systems that make decisions - without losing compliance or operational discipline.",
+      "subject": "Fallback Extraction",
+      "value": "UiPath Fusion 25 \u2013 lessons from Deluxe on scaling ",
+      "claim_type": "fact",
+      "source_id": "https://diginomica.com/uipath-fusion-25-lessons-deluxe-scaling-ai-automation-regulated-industries"
+    },
+    {
+      "id": "55c2cecb-3b27-4374-8772-b67d08840d3c",
+      "claim": "A 110-year-old check printing company is experimenting with AI that decides \u2013 autonomously \u2013 which steps to execute in customer financial workflows.",
+      "subject": "Fallback Extraction",
+      "value": "A 110-year-old check printing company is experimen",
+      "claim_type": "fact",
+      "source_id": "https://diginomica.com/uipath-fusion-25-lessons-deluxe-scaling-ai-automation-regulated-industries"
+    },
+    {
+      "id": "a3f800cc-afd2-49cb-884e-b532c380ab5e",
+      "claim": "At UiPath Fusion 25, Satish Balasubramanian, Divisional Chief Technology Officer for Architecture and Data at Deluxe, explained how his organization is navigating this transition from scripted processes to systems that make independent decisions.",
+      "subject": "Fallback Extraction",
+      "value": "At UiPath Fusion 25, Satish Balasubramanian, Divis",
+      "claim_type": "fact",
+      "source_id": "https://diginomica.com/uipath-fusion-25-lessons-deluxe-scaling-ai-automation-regulated-industries"
+    },
+    {
+      "id": "a4bcae10-b21e-4739-89e1-1c0580ec284d",
+      "claim": "Founded in 1915 as a check printing company, the organization spent more than a century perfecting paper-based payment processes.",
+      "subject": "Fallback Extraction",
+      "value": "Founded in 1915 as a check printing company, the o",
+      "claim_type": "fact",
+      "source_id": "https://diginomica.com/uipath-fusion-25-lessons-deluxe-scaling-ai-automation-regulated-industries"
+    },
+    {
+      "id": "631fa1cd-d414-46ad-9fa2-d826c7444cd6",
+      "claim": "Balasubramanian explains: After 110 years, the company brings a lot of legacy processes.",
+      "subject": "Fallback Extraction",
+      "value": "Balasubramanian explains: After 110 years, the com",
+      "claim_type": "fact",
+      "source_id": "https://diginomica.com/uipath-fusion-25-lessons-deluxe-scaling-ai-automation-regulated-industries"
+    },
+    {
+      "id": "2db2a9b7-3593-445c-a818-79cec05b432d",
+      "claim": "Why Automic Automation V26 Matters for Every Enterprise Automation Team Automic Automation V26 delivers a governed, vendor-agnostic environment for orchestrating Agentic AI and modern DataOps workloads across hybrid cloud infrastructures.",
+      "subject": "Fallback Extraction",
+      "value": "Why Automic Automation V26 Matters for Every Enter",
+      "claim_type": "fact",
+      "source_id": "https://tricise.com/automic-automation-v26-the-top-7-features"
+    },
+    {
+      "id": "a3fcf498-5b4b-421a-bf98-797b99d09cb5",
+      "claim": "In this article, we at Tricise \u2014 long-standing Automic Automation specialists \u2014 break down the seven most impactful enhancements in Automic Automation V26 that your automation team should know about, starting with the single most important one: AI Jobs.",
+      "subject": "Fallback Extraction",
+      "value": "In this article, we at Tricise \u2014 long-standing Aut",
+      "claim_type": "fact",
+      "source_id": "https://tricise.com/automic-automation-v26-the-top-7-features"
+    },
+    {
+      "id": "44388470-8ff2-4dd0-b732-769f78c1de2f",
+      "claim": "AI Jobs and AI Connection Objects: The Foundation of Agentic Automation The headline feature of Automic Automation V26 is the introduction of AI Jobs and the accompanying AI Connection Objects.",
+      "subject": "Fallback Extraction",
+      "value": "AI Jobs and AI Connection Objects: The Foundation ",
+      "claim_type": "fact",
+      "source_id": "https://tricise.com/automic-automation-v26-the-top-7-features"
+    },
+    {
+      "id": "89ac343b-7761-431a-afc4-c3e4843fc905",
+      "claim": "Automic Automation V26 delivers the infrastructure to build and deploy AI Agents \u2014 intelligent entities capable of interpreting complex instructions, interacting with external systems via MCP, and executing decision-making tasks within workflows.",
+      "subject": "Fallback Extraction",
+      "value": "Automic Automation V26 delivers the infrastructure",
+      "claim_type": "fact",
+      "source_id": "https://tricise.com/automic-automation-v26-the-top-7-features"
+    },
+    {
+      "id": "7459592e-b542-4cc3-93a9-577a0b6a1f93",
+      "claim": "The capabilities of AI Jobs include: - Automating complex decisions: AI Jobs can analyze scenarios and then suggest or autonomously execute remediation steps.",
+      "subject": "Fallback Extraction",
+      "value": "The capabilities of AI Jobs include: - Automating ",
+      "claim_type": "fact",
+      "source_id": "https://tricise.com/automic-automation-v26-the-top-7-features"
+    },
+    {
+      "id": "b3abaca5-78f0-4b80-b263-abcb9890093a",
+      "claim": "According to recent data, while 75% of companies claim to use AI, a staggering 80% report seeing zero measurable business impact \u2013 a phenomenon described by McKinsey as \u201cAI Paradox\u201d.",
+      "subject": "Fallback Extraction",
+      "value": "According to recent data, while 75% of companies c",
+      "claim_type": "fact",
+      "source_id": "https://office-samurai.com/2026-ai-automation-playbook"
+    },
+    {
+      "id": "e77344bd-ce27-457d-9a7e-2acd949f8710",
+      "claim": "Why you should read AI Playbook - Evidence-Based Insights: We break down market research from MIT and McKinsey, explaining the \u201cAI Paradox\u201d where AI projects can be seen everywhere but not in company P&L.",
+      "subject": "Fallback Extraction",
+      "value": "Why you should read AI Playbook - Evidence-Based I",
+      "claim_type": "fact",
+      "source_id": "https://office-samurai.com/2026-ai-automation-playbook"
+    },
+    {
+      "id": "d19c2a43-ed43-43c7-8005-983ad0e3e7bb",
+      "claim": "- The 6-Step Roadmap: Discover the Office Samurai \u201cAI Playbook\u201d to learn how to start with securing AI foundation to orchestrating complex multi-agent systems.",
+      "subject": "Fallback Extraction",
+      "value": "- The 6-Step Roadmap: Discover the Office Samurai ",
+      "claim_type": "fact",
+      "source_id": "https://office-samurai.com/2026-ai-automation-playbook"
+    },
+    {
+      "id": "1c0e5337-bd1a-4c0b-a0b8-7ad9e51d4f08",
+      "claim": "A fast, expert walkthrough of the best enterprise AI agent-building platforms for 2026: what they are, why they matter, how to choose, and the top 10 tools enabling secure, scalable, and compliant AI agent orchestration.",
+      "subject": "Fallback Extraction",
+      "value": "A fast, expert walkthrough of the best enterprise ",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/guide-to-enterprise-ai-automation-platforms"
+    },
+    {
+      "id": "d41f021d-4dc6-4600-85d8-d67da3368220",
+      "claim": "The best solutions in 2026 focus on security, model flexibility, collaboration, and governance.",
+      "subject": "Fallback Extraction",
+      "value": "The best solutions in 2026 focus on security, mode",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/guide-to-enterprise-ai-automation-platforms"
+    },
+    {
+      "id": "a41083b3-8dc3-401b-947c-1b8f3f1de7a6",
+      "claim": "Top 4 AI automation platform shortlist - Vellum: open-source personal AI assistant that runs on your Mac or in Vellum Cloud, sharing one memory across iOS, web app, voice, email, Telegram, and Slack.",
+      "subject": "Fallback Extraction",
+      "value": "Top 4 AI automation platform shortlist - Vellum: o",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/guide-to-enterprise-ai-automation-platforms"
+    },
+    {
+      "id": "b6d50200-1214-4182-b790-885b1f3da616",
+      "claim": "- Microsoft Power Automate: enterprise workflow automation with deep Microsoft 365 integration.",
+      "subject": "Fallback Extraction",
+      "value": "- Microsoft Power Automate: enterprise workflow au",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/guide-to-enterprise-ai-automation-platforms"
+    },
+    {
+      "id": "d4fa22a8-2dc2-4327-966c-495d74bbcdab",
+      "claim": "Instead of only automating manual processes, they enable teams to create AI agents that can reason, retrieve data, and act autonomously within enterprise guardrails.",
+      "subject": "Fallback Extraction",
+      "value": "Instead of only automating manual processes, they ",
+      "claim_type": "fact",
+      "source_id": "https://www.vellum.ai/blog/guide-to-enterprise-ai-automation-platforms"
+    },
+    {
+      "id": "6cb83562-09b6-49c1-8f74-1b663d643307",
+      "claim": "Enterprise Automation Excellence \u2013 Episode 29: AI Automation Anxiety: Take a Breath, Back to Fundamentals Category: PodcastThe current hype about AI has left many enterprise automation leaders feeling anxious about how they will integrate these rapidly evolving AI solutions whilemaintaining reliability and resilience.",
+      "subject": "Fallback Extraction",
+      "value": "Enterprise Automation Excellence \u2013 Episode 29: AI ",
+      "claim_type": "fact",
+      "source_id": "https://www.enterprisemanagement.com/product/enterprise-automation-excellence-episode-29-ai-automation-anxiety-take-a-breath-back-to-fundamentals"
+    },
+    {
+      "id": "44152892-e154-40a8-89d0-9d72449af4b7",
+      "claim": "Keywords: human-AI in healthcare, XAI in healthcare, I-HATR framework, XAI-HCI alignment, human-centered and trustworthy AI 1.",
+      "subject": "Fallback Extraction",
+      "value": "Keywords: human-AI in healthcare, XAI in healthcar",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12562135"
+    },
+    {
+      "id": "9bf1a83e-72ec-4db3-9855-5b02d269ed8c",
+      "claim": "Introduction As a rapidly diffusing technology, artificial intelligence (AI) is now embedded across industries and daily life [1].",
+      "subject": "Fallback Extraction",
+      "value": "Introduction As a rapidly diffusing technology, ar",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12562135"
+    },
+    {
+      "id": "498590c1-0dbf-485e-9768-ddc73a13a41a",
+      "claim": "Beyond being one of the most closely watched trends in research and practice, AI is projected to add roughly 13 trillion USD to the global economy by 2030 [2].",
+      "subject": "Fallback Extraction",
+      "value": "Beyond being one of the most closely watched trend",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12562135"
+    },
+    {
+      "id": "91ed27ee-0c93-45c6-a40d-9d5e3fd76aaf",
+      "claim": "Thanks to its capacity to process and analyze large-scale data quickly and accurately, AI has shown particular promise in high-stakes decision domains such as healthcare [3], aviation [4], defense [5], finance [6], and law [7].",
+      "subject": "Fallback Extraction",
+      "value": "Thanks to its capacity to process and analyze larg",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12562135"
+    },
+    {
+      "id": "b9357ecb-8663-4be8-8aae-e3931eab6714",
+      "claim": "In healthcare, AI is driving profound change [8], demonstrating substantial potential in areas including electronic health record mining [9], medical image diagnosis [10], treatment planning [11], and clinical data interpretation [12].",
+      "subject": "Fallback Extraction",
+      "value": "In healthcare, AI is driving profound change [8], ",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12562135"
+    },
+    {
+      "id": "3d5952f5-8eed-487e-9691-c3570ef09086",
+      "claim": "Next-Gen App & Browser Testing Cloud Trusted by 2 Mn+ QAs & Devs to accelerate their release cycles Explore the top AI automation tools in 2026.",
+      "subject": "Fallback Extraction",
+      "value": "Next-Gen App & Browser Testing Cloud Trusted by 2 ",
+      "claim_type": "fact",
+      "source_id": "https://www.testmuai.com/blog/ai-automation-tools"
+    },
+    {
+      "id": "2abb846c-7f01-412e-b336-082f750be8bb",
+      "claim": "Zikra Mohammadi May 13, 2026 AI-native automation has overtaken traditional automation by enabling self-learning and intelligent decision-making.",
+      "subject": "Fallback Extraction",
+      "value": "Zikra Mohammadi May 13, 2026 AI-native automation ",
+      "claim_type": "fact",
+      "source_id": "https://www.testmuai.com/blog/ai-automation-tools"
+    },
+    {
+      "id": "116e90c6-f712-49aa-9d5d-fa1e01fd0776",
+      "claim": "In this blog, we explore the top AI automation tools across software development, testing, project management, and more in 2026.",
+      "subject": "Fallback Extraction",
+      "value": "In this blog, we explore the top AI automation too",
+      "claim_type": "fact",
+      "source_id": "https://www.testmuai.com/blog/ai-automation-tools"
+    },
+    {
+      "id": "581d0399-cb35-4a48-af98-70fc1b500de0",
+      "claim": "Which AI Automation Tools Are Leading in 2026?",
+      "subject": "Fallback Extraction",
+      "value": "Which AI Automation Tools Are Leading in 2026?",
+      "claim_type": "fact",
+      "source_id": "https://www.testmuai.com/blog/ai-automation-tools"
+    },
+    {
+      "id": "5d87ffbe-cc96-4112-9558-da44696c3ad9",
+      "claim": "Let\u2019s look at some of the best AI automation tools that you can incorporate into your day-to-day workflows.",
+      "subject": "Fallback Extraction",
+      "value": "Let\u2019s look at some of the best AI automation tools",
+      "claim_type": "fact",
+      "source_id": "https://www.testmuai.com/blog/ai-automation-tools"
+    },
+    {
+      "id": "3e720352-31fc-4dfd-ba70-bdee7d8b67f1",
+      "claim": "Generative artificial intelligence might provide the world economy with $2.6 trillion to $4.4 trillion annually.",
+      "subject": "Fallback Extraction",
+      "value": "Generative artificial intelligence might provide t",
+      "claim_type": "fact",
+      "source_id": "https://www.tredence.com/blog/ai-automation"
+    },
+    {
+      "id": "172976d3-42d2-4023-a90c-018e7c1d3360",
+      "claim": "Combining generative AI with other technologies could add 0.5 to 3.4 percentage points yearly to increase productivity growth until 2040, claims McKinsey.",
+      "subject": "Fallback Extraction",
+      "value": "Combining generative AI with other technologies co",
+      "claim_type": "fact",
+      "source_id": "https://www.tredence.com/blog/ai-automation"
+    },
+    {
+      "id": "05085cb9-fb46-4f45-99d7-2476cbab90e8",
+      "claim": "AI automation systems can learn from data, adjust to shifting circumstances, and make defensible conclusions without human assistance.",
+      "subject": "Fallback Extraction",
+      "value": "AI automation systems can learn from data, adjust ",
+      "claim_type": "fact",
+      "source_id": "https://www.tredence.com/blog/ai-automation"
+    },
+    {
+      "id": "aa73ef92-5278-4667-afa0-fe7e15669130",
+      "claim": "Examples of AI in customer service chatbot automation that can carry on natural-sounding conversations, automated banking fraud detection systems, manufacturing predictive maintenance tools, and intelligent document processing systems.",
+      "subject": "Fallback Extraction",
+      "value": "Examples of AI in customer service chatbot automat",
+      "claim_type": "fact",
+      "source_id": "https://www.tredence.com/blog/ai-automation"
+    },
+    {
+      "id": "f361d9ee-5fc8-418b-98cb-f21b8c2666e7",
+      "claim": "Unlike conventional automation, artificial intelligence systems examine data trends, grow over time, and can make decisions even in unique or unanticipated circumstances.",
+      "subject": "Fallback Extraction",
+      "value": "Unlike conventional automation, artificial intelli",
+      "claim_type": "fact",
+      "source_id": "https://www.tredence.com/blog/ai-automation"
+    },
+    {
+      "id": "da95d2c2-58ff-45c8-8b33-74d4fd3349a7",
+      "claim": "Automator AI v.32 release - Updated: 2025/07/08 Review what's new in Automator AI for the v.32 release.",
+      "subject": "Fallback Extraction",
+      "value": "Automator AI v.32 release - Updated: 2025/07/08 Re",
+      "claim_type": "fact",
+      "source_id": "https://docs.automationanywhere.com/bundle/enterprise-v2019/page/v32-release-automation-co-pilot-for-automators.html"
+    },
+    {
+      "id": "c05a3c07-e934-4a25-ad13-4045540dfa9d",
+      "claim": "Review what's new in Automator AI for the v.32 release.",
+      "subject": "Fallback Extraction",
+      "value": "Review what's new in Automator AI for the v.32 rel",
+      "claim_type": "fact",
+      "source_id": "https://docs.automationanywhere.com/bundle/enterprise-v2019/page/v32-release-automation-co-pilot-for-automators.html"
+    },
+    {
+      "id": "1012df0f-3170-4a79-b3a3-83585fee1753",
+      "claim": "It often struggles with undetected errors and can leave teams feeling overwhelmed.",
+      "subject": "Fallback Extraction",
+      "value": "It often struggles with undetected errors and can ",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/blog/what-is-ai-automation-a-guide-for-data-teams-building-smarter-workflows"
+    },
+    {
+      "id": "8570e1d7-8ffd-4b06-b677-a400f8db9f92",
+      "claim": "Due to these advantages, 78 percent of organizations use AI in at least one business function.",
+      "subject": "Fallback Extraction",
+      "value": "Due to these advantages, 78 percent of organizatio",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/blog/what-is-ai-automation-a-guide-for-data-teams-building-smarter-workflows"
+    },
+    {
+      "id": "23561896-a5c8-42d0-8404-242d67a57901",
+      "claim": "Key characteristics that differentiate AI automation: Data-aware decision-making AI systems can process different data formats in real time, using algorithms to evaluate options and select the best course of action.",
+      "subject": "Fallback Extraction",
+      "value": "Key characteristics that differentiate AI automati",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/blog/what-is-ai-automation-a-guide-for-data-teams-building-smarter-workflows"
+    },
+    {
+      "id": "e872e045-e522-4ec3-aef1-d6bfb79f5e9e",
+      "claim": "This means they can provide more thoughtful responses, like responding to customer questions based on the emotions they expressed in their messages.",
+      "subject": "Fallback Extraction",
+      "value": "This means they can provide more thoughtful respon",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/blog/what-is-ai-automation-a-guide-for-data-teams-building-smarter-workflows"
+    },
+    {
+      "id": "836ba765-d68d-4364-a255-c6525b2e0bd4",
+      "claim": "Continuous learning and improvement AI models that power automated systems can improve over time as new data and outcomes are generated without requiring human intervention.",
+      "subject": "Fallback Extraction",
+      "value": "Continuous learning and improvement AI models that",
+      "claim_type": "fact",
+      "source_id": "https://www.domo.com/blog/what-is-ai-automation-a-guide-for-data-teams-building-smarter-workflows"
+    },
+    {
+      "id": "43ab5a64-2d09-4966-9f30-0f905b201fa5",
+      "claim": "Featured Named a 2025 Gartner\u00ae Magic Quadrant\u2122 Leader for RPA.Recognized as a Leader for the Seventh Year in a Row Download report Download report Find an Automation Anywhere Partner Explore our global network of trusted partners to support your Automation journey Find a Partner Find a Partner Event Get ready for Imagine 2026 From agentic AI to end\u2011to\u2011end automation, be a part of the flagship event where our community gathers to build, learn, and lead.",
+      "subject": "Fallback Extraction",
+      "value": "Featured Named a 2025 Gartner\u00ae Magic Quadrant\u2122 Lea",
+      "claim_type": "fact",
+      "source_id": "https://www.automationanywhere.com/company/blog/product-insights/5-standout-ai-powered-innovations-automation-360-v33"
+    },
+    {
+      "id": "be20b7a5-d0cf-4f96-85f2-ab9b3618e4f1",
+      "claim": "Register today Countdown Blog Check out the groundbreaking features of Automation 360\u2122 v.33, the latest release of our AI-powered automation platform.",
+      "subject": "Fallback Extraction",
+      "value": "Register today Countdown Blog Check out the ground",
+      "claim_type": "fact",
+      "source_id": "https://www.automationanywhere.com/company/blog/product-insights/5-standout-ai-powered-innovations-automation-360-v33"
+    },
+    {
+      "id": "b2887908-aa69-4b1b-874a-373026ed2354",
+      "claim": "We are excited to announce the latest release of our AI-powered automation platform, Automation 360\u2122 v.33.",
+      "subject": "Fallback Extraction",
+      "value": "We are excited to announce the latest release of o",
+      "claim_type": "fact",
+      "source_id": "https://www.automationanywhere.com/company/blog/product-insights/5-standout-ai-powered-innovations-automation-360-v33"
+    },
+    {
+      "id": "96d828e4-f538-46f7-85dc-e89aedeae5b3",
+      "claim": "While v.33 is jammed with new, expanded, and enhanced capabilities to bring more productivity to your organization, the top five are listed below.",
+      "subject": "Fallback Extraction",
+      "value": "While v.33 is jammed with new, expanded, and enhan",
+      "claim_type": "fact",
+      "source_id": "https://www.automationanywhere.com/company/blog/product-insights/5-standout-ai-powered-innovations-automation-360-v33"
+    },
+    {
+      "id": "63fff74e-3085-47f0-8dd4-42fb7755e677",
+      "claim": "Register for the v.33 webinar for even more details and a live demonstration.",
+      "subject": "Fallback Extraction",
+      "value": "Register for the v.33 webinar for even more detail",
+      "claim_type": "fact",
+      "source_id": "https://www.automationanywhere.com/company/blog/product-insights/5-standout-ai-powered-innovations-automation-360-v33"
+    },
+    {
+      "id": "8aa10272-fa0c-4585-bb10-617ab582f353",
+      "claim": "August 15, 2023 Blog > RPA, ML, and AI: Which Financial Automation Does Your Organization Need?",
+      "subject": "Fallback Extraction",
+      "value": "August 15, 2023 Blog > RPA, ML, and AI: Which Fina",
+      "claim_type": "fact",
+      "source_id": "https://blog.vision33.com/rpa-ml-and-ai-which-financial-automation-does-your-organization-need"
+    },
+    {
+      "id": "c87acf91-0c6c-4560-b9f1-d3f4a1a7540b",
+      "claim": "And thanks to today\u2019s cloud technology, they can automate many critical business functions.",
+      "subject": "Fallback Extraction",
+      "value": "And thanks to today\u2019s cloud technology, they can a",
+      "claim_type": "fact",
+      "source_id": "https://blog.vision33.com/rpa-ml-and-ai-which-financial-automation-does-your-organization-need"
+    },
+    {
+      "id": "d4040ea4-cc94-41e1-b14b-be48ed2b8362",
+      "claim": "Automation significantly reduces manual effort, enhances accuracy, and boosts productivity.",
+      "subject": "Fallback Extraction",
+      "value": "Automation significantly reduces manual effort, en",
+      "claim_type": "fact",
+      "source_id": "https://blog.vision33.com/rpa-ml-and-ai-which-financial-automation-does-your-organization-need"
+    },
+    {
+      "id": "89411aa2-8cdf-49ff-a908-dd38a56cfe42",
+      "claim": "Technology can\u2019t replace people, but technology and automation can make people\u2019s jobs easier, so they can focus their skills on strategy versus tedious tasks.",
+      "subject": "Fallback Extraction",
+      "value": "Technology can\u2019t replace people, but technology an",
+      "claim_type": "fact",
+      "source_id": "https://blog.vision33.com/rpa-ml-and-ai-which-financial-automation-does-your-organization-need"
+    },
+    {
+      "id": "bff202f2-fbc4-4e41-9ff4-28933214ef19",
+      "claim": "Here\u2019s a 10,000-foot view of robotic process automation (RPA), machine learning (ML), and artificial intelligence (AI).",
+      "subject": "Fallback Extraction",
+      "value": "Here\u2019s a 10,000-foot view of robotic process autom",
+      "claim_type": "fact",
+      "source_id": "https://blog.vision33.com/rpa-ml-and-ai-which-financial-automation-does-your-organization-need"
+    },
+    {
+      "id": "b7c9408f-44ef-486a-b1ad-5cf990288b3c",
+      "claim": "3-22413 January 14, 2025 - The Securities and Exchange Commission today announced settled charges against Presto Automation Inc., a restaurant-technology company that was listed on the Nasdaq until September 2024, for making materially false and misleading statements about critical aspects of its flagship artificial intelligence (AI) product, Presto Voice.",
+      "subject": "Fallback Extraction",
+      "value": "3-22413 January 14, 2025 - The Securities and Exch",
+      "claim_type": "fact",
+      "source_id": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/33-11352-s"
+    },
+    {
+      "id": "ed65a90a-ee5d-4250-8ae2-03757675b967",
+      "claim": "According to the SEC\u2019s order, Presto made false and misleading claims about Presto Voice in Commission filings and public statements from November 2021 through May 2023.",
+      "subject": "Fallback Extraction",
+      "value": "According to the SEC\u2019s order, Presto made false an",
+      "claim_type": "fact",
+      "source_id": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/33-11352-s"
+    },
+    {
+      "id": "d78f3511-450e-467b-9a45-f5ec2b3f6bdc",
+      "claim": "The SEC\u2019s order finds that Presto violated Section 17(a)(2) of the Securities Act of 1933 and Section 13(a) of the Securities Exchange Act of 1934 and Rules 13a-11 and 13a-15(a) thereunder.",
+      "subject": "Fallback Extraction",
+      "value": "The SEC\u2019s order finds that Presto violated Section",
+      "claim_type": "fact",
+      "source_id": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/33-11352-s"
+    }
+  ],
+  "total_extracted": 233
+}

@@ -1,0 +1,1009 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "8fa7eb73-ab55-4c9f-a213-9787eab3d708",
+      "claim": "Retrieval-Augmented Generation (RAG) is a hybrid approach that enhances large pre\u2011trained language models by combining parametric memory (a seq2seq transformer such as BART or T5) with non\u2011parametric memory (a retriever that fetches relevant documents from an external knowledge base).",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "8211c800-1c65-4ce1-b133-ed5599d1c84b",
+      "claim": "RAG retrieves relevant passages at inference time and conditions generation on this external knowledge, leading to more accurate, interpretable, and factually grounded outputs.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "9ffe084d-4ccd-4e27-ae1e-524550bef16b",
+      "claim": "Key features of RAG include: dynamic retrieval of top\u2011K documents, end\u2011to\u2011end joint fine\u2011tuning of retriever and generator, reduced hallucinations, knowledge updating via swapping the document index, and applicability to multiple NLP tasks such as question answering, fact verification, and text generation.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "cab685f1-66a1-43b8-8173-351e793cee95",
+      "claim": "Unlike static large language models that rely solely on pre\u2011trained knowledge, RAG dynamically retrieves relevant facts during inference.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "179542d1-7ed6-41dd-8383-9c7e2bdec0fb",
+      "claim": "Unlike DPR (Retriever\u2011Reader), which extracts answers from retrieved documents, RAG generates fluent, contextual responses conditioned on retrieved evidence.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "9f96f178-c492-42cc-bb2c-e5469d250b31",
+      "claim": "RAG follows a retrieval\u2011generation pipeline that can be fine\u2011tuned end\u2011to\u2011end, with two retrieval strategies: RAG\u2011Sequence (one document for the entire generation) and RAG\u2011Token (different documents per token).",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "d0e11b2c-f35b-4d47-a4af-94d723c3da3d",
+      "claim": "The query encoder in RAG is typically a Dense Passage Retriever (DPR) that converts the input query into an embedding and retrieves the top\u2011K relevant documents from a pre\u2011indexed knowledge base.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "a2e96a99-1fe9-4aa2-89d7-cc0b9c3e57a7",
+      "claim": "RAG is available as part of the Hugging Face Transformers library, with a GitHub repository providing implementation and documentation.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "5c7ea169-36e7-4c37-8f1d-216091901e33",
+      "claim": "RAG improves factual accuracy by reducing hallucinations through conditioning responses on retrieved evidence.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "ed685f9f-959a-45f0-8cba-bc4f019c8b05",
+      "claim": "RAG enables knowledge updating without retraining the model by swapping the document index used for retrieval.",
+      "supporting_sources": [
+        "https://learnprompting.org/docs/retrieval_augmented_generation/rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 80
+    },
+    {
+      "claim_id": "ded6c666-264d-4db7-82c8-a6d55be3d3af",
+      "claim": "The survey in Document\u202f2 identifies that RAG addresses critical limitations of parametric knowledge storage, such as factual inconsistency and domain inflexibility, but introduces new challenges in retrieval quality, grounding fidelity, pipeline efficiency, and robustness against noisy or adversarial inputs.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2506.00054v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "395f647f-1cb8-4cc2-b5aa-4fbfde5b6ed7",
+      "claim": "The survey presents a taxonomy that categorizes RAG architectures into retriever\u2011centric, generator\u2011centric, hybrid, and robustness\u2011oriented designs.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2506.00054v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "3c53fe88-dc6f-4def-83db-92ba005c7929",
+      "claim": "Enhancements across retrieval optimization, context filtering, decoding control, and efficiency improvements are systematically analyzed, with comparative performance analyses on short\u2011form and multi\u2011hop question answering tasks.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2506.00054v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "b7a2eb65-ae55-42ec-b3f9-225b5bcb2b72",
+      "claim": "The survey highlights recurring trade\u2011offs between retrieval precision and generation flexibility, efficiency and faithfulness, and modularity and coordination.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2506.00054v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "5c132624-b266-4e57-a079-d146dcb25b9b",
+      "claim": "Open challenges identified include adaptive retrieval architectures, real\u2011time retrieval integration, structured reasoning over multi\u2011hop evidence, and privacy\u2011preserving retrieval mechanisms.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2506.00054v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "2235d3dc-49d7-49d8-89bf-bb6227816d0c",
+      "claim": "The benchmark in Document\u202f3 evaluates ten retrieval strategies on a financial QA corpus of 23,088 queries over 7,318 documents containing mixed text and table content.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2604.01733v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "d52dda8c-1c36-499c-afa4-21bff333eb49",
+      "claim": "The best two\u2011stage pipeline combining hybrid retrieval with neural reranking achieves Recall@5 of 0.816 and MRR@3 of 0.605, outperforming all single\u2011stage methods by a large margin.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2604.01733v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "d4b2a0f3-76c0-4533-8a6d-69ee2f4cdb22",
+      "claim": "BM25 outperforms state\u2011of\u2011the\u2011art dense retrieval on financial documents, challenging the assumption that semantic search universally dominates.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2604.01733v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "cf669c0a-472f-468f-9129-2abb959f3efa",
+      "claim": "Query expansion methods such as HyDE and multi\u2011query, as well as adaptive retrieval, provide limited benefit for precise numerical queries, whereas contextual retrieval yields consistent gains.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2604.01733v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "a952cad9-6983-4d39-bc51-cf6dd3ee02ac",
+      "claim": "The benchmark uses multi\u2011dimensional evaluation metrics including Recall@, MRR, nDCG, MAP for retrieval quality and Number Match for end\u2011to\u2011end generation quality, with paired bootstrap significance testing.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2604.01733v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "da37b656-c8cf-4220-ba2b-a61fc3417ce4",
+      "claim": "The study provides actionable cost\u2011accuracy recommendations for practitioners building RAG systems over heterogeneous documents.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2604.01733v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "1565d683-b12e-40af-90df-c08033ea756e",
+      "claim": "Query of CC is an automatic data collection method that bootstraps seed information through a large language model and retrieves related data from public corpora.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2401.14624v3"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "04e3678e-6ddc-4dcb-b237-31b6836639a9",
+      "claim": "The Knowledge Pile dataset curated with Query of CC covers four major domains: STEM, humanities, social sciences, and medical sciences, plus general knowledge.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2401.14624v3"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "e9f721e8-f98c-4cec-b970-8c7b451bfc7f",
+      "claim": "Continuing learning on LLaMA and Mistral models with Knowledge Pile yields significant performance improvements on benchmarks for mathematics, knowledge assessments, professional examinations, and complex reasoning tasks.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2401.14624v3"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "ba8903af-646f-47b3-ba58-7c685ea1b5ac",
+      "claim": "Traditional domain\u2011specific data collection requires several months of collaboration between multiple domain experts and engineers.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2401.14624v3"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "f8d4214a-2e81-41be-8417-0b5d30b3ca30",
+      "claim": "Query of CC expands initial seed information through two stages: Question Extension (breadth) and Thought Generation (depth).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2401.14624v3"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "1145220a-a425-4b7d-b525-dcd53e748d9b",
+      "claim": "The authors open\u2011source both the Knowledge Pile dataset and the code for Query of CC.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2401.14624v3"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "74ca9c3e-fba3-48dc-97b0-7e9fced1ebab",
+      "claim": "Emulating Retrieval\u2011Augmented Generation (RAG) via prompt engineering treats the LLM as both retriever and reasoner, tagging relevant segments and applying stepwise chain\u2011of\u2011thought reasoning.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2502.12462v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "27e62f94-ac79-45f1-b0e1-721ad50dc21e",
+      "claim": "Recent LLMs support context windows exceeding 100,000 tokens, but larger windows alone do not guarantee robust multi\u2011hop reasoning when key details are scattered.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2502.12462v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "b0a23713-cfe5-4381-82bc-5c9184f94e00",
+      "claim": "On the BABILong benchmark, the prompt\u2011engineering approach outperforms both a baseline with no retrieval and a naive RAG pipeline on multi\u2011fact tasks such as object location tracking, counting, and indefinite knowledge.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2502.12462v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "069323cf-ad52-40f0-b3d5-be47d849dd6c",
+      "claim": "Prompt structure\u2014including the order of the question, relevant\u2011text tags, and overall instructions\u2014significantly affects performance on long\u2011context tasks.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2502.12462v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "a19275e1-a81f-4598-80b2-0f5b20e261ae",
+      "claim": "Fine\u2011tuning dense retrievers with the conventional InfoNCE contrastive loss often reduces retrieval effectiveness on corpus\u2011specific tasks.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2505.19274v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "07491577-314e-4cbd-8700-3608665b7093",
+      "claim": "Cross\u2011encoder listwise distillation consistently improves retrieval effectiveness across multiple datasets, outperforming contrastive learning alone.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2505.19274v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "7502c772-fd1f-409d-884d-aab9d1ad91c3",
+      "claim": "Synthetic queries of diverse types (claims, keywords, questions, titles, natural web queries) provide greater retrieval effectiveness than any single query type alone, regardless of evaluation query type.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2505.19274v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "95d651f0-fc73-4e49-bbe7-5d166e1faa7f",
+      "claim": "Synthetic queries offer comparable utility to human\u2011written queries for training retrieval models.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2505.19274v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "d287d4f8-4f50-4209-82a9-825fc6301f4a",
+      "claim": "The authors released a BERT\u2011base embedding model (cadet\u2011embed\u2011base\u2011v1) that achieves state\u2011of\u2011the\u2011art effectiveness among BERT\u2011based retrievers.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2505.19274v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "e9d1aa7a-c072-44d2-8d54-d341e668352e",
+      "claim": "The released model and associated code are hosted at https://huggingface.co/manveertamber/cadet-embed-base-v1 and https://github.com/manveertamber/cadet-dense-retrieval.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2505.19274v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "4064c439-4ba5-49ad-93af-4de3209b91ef",
+      "claim": "Generative Retrieval (GR) suffers from an Optimization Blockage due to the non-differentiable nature of discrete indexing, which decouples index construction from the downstream retrieval objective.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "6161805a-43f3-4406-8fe4-75e6811f01ba",
+      "claim": "Standard unnormalized inner\u2011product objectives in GR cause a Geometric Conflict that leads to norm\u2011inflation instability and popularity bias toward hub items.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "cc950b6c-23e7-418e-8f4e-a5f2173e84fb",
+      "claim": "Differentiable Geometric Indexing (DGI) uses Soft Teacher Forcing via Gumbel\u2011Softmax to create a fully differentiable pathway between indexing and retrieval.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "e26781b6-39c3-4aa1-964d-f5c4142926d1",
+      "claim": "DGI applies Symmetric Weight Sharing to align the quantizer\u2019s indexing space with the retriever\u2019s decoding space.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "8a8d12bd-6d36-46fd-8c3d-89c6f9db1662",
+      "claim": "DGI replaces inner\u2011product logits with scaled cosine similarity on the unit hypersphere to achieve isotropic geometric optimization.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "ea6d1b91-5231-4509-b5c4-e5343488e357",
+      "claim": "In large\u2011scale industry search datasets, DGI outperforms competitive sparse, dense, and generative baselines, especially in long\u2011tail scenarios.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "1ea42716-9f6b-4815-ba26-d14db9fdbb7f",
+      "claim": "Traditional retrieval pipelines use a two\u2011stage \u201cretrieve\u2011then\u2011rank\u201d architecture where the index is built from frozen item embeddings, creating an optimization gap.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "c85699ce-8cc1-43ec-b53b-da16680a1cbd",
+      "claim": "Generative Retrieval casts retrieval as a conditional sequence generation problem that directly optimizes the probability of generating a relevant item identifier.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "03a9baaa-d10f-4e85-b2bd-3aa8295ad53b",
+      "claim": "Learnable Semantic Identifier (SID) methods use residual quantization (e.g., RQ\u2011VAE, RQ\u2011Kmeans) to derive discrete codes directly from item contents.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2603.10409v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "0ee8b026-2e71-4fcf-a8d5-480d71f9dfba",
+      "claim": "RAG reduces hallucinations in generative language models by retrieving relevant external information, improving factual reliability.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2405.07437v2",
+        "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 69
+    },
+    {
+      "claim_id": "58765242-ddc7-4f9e-a872-4c582163f2e9",
+      "claim": "RAG systems consist of two primary components: a retrieval component (indexing and searching) and a generation component (prompting and inference).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2405.07437v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "2fa06257-9c30-40d7-8497-d32eddd43c68",
+      "claim": "Indexing for retrieval can use either inverted indexes for sparse retrieval or dense vector encoding for dense retrieval.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2405.07437v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "ba55a2dd-e2c9-4393-95d2-bc3866d68c5f",
+      "claim": "Prompting methods such as Chain of Thought (CoT), Tree of Thought, and Rephrase and Respond (RaR) improve generation quality in RAG systems.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2405.07437v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "955d3aa0-e086-49b8-b450-bcc849ede24d",
+      "claim": "Evaluating RAG systems requires metrics that capture both retrieval accuracy (e.g., relevance) and generative quality (e.g., faithfulness).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2405.07437v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "a3b40b74-9dbb-4231-a914-65062e5eef2a",
+      "claim": "RAGBench provides a large\u2011scale dataset of 100,000 examples covering five industry\u2011specific domains for RAG evaluation.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.11005v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "10756e24-57bd-461e-b21f-5b4696539c56",
+      "claim": "RAGBench introduces the TRACe evaluation framework, which includes explainable metrics such as context relevance, answer faithfulness, context utilization, and answer completeness.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.11005v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "62b88053-0b8b-46dc-99f0-2e8f47038f3d",
+      "claim": "Finetuned RoBERTa models outperform LLM\u2011based RAG evaluation methods on the RAGBench evaluation task.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.11005v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "545b3ce7-b9b0-41f7-ad20-81ecad345a89",
+      "claim": "Existing RAG benchmarks (e.g., RGB, AttributionBench, RAGTruth) are small in size and target disjoint label sets, limiting cross\u2011domain generalization.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.11005v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "68bfb2cb-bc51-4c82-96a2-7ee699696d28",
+      "claim": "Automated RAG evaluation systems such as RAGAS and TruLens use zero\u2011shot LLM prompts to predict curated RAG metrics, but suffer from lack of unified benchmarks.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.11005v2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "b6497f6a-274e-4934-a029-6be8de1f3e64",
+      "claim": "Hallucination is defined as the generation of content that appears plausible but is inconsistent with real\u2011world facts or user instructions.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "e766db10-8b2f-49e8-b8f0-6c138b1cb447",
+      "claim": "Hallucination remains one of the key obstacles to the reliable deployment of large language models (LLMs).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "387c299f-bb15-407e-bf45-f4b06899fa4a",
+      "claim": "Retrieval\u2011Augmented Generation (RAG) and reasoning enhancement are the two most effective and widely adopted approaches for mitigating hallucinations.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "b6b3b40c-c1c7-44bc-a028-172e1769a7cf",
+      "claim": "RAG expands the knowledge boundaries of models by introducing external knowledge sources, enabling them to access up\u2011to\u2011date, accurate, and domain\u2011specific information during inference.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "f67f67d0-faa9-4c8a-bf5b-f89725343a40",
+      "claim": "Reasoning techniques focus on enhancing models\u2019 capabilities in multi\u2011step tasks, complex logical deduction, and problem decomposition, helping to prevent logic\u2011based hallucinations.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "6e53dd9d-476e-4ad9-8898-ac3f3168abc5",
+      "claim": "Both RAG and reasoning enhancement suppress hallucinations while preserving open\u2011domain generative capabilities.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "3b382567-e98f-4a4e-8f45-f76b4d4aad6d",
+      "claim": "RAG and reasoning enhancement have been integrated as core modules in commercial LLMs such as Grok\u202f4, ChatGPT\u20114, and Gemini.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "3ce5e1e4-252d-4ba3-8c61-375e2e9adbc6",
+      "claim": "Hallucinations are widespread across models of all scales, from trillion\u2011parameter systems like ChatGPT\u20114 and DeepSeek\u2011R1 to smaller models such as LLaMA\u202f7B and Mistral.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "f9f181e6-8e58-4702-99c5-ad2a7e5e99f4",
+      "claim": "The survey proposes a taxonomy distinguishing knowledge\u2011based and logic\u2011based hallucinations.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "aa6bc484-12fc-4e93-8732-602452e522d6",
+      "claim": "The survey establishes a unified framework supported by real\u2011world applications, evaluations, and benchmarks for hallucination mitigation.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2510.24476v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 78
+    },
+    {
+      "claim_id": "a96247b9-fcf5-4624-a0d5-5f3cd83d7d44",
+      "claim": "Grounded generation models rely on rarely available parallel data where corresponding documents are provided for context.",
+      "supporting_sources": [
+        "https://community.openai.com/t/joint-retrieval-and-generation-training-for-grounded-text-generation/3190"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "f7c8c680-28bc-40fc-bdc9-e5c0a00a2b09",
+      "claim": "The proposed framework jointly trains a grounded generator and document retriever on the language model signal.",
+      "supporting_sources": [
+        "https://community.openai.com/t/joint-retrieval-and-generation-training-for-grounded-text-generation/3190"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "f67e0257-0e84-4b48-aa70-dc9b40d2d88c",
+      "claim": "The model learns to retrieve documents with the highest utility in generation and attentively combines them in the output.",
+      "supporting_sources": [
+        "https://community.openai.com/t/joint-retrieval-and-generation-training-for-grounded-text-generation/3190"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "d578b3ed-b8a7-4f28-be82-7fdd6a96aea3",
+      "claim": "Using external references can produce more informative and interesting text in both prose and dialogue generation.",
+      "supporting_sources": [
+        "https://community.openai.com/t/joint-retrieval-and-generation-training-for-grounded-text-generation/3190"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "b3c254fb-7831-409b-851c-26506360e8df",
+      "claim": "The /answers endpoint in OpenAI\u2019s API provides external knowledge to GPT\u20113 by adding relevant information to the prompt from uploaded documents.",
+      "supporting_sources": [
+        "https://community.openai.com/t/joint-retrieval-and-generation-training-for-grounded-text-generation/3190"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "fff1ba89-cd3e-4870-81ba-7764a2eb3bd1",
+      "claim": "ChatGPT can be prompted to explicitly indicate that retrieved documents may not all be useful and to limit the answer to facts contained in the documents.",
+      "supporting_sources": [
+        "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "c58d1b3b-567c-4c26-bd97-c299fc5002c9",
+      "claim": "A recommended prompt format is: DOCUMENT: (text) QUESTION: (user question) INSTRUCTIONS: Answer the QUESTION using the DOCUMENT text above. Keep your answer grounded in the facts of the DOCUMENT. If the DOCUMENT doesn\u2019t contain the facts to answer the QUESTION return {NONE}.",
+      "supporting_sources": [
+        "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "aaf624bf-4604-43c3-9370-fc262247bc93",
+      "claim": "Placing instructions at the end of the prompt yields better results with GPT\u20113.5 due to its bias for recency.",
+      "supporting_sources": [
+        "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "5d48b060-ccb7-45d2-badd-7e6acb420b60",
+      "claim": "The attention problem in GPT models places the most reliable content in the bottom 50% of the prompt.",
+      "supporting_sources": [
+        "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "ad8a900f-5574-444e-8d21-9a9765cd9f17",
+      "claim": "Negative instructions in prompts are generally avoided because the model naturally favors positive instructions.",
+      "supporting_sources": [
+        "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "03b7c9e2-2041-4275-88ff-7d3cb283f1f7",
+      "claim": "Using the word \u201cCONTEXT\u201d instead of \u201cDOCUMENT\u201d may improve prompt clarity because \u201ccontext\u201d is a more common term in AI prompt discussions.",
+      "supporting_sources": [
+        "https://community.openai.com/t/prompt-engineering-for-rag/621495"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 76
+    },
+    {
+      "claim_id": "9090e7f7-6347-4d4c-ad8a-944543fbf749",
+      "claim": "Retrieval-Augmented Generation (RAG) integrates retrieval-based techniques with generative models to enhance the quality and relevance of generated text.",
+      "supporting_sources": [
+        "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "2f27f7d5-3f1c-4ae4-8f31-6a1f24914d77",
+      "claim": "RAG models have access to an external knowledge source, such as a pre\u2011trained language model or a specialized knowledge base.",
+      "supporting_sources": [
+        "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "57c416aa-b6fe-4f97-98d7-d84d0a537510",
+      "claim": "RAG improves information retrieval by providing more relevant and comprehensive answers to user queries.",
+      "supporting_sources": [
+        "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "7a9c4eb5-384b-4885-a7ea-0743793a6e1d",
+      "claim": "RAG enables deeper contextual understanding of user queries by retrieving background information from external sources.",
+      "supporting_sources": [
+        "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "8ca569f3-1c02-4472-9550-eda825a466d3",
+      "claim": "RAG can synthesize information from diverse sources to generate high\u2011quality, contextually relevant content such as summaries, explanations, or recommendations.",
+      "supporting_sources": [
+        "https://www.mindbreeze.com/blog/retrieval-augmented-generation-rag-in-natural-language-processing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "3541cc08-d8eb-416c-9866-f7efe518b411",
+      "claim": "RAG eliminates the need to retrain the underlying model each time new data becomes available.",
+      "supporting_sources": [
+        "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "d28b9489-64b3-4e4a-af62-e9890762190c",
+      "claim": "Key components of a RAG system include an external knowledge source, embedding model, vector database, retriever, prompt\u2011augmentation layer, and a large language model (LLM) generator.",
+      "supporting_sources": [
+        "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ef50f44f-3a2e-4776-a6b5-717ade607010",
+      "claim": "RAG can be implemented with as few as five lines of code, making it faster and less expensive than full model retraining.",
+      "supporting_sources": [
+        "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "e320af02-7a26-4556-b944-1c9f91d75069",
+      "claim": "The term \u201cRetrieval\u2011Augmented Generation\u201d was coined in a 2020 paper led by Patrick Lewis.",
+      "supporting_sources": [
+        "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "c66ec451-8685-4f33-bac9-65271b49bebb",
+      "claim": "RAG enables models to cite sources, similar to footnotes, which helps build user trust.",
+      "supporting_sources": [
+        "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "a19420d5-1ad8-4a7d-9ce2-eb0911f609b1",
+      "claim": "Companies adopting RAG include AWS, IBM, Google, Microsoft, NVIDIA, Oracle, Pinecone, and others.",
+      "supporting_sources": [
+        "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "ee3a88ef-b1e4-4844-b889-ef3f1492475b",
+      "claim": "RAG can be used across domains such as healthcare, finance, customer support, employee training, and developer productivity without extensive retraining.",
+      "supporting_sources": [
+        "https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "b57c615d-f23a-4836-9d9c-3aff785c4205",
+      "claim": "Latency introduced by the retrieval step is a noted challenge for real\u2011time RAG deployments.",
+      "supporting_sources": [
+        "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    },
+    {
+      "claim_id": "22444ffb-dd99-4f05-97a7-2d2fc367c162",
+      "claim": "The quality of retrieved documents heavily influences overall RAG performance; poor retrieval leads to suboptimal generation.",
+      "supporting_sources": [
+        "https://www.geeksforgeeks.org/nlp/what-is-retrieval-augmented-generation-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60
+    }
+  ],
+  "conflicts": [],
+  "total_rejected": 0,
+  "duration": 0
+}

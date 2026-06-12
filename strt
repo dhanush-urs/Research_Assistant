@@ -1,35 +1,40 @@
 #!/bin/bash
 
+# Change to the directory where this script is located
+cd "$(dirname "$0")" || exit 1
+
 # Function to handle script termination
 cleanup() {
+    # Ignore signals so cleanup isn't interrupted
+    trap '' SIGINT SIGTERM EXIT
+
     echo ""
-    echo "Stopping frontend..."
-    kill -TERM $FRONTEND_PID 2>/dev/null
-    # Kill child processes of npm (like node and next)
-    pkill -TERM -P $FRONTEND_PID 2>/dev/null
+    echo "Stopping servers gracefully..."
+    
+    # Kill the entire process group (all background jobs spawned by this script)
+    # This guarantees that nested processes like npm -> node or uvicorn workers are also killed.
+    kill -TERM 0 2>/dev/null
 
-    echo "Stopping backend..."
-    kill -TERM $BACKEND_PID 2>/dev/null
-    # Kill child processes of backend (like uvicorn workers)
-    pkill -TERM -P $BACKEND_PID 2>/dev/null
+    # Give processes a moment to shut down gracefully
+    sleep 1
 
-    # Wait for both processes to terminate
-    wait $FRONTEND_PID 2>/dev/null
-    wait $BACKEND_PID 2>/dev/null
-
-    # Ensure ports 3000 and 8000 are freed
-    lsof -ti:3000,8000 | xargs kill -9 2>/dev/null
+    # Aggressively find and kill any processes still holding the ports as a fallback
+    PIDS=$(lsof -ti:3000,8000 2>/dev/null)
+    if [ ! -z "$PIDS" ]; then
+        echo "Force killing orphaned processes on ports 3000 and 8000..."
+        echo "$PIDS" | xargs kill -9 2>/dev/null
+    fi
 
     echo "All servers stopped successfully."
     exit 0
 }
 
 # Trap SIGINT (Ctrl+C) and SIGTERM
-trap cleanup SIGINT SIGTERM
+trap cleanup SIGINT SIGTERM EXIT
 
 # Start Backend
 echo "Starting Backend Server..."
-cd backend
+cd backend || exit 1
 if [ ! -d "venv" ]; then
     echo "Creating python virtual environment..."
     python3 -m venv venv
@@ -41,11 +46,11 @@ uvicorn main:app --reload --port 8000 &
 BACKEND_PID=$!
 
 # Move back to root
-cd ..
+cd .. || exit 1
 
 # Start Frontend
 echo "Starting Frontend Server..."
-cd frontend
+cd frontend || exit 1
 if [ ! -d "node_modules" ]; then
     echo "Installing frontend dependencies..."
     npm install

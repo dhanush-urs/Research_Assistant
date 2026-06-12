@@ -1,0 +1,259 @@
+{
+  "documents": [
+    {
+      "title": "What is agentic AI?",
+      "url": "https://www.redhat.com/en/topics/ai/what-is-agentic-ai",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Agentic AI is a software system designed to interact with data and tools with minimal human intervention.\n- Agentic AI can autonomously create a list of steps and perform them to accomplish goals.\n- Agentic AI combines automation with the creative abilities of a large language model (LLM).\n- Agentic AI systems communicate with tools through orchestration, using flows or graphs.\n- Agentic AI can adapt its strategy in real time based on new or changing information.\n\nKey Sentences:\n- With an emphasis on goal-oriented behavior, agentic AI can accomplish tasks by creating a list of steps and performing them autonomously.\n- You can think of agentic AI as a way of combining automation with the creative abilities of a large language model (LLM).\n- This approach allows the LLM to \u201creason\u201d and determine the best way to answer a question\u2013such as deciding whether the query can be answered with available information or whether an external search is necessary.\n- An AI agent is a noun (\u201cI\u2019m building 3 agents.\u201d) and agentic AI is descriptive (\u201cWe need to make our software more agentic.\u201d).\n- Agentic AI describes a system that can plan, make decisions, and take action toward goals with limited human guidance."
+    },
+    {
+      "title": "What is Agentic AI? | UiPath",
+      "url": "https://www.uipath.com/ai/agentic-ai",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Agentic AI enables agents to act autonomously to pursue goals and handle complex, decision\u2011intensive workflows.\n- Agentic AI reaches enterprise scale through BOAT (Business Orchestration and Automation Technologies).\n- Analysts predict agentic AI will unlock trillions of dollars in global economic value as adoption spreads.\n- Critical capabilities for scalable agentic AI include orchestration frameworks, contextual memory, dynamic tool integration, and NLP interfaces.\n- Agentic AI systems operate in a continuous loop of perception, planning, action, and learning.\n\nKey Sentences:\n- Agentic AI systems can: Understand goals and make decisions based on context and available data Break down complex tasks into manageable step-by-step plans Use tools, applications, and external systems to complete work Maintain memory of relevant information and ongoing situations Collaborate with people or other agents when needed Learn from results to improve performance over time Together, these capabilities allow agents to operate independently across complex workflows\u2014handling variability, adapting to new information, and coordinating work across systems to keep long-running processes moving toward the right outcome without ongoing human intervention.\n- These actions can include updating records, generating content, retrieving information, initiating workflow steps, or coordinating activity across multiple systems.\n- Through orchestration, organizations can manage multi-agent collaboration, long-running processes, cross-system interactions, and the points where human oversight is required ensuring that autonomous activity is safe, predictable, and aligned with business goals.\n- Agentic AI can interpret these inputs, although decision making is driven by its planning and control logic.\n- Prebuilt agentic AI solutions: Prebuilt agentic AI solutions provide ready-made, domain-specific capabilities that teams can deploy quickly to accelerate adoption."
+    },
+    {
+      "title": "Mindful & Intentional Goal Setting",
+      "url": "https://kkjpsych.com/mindful-intentional-goal-setting",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Mindful goal setting starts by asking \u201cWhat\u2019s actually happening right now?\u201d rather than \u201cWhat should I be doing differently?\u201d.\n- Mindfulness involves noticing thoughts, emotions, body sensations, and patterns without judgment.\n- Goals set without self\u2011awareness often stem from comparison, guilt, or exhaustion.\n- Mindful goal setting emphasizes small, present\u2011moment steps that meet individuals where they are.\n\nKey Sentences:\n- But for many of us, goals can start to feel like pressure instead of support.\n- Reframing Goals as Intentions Traditional goal setting can be very focused on the end: do more, fix this, achieve that.\n- Acceptance and Commitment Therapy: The process and practice of mindful change (2nd ed.).\n- Mindfulness-based cognitive therapy for depression (2nd ed.)."
+    },
+    {
+      "title": "Goal-Setting Theory - The Decision Lab",
+      "url": "https://thedecisionlab.com/reference-guide/philosophy/goal-setting-theory",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Goal-setting theory was first formally introduced in 1990 by Gary Latham of the University of Toronto and Edwin Locke of the University of Maryland.\n- The S.M.A.R.T model predates Goal-setting theory, having been introduced by Doran, Miller, and Cunninghan in a 1981 article titled \u201cThere\u2019s a S.M.A.R.T. way to write management goals and objectives.\u201d\n- Specific and difficult (but not too difficult) goals are more helpful than vague \u201cDo your best!\u201d goals in improving performance.\n- Goal-setting provides both a target to work towards and a standard by which to evaluate performance.\n- Goal-setting theory identifies four mechanisms by which goals enhance performance: focusing attention (direction), regulating time (duration), regulating effort (intensity), and providing feedback and training in self-regulation.\n\nKey Sentences:\n- A goal can be thought of as a future state so appealing that it motivates actions today.\n- To better understand both why goal setting is important and how it can work to improve our lives, we are going to turn our attention to Goal-Setting Theory.\n- Goals can improve performance by focusing our attention (direction) and regulating the amount of time (duration) and effort (intensity) spent working towards an outcome.\n- When paired with goal-setting, feedback and training in self-regulation can further enhance performance.\n- The theory explains how factors known as \u2018moderators\u2019 can interact with goal-setting to impact performance."
+    },
+    {
+      "title": "A Longitudinal Goal Setting Model for Addressing Complex Personal Problems in Mental Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210183",
+      "quality_score": 100,
+      "category": "Government",
+      "summary": "Verified Claims in Document:\n- The Longitudinal Goal Setting Model in mental health is a three\u2011stage model.\n- The model describes how clients and therapists select among multiple complex problems, simplify complex problems to specific goals, and adjust goals to help people address complex issues.\n- The study involved semi\u2011structured interviews with 11 clients and 7 therapists.\n- The interviews covered nine weeks of therapy sessions.\n- Collaboration between clients and therapists can support transformative reflection practices.\n\nKey Sentences:\n- We study the collaborative practices of mental health therapists and clients for longitudinally setting and working toward goals through semi-structured interviews with 11 clients and 7 therapists who practiced goal setting in their therapy sessions.\n- Our findings show collaboration between clients and therapists can support transformative reflection practices that are difficult to achieve without the therapist, such as seeing problems through new perspectives, questioning and changing practices, or addressing avoided issues.\n- Keywords: Human-centered computing, Empirical studies in HCI, HCI theory, concepts and models, Empirical studies in collaborative and social computing, mental health, goal setting, collaborative reflection 1.\n- A crucial step in making progress towards behavior change or improvement is to set goals [45].\n- Setting goals is a component of effective health interventions that have behavioral components such as improving diet, exercising more, smoking cessation, or mental health therapy [1, 26, 34, 66]."
+    },
+    {
+      "title": "Perceptions of Intentionality for Goal-Related Action: Behavioral ...",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0119841",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Monroe et al. (2015) found that low-level behaviors are perceived as intentional regardless of mental state information, supporting an intentionality bias.\n- High-level behaviors\u2019 intentionality judgments vary depending on social context and mental states, supporting a systematic view of intentionality.\n- The study by Monroe et al. (2015) involved five experiments to support the distinction between low-level and high-level intentionality judgments.\n- Intentionality judgments are influenced by the agent\u2019s beliefs and desires, as part of a folk concept comprising five distinct criteria.\n- The authors declared no competing interests and no funding support for the study.\n\nKey Sentences:\n- Citation: Monroe AE, Reeder GD, James L (2015) Perceptions of Intentionality for Goal-Related Action: Behavioral Description Matters.\n- https://doi.org/10.1371/journal.pone.0119841 Academic Editor: Michiel van Elk, University of Amsterdam, NETHERLANDS Received: March 18, 2014; Accepted: February 3, 2015; Published: March 17, 2015 Copyright: \u00a9 2015 Monroe et al.\n- Intentionality influences the types of explanations people offer for behavior [1\u20132], and intentionality shapes social and moral evaluations of others [3\u20136].\n- Even the experience of pain seems to be susceptible to perceptions of intent [7].\n- Studies on perceived intentionality, however, often stress one of two themes [4, 8\u201311]."
+    },
+    {
+      "title": "Autonomous Decision Making | Drones Plus Robotics",
+      "url": "https://www.dronesplusrobotics.com/glossary/autonomous-decision-making",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "Verified Claims in Document:\n- Autonomous Decision Making is a capability in AI systems that allows robots or drones to make decisions without human input, based on real-time data and predefined rules.\n- Real-time data processing enables AI systems to analyze and react to data instantly, allowing for immediate decision-making.\n- Predefined rules or algorithms guide how an AI system should respond to various situations or stimuli.\n- Learning and adaptation allow AI systems to improve decision-making over time through machine learning techniques that refine algorithms based on past experiences.\n- Autonomy levels range from basic automation, where human input is still required, to full autonomy, where no human interaction is necessary.\n\nKey Sentences:\n- Autonomous Decision Making is a significant area of AI that shapes how machines operate independently, particularly in robotics and drone technology.\n- By grasping terms like Autonomous Decision Making, one can appreciate not only the advancements in technology but also the implications for various industries and daily life.\n- In simpler terms, these systems can observe, interpret, and respond to their environments effectively, enabling them to perform tasks ranging from simple navigation to complex problem-solving without ongoing human oversight.\n- - Drones for Delivery: Unmanned aerial vehicles (UAVs) can deliver packages by calculating the best routes and avoiding hazards autonomously.\n- - Industrial Robotics: Robots in manufacturing can make real-time adjustments to their tasks, optimizing efficiency without needing constant human oversight."
+    },
+    {
+      "title": "Reflective Reasoning in AI Systems",
+      "url": "https://www.emergentmind.com/topics/reflective-reasoning",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Technically, reflective reasoning is often formalized under planning or MDP frameworks, introducing state transition distributions, action spaces composed of reasoning directions or revisions, and explicit reward functions to balance diversity and self-consistency (e.g., in Mirror\u2019s UCT-based planning (Yan et al., 2024)).\n- In reinforcement learning, Bayes-Adaptive RL frameworks naturally accommodate belief updates and reflective strategy switching (Zhang et al., 26 May 2025).\n- Step Guided Reasoning further prompts the model to generate \u201cstep guidance\u201d (internal queries about what knowledge is needed next) before each sub-solution, enabling more stable and generalizable mathematical problem solving (Cao et al., 2024).\n- - Multimodal and Multiple-Perspective Reflection: Mirror (Yan et al., 2024) employs a Navigator module to generate diverse angles (\u201cdirections\u201d) for iterative revision, balanced against a Reasoner module that develops alternative answers under each guide.\n- - Reflective Self-Training and Rationale-Based Tuning: Methods like R3V (Cheng et al., 2024) and Reflective Instruction Tuning (Zhang et al., 2024) iteratively bootstrap rationale-annotated training data (containing both positive/correct and negative/flawed rationales) and introduce novel multi-task objectives (e.g., self-refine and self-select losses) to incentivize correction of mistakes."
+    },
+    {
+      "title": "From Emergence to Control: Probing and Modulating Self-Reflection...",
+      "url": "https://openreview.net/forum?id=79uLTCNMpJ",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This intervention raises self-reflection frequency of Qwen2.5 from 0.6% to 18.6%, revealing a hidden capacity for reflection.\n- Experiments across multiple reasoning benchmarks show that enhancing these vectors improves reasoning performance by up to 12%, while suppressing them reduces computational cost, providing a flexible mechanism to navigate the trade-off between reasoning quality and efficiency without requiring additional training.\n- Our findings further our understanding of self-reflection and support a growing body of work showing that understanding model internals can enable precise behavioral control.\n- Supplementary Material: zip Primary Area: interpretability and explainable AI Submission Number: 21778 Loading"
+    },
+    {
+      "title": "Reflexion | Prompt Engineering Guide",
+      "url": "https://www.promptingguide.ai/techniques/reflexion",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- (2023) (opens in a new tab), \"Reflexion is a new paradigm for \u2018verbal\u2018 reinforcement that parameterizes a policy as an agent\u2019s memory encoding paired with a choice of LLM parameters.\" At a high level, Reflexion converts feedback (either free-form language or scalar) from the environment into linguistic feedback, also referred to as self-reflection, which is provided as context for an LLM agent in the next episode.\n- The figure below demonstrates examples of how a Reflexion agent can learn to iteratively optimize its behavior to solve various tasks such as decision-making, programming, and reasoning.\n- Results Experimental results demonstrate that Reflexion agents significantly improve performance on decision-making AlfWorld tasks, reasoning questions in HotPotQA, and Python programming tasks on HumanEval.\n- When evaluated on sequential decision-making (AlfWorld) tasks, ReAct + Reflexion significantly outperforms ReAct by completing 130/134 tasks using self-evaluation techniques of Heuristic and GPT for binary classification.\n- Reflexion significantly outperforms all baseline approaches over several learning steps."
+    },
+    {
+      "title": "Self Reflection and Fixing Inconsistency in Language Models | Galileo",
+      "url": "https://galileo.ai/blog/self-reflection-in-language-models",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- When token-level or sequence-level certainty falls below a defined threshold, the model can trigger fallback strategies, such as re-verification or reflection, rather than defaulting to low-confidence answers.\n- Empirical evidence demonstrates significant improvements\u2014research shows 75.8% reduction in toxic responses and 77% reduction in gender bias when self-reflection mechanisms are properly implemented.\n- An effective LLM monitoring framework can support these models in maintaining reliability and consistency.\n- By implementing self-reflection, models can flag inconsistencies, revisit their logic, or explicitly signal uncertainty.\n- Understanding AI accuracy and its measurement is key in developing models that can recognize their limitations."
+    },
+    {
+      "title": "Reinforcement Learning with Sparse Rewards using Guidance from Offline Demonstration | OpenReview",
+      "url": "https://openreview.net/forum?id=YJ1WzgMVsMt",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This is because of the large number of exploration actions that the policy has to perform before it gets any useful feedback that it can learn from.\n- Supplementary Material: zip Community Implementations: [![CatalyzeX](/images/catalyzex_icon.svg) 1 code implementation](https://www.catalyzex.com/paper/reinforcement-learning-with-sparse-rewards/code) 16 Replies Loading"
+    },
+    {
+      "title": "[2311.08302] Inverse Learning with Extremely Sparse Feedback for ...",
+      "url": "https://arxiv.org/abs/2311.08302",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The proposed Inverse Dual Loss (IDL) boosts true label learning and prevents false label learning.\n- The proposed Inverse Gradient (IG) method explores the correct updating gradient and adjusts the updating based on meta\u2011learning.\n- The meta\u2011learning method annotates unlabeled data from loss and gradient perspectives, considering noise in both positive and negative instances.\n- Experiments on benchmark and industrial datasets show the proposed method improves AUC by 9.25% against state\u2011of\u2011the\u2011art methods.\n- The inverse learning framework is model\u2011agnostic and can improve a variety of recommendation backbones.\n\nKey Sentences:\n- Computer Science > Information Retrieval [Submitted on 14 Nov 2023 (v1), last revised 20 Nov 2023 (this version, v2)] Title:Inverse Learning with Extremely Sparse Feedback for Recommendation View PDFAbstract:Modern personalized recommendation services often rely on user feedback, either explicit or implicit, to improve the quality of services.\n- Finally, we conduct extensive experiments on both benchmark and industrial datasets where our proposed method can significantly improve AUC by 9.25% against state-of-the-art methods.\n- Further analysis verifies the proposed inverse learning framework is model-agnostic and can improve a variety of recommendation backbones.\n- Submission history From: Guanyu Lin [view email][v1] Tue, 14 Nov 2023 16:46:10 UTC (24,615 KB) [v2] Mon, 20 Nov 2023 23:52:58 UTC (24,615 KB) Additional Features References & Citations Loading..."
+    },
+    {
+      "title": "Exploitation and Exploration in Machine Learning - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/machine-learning/exploitation-and-exploration-in-machine-learning",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Exploration and Exploitation are methods for building effective learning algorithms that can adapt and perform optimally in different environments.\n- - Decision Efficiency: Exploitation can often make more efficient decisions by concentrating on known high-reward actions, which lowers the computational and temporal costs associated with exploration.\n- The key aspects of exploration include: - Information Gain: The main objective of exploration is to gather fresh data that can improve the model's comprehension of the surroundings.\n- Some common exploration techniques in machine learning include: - Epsilon-Greedy Exploration: Epsilon-greedy algorithms manage to unify those two characteristics (exploitation and exploration) by sometimes choosing completely random actions with probability epsilon while continuing to use the current best-known action with probability (1 - epsilon).\n- This way, an efficient learning process of the machine learning systems can be achieved."
+    },
+    {
+      "title": "What is exploration versus exploitation in reinforcement learning?",
+      "url": "https://milvus.io/ai-quick-reference/what-is-exploration-versus-exploitation-in-reinforcement-learning",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The challenge lies in balancing these two approaches: focusing too much on exploitation can lead to suboptimal behavior if better options exist but remain undiscovered, while excessive exploration might waste time on low-reward actions."
+    },
+    {
+      "title": "What is the role of negotiation in multi-agent systems?",
+      "url": "https://milvus.io/ai-quick-reference/what-is-the-role-of-negotiation-in-multiagent-systems",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- These agents often need to work together to achieve complex objectives that cannot be accomplished individually.\n- Agents operating in dynamic environments can use negotiation to respond to changes, such as new market conditions or unexpected events, by revising agreements and strategies accordingly."
+    },
+    {
+      "title": "Multi-Agent Coordination - Adopt AI",
+      "url": "https://www.adopt.ai/glossary/multi-agent-coordination",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This distributed approach to AI represents a fundamental shift from single-agent systems to collaborative networks that can tackle complex challenges no individual agent could solve alone.\n- Different agents can be optimized for specific tasks, combining specialized knowledge and capabilities that no single agent could possess.\n- Coordinating multiple agents requires significant communication, potentially creating network bottlenecks.\n- Any domain requiring coordination across multiple decision-making entities can leverage these approaches.\n- When agents fail, remaining agents can absorb their responsibilities, and new agents can be deployed to maintain system capacity."
+    },
+    {
+      "title": "Multi-Agent Negotiation - Emergent Mind",
+      "url": "https://www.emergentmind.com/topics/multi-agent-negotiation",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Negotiation proceeds as parallel threads per attribute, with timeouts, concession reasoning, and issue prioritization mechanisms (Deochake et al., 2020, Mukhopadhyay et al., 2012).\n- The semantics of negotiation states are recursively grounded in admissibility and defense in the argument graph; model checking verifies liveness, safety, and fair termination (D'Souza et al., 2012, Arisaka et al., 2020).\n- Agents can expand offered bundles by proposing semantically proximate or additional items (e.g., museum tickets added to a travel bundle to cross a budget threshold), encoded by explicit message types (Ext-Propose, Ext-Bid).\n- Convergence is ensured through dominance orderings on utility and explicit validity periods or penalties for withdrawal before commitment (Aknine, 2014).\n- The negotiation process is cycled through BDI modules, with intention modules dynamically selecting tactics (hardheaded, linear, conceder) per round based on updated thresholds (Deochake, 2022, Deochake et al., 2020)."
+    },
+    {
+      "title": "Learning decomposition models for hierarchical planning and plan ...",
+      "url": "https://researchdiscovery.drexel.edu/esploro/outputs/doctoral/Learning-decomposition-models-for-hierarchical-planning/991014870644504721",
+      "quality_score": 95,
+      "category": "University",
+      "summary": "Verified Claims in Document:\n- The Learning Decomposition Models for Hierarchical Planning study is hosted on the Drexel University Research Discovery platform.\n- The research is part of a doctoral dissertation.\n- The dissertation is indexed in the Clarivate Esploro database.\n- The dissertation is available through the Drexel University Research Discovery portal.\n\nKey Sentences:\n- "
+    },
+    {
+      "title": "Hierarchical Goal Networks: Formalisms and Algorithms for Planning and Acting",
+      "url": "https://drum.lib.umd.edu/items/f3a3ff68-c643-4cc0-bb46-239ade341af7",
+      "quality_score": 95,
+      "category": "University",
+      "summary": "Verified Claims in Document:\n- Hierarchical Goal Network (HGN) Planning Formalism combines aspects of Classical Planning and Hierarchical Task Network (HTN) Planning.\n- HGN planning algorithms retain the efficiency and scalability advantages of HTNs while allowing incorporation of heuristics from Classical Planning.\n- Goal Decomposition Planner (GDP) and Goal Decomposition with Landmarks (GoDeL) are HGN planning algorithms.\n- GDP and GoDeL combine hierarchical decomposition with classical planning heuristics to outperform state\u2011of\u2011the\u2011art HTN planners like SHOP and SHOP2.\n- Combined HGN and Motion Planning (CHaMP) integrates GoDeL with low\u2011level motion and manipulation planning algorithms in robotics.\n\nKey Sentences:\n- Goal Decomposition Planner (GDP) and the Goal Decomposition with Landmarks (GoDeL) planner are two HGN planning algorithms that combines hierarchical decomposition with classical planning heuristics to outperform state-of-the-art HTN planners like SHOP and SHOP2."
+    },
+    {
+      "title": "Hierarchical goals contextualize local reward decomposition ...",
+      "url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=09410643&AN=164874733&h=n9F0biLM90cA3MTFM2mZAP%2BA9RtXU7tI3hk0B6HXSRwNR50gsLlWIefwi9F7pauFQcv7QdDKkfRH%2FOROZdQBuQ%3D%3D&crl=f",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Published in: Neural Computing & Applications, 2023, v.\n- 10.1007/s00521-022-07280-8 - Authors - Rietz, Finn; Magg, Sven; Heintz, Fredrik; Stoyanov, Todor; Wermter, Stefan; Stork, Johannes A.\n- - Abstract - One-step reinforcement learning explanation methods account for individual actions but fail to consider the agent's future behavior, which can make their interpretation ambiguous.\n- By considering the current hierarchical goal as a context, one-step explanations can be interpreted with higher certainty, as the agent's future behavior is more predictable.\n- Then, we show that our framework retains high interpretability in such cases, as the hierarchical goal can be considered as context for the explanation."
+    },
+    {
+      "title": "Meta-Learning with Self-Improving Momentum Target",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/29440165fee0471389ba3f80a7b3f95f-Abstract-Conference.html",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- The idea of using a separately trained target model (or teacher) to improve the performance of the student model has been increasingly popular in various machine learning domains, and meta-learning is no exception; a recent discovery shows that utilizing task-wise target models can significantly boost the generalization performance.\n- However, obtaining a target model for each task can be highly expensive, especially when the number of tasks for meta-learning is large.\n- Our experimental results demonstrate that SiMT brings a significant performance gain when combined with a wide range of meta-learning methods under various applications, including few-shot regression, few-shot classification, and meta-reinforcement learning."
+    },
+    {
+      "title": "Position: Truly Self-Improving Agents Require Intrinsic Metacognitive Learning | OpenReview",
+      "url": "https://openreview.net/forum?id=4KhDd0Ozqe",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Lay Summary: **(1)** As AI agents become more autonomous, a major challenge is enabling them to self-improve without constant human oversight.\n- **(2)** We propose a framework for intrinsic metacognitive learning, where agents reflect on what they know, how they learn, and how well their learning strategies are working, then adapt those strategies accordingly.\n- **(3)** This research matters because enabling agents to self-improve is key to long-term, general-purpose autonomy.\n- Our work provides a roadmap for developing AI systems that can potentially exhibit sustained and robust self-improvement, but also safer and more aligned with human goals as they evolve.\n- (If needed, please update \u2018Preferred Name\u2019 in OpenReview to match the PDF.) No Additional Revisions: I understand that after the May 29 deadline, the camera-ready submission cannot be revised before the conference."
+    },
+    {
+      "title": "Adversarial Robustness as AI's Immune System - Sandgarden",
+      "url": "https://www.sandgarden.com/learn/adversarial-robustness",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Artificial intelligence models are becoming superhuman at many tasks, from identifying tumors in medical scans to navigating self-driving cars through busy streets.\n- These powerful models can be surprisingly brittle, easily fooled by tiny, often imperceptible changes to their inputs\u2014changes that a human would never even notice.\n- A robust model is one that doesn't just perform well in the sterile, predictable environment of a lab; it remains reliable and trustworthy when deployed in the messy, unpredictable real world, where adversaries may be actively trying to deceive it (Kolter & Madry, 2021).\n- In each of these cases, the consequences of a successful attack extend far beyond a simple misclassification\u2014they can have real-world impacts on human safety and well-being.\n- It addresses the critical question: can we trust our AI to do the right thing, even when someone is trying to make it do the wrong thing?"
+    },
+    {
+      "title": "Chapter 1 - Introduction to adversarial robustness",
+      "url": "http://adversarial-ml-tutorial.org/introduction",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Although many notions of robustness and reliability exist, one particular topic in this area that has raised a great deal of interest in recent years is that of adversarial robustness: can we develop classifiers that are robust to (test time) perturbations of their inputs, by an adversary intent on fooling the classifier?\n- Our hope is that this resource can serve as a starting point for people just getting involved in the area, as well as a launching pad of links and resources for those who want to pursue the ideas more deeply.\n- Logistics Although this tutorial is intended to be mainly read as a static page, because, as mentioned above, you can also download the notebooks for each section, we briefly mention the requirements for running the full examples seen here.\n- Specifically, all example here use Python 3.7 (though should be compatible with 3.6), and make use of the following libraries: - pytorch 1.0 - cvxpy 1.0 - numpy/scipy/PIL/etc Ideally, the precise version number should not matter, and the approach should be compatible with e.g.\n- pytorch 0.4.x (but not earlier), earlier versions of pillow, etc."
+    },
+    {
+      "title": "Trustworthy AI Agents: Formal Verification of Constraints | Sakura Sky: Cloud, Data, Security",
+      "url": "https://www.sakurasky.com/blog/missing-primitives-for-trustworthy-ai-part-9",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- Formal Verification of Constraints (Part 9) Modern agent systems operate in environments where incorrect behavior is costly or dangerous.\n- Examples of such invariants include: - \u201cnever transmit unencrypted PII to any outbound channel\u201d - \u201cnever exceed configured credit exposure thresholds\u201d - \u201cnever escalate privileges without cryptographic attestation\u201d - \u201cevery tool invocation must be logged before execution\u201d These guarantees cannot be reliably enforced by log monitoring or statistical testing alone.\n- Primitive 1: State Transition Modeling Before verification is possible, we must answer a deceptively difficult question: what is the agent\u2019s state, and how does it change?\n- State is non-monotonic Agents can undo, override, or reinterpret previous decisions.\n- Exposure can increase or decrease, encryption status can toggle, and intermediate results can be replaced."
+    },
+    {
+      "title": "Limitations on Formal Verification for AI Safety - LessWrong",
+      "url": "https://www.lesswrong.com/posts/B2bg677TaS4cmDPzL/limitations-on-formal-verification-for-ai-safety",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- One overriding perspective in Max and my approach is that we need to design our systems so that their safety *can be formally verified*.\n- In software, people often bring up the halting problem as an argument that general software can't be verified.\n- But we don't need to verify general software, we are *designing* our systems so that they can be verified.\n- away from black holes, neutron stars, and the early universe and at energies less than 10^11eV, for comparison chemical bonds are less than 10eV and reactions in the sun are 10^8eV).\n- The Lean library \"Mathlib 4\": contains most of an undergraduate mathematics curriculum, some frontier mathematical areas, and is beginning to include probability theory, physics, and other disciplines."
+    },
+    {
+      "title": "Safety vs Liveness properties in formal verification | SemiWiki",
+      "url": "https://semiwiki.com/forum/threads/safety-vs-liveness-properties-in-formal-verification.21545",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- November 18, 2024 Formal verification is a crucial aspect of ensuring that digital systems behave as expected under all possible conditions.\n- Safety properties have several key characteristics: property property_safety; request |-> ##[0:5] ack; endproperty This property asserts that whenever a request is made, an acknowledgment must occur within 0 to 5 clock cycles.\n- A violation of this property can be demonstrated with a finite execution trace where a request is made, but no acknowledgment is received within the specified time frame.\n- - They can be falsified by a finite counterexample.\n- property property_safety; request |-> ##[0:5] ack; endproperty This property asserts that whenever a request is made, an acknowledgment must occur within 0 to 5 clock cycles."
+    },
+    {
+      "title": "Ethical Decision-Making Framework | Institute for Advertising Ethics",
+      "url": "https://www.iaethics.org/ethical-decision-making-framework",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- 1) By Making The Decision Yourself: The action(s) depends on the situation.\n- 2) By Elevating The Issue To A Higher Authority: The best course of action may be to elevate your concern to a more appropriate party."
+    },
+    {
+      "title": "3 Frameworks for Ethical Decision Making - Florida Tech Online",
+      "url": "https://online.fit.edu/degrees/graduate/master-organizational-leadership/3-frameworks-for-ethical-decision-making",
+      "quality_score": 95,
+      "category": "University",
+      "summary": "Verified Claims in Document:\n- Volkswagen was caught lying to customers and regulators about the performance of its diesel engines and programmed cars to give misleading emissions information.\n- In 2017, details emerged about Uber\u2019s Project Greyball, a systematic effort to evade law enforcement officials where the ride\u2011hailing service was banned.\n- Both Volkswagen and Uber favored profitable choices despite the consequences of their actions.\n- Ethics is based on standards of right and wrong that dictate what humans should do, usually in terms of rights, obligations, benefits to society, fairness, or specific virtues.\n- The Blanchard\u2011Peale Framework consists of three questions first described in their 1988 book \u201cThe Power of Ethical Management.\u201d\n\nKey Sentences:\n- In 2017, details emerged about Uber\u2019s Project Greyball, a systematic, coordinated effort to evade law enforcement officials where the ride-hailing service was banned.\n- Oftentimes, ethical issues in business can be confused with other ways of making choices that can include religion and law.\n- Three Ethical Frameworks for Decision Making 1.\n- The questions first appeared in their 1988 book, \u201cThe Power of Ethical Management.\u201d 2.\n- Markkula Center Framework The Markkula Center identifies five approaches, or dimensions, that can be applied when dealing with an ethical issue."
+    },
+    {
+      "title": "Ethical Decision-Making Frameworks: A Practical Guide",
+      "url": "https://theconsultantglobal.com/ethical-decision-making-frameworks-a-practical-guide",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- This article serves as a practical guide to ethical decision-making frameworks, illustrating how businesses can navigate ethical dilemmas while fostering a culture of integrity and accountability.\n- - Risk Mitigation: Upholding ethical standards can protect organizations from legal repercussions and financial losses.\n- Common Ethical Decision-Making Frameworks 1.\n- Organizations can leverage this by establishing clear ethical guidelines that govern employee behavior and decision-making.\n- Case Studies: Successful Ethical Decision-Making Exploring successful case studies can illustrate the practical application of ethical decision-making frameworks."
+    },
+    {
+      "title": "Home | Human-AI Interaction Design @ Cornell",
+      "url": "https://designai.cis.cornell.edu",
+      "quality_score": 95,
+      "category": "University",
+      "summary": "Verified Claims in Document:\n- The DesignAI studio at Cornell is led by Qian Yang.\n- DesignAI focuses on human\u2011AI interaction research, studying real\u2011world contexts and prototyping interactive systems.\n- DesignAI aims to produce generalizable design knowledge for shaping human\u2011AI interaction.\n- DesignAI hosts events such as UIST 2025 Workshop in New Busan, Korea, and CHI 2023 Workshop in Hamburg, Germany.\n- DesignAI also organizes workshops like Everyday AI & Mental Health Thought Summit in New Ithaca, NY 2025.\n\nKey Sentences:\n- Our aim is not just to describe problems but to produce generalizable design knowledge \u2014 new ways of shaping human-AI interaction that the field can build on.\n- HAI Design Research HAI Design Tools HAI Design Courses HAI Design Events - Longitudinal Reserach of AI SystemsUIST 2025 Workshop New Busan, Korea - Everyday AI & Mental HealthThought Summit New Ithaca, NY 2025 - Design Tech & Policy SimultaneouslyCHI 2023 Workshop Hamburg, Germany - Responsible Language TechnologiesCHI'22 Panel New Orleans, LA - Bridging HCI and NLP WorkshopsEACL'21 & NAACL'22"
+    },
+    {
+      "title": "[2503.16472] Human-AI Interaction Design Standards",
+      "url": "https://arxiv.org/abs/2503.16472",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The paper \"Human-AI Interaction Design Standards\" was first submitted on 2 March 2025 (v1) and revised on 24 March 2025 (v2).\n- Human-AI interaction (HAII) design standards aim to provide clear principles, requirements, and guidelines for designing, developing, deploying, and using AI systems.\n- Key challenges to creating HCAI\u2011based interaction design standards include the absence of universal frameworks, the inherent complexity of HAII, and emerging ethical dilemmas.\n- The chapter compares HAII with traditional human\u2011computer interaction (HCI) and outlines guiding principles for HCAI\u2011based design.\n- International, regional, national, and industry standards related to HAII design are surveyed from an HCAI perspective.\n\nKey Sentences:\n- Computer Science > Human-Computer Interaction [Submitted on 2 Mar 2025 (v1), last revised 24 Mar 2025 (this version, v2)] Title:Human-AI Interaction Design Standards View PDFAbstract:The rapid development of artificial intelligence (AI) has significantly transformed human-computer interactions, making it essential to establish robust design standards to ensure effective, ethical, and human-centered AI (HCAI) solutions.\n- Submission history From: Wei Xu [view email][v1] Sun, 2 Mar 2025 18:50:54 UTC (439 KB) [v2] Mon, 24 Mar 2025 03:21:12 UTC (449 KB) References & Citations Loading..."
+    },
+    {
+      "title": "Paper page - From Features to Actions: Explainability in Traditional and Agentic AI Systems",
+      "url": "https://huggingface.co/papers/2602.06841",
+      "quality_score": 90,
+      "category": "Major Tech Company",
+      "summary": "Verified Claims in Document:\n- Attribution\u2011based explanation methods achieve a Spearman rank correlation of 0.86 for stable feature rankings in static (non\u2011agentic) settings.\n- The authors introduce a \"Minimal Explanation Packet (MEP)\" framework for structured, verifiable agent auditing.\n- Experiments were conducted on the TAU\u2011bench Airline and AssistantBench benchmarks to compare static attribution and trace\u2011based diagnostics.\n- Traditional feature\u2011attribution methods such as SHAP and LIME are deemed insufficient for diagnosing failures in tool\u2011using LLM agents.\n\nKey Sentences:\n- Our results show that while attribution methods achieve stable feature rankings in static settings (Spearman \u03c1= 0.86), they cannot be applied reliably to diagnose execution-level failures in agentic trajectories.\n- In contrast, trace-grounded rubric evaluation for agentic settings consistently localizes behaviour breakdowns and reveals that state tracking inconsistency is 2.7times more prevalent in failed runs and reduces success probability by 49\\%.\n- Through experiments on TAU-bench Airline and AssistantBench, we demonstrate that trajectory-level, trace-grounded rubric analysis reliably localizes execution failures such as state inconsistency and incorrect tool selection\u2014where attribution methods cannot.\n- The following papers were recommended by the Semantic Scholar API - Interpreting Agentic Systems: Beyond Model Explanations to System-Level Accountability (2026) - AgentRx: Diagnosing AI Agent Failures from Execution Trajectories (2026) - Position: Explaining Behavioral Shifts in Large Language Models Requires a Comparative Approach (2026) - Agentic Confidence Calibration (2026) - AI Agent Systems: Architectures, Applications, and Evaluation (2026) - AI Agents Need Memory Control Over More Context (2026) - Current Agents Fail to Leverage World Model as Tool for Foresight (2026) Please give a thumbs up to this comment if you found it helpful!\n- If you want recommendations for any Paper on Hugging Face checkout this Space You can directly ask Librarian Bot for paper recommendations by tagging it in a comment: @librarian-bot recommend Get this paper in your agent: hf papers read 2602.06841 Don't have the latest CLI?"
+    },
+    {
+      "title": "What Are Explainable AI Agents? Quick Guide",
+      "url": "https://www.loginradius.com/blog/engineering/what-are-explainable-ai-agents",
+      "quality_score": 50,
+      "category": "General Web",
+      "summary": "No verified claims found.\n\nKey Sentences:\n- An explainable AI agent is an autonomous system that can provide transparent, traceable reasoning for its decisions, actions, and delegated authority.\n- Without explainability, organizations cannot determine how a decision was formed, which inputs influenced it, or under what authority an action was taken.\n- Agentic AI security frameworks must integrate explainability to ensure that every decision can be tied to identity, context, delegation scope, and policy evaluation.\n- If an agent\u2019s identity cannot be verified reliably, any explanation of its behavior becomes questionable.\n- It requires surfacing decision-relevant metadata in a way that humans and systems can interpret."
+    },
+    {
+      "title": "From Features to Actions: Explainability in Traditional and Agentic AI ...",
+      "url": "https://arxiv.org/abs/2602.06841",
+      "quality_score": 95,
+      "category": "Research Paper",
+      "summary": "Verified Claims in Document:\n- The study \"From Features to Actions: Explainability in Traditional and Agentic AI Systems\" was first submitted on 6 February 2026 (v1) and last revised on 31 May 2026 (v4).\n- Attribution\u2011based explanation methods achieve a Spearman rank correlation of 0.86 for stable feature rankings in static (non\u2011agentic) settings.\n- Attribution methods cannot be reliably applied to diagnose execution\u2011level failures in agentic trajectories.\n- Trace\u2011grounded rubric evaluation consistently localizes behaviour breakdowns in agentic settings.\n- State\u2011tracking inconsistency reduces the success probability of agentic runs by 49%.\n\nKey Sentences:\n- Computer Science > Artificial Intelligence [Submitted on 6 Feb 2026 (v1), last revised 31 May 2026 (this version, v4)] Title:From Features to Actions: Explainability in Traditional and Agentic AI Systems View PDF HTML (experimental)Abstract:Over the last decade, Explainable AI has primarily focused on interpreting individual model predictions, producing post-hoc explanations that relate inputs to outputs under a fixed decision structure.\n- Our results show that while attribution methods achieve stable feature rankings in static settings (Spearman \\r{ho} = 0.86), they cannot be applied reliably to diagnose execution-level failures in agentic trajectories.\n- In contrast, trace-grounded rubric evaluation for agentic settings consistently localizes behaviour breakdowns and reveals that state tracking inconsistency is 2.7x more prevalent in failed runs and reduces success probability by 49%.\n- Code: this https URL Project page: this https URL Submission history From: Ahmed Radwan [view email][v1] Fri, 6 Feb 2026 16:34:29 UTC (1,246 KB) [v2] Mon, 9 Feb 2026 17:37:05 UTC (1,246 KB) [v3] Fri, 6 Mar 2026 14:33:36 UTC (1,158 KB) [v4] Sun, 31 May 2026 17:09:07 UTC (1,166 KB) References & Citations Loading..."
+    }
+  ],
+  "words_compressed": 5469,
+  "original_words": 35411,
+  "compression_ratio": 84.5556465505069
+}

@@ -1,0 +1,509 @@
+{
+  "sources": [
+    {
+      "title": "Content delivery network - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+      "snippet": "# Content delivery network. A **content delivery network** (**CDN**) or **content distribution network** is a geographically distributed network of proxy servers and corresponding data centers. CDNs provide high availability \"Availability (system)\") and performance (\"speed\") through geographical distribution relative to end users, and arose in the late 1990s to alleviate the performance bottlenecks of the Internet as it was becoming a critical medium. Content owners such as media companies and e-commerce vendors pay CDN operators to deliver their content to their end users. In turn, a CDN pays Internet service providers (ISPs), carriers, and network operators for hosting its servers in their data centers. CDN is an umbrella term spanning different types of content delivery services: video streaming, software downloads, web and mobile content acceleration, licensed/managed CDN, transparent caching, and services to measure CDN performance, load balancing \"Load balancing (computing)\"), Multi CDN switching and analytics and cloud intelligence."
+    },
+    {
+      "title": "What is a CDN? - Content Delivery Network Explained - AWS",
+      "url": "https://aws.amazon.com/what-is/cdn",
+      "snippet": "# What is a CDN (Content Delivery Network)? A content delivery network (CDN) is a network of interconnected servers that speeds up webpage loading for data-heavy applications. CDN can stand for content delivery network or content distribution network. When a user visits a website, data from that website's server has to travel across the internet to reach the user's computer. If the user is located far from that server, it will take a long time to load a large file, such as a video or website image. The primary purpose of a content delivery network (CDN) is to reduce latency, or reduce the delay in communication created by a network's design. A CDN improves efficiency by introducing intermediary servers between the client and the website server. They decrease web traffic to the web server, reduce bandwidth consumption, and improve the user experience of your applications. A content delivery network (CDN) can deliver two types of content: static content and dynamic content."
+    },
+    {
+      "title": "What is a Content Delivery Network (CDN)? - Akamai",
+      "url": "https://www.akamai.com/glossary/what-is-a-cdn",
+      "snippet": "By responding to a request for web content with a cached version in closer physical and network proximity to the end user \u2014 instead of from the server where the content originates \u2014 a CDN offloads traffic from content servers and improves the web experience. A content delivery network (CDN) is a globally distributed network of servers that delivers web content, such as HTML, JavaScript, images, and video, from locations closer to end users to reduce latency and improve performance. While CDNs and cloud computing were developed to address performance and scalability created by the demand for web content and applications, these technologies have fundamentally different focuses.A CDN focuses on accelerating content delivery by caching and distributing web content closer to users, while cloud computing provides on-demand computing resources such as servers, storage, databases, and applications over the internet. A CDN host is a service provider that operates and manages a content delivery network to deliver web content quickly, reliably, and securely."
+    },
+    {
+      "title": "What is a CDN? | Learning Center - Cloudflare",
+      "url": "https://www.cloudflare.com/learning/cdn/what-is-a-cdn",
+      "snippet": "# What is a content delivery network (CDN)? Explore how a CDN delivers fast, efficient, and secure delivery of content to websites and Internet services. What is a CDN data center? ## What is a CDN? A content delivery network (CDN) is a geographically distributed group of servers that caches content close to end users. While a CDN does not host content and can\u2019t replace the need for proper web hosting, it does help cache content at the network edge, which improves website performance. Many websites struggle to have their performance needs met by traditional hosting services, which is why they opt for CDNs. By utilizing caching to reduce hosting bandwidth, helping to prevent interruptions in service, and improving security, CDNs are a popular choice to relieve some of the major pain points that come with traditional web hosting. ## What are the benefits of using a CDN? Through caching and other optimizations, CDNs are able to reduce the amount of data an origin server must provide, thus reducing hosting costs for website owners."
+    },
+    {
+      "title": "What is a CDN? How does a CDN Work? | Imperva",
+      "url": "https://www.imperva.com/learn/performance/what-is-cdn-how-it-works",
+      "snippet": "Content delivery networks (CDN) are the transparent backbone of the Internet in charge of content delivery. No matter what you do, or what type of content you consume, chances are that you\u2019ll find CDNs behind every character of text, every image pixel and every movie frame that gets delivered to your PC and mobile browser. Known as latency, it\u2019s the annoying delay that occurs from the moment you request to load a web page to the moment its content actually appears onscreen. Imperva CDN Guide: What is a CDN. In all cases however, the delay duration is impacted by the physical distance between you and that website\u2019s hosting server. To minimize the distance between the visitors and your website\u2019s server, a CDN stores a cached version of its content in multiple geographical locations (a.k.a., points of presence, or PoPs). Each PoP contains a number of caching servers responsible for content delivery to visitors within its proximity. Imperva CDN Guide: Caching servers."
+    },
+    {
+      "title": "calculate-aspect-ratio CDN by jsDelivr - A CDN for npm and GitHub",
+      "url": "https://www.jsdelivr.com/package/npm/calculate-aspect-ratio",
+      "snippet": "# calculate-aspect-ratio. calculate-aspect-ratio JS library homepage. calculate-aspect-ratio JS library on GitHub. calculate-aspect-ratio JS library on npm. Download calculate-aspect-ratio JS library. A simple utility function, and command line utility, for calculating an aspect ratio based on width and height."
+    },
+    {
+      "title": "@twind/aspect-ratio CDN by jsDelivr - A free, fast, and reliable Open ...",
+      "url": "https://cdn.jsdelivr.net/npm/@twind/aspect-ratio",
+      "snippet": "twind/aspect-ratio CDN by jsDelivr - A free, fast, and reliable Open Source CDN for npm and GitHub."
+    },
+    {
+      "title": "Image CDN | Dynamic image resizing | imageOpt",
+      "url": "https://imageopt.com/faq",
+      "snippet": "An imageSet. Has one URL. Has multiple images of different aspect ratios. Each image has a preference to specify which part to retain while cropping."
+    },
+    {
+      "title": "Aspect ratio (image)",
+      "url": "https://en.wikipedia.org/wiki/Aspect_ratio_(image)",
+      "snippet": "# Aspect ratio (image). The **aspect ratio** of an image is the ratio of its width to its height. Common aspect ratios are 1.85:1 and 2.39:1 in cinematography, 4:3 (originally) and 16:9 in television, and 3:2 in still photography. Other common display aspect ratios include 5:4 and 16:10. The 1:1 aspect ratio is used for square images, often seen on social media platforms like Instagram, and 21:9 is an \"ultrawide\" aspect ratio popular for gaming and desktop monitors. The common film aspect ratios used in theaters are 1.85:1 and 2.39:1. Two common videographic aspect ratios are 4:3 (1.3:1), the universal video format of the 20th century, and 16:9 (1.7:1), universal for high-definition television and European digital television. In still camera photography, the most common aspect ratios are 4:3, 3:2 (1.5:1), and more recently found in consumer cameras, 16:9. Other aspect ratios, such as 5:3, 5:4, and 1:1 (square format), are used in photography as well, particularly in medium format and large format."
+    },
+    {
+      "title": "Aspect ratio - Glossary - MDN Web Docs - Mozilla",
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Aspect_ratio",
+      "snippet": "# Aspect ratio. An **aspect ratio** is the proportional relationship between an element or viewport's width and height. Having an aspect ratio, whether it's an inherent aspect ratio like with images and videos or if it's extrinsically set, maintains the intended proportions of an element. You can also query an element or viewport's aspect, which is useful in developing flexible components and layouts. In CSS, the `<ratio>` data type is written as `width / height` (e.g., `1 / 1` for a square, `16 / 9` for widescreen) or a single number, in which case the number represents the width and the height is `1`. In SVG, the aspect ratio is defined by the a four-value `viewBox` attribute. The first two values the smallest X and Y origin coordinates the SVG can have, and the second two values are the width and height which set the aspect ratio of the SVG. You can also use JavaScript to set an element's aspect ratio."
+    },
+    {
+      "title": "@tailwindcss/aspect-ratio CDN by jsDelivr - A CDN for npm and ...",
+      "url": "https://www.jsdelivr.com/package/npm/@tailwindcss/aspect-ratio",
+      "snippet": "A free, fast, and reliable CDN for @tailwindcss/aspect-ratio. A plugin that provides a composable API for giving elements a fixed aspect ratio."
+    },
+    {
+      "title": "HTTP/2 - What Does It Mean for a CDN? - KeyCDN",
+      "url": "https://www.keycdn.com/blog/http2-cdn",
+      "snippet": "KeyCDN announced support for SPDY in 2014, which was a big improvement in terms of speed, but Google's update to drop SPDY heralds the start of the next big protocol change. One of the latest protocols is HTTP/2, which aims to address the shortcomings of its predecessor, HTTP/1.1. This new protocol is intended to enable faster and more efficient data transfer between web servers and browsers. HTTP/2 ((Hypertext Transfer Protocol version 2)), originally named HTTP 2.0, is the successor to HTTP/1.1, the protocol that has been in use since 1999. It is a major revision of the HTTP protocol that is used by web browsers and web servers to communicate and transfer data over the internet. HTTP/2 was first introduced in 2015 and is designed to address some of the shortcomings of HTTP/1.1, such as slow page load times and inefficient use of network resources."
+    },
+    {
+      "title": "aspect-ratio - Layout - Tailwind CSS",
+      "url": "https://tailwindcss.com/docs/aspect-ratio",
+      "snippet": "# aspect-ratio. Utilities for controlling the aspect ratio of an element. | `aspect-square` | `aspect-ratio: 1 / 1;` |. | `aspect-auto` | `aspect-ratio: auto;` |. ## [Examples](#examples). ### [Basic example](#basic-example). Use `aspect-` utilities like `aspect-3/2` to give an element a specific aspect ratio:. Resize the example to see the expected behavior. ### [Using a video aspect ratio](#using-a-video-aspect-ratio). Use the `aspect-video` utility to give a video element a 16 / 9 aspect ratio:. Resize the example to see the expected behavior. Use the`aspect-[]` syntax to set the aspect ratio based on a completely custom value:. <img class=\"aspect-(--my-aspect-ratio) ...\" src=\"/img/villas.jpg\" />< img  class = \"aspect-(--my-aspect-ratio) ...\"  src =\"/img/villas.jpg\" />. Prefix an`aspect-ratio` utility with a breakpoint variant like `md:` to only apply the utility at medium screen sizes and above:. Use the `--aspect-*` theme variables to customize the aspect ratio utilities in your project:. Now the`aspect-retro` utility can be used in your markup:. + [Using a video aspect ratio](#using-a-video-aspect-ratio)."
+    },
+    {
+      "title": "CDN/PXL Cropping - Terminalfour Knowledge Base",
+      "url": "https://docs.terminalfour.com/documentation/developer-resources/cdn-pxl/cropping",
+      "snippet": "CDN is set up following the configuration steps \u00b7 top - crop from the top if cropping vertically or crop from the left if cropping horizontally"
+    },
+    {
+      "title": "[css-sizing-3] compressible elements with aspect ratio #6341 - GitHub",
+      "url": "https://github.com/w3c/csswg-drafts/issues/6341",
+      "snippet": "The CSS Working Group just discussed [css-sizing-3] compressible elements with aspect ratio. The full IRC log of that discussion."
+    },
+    {
+      "title": "Displays images with incorrect aspect ratio \u00a0|\u00a0 Lighthouse \u00a0|\u00a0 Chrome for Developers",
+      "url": "https://developer.chrome.com/docs/lighthouse/best-practices/image-aspect-ratio",
+      "snippet": "If a rendered image has an aspect ratio) that's significantly different to the aspect ratio in its source file (the *natural* aspect ratio), the rendered image may look distorted, possibly creating an unpleasant user experience. ## How the Lighthouse image aspect ratio audit fails. Lighthouse audit shows images displayed with incorrect aspect ratio. * An image is set with explicit width and height values that differ from the source image's dimensions. * An image is set to a width and height as a percentage of a variably-sized container. ## Ensure images display with the correct aspect ratio. Check out Use image CDNs to optimize images for an overview and How to install the Thumbor image CDN for a hands-on codelab. ### Check the CSS that affects the image's aspect ratio. Finally, check out the Serve images with correct dimensions post to learn how to serve images that are the right size for each user's device. * Source code for **Displays images with incorrect aspect ratio** audit."
+    },
+    {
+      "title": "How do I make the image sizes a custom aspect ratio?",
+      "url": "https://community.shopify.com/t/how-do-i-make-the-image-sizes-a-custom-aspect-ratio/383373",
+      "snippet": "Value: 1.25 represents the aspect ratio of 5:4, where 5 is the width and 4 is the height. You can adjust the value to another ratio as needed,"
+    },
+    {
+      "title": "Resize images using CDN",
+      "url": "https://docs.developers.optimizely.com/digital-experience-platform/docs/image-resizing-using-cdn",
+      "snippet": "# Resize images using CDN. Optimize images on-the-fly in Optimizely DXP using CDN for dynamic resizing and efficient delivery. The CDN\u2019s image resizing feature for CMS 12 lets you optimize and transform images on the fly by appending parameters to the image's URL. You can resize, crop, rotate, adjust quality, and apply filters to images without having to store multiple versions of the same image on your server. ## Use Cloudflare's image resizing feature and the URL format. To use Cloudflare's image resizing feature, you need to append parameters to the image URL using the following:. The following example shows a URL with `<OPTIONS>` set to `width=80,quality=75` and a `<SOURCE-IMAGE>` of `uploads/avatar1.jpg`:. `<img src=\"/cdn-cgi/image/width=80,quality=75/uploads/avatar1.jpg\" />`. Resizing causes the original image to be fetched from the origin server and cached, following the usual rules of HTTP caching, Cache-Control header, and so on. You can leverage .NET and image resizing to responsively render images based on the user\u2019s viewport, commonly referred to as responsive images."
+    },
+    {
+      "title": "High-Protection CDN vs. Regular CDN: What's the Difference? A 5 ...",
+      "url": "https://www.cdn07.com/en/gaofang-cdn-putong-cdn-qubie-5weidu",
+      "snippet": "A 5-Aspect Comparison to Choose Right and Avoid Pitfalls. Website knocked out by a DDoS? Bought a CDN but it didn't help? Don't panic! You"
+    },
+    {
+      "title": "Bootstrap 5 Aspect ratios - GeeksforGeeks",
+      "url": "https://www.geeksforgeeks.org/bootstrap/bootstrap-5-aspect-ratios",
+      "snippet": "Bootstrap 5 Aspect ratios simply refer to the proportionality between an element's height and width. The aspect ratios are responsible and useful while"
+    },
+    {
+      "title": "TACHYONS - Layout | Aspect Ratio 5x8",
+      "url": "https://tachyons.io/components/layout/aspect-ratio-5x8/index.html",
+      "snippet": "Feature Full Bleed Background Headline Title Text Large Title Text Left Title Top Border Left Title Photo Essay Single Column Large Title Title Highlight Header Cover Title Text Image Title Text. Aspect Ratio 16x9 Aspect Ratio 1x1 Aspect Ratio 3x4 Aspect Ratio 4x3 Aspect Ratio 4x6 Aspect Ratio 5x7 Aspect Ratio 5x8 Aspect Ratio 6x4 Aspect Ratio 7x5 Aspect Ratio 8x5 Aspect Ratio 9x16 Centered Container Five Column Collapse Alternate Five Column Collapse Asymmetrical Five Column Collapse Mixed Five Column Collapse One Five Column Fixed Table Layout Grid Mixed Rows Fixed Table Layout Grid Flag Object Bottom Flag Object Collapse Flag Object Top Flag Object Four Column Collapse Two Collapse One Four Column Collapse Two Four Column Full Bleed 16x9 Full Bleed 4x6 Full Bleed 5x7 Full Bleed 5x8 Full Bleed 6x4 Full Bleed 7x5 Full Bleed 8x5 Full Bleed 9x16 Full Bleed Square Full Screen Centered Title Horizontal Aspect Ratios Three Column Collapse One Three Column Two Column Collapse One Two Column."
+    },
+    {
+      "title": "Front End Center \u2014 Image CDNs to the Rescue - YouTube",
+      "url": "https://www.youtube.com/watch?v=_lQvw2vSDbs",
+      "snippet": "... CDN can simplify your markup, enable pixel-perfection regardless of ... How to optimize images for your ecommerce website (6 tips)."
+    },
+    {
+      "title": "Registering custom aspect ratios in WordPress 6.6 \u2013 WordPress Developer Blog",
+      "url": "https://developer.wordpress.org/news/2024/08/registering-custom-aspect-ratios-in-wordpress-6-6",
+      "snippet": "Registering custom aspect ratios in WordPress 6.6. With all the major theming features that landed in WordPress 6.6, it\u2019s easy to overlook some of the smaller quality-of-life enhancements. One of those is custom aspect ratio support via `theme.json`. Before 6.6, you had to rely on the WordPress-defined aspect ratios or work around those design limitations with custom image sizes (which is more appropriately used for defining image resolutions). It\u2019s the ratio between the width and height of an image or whatever element it is applied to. For example, `1:1` is square, and `3:4` is a modern portrait ratio. * **`aspectRatio`:** This Boolean value shows the controls for aspect ratios in the UI and defaults to `true`. Defining custom aspect ratio presets via `settings.dimensions.aspectRatios` will add them to the UI dropdown for users and make them usable in your theme\u2019s patterns and templates. Here\u2019s what the `2:1` aspect ratio looks like when you apply it to the Post Featured Image block:."
+    },
+    {
+      "title": "7 reasons to use CDN for images - Uploadcare",
+      "url": "https://uploadcare.com/blog/cdn-for-images",
+      "snippet": "7 reasons to use CDN for images \u00b7 To speed up load time \u00b7 To get higher positions in search results \u00b7 To Increase conversions \u00b7 To keep calm and"
+    },
+    {
+      "title": "Use Aspect Ratio | Themeco Docs",
+      "url": "https://theme.co/docs/use-aspect-ratio",
+      "snippet": "In this article, we're going to discuss how to use the Aspect Ratio Control. This new control added in Cornerstone 7.7.0+ allows you to control the size of an"
+    },
+    {
+      "title": "Discover the Parkray Aspect 8 \u2013 where eco-friendly warmth meets ...",
+      "url": "https://www.instagram.com/reel/DOQGSv2jnH2",
+      "snippet": "Discover the Parkray Aspect 8 \u2013 where eco-friendly warmth meets sleek design:\u2060 ... I give you the Canadian made, Pacific Energy wood heater."
+    },
+    {
+      "title": "csstools/postcss-media-queries-aspect-ratio-number-values CDN files",
+      "url": "https://cdn.jsdelivr.net/npm/@csstools/postcss-media-queries-aspect-ratio-number-values@3.0.5",
+      "snippet": "csstools/postcss-media-queries-aspect-ratio-number-values CDN by jsDelivr - A free, fast, and reliable Open Source CDN for npm and GitHub."
+    },
+    {
+      "title": "Aspect Ratios Explained | Media & Technology Support Services",
+      "url": "https://mtss.tcnj.edu/other-services/teaching-with-technology/mtss-technology-terms/aspect-ratios-explained",
+      "snippet": "The aspect ratio tells you how wide the screen is relative to its height. The three most common screen aspect ratios are 4\u00d73, 16\u00d79, and 16\u00d710."
+    },
+    {
+      "title": "The Surprisingly Chaotic History of Aspect Ratios",
+      "url": "https://www.youtube.com/watch?v=xBwbchatq_o",
+      "snippet": "The Surprisingly Chaotic History of Aspect Ratios\nJohn Schoolmeesters\n4400 subscribers\n3482 likes\n54117 views\n14 Jan 2025\nGraded with Dehancer\nFor 10% off use code JOHN10% https://www.dehancer.com/store/video/...\n\nAspect ratios have a much more interesting history than I ever gave them credit for! This deep dive into their history reignited my love for researching film history so I will probably be making a few more video like this. Thanks for watching and let me know if you know any fun facts about aspect ratios down in the comments below.\n\nShot on the Kinefinity Mavo Mark 2 S35\n\n00:00 - intro\n01:12 - what is an aspect ratio\n02:18 - early cinema\n03:29 - introduction of sound\n05:14 - start of the wide screen wars\n06:37 - introducing the anamorphic lens\n08:37 - VistaVision\n10:16 - Todd-AO and 70mm\n13:11 - IMAX\n14:57 - HDTV\n16:34 - Vertical\n17:03 - Outro\n\nGet In Touch\njlschoolmeesters@gmail.com\n\nSources Used During Research\n\nhttps://www.widescreenmuseum.com/wide...\nhttps://arcticbutterfly24.wordpress.c...\nhttps://cdn.knightlab.com/libs/timeli...\nhttps://www.scientificamerican.com/ar...\nhttps://www.studiobinder.com/blog/wha...\nhttps://www.filmeditingpro.com/a-hist...\n\n#aspectratio #filmmaking #kinefinity #history #filmhistory\n309 comments\n"
+    },
+    {
+      "title": "Secure CDN - Link11",
+      "url": "https://www.link11.com/en/solutions/application-performance/secure-cdn",
+      "snippet": "# Secure CDN. Make your streaming & VoD reliably available and faster for your users while cutting bandwidth costs by offloading delivery to the CDN. With Secure CDN, your content is always close to your users, ensuring consistent availability and performance. That\u2019s why we guarantee 100% CDN uptime and optimized performance, so you can deliver exactly what your users need, every day, at any time. Our CDN nodes are strategically placed worldwide to ensure your content is always available and close to your users. Link11\u2019s Secure CDN defends against attacks with advanced Layer 3 and 4 DDoS protection on all nodes. Our Secure CDN minimizes latency, accelerates delivery and boosts conversion rates with faster load times. By offloading content delivery to our CDN, you reduce bandwidth costs and ease the load on your origin server, improving both efficiency and cost-effectiveness. The CDN nodes are protected by Link11 DDoS protection, CDN can be easily integrated in the Link11 security products to offer further protection. ## Link11 Secure CDN."
+    },
+    {
+      "title": "Plot of CDN vs. Resw for the three different aspect ratio cylinders and...",
+      "url": "https://www.researchgate.net/figure/Plot-of-CDN-vs-Resw-for-the-three-different-aspect-ratio-cylinders-and-range-of-yaw_fig6_351095940",
+      "snippet": "This paper addresses the challenges of pressure-based sensing using axisymmetric probes whose axes are at small angles to the mean flow."
+    },
+    {
+      "title": "Aspect Ratio in Chat GPT does not work - #11 by Daller",
+      "url": "https://community.openai.com/t/aspect-ratio-in-chat-gpt-does-not-work/665501/11",
+      "snippet": "I am trying to create image that have an aspect ratio of 2:3, taller, vertical but no matter which prompts I use, chatGPT always has colored"
+    },
+    {
+      "title": "Amazon.com: Fractal Design Aspect 12 Black 120 mm 1200 RPM Computer Fan : Electronics",
+      "url": "https://www.amazon.com/Fractal-Design-Aspect-Black-Computer/dp/B08KW4GZX5",
+      "snippet": "$24.99$24.99 \u00a0 FREE Shipping on orders over $35.00 shipped by Amazon. * Fractal Design Aspect 12 Black 120 mm 1200 RPM Computer Fan. * The video showcases the product in use.The video guides you through product setup.The video compares multiple products.The video shows the product being unpacked. Fractal Design Aspect FanFractal Design. Customer Review: Fractal Design Aspect Fan. Visit the Fractal Design Store. # Fractal Design Aspect 12 Black 120 mm 1200 RPM Computer Fan. 4.6  *4.6 out of 5 stars*). Get $10 off instantly: Pay $14.99 $24.99 upon approval for the Amazon Store Card. Get **Fast, Free Shipping** with Amazon Prime. ##### Return this item for free. Learn more about free returns. How to return the item?). 1. Go to your orders and start the return. # About this item. This item:  Fractal Design Aspect 12 Black 120 mm 1200 RPM Computer Fan. Get it as soon as **Sunday, Jun 14**. To see our price, add these items to your cart. ### Fractal Design Aspect."
+    },
+    {
+      "title": "Sightly and efficient: the Fractal Design Aspect 12 RGB PWM test - HWCooling.net",
+      "url": "https://www.hwcooling.net/en/sigthly-and-efficient-the-fractal-design-aspect-12-rgb-pwm-test",
+      "snippet": "An old-school rotor with one small aerodynamic tweak, the shortcomings of the Dynamic series of fans removed, and the addition of ARGB LED lighting. Overall, though, Fractal Design\u2019s Aspects are functionally among the most feature-rich of what\u2019s available in the current lineup of LED fans. The variants without LEDs are closer to the Dynamic X2 and the illuminated ones to the Prisma fans. The latter is cheaper, but the low price has resulted in a rather serious shortcoming that you won\u2019t find on Fractal Design\u2019s Aspects. The reason is that PC fan manufacturers have already figured out that the pronounced curvature of the leading edges works more effectively with the air \u2013 aerodynamically maximizing movement in the axial direction. This is no marketing ploy, and the beneficial effects of this feature can be seen in the improved performance compared to fans that have a similar rotor shape except for this detail."
+    },
+    {
+      "title": "Fractal Design Aspect 12 RGB (Non-PWM) White Fans Review - EnosTech.com",
+      "url": "https://www.enostech.com/fractal-design-aspect-12-rgb-non-pwm-white-fans-review",
+      "snippet": "# Fractal Design Aspect 12 RGB (Non-PWM) White Fans Review. Fractal Design has released their new series of fans named Aspect**.** Aspect series fans bring a new design element and some key changes like aerodynamic stator struts, trip wire technology, and rifle bearings. These fans are available in 120mm and 140mm variants which are further categorized in black and RGB fans as well as white and black colors. We will be taking a look at Aspect 12 White RGB fans in this content. Specs 3 White Fans Review 1\")Specs 3 White Fans Review 1\"). Specs 3 White Fans Review 1\"). The Aspect 12 RGB White fan has a white color ring design frame. Aspect Trip Wire Technology White Frame RGB 1 scaled 1 White Fans Review 6\")Aspect Trip Wire Technology White Frame RGB 1 scaled 1 White Fans Review 6\"). Aspect Trip Wire Technology White Frame RGB 1 scaled 1 White Fans Review 6\")."
+    },
+    {
+      "title": "Fractal Design Aspect 12 RGB PWM Cooling Fan White - Best Buy",
+      "url": "https://www.bestbuy.com/product/fractal-design-aspect-12-rgb-pwm-cooling-fan-white/J36XJSZQQ4/sku/12367162/reviews",
+      "snippet": "Shop Fractal Design Aspect 12 RGB PWM Cooling Fan White products at Best Buy. Find low everyday prices and buy online for delivery or in-store pick-up."
+    },
+    {
+      "title": "Fractal Aspect 12 RGB Daisy Chain Limit in Pop Air : r/FractalDesign",
+      "url": "https://www.reddit.com/r/FractalDesign/comments/1ar4l23/fractal_aspect_12_rgb_daisy_chain_limit_in_pop_air",
+      "snippet": "# Fractal Aspect 12 RGB Daisy Chain Limit in Pop Air : r/FractalDesign. Skip to main contentFractal Aspect 12 RGB Daisy Chain Limit in Pop Air : r/FractalDesign. # Fractal Aspect 12 RGB Daisy Chain Limit in Pop Air. I'm planning on building a PC with 6 Fractal aspect fans and I'd like to use the ARGB controller that is already integrated into the case for it, so can I daisy chain all 6 fans together and plug it into the stock ARGB controller or would that exceed the voltage limit? Aspect 12 RGB (PWM) use a maximum of **0.3A on 5V** for the ARGB LED per fan, and **0.37A on 12V** for the fan motor. That lets you run up to 5 of the Aspect 12 RGB in a chain per motherboard fan header. If it's the 3-pin non-PWM version of Aspect 12 RGB, the fan motor uses a maximum of 0.16A and you can run 12 of them on a single 2.0A system fan header."
+    },
+    {
+      "title": "Netlify Image CDN | Netlify Docs",
+      "url": "https://docs.netlify.com/build/image-cdn/overview",
+      "snippet": "# Netlify Image CDN. With Netlify Image CDN, you can transform images on demand without impacting build times. Optimizing the size and format of your images improves both the runtime performance and reliability of your site. To transform an image, make a request to `/.netlify/images` with query parameters that specify the source asset and the desired transformations. Many frameworks on Netlify use Netlify Image CDN to power image optimization and transformation. You can use Netlify Image CDN directly as described below or review our framework support details and benefit from Netlify Image CDN through your framework\u2019s built-in image handling. Use query parameters on your requests to `/.netlify/images` to specify the following transformation options:. You must specify a source asset with the `url` parameter as described below. You must specify a source image with the `url` parameter. You can use either a relative or a remote path to your source image."
+    },
+    {
+      "title": "Aspect 14 \u2014 Fractal Design",
+      "url": "https://www.fractal-design.com/products/fans/aspect/aspect-14",
+      "snippet": "Start / Products / Fans / Aspect / Aspect 14. # Aspect 14. Building on the core functionality of market favorites like Dynamic and Prisma, the Aspect series brings an exciting new aesthetic to the Fractal range of fans. Notable features include aerodynamic stator struts for lower turbulence, Trip Wire technology for enhanced blade efficiency, rifle bearings and built-in chaining support to simplify cable management. ## The aesthetic Aspect. The aerodynamic stator struts decrease turbulence and noise caused by flowing air. The Aspect frame offers aesthetics without compromising on performance. ## Rifle bearings. More efficient than standard sleeve bearings. ### Minimalistic nozzle frame The Aspect frame offers aesthetics without compromising with performance. ### Trip Wire Technology Introducing a micro-turbulent layer for enhanced blade efficiency. Introducing a micro-turbulent layer for enhanced blade efficiency. ### Chain feature Simplify cable management by using the Aspect chain feature for multiple units. Simplify cable management by using the Aspect chain feature for multiple units."
+    },
+    {
+      "title": "Fractal Design Aspect 14 PWM Black 140 mm Wide 500-1700 RPM ...",
+      "url": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08KW9TBNH",
+      "snippet": "Product Dimensions: 0.98\"W x 5.51\"H. Brand: Fractal Design. Power Connector Type: 4-Pin. Voltage: 12 Volts. Wattage: 2.16 watts. Cooling Method: Air."
+    },
+    {
+      "title": "Fractal Design Aspect 14 RGB 140 mm PWM Wide 500-1700 RPM ...",
+      "url": "https://www.amazon.com/Fractal-Design-Aspect-500-1700-Computer/dp/B08KW5PRRS",
+      "snippet": "Notable features include aerodynamic stator struts for lower turbulence, Trip Wire technology for enhanced blade efficiency, rifle bearings and built-in"
+    },
+    {
+      "title": "Fractal Design Aspect 14 RGB PWM Cooling Fan White - Best Buy",
+      "url": "https://www.bestbuy.com/product/name/J36XJSZQHZ/sku/11003603/reviews",
+      "snippet": "Shop Fractal Design Aspect 14 RGB PWM Cooling Fan White products at Best Buy. Find low everyday prices and buy online for delivery or in-store pick-up."
+    },
+    {
+      "title": "Fractal Design Aspect 14 RGB PWM 78 CFM 140 mm Fan",
+      "url": "https://ca.pcpartpicker.com/product/6zkWGX/fractal-design-aspect-14-rgb-pwm-78-cfm-140-mm-fan-fd-f-as1-1405",
+      "snippet": "Color: Black Quantity: Single RPM: 500 - 1700 RPM Airflow: 20 - 78 CFM Noise Level: 10 - 35.5 dB PWM: Yes LED: Addressable RGB Connector: 4-pin PWM + 3-"
+    },
+    {
+      "title": "CDN | 2025 | The Web Almanac by HTTP Archive",
+      "url": "https://almanac.httparchive.org/en/2025/cdn",
+      "snippet": "Our 2025 analysis reveals that CDNs have become the vanguard of web protocol evolution, with leading providers like Cloudflare achieving 69%"
+    },
+    {
+      "title": "16:9 Aspect Ratio | 16 by 9 Ratio | Aspect Ratio Calculator",
+      "url": "https://www.insaneimpact.com/blog/16-9-ratio",
+      "snippet": "A 16:9 ratio (pronounced \u201c16 9\u201d, \u201c16 to 9\u201d , or \u201c16 by 9\u201d and sometimes written as \u201c16\u00d79\u201d) is an aspect ratio, where for every 16 units of width, there are 9 corresponding units of height. An image has a 16:9 ratio if its width-to-height ratio is equal to 16/9, or 1.78. A 16:9 ratio can also be represented as 1.78:1. If the width divided by the height equals 1.778, then the aspect ratio is 16:9 (1.78:1). If you know the width of an object but not the height, then you can find the 16:9 height by dividing width by 1.778. If you know the height of your object but not the width, then you can find the 16:9 width by multiplying the height by 1.778. You want your video wall to be *close* to a 16:9 ratio and the 16:9 content will automatically stretch to fit the display."
+    },
+    {
+      "title": "16:9 aspect ratio - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/16:9_aspect_ratio",
+      "snippet": "# 16:9 aspect ratio. **16:9** or **sixteen-nine** is an aspect ratio \"Aspect ratio (image)\") with a width of 16 units and height of 9 units. Once seen as an exotic aspect ratio, since 1999, it has become the most common aspect ratio for televisions and computer monitors, and is also the standard aspect ratio for the UHD, 4K and 8K formats. The popular choices in 1980 were 4:3 (based on TV standard's ratio at the time), 15:9 (5:3) (the European \"flat\" 1.66:1 ratio), 1.85:1 (the American \"flat\" ratio) and 2.35:1 (the CinemaScope/Panavision) ratio for anamorphic widescreen. When overlapped with their center points aligned, he found that all of those aspect ratio rectangles fit within an outer rectangle with an aspect ratio of 1.77:1 and all of them also covered a smaller common inner rectangle with the same aspect ratio 1.78:1. While 16:9 (1.77:1) was initially selected as a compromise format, the subsequent popularity of HD broadcast has solidified 16:9 as perhaps the most common video aspect ratio in use."
+    },
+    {
+      "title": "postcss-aspect-ratio-mini - A CDN for npm and GitHub - jsDelivr",
+      "url": "https://www.jsdelivr.com/package/npm/postcss-aspect-ratio-mini",
+      "snippet": "A free, fast, and reliable CDN for postcss-aspect-ratio-mini. A PostCSS plugin to fix an element's dimensions to an aspect ratio."
+    },
+    {
+      "title": "16:9 Aspect Ratio for Video Streaming in 2026 - Ant Media Server",
+      "url": "https://antmedia.io/16-9-aspect-ratio-video-streaming",
+      "snippet": "Learn how the 16:9 aspect ratio affects bitrate ladders, ABR profiles, and WebRTC/HLS/RTMP delivery. Verified streaming guide for broadcasters and"
+    },
+    {
+      "title": "[PDF] 4:3 vs 16:9 Aspect Ratio Which Monitors Are Best? - Thomasnet",
+      "url": "https://cdn.thomasnet.com/ccp/30312164/53133.pdf",
+      "snippet": "The two most common aspect ratios are 4:3, also known as 1.33:1 or fullscreen, and 16:9, also known as 1.78:1 or widescreen. (Larger aspect ratio formats are"
+    },
+    {
+      "title": "How will 17:9 content look like on different aspect ratio displays?",
+      "url": "https://www.eoshd.com/comments/topic/87194-how-will-179-content-look-like-on-different-aspect-ratio-displays",
+      "snippet": "I'm not good at imagining how a video will be displayed on a screen. When watching a 17:9 video on 16:9, 16:10: and 21:9 screens,"
+    },
+    {
+      "title": "What are Aspect Ratios? | A Guide to Visual Content Proportions",
+      "url": "https://amplimart.com/blogs/blog/what-are-aspect-ratios",
+      "snippet": "Aspect ratios determine the proportional relationship between the width and height of images and videos. Common aspect ratios include 16:9, 4:3, 21:9, and 2.35"
+    },
+    {
+      "title": "Image Transformation | Swell Developer Center",
+      "url": "https://developers.swell.is/guides/image-transformation",
+      "snippet": "Swell's file CDN supports basic size transformations for image files by appending query parameters to the file URL."
+    },
+    {
+      "title": "CDN | 2022 | The Web Almanac by HTTP Archive",
+      "url": "https://almanac.httparchive.org/en/2022/cdn",
+      "snippet": "Hero image of Web Almanac characters extending a plug from a cloud into a web page. CDNs are playing an increasingly important role in delivering content to users around the globe\u2014even for smaller sites by facilitating the delivery of static and third-party content such as JavaScript libraries, Fonts and other content. Another key aspect of the CDNs that we will discuss in this chapter is the role CDNs play in adoption of new standards such as TLS and HTTP versions. We think that CDNs will continue play a vital role in the future not just for content delivery but for content security as well. We recommend that users look at CDNs from both a performance and a security viewpoint. The goal of a CDN is to provide high availability and performance for web content. Due to the explosion of web content such as videos and images, CDN has been a vital part of many websites to provide a smooth user experience."
+    },
+    {
+      "title": "CDN is presenting images of larger dimensions than the ones I ...",
+      "url": "https://support.bigcommerce.com/s/question/0D5TS00000FUHHc0AP/cdn-is-presenting-images-of-larger-dimensions-than-the-ones-i-upload-and-larger-than-they-will-ever-appear-onscreen-why-would-the-cdn-serve-an-image-at-1920-px-when-the-largest-it-would-ever-be-is-700-px?language=fr",
+      "snippet": "Why would the CDN serve an image at 1920 px when the largest it would ever be is 700 px? I am trying to improve my site's performance and found"
+    },
+    {
+      "title": "What is 20i's CDN?",
+      "url": "https://docs.20i.com/cdn/what-20is-cdn",
+      "snippet": "The 20iCDN is a powerful, free content distribution network (or content delivery network) that uses physical, highly optimised servers across the world to"
+    },
+    {
+      "title": "How DAM and CDN work together to facilitate scaled asset delivery",
+      "url": "https://www.woodwing.com/blog/how-dam-cdn-work-together-scaled-asset-delivery",
+      "snippet": "Manage and distribute digital assets for streamlined content. Explore our Integrations Marketplace and find the right apps and solutions to boost the interconnectivity and productivity of your IT environment. Quality management platform for regulated industries that simplifies compliance, knowledge sharing, and collaboration. Digital archiving and document management system that allows organizations to store, manage, and access their digital assets securely. # How DAM and CDN work together to facilitate scaled asset delivery. The somewhat inconvenient truth, however, is that many organizations still struggle with the fundamental challenge of\u00a0how to deliver large volumes of digital assets quickly and reliably without losing control over brand, rights, and governance. This is exactly where the combination of a Digital Asset Management (DAM) system and a Content Delivery Network (CDN) comes into play. A CDN (Content Delivery Network) is a system designed for fast, reliable content delivery at scale. For organizations looking to scale their digital delivery, the question is not whether to use a DAM or a CDN, but how well the two are designed to work together."
+    },
+    {
+      "title": "2:1 vs 21:9 A Deep Dive into Cinematic Aspect Ratios - YouTube",
+      "url": "https://www.youtube.com/watch?v=auRafPtnwZ8",
+      "snippet": "2:1 vs 21:9 A Deep Dive into Cinematic Aspect Ratios. 1.7K views \u00b7 9 months ago. #VideoAspectRatio ...more"
+    },
+    {
+      "title": "Do we have to design for 21:9 Aspect Ratio? : r/webdev - Reddit",
+      "url": "https://www.reddit.com/r/webdev/comments/11qqs09/do_we_have_to_design_for_219_aspect_ratio",
+      "snippet": "I discovered the Samsung Galaxy Fold which has a screen aspect ratio of 21:9. I was soooo close to targeting that aspect ratio and popping up a dialog that"
+    },
+    {
+      "title": "Ultrawide Movies: 21:9 vs 32:9 for Cinematic Viewing - KTC",
+      "url": "https://us.ktcplay.com/blogs/buying-guides/ultrawide-movies-aspect-ratio-guide",
+      "snippet": "A 21:9 ultrawide monitor transforms your desk into a private theater by matching the 2.39:1 aspect ratio used in most modern blockbusters,"
+    },
+    {
+      "title": "Digital Portion Control Scale, 22 lb SD2202 - CDN Measurement Tools",
+      "url": "https://cdnmeasurement.com/products/sd2202",
+      "snippet": "Portion control perfection \u2013 large profile scale with a removable stainless steel platform and advanced functionality."
+    },
+    {
+      "title": "Suppressor Information - Armor Specialties",
+      "url": "https://armorspecialties.com/suppressor-information",
+      "snippet": "suppressor will give you a lifetime of smiles. The aspect 22 will accommodate calibers from 17hmr to 5.7x28. but works best and is Full auto rated on 22LR only. #### Aspect 556K. suppressor will give you a lifetime of punishment proof performance. The Aspect\u00ae 556K will accommodate calibers from 17hmr to 5.7x28. but works best and is Full auto rated on .223/5.56. suppressor will give you a lifetime of range time happiness. The Aspect\u00ae 9 will accommodate calibers from 17hmr to 9mm. but works best and is Full auto rated on 9mm only. suppressor will give you a lifetime of performance. The Aspect\u00ae 30 will accommodate calibers from 17hmr to 300-win mag. and is Full Auto rated. An alternate core is available to accommodate 9MM and 350 Legend. #### This website uses cookies. We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data."
+    },
+    {
+      "title": "cltvo-set-aspect-ratio - A CDN for npm and GitHub - jsDelivr",
+      "url": "https://www.jsdelivr.com/package/npm/cltvo-set-aspect-ratio?tab=stats",
+      "snippet": "A free, fast, and reliable CDN for cltvo-set-aspect-ratio. jQuery plugin for declaratively setting the aspect ratio of a container."
+    },
+    {
+      "title": "Aspect Ratio - Glossary - ON24",
+      "url": "https://www.on24.com/glossary/aspect-ratio",
+      "snippet": "Overview. Visual precision: Aspect ratio defines the balance between an image's height and width for optimal clarity and framing."
+    },
+    {
+      "title": "CDN options for image resizing - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/493981/cdn-options-for-image-resizing",
+      "snippet": "### your communities. ### more stack exchange communities. Communities for your favorite technologies. Stack Overflow for Teams is now called **Stack Internal**. ##### Collectives\u2122 on Stack Overflow. I working on an application on Google App Engine. I was planning on using a CDN to delivered the resized images. I was wondering if there was CDN that provided an API for resizing images through HTTP call. I would like to tell the CDN to resize the image I am requesting from the URL. Or have a suggestion to get around the 1MB limit on Google App Engine (not a hack, but alternative method of code). Looks like I have found a service that provides what I am indeed looking for. Nirvanix provides an image resize API and even has a nice library for Google App Engine to use with their API. Thanks for contributing an answer to Stack Overflow! Find the answer to your question by asking. ##### Stack Overflow. ##### Stack Exchange Network."
+    },
+    {
+      "title": "Using image aspect ratios to avoiding janky page loading",
+      "url": "https://www.tempertemper.net/blog/using-image-aspect-ratios-to-avoiding-janky-page-loading",
+      "snippet": "The browser uses them to calculate the aspect ratio of an image at the same time it requests the image, so it can ensure the correct amount of space is left"
+    },
+    {
+      "title": "aspect-ratio CSS property - MDN Web Docs - Mozilla",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio",
+      "snippet": "The aspect-ratio CSS property allows you to define the desired width-to-height ratio of an element's box. This means that even if the parent"
+    },
+    {
+      "title": "[PDF] 2.75\" Round Diffused Low Voltage Puck Light - 3W (25 ... - aspectLED",
+      "url": "https://cdn.aspectled.com/downloads/cut-sheets/pucks/AL-PK-DF-3W.pdf",
+      "snippet": "aspectLED's puck lights are bright, energy efficient, and attractively styled, making them perfect for virtually any residential or commercial application."
+    },
+    {
+      "title": "Winter '25 Updates - Image Size and Aspect Ratio - Trailhead",
+      "url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D54V00007ifdJsSAI",
+      "snippet": "In the Winter '25 release notes for Salesforce Commerce, it mentions that you can now set image sizes and aspect-ratio for images."
+    },
+    {
+      "title": "NSDI '26 - HyperEdge: An Edge CDN Infrastructure for Cost Efficient ...",
+      "url": "https://www.youtube.com/watch?v=CiGRoWobeHg",
+      "snippet": "HyperEdge: An Edge CDN Infrastructure for Cost Efficient Video Streaming Dehui Wei, National University of Singapore; Jiao Zhang,"
+    },
+    {
+      "title": "jsincss-aspect-ratio CDN by jsDelivr - A free, fast, and reliable Open ...",
+      "url": "https://cdn.jsdelivr.net/npm/jsincss-aspect-ratio",
+      "snippet": "jsincss-aspect-ratio CDN by jsDelivr - A free, fast, and reliable Open Source CDN for npm and GitHub."
+    },
+    {
+      "title": "Image's aspect ratio on its container - Stack Overflow",
+      "url": "https://stackoverflow.com/questions/46970650/images-aspect-ratio-on-its-container",
+      "snippet": "The aspect ratio of the image cannot be known until it is loaded, as it is inferred from the image's naturalWidth and naturalHeight properties."
+    },
+    {
+      "title": "Winnebago Aspect 27K - Lichtsinn RV Blog",
+      "url": "https://www.lichtsinn.com/blog/winnebago-aspect-27k-and-30j",
+      "snippet": "The Winnebago Aspect 27K is a Winnebago Class C Motorhome with a low profile entrance and upscale diesel like finishes with 2 slideouts."
+    },
+    {
+      "title": "The low-profile Winnebago Aspect 27K - Lichtsinn RV Blog",
+      "url": "https://www.lichtsinn.com/blog/12-days-of-motorhomes-the-winnebago-aspect-27k-low-profile-class-c-with-class-a-diesel-finishes",
+      "snippet": "The Winnebago Aspect 27K is a low-profile Winnebago Class C Gas RV with high end diesel finishes."
+    },
+    {
+      "title": "New Winnebago Aspect 27K - LichtsinnRV.com - YouTube",
+      "url": "https://www.youtube.com/watch?v=J-YAG8aKfAQ",
+      "snippet": "com - New Winnebago Aspect 27K Designed for those with discriminating tastes, the Aspect ... content, turn-by-turn voice guidance, CD DVD player,"
+    },
+    {
+      "title": "2015 Winnebago Aspect 27K specs and literature guide - RVUSA.com",
+      "url": "https://www.rvusa.com/rv-guide/2015-winnebago-aspect-27k-class-c-specs-tr22341",
+      "snippet": "Luxury Class C Motorhome: Winnebago Aspect with Full-Body Paint and Upscale Features. Experience the unmatched comfort, style, and durability of the"
+    },
+    {
+      "title": "Winnebago Aspect 27K RVs for sale - RV Trader",
+      "url": "https://www.rvtrader.com/Winnebago-Aspect-27k/rvs-for-sale?make=Winnebago%7C2307464&model=ASPECT%7C764852536&trim=27K%7C6424",
+      "snippet": "Looking to buy a Winnebago Aspect RV? Browse our extensive inventory of new and used Winnebago Aspect RVs from local Winnebago dealers and private sellers."
+    },
+    {
+      "title": "CDN Hosting of JavaScript and Information Security Aspects",
+      "url": "https://kevinhakanson.com/2014-07-03-cdn-hosting-of-javascript-and-information-security-aspects",
+      "snippet": "CDNs can offer a performance benefit by hosting jQuery on servers spread across the globe. This also offers an advantage that if the visitor to your webpage"
+    },
+    {
+      "title": "Aspect 32",
+      "url": "https://hyperlitemountaingear.com/products/aspect-32",
+      "snippet": "The Aspect 32 is our high-performance 32L ultralight pack for backcountry day ski touring. It's built with 100% waterproof and super durable Fully Woven"
+    },
+    {
+      "title": "Hyperlite Mountain Gear Aspect 32",
+      "url": "https://www.outdoorline.eu/products/hyperlite-mountain-gear-aspect-32",
+      "snippet": "For those driven by a spirit of adventure, the Aspect 32 is a lightweight, minimalist pack designed to meet the needs of backcountry skiers on day tours."
+    },
+    {
+      "title": "Aspect 32 Pack",
+      "url": "https://alpenglowsports.com/products/aspect-32-pack",
+      "snippet": "Stay light, move fast, and ski with confidence\u2014the Aspect 32 is built for backcountry skiers who demand versatility without the bulk."
+    },
+    {
+      "title": "Walk through the all-new Aspect 32 with Josh from R&D! ...",
+      "url": "https://www.facebook.com/hyperlitemountaingear/videos/aspect-32-product-walkthrough/8281998098594577",
+      "snippet": "The Aspect 32 is a day backcountry touring pack. This backpack can be used for skiers and split boarders who are out on day backcountry"
+    },
+    {
+      "title": "Hyperlite Mountain Gear - Aspect 32 \u2013 Geartrade",
+      "url": "https://geartrade.ca/products/hyperlite-mountain-gear-aspect-32",
+      "snippet": "The Aspect 32's lightweight and minimalist design is tailor-made for the day-touring backcountry skier who seeks features that add versatility and creative"
+    },
+    {
+      "title": "Visual 34\" and 38\" 21:9 side by side comparison - Reddit",
+      "url": "https://www.reddit.com/r/ultrawidemasterrace/comments/j5zbyj/visual_34_and_38_219_side_by_side_comparison",
+      "snippet": "eh, to answer OP u/spandex_loli, personally the 34's aspect radio does look \"wider\" than the 38. the 38 looks like it's just a somewhat"
+    },
+    {
+      "title": "Why are all 34 inches monitors 21:9, but there isn't a 16:9 of ... - Quora",
+      "url": "https://www.quora.com/Why-are-all-34-inches-monitors-21-9-but-there-isnt-a-16-9-of-the-same-display-size",
+      "snippet": "That's a 32:9 aspect ratio, assuming the square pixels that pretty much all monitors use. However, a 16:9 aspect on any 1440p monitor is going"
+    },
+    {
+      "title": "2010 Scott Aspect 35 - Bicycle Details - BicycleBlueBook.com",
+      "url": "https://www.bicyclebluebook.com/value-guide/2010%20Scott%20Aspect%2035",
+      "snippet": "Find out how much a 2010 Scott Aspect 35 bicycle is worth. Our Value Guide is constantly growing with pricing information and bicycle specs daily."
+    },
+    {
+      "title": "How to set camera lens to see proper 2.35 aspect ratio with proper ...",
+      "url": "https://discourse.mcneel.com/t/how-to-set-camera-lens-to-see-proper-2-35-aspect-ratio-with-proper-35-and-50mm-lenses/74480",
+      "snippet": "I was asked to create some views of our model exactly as a 35mm and 50mm lens would see a 2.35 aspect ratio. I was able to set camera to 35mm"
+    },
+    {
+      "title": "Initial Facts | Genshin Impact Wiki - Fandom",
+      "url": "https://genshin-impact.fandom.com/wiki/Initial_Facts",
+      "snippet": "Initial Facts is a World Quest in the Institute of Natural Philosophy, The Narzissenkreuz Ordo Fontaine. Requires the completion of Aqueous Tidemarks to access"
+    },
+    {
+      "title": "Initial Facts Quest Guide | Caterpillar's Story: Prologue - Game8",
+      "url": "https://game8.co/games/Genshin-Impact/archives/428611",
+      "snippet": "You can unlock Initial Facts by completing the 4.1 Quest Chain, Unfinished Comedy, since its main protagonist is also the quest giver of Initial"
+    },
+    {
+      "title": "Genshin Impact | Initial Facts Quest Guide - GameWith",
+      "url": "https://gamewith.net/genshin-impact/article/show/41576",
+      "snippet": "You can unlock Initial Facts world quest after finishing the quest, Unfinished Comedy. This will automatically unlock after finishing the quest. Initial Facts -"
+    },
+    {
+      "title": "Confusion on the quests \"Initial Facts\" : r/GenshinImpact - Reddit",
+      "url": "https://www.reddit.com/r/GenshinImpact/comments/1pcyohi/confusion_on_the_quests_initial_facts",
+      "snippet": "I'm trying to do Initial Facts but I can't find it in my world quests. I get it upon completion of Unfinished Comedy. Anyone able to help?"
+    },
+    {
+      "title": "Genshin Impact Initial Facts World Quest guide - Sportskeeda",
+      "url": "https://www.sportskeeda.com/esports/genshin-impact-initial-facts-world-quest-guide",
+      "snippet": "Completing Initial Facts will reward you with a few in-game items, such as Mora and experience books for characters. This article will guide you"
+    },
+    {
+      "title": "Master the Art of Analyzing Claims and Supporting Evidence",
+      "url": "https://www.studypug.com/us/us-ela-grade-6/ela-analyzing-claims-and-supporting-evidence?view=read",
+      "snippet": "Master analyzing claims and supporting evidence in arguments. Learn to identify strong evidence, evaluate credibility, and strengthen your critical thinking"
+    },
+    {
+      "title": "Lesson: Examining and Supporting Claims",
+      "url": "https://serpmedia.org/scigen/t3.2.html",
+      "snippet": "Students will learn to distinguish a plausible claim from a false claim or an opinion. Students will also determine whether evidence supports a claim. Students"
+    },
+    {
+      "title": "Assessing an Author's Claims | Learn It Part 2 - Thinkport.org",
+      "url": "https://socialstudies.thinkport.org/mod24/learn-it-pt2.html",
+      "snippet": "Steps to Analyze and Evaluate Techniques Authors Use to Support Their Claims \u00b7 Step 1. Identify Claim/Argument \u00b7 Step 2. Identify Supporting Evidence \u00b7 Step 3"
+    },
+    {
+      "title": "Effective Claims Analysis: Building a Strong Case - Aletheia",
+      "url": "https://www.aletheia.ca/post/effective-claims-analysis-building-a-strong-case",
+      "snippet": "Claims analysis is the process of examining statements or assertions to determine their validity and relevance. It involves breaking down claims"
+    },
+    {
+      "title": "Claims, Support, and Structure \u2013 From College to Career: A Handbook for Student Writers",
+      "url": "https://utsa.pressbooks.pub/fromcollegetocareer/chapter/core-101-academic-argument-essay",
+      "snippet": "Both as a student and as a professional, you may be asked to examine complicated situations and to develop and support positions that reflect the complexity of the issues involved. For example, if you go into education, you may be asked to develop and support a recommendation for a remedial reading program based upon a careful analysis of the costs and impacts of competing proposals. Whatever field you enter\u2014management, criminal justice, social work, information technology, or any other\u2014you are likely to confront challenging issues that require you to analyze data and evidence and to report out your conclusions in professional language and according to a professional format. In the course of this assignment, you will write a thesis-driven essay that articulates reasons and examples that support your claims. A claim is an idea\u2014or point\u2014about a topic or issue that a writer or speaker makes in an argument."
+    },
+    {
+      "title": "Step 5: Synthesize your findings - Digital.gov",
+      "url": "https://digital.gov/guides/hcd/discovery-concepts/synthesize",
+      "snippet": "Synthesis happens when the research team comes together, brings all the interviews and qualitative research they've gathered to the table, and looks for"
+    },
+    {
+      "title": "7. Synthesize your research findings | AWID",
+      "url": "https://www.awid.org/7-synthesize-your-research-findings",
+      "snippet": "Pull all your research results together to create your final research product. Now that you have analyzed all your data \u2013 from your survey, interviews, desk research and potentially other sources \u2013 you can create your final product. ## Create your final product. Your final product will be the document that will **summarize, analyze and criticize your data.** That will be the piece that you will share with your community to present and explain your research to your audience. > **Remember:** The more accessible your product is, the more people will want to read (and share!) it. At this point, you have collected all your data, analyzed it and transformed it into your final product, likely in a long report. Before moving on to the next steps \u2013 you should share your final research product with your advisor organizations, activists, and donors. * If you are publishing in multiple languages, ensure you have advisors who can also **review the final translated versions** of your product(s)."
+    },
+    {
+      "title": "Synthesis of Research: Understanding Research Findings",
+      "url": "https://www.questionpro.com/blog/synthesis-of-research",
+      "snippet": "# Synthesis of Research: Understanding Research Findings. The synthesis of research involves synthesizing information from multiple sources about a topic. Synthesis of research is the process of combining pieces of information to understand the big picture in learning and decision-making. In this blog, we\u2019ll look at what synthesis of research means, why it\u2019s important, and how you can use it to understand things better. 1 What is the Synthesis of Research? The synthesis of research is the process of gathering and combining information, findings, and insights from multiple sources or research studies on a specific topic. This synthesis involves analyzing, summarizing, and combining major data, themes, and patterns from several studies to develop research findings and insights. It is the process of combining support from more than one source for a single idea/argument while also understanding how the sources are related to one another and your main idea. Let\u2019s explore the process that is required for a better understanding of what the synthesis means for research."
+    },
+    {
+      "title": "What Synthesis Methodology Should I Use? A Review and Analysis of Approaches to Research Synthesis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5690272",
+      "snippet": "doi: 10.1111/j.1365-2648.2005.03380.x [[DOI](https://doi.org/10.1111/j.1365-2648.2005.03380.x)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15788085/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Adv%20Nurs&title=Meta-synthesis%20method%20for%20qualitative%20research%3A%20A%20literature%20review&author=Walsh%20D&author=Downe%20S&volume=50&publication_year=2005&pages=204-211&pmid=15788085&doi=10.1111/j.1365-2648.2005.03380.x&)]. doi: 10.1186/1471-2288-9-59 [[DOI](https://doi.org/10.1186/1471-2288-9-59)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3224695/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19671152/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=NCRM%20Working%20Paper%20Series&title=Methods%20for%20the%20synthesis%20of%20qualitative%20research.%20A%20critical%20review&author=Barnett-Page%20E&author=Thomas%20J&publication_year=2009&pmid=19671152&doi=10.1186/1471-2288-9-59&)]. doi: 10.1177/135581960501000110 [[DOI](https://doi.org/10.1177/135581960501000110)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15667704/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Health%20Serv%20Res%20Po&title=Synthesizing%20qualitative%20and%20quantitative%20evidence%3A%20A%20review%20of%20possible%20methods&author=Dixon-Woods%20M&author=Agarwal%20S&author=Jones%20D&volume=10&publication_year=2005&pages=45-53&pmid=15667704&doi=10.1177/135581960501000110&)]. doi: 10.1016/s0277-9536(02)00064-3 [[DOI](https://doi.org/10.1016/s0277-9536(02)00064-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/12560003/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Soc%20Sci%20Med&title=Evaluative%20meta-ethnography%3A%20A%20synthesis%20of%20qualitative%20research%20on%20lay%20experiences%20of%20diabetes%20and%20diabetes%20care&author=Campbell%20R&author=Pound%20P&author=Pope%20C&volume=56&publication_year=2003&pages=671-684&pmid=12560003&doi=10.1016/s0277-9536(02)00064-3&)]. doi: 10.1016/j.socscimed.2004.12.001 [[DOI](https://doi.org/10.1016/j.socscimed.2004.12.001)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15893056/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Soc%20Sci%20Med&title=Storylines%20of%20research%20in%20diffusion%20of%20innovation%3A%20A%20meta-narrative%20approach%20to%20systematic%20review&author=Greenhalgh%20T&author=Robert%20G&author=Macfarlane%20F&volume=61&publication_year=2005&pages=417-430&pmid=15893056&doi=10.1016/j.socscimed.2004.12.001&)]. doi: 10.1002/nur.20176 [[DOI](https://doi.org/10.1002/nur.20176)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2329806/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17243111/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Res%20Nurs%20Health&title=Using%20qualitative%20metasummary%20to%20synthesize%20qualitative%20and%20quantitative%20descriptive%20findings&author=Sandelowski%20M&author=Barroso%20J&author=Voils%20CI&volume=30&publication_year=2007&pages=99-111&pmid=17243111&doi=10.1002/nur.20176&)]. doi: 10.1258/jhsrp.2011.011029 [[DOI](https://doi.org/10.1258/jhsrp.2011.011029)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3336938/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21967821/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Health%20Serv%20Res%20Po&title=Which%20experiences%20of%20health%20care%20delivery%20matter%20to%20service%20users%20and%20why%3F%20A%20critical%20interpretive%20synthesis%20and%20conceptual%20map&author=Entwistle%20V&author=Firnigl%20D&author=Ryan%20M&volume=17&publication_year=2012&pages=70-78&pmid=21967821&doi=10.1258/jhsrp.2011.011029&)]. 12:doi: 10.5334/ijic.794 [[DOI](https://doi.org/10.5334/ijic.794)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3429143/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22977421/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Integr%20Care&title=%E2%80%98Continuity%20of%20care%E2%80%99%3A%20A%20critical%20interpretive%20synthesis%20of%20how%20the%20concept%20was%20elaborated%20by%20a%20national%20research%20programme&author=Heaton%20J&author=Corden%20A&author=Parker%20G&volume=12&publication_year=2012&pmid=22977421&doi=10.5334/ijic.794&)]. doi: 10.1136/jech.2003.014829 [[DOI](https://doi.org/10.1136/jech.2003.014829)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC1732892/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15310807/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Epidemiol%20Commun%20H&title=Applying%20systematic%20review%20methods%20to%20studies%20of%20people%27s%20views%3A%20An%20example%20from%20public%20health%20research&author=Harden%20A&author=Garcia%20J&author=Oliver%20S&volume=58&publication_year=2004&pages=794-800&pmid=15310807&doi=10.1136/jech.2003.014829&)]. doi: 10.1177/1525822X07307463 [[DOI](https://doi.org/10.1177/1525822X07307463)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2493048/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18677415/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Field%20Method&title=Making%20sense%20of%20qualitative%20and%20quantitative%20findings%20in%20mixed%20research%20synthesis%20studies&author=Voils%20CI&author=Sandelowski%20M&author=Barroso%20J&volume=20&publication_year=2008&pages=3-25&pmid=18677415&doi=10.1177/1525822X07307463&)]. doi: 10.1136/bmj.323.7316.765 [[DOI](https://doi.org/10.1136/bmj.323.7316.765)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC1121325/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/11588065/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Brit%20Med%20J&title=Qualitative%20research%20in%20systematic%20reviews&author=Dixon%20Woods%20M&author=Fitzpatrick%20R&volume=323&publication_year=2001&pages=765-766&pmid=11588065&doi=10.1136/bmj.323.7316.765&)]. doi: 10.1136/jech.2006.046110 [[DOI](https://doi.org/10.1136/jech.2006.046110)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2652927/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17325406/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Epidemiol%20Commun%20H&title=Synthesising%20quantitative%20and%20qualitative%20research%20in%20evidence-based%20patient%20information&author=Goldsmith%20MR&author=Bankhead%20CR&author=Austoker%20J&volume=61&publication_year=2007&pages=262-270&pmid=17325406&doi=10.1136/jech.2006.046110&)]. doi: 10.1258/1355819054308576 [[DOI](https://doi.org/10.1258/1355819054308576)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/16053580/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Health%20Serv%20Res%20Po&title=Systematically%20reviewing%20qualitative%20and%20quantitative%20evidence%20to%20inform%20management%20and%20policy-making%20in%20the%20health%20field&author=Mays%20N&author=Pope%20C&author=Popay%20J&volume=10&publication_year=2005&pages=6-20&pmid=16053580&doi=10.1258/1355819054308576&)]. doi: 10.1002/nur.10092 [[DOI](https://doi.org/10.1002/nur.10092)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/12884420/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Res%20Nurs%20Health&title=Research%20methods%3A%20Managing%20primary%20study%20quality%20in%20meta-analyses&author=Conn%20VS&author=Rantz%20MJ&volume=26&publication_year=2003&pages=322-333&pmid=12884420&doi=10.1002/nur.10092&)]. doi: 10.1186/1471-2458-12-751 [[DOI](https://doi.org/10.1186/1471-2458-12-751)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3532315/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22958371/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMC%20Public%20Health&title=The%20effectiveness%20of%20knowledge%20translation%20strategies%20used%20in%20public%20health%3A%20a%20systematic%20review&author=LaRocca%20R&author=Yost%20J&author=Dobbins%20M&volume=12&publication_year=2012&pages=751&pmid=22958371&doi=10.1186/1471-2458-12-751&)]. [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476767/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26157739/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Heart%20Lung%20Vessel&title=The%20attractiveness%20of%20network%20meta-analysis%3A%20A%20comprehensive%20systematic%20and%20narrative%20review&author=Greco%20T&author=Biondi-Zoccai%20G&author=Saleh%20O&volume=7&publication_year=2015&pages=133-142&pmid=26157739&)]. doi: 10.1186/1741-7015-9-79 [[DOI](https://doi.org/10.1186/1741-7015-9-79)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3159133/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21707969/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMC%20Medicine&title=Network%20meta-analysis%20%E2%80%93%20highly%20attractive%20but%20more%20methodological%20research%20is%20needed&author=Li%20T&author=Puhan%20MA&author=Vedula%20SS&author=Singh%20S&volume=9&publication_year=2011&pages=79&pmid=21707969&doi=10.1186/1741-7015-9-79&)]. doi: 10.1186/1471-2288-14-79 [[DOI](https://doi.org/10.1186/1471-2288-14-79)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4074845/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24943877/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMC%20Med%20Res%20Methodol&title=Systematic%20review%20of%20methods%20for%20individual%20patient%20data%20meta-analysis%20with%20binary%20outcomes&author=Thomas%20D&author=Radji%20S&author=Benedetti%20A&volume=14&publication_year=2014&pages=79&pmid=24943877&doi=10.1186/1471-2288-14-79&)]. doi: 10.1016/j.socscimed.2006.08.041 [[DOI](https://doi.org/10.1016/j.socscimed.2006.08.041)] [[PMC free article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386987/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17029691/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Soc%20Sci%20Med&title=Comparability%20work%20and%20the%20management%20of%20difference%20in%20research%20synthesis%20studies&author=Sandelowski%20M&author=Voils%20C&author=Barroso%20J&volume=64&publication_year=2007&pages=236-247&pmid=17029691&doi=10.1016/j.socscimed.2006.08.041&)]. doi: 10.1177/1049732306294274 [[DOI](https://doi.org/10.1177/1049732306294274)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/17079798/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Qual%20Health%20Res&title=From%20synthesis%20to%20script%3A%20Transforming%20qualitative%20research%20findings%20for%20use%20in%20practice&author=Sandelowski%20M&author=Trimble%20F&author=Woodard%20EK&volume=16&publication_year=2006&pages=1350-1370&pmid=17079798&doi=10.1177/1049732306294274&)]. doi: 10.1046/j.1365-2753.2001.00257.x [[DOI](https://doi.org/10.1046/j.1365-2753.2001.00257.x)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/11489038/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Eval%20Clin%20Prac&title=Including%20qualitative%20research%20in%20systematic%20reviews&author=Dixon%20Woods%20M&author=Fitzpatrick%20R&author=Roberts%20K&volume=7&publication_year=2001&pages=125-133&pmid=11489038&doi=10.1046/j.1365-2753.2001.00257.x&)]."
+    },
+    {
+      "title": "5. Synthesize your findings - Literature Reviews - Research Guides",
+      "url": "https://guides.library.duke.edu/litreviews/synthesize",
+      "snippet": "In the synthesis step of a literature review, researchers analyze and integrate information from selected sources to identify patterns and"
+    }
+  ]
+}
