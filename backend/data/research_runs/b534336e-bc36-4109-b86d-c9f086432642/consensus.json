@@ -1,0 +1,477 @@
+{
+  "consensus_findings": [
+    {
+      "finding": "Consensus finding derived from 'Topic 1': Option 3 : \u25cf Article 47 and Recital 122: transposition of the Article and Recital which states that spectrum licence enforcement conditions must include \u2018use it or lose it\u2019 in all future radio spectrum band licences . (and 17 related claims).",
+      "confidence": 94.6,
+      "confidence_explanation": "Calculated from: Avg Source Quality (80.6) | Diversity (7 domains) | Consensus (100.0%) | Volume (9 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://assets.publishing.service.gov.uk/media/5d2cab0e40f0b64a85531592/EECC_Consultation_-_Spectrum_IA.pdf",
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and",
+        "https://www.ece.iastate.edu/shakil/ai-driven-reconfigurable-intelligent-surfaces-ris",
+        "https://www.asme.org/topics-resources/content/getting-ready-for-the-6g-network",
+        "https://arxiv.org/html/2206.00868v2",
+        "https://arxiv.org/html/2509.19646v1",
+        "https://www.um.edu.mt/library/oar/bitstream/123456789/137186/1/A%206G%20network%20survey%20state%20of%20the%20art%20issues%20and%20future%20technologies%202025.pdf",
+        "https://arxiv.org/html/2504.17133v1",
+        "https://www.ericsson.com/en/6g"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Option 3 : \u25cf Article 47 and Recital 122: transposition of the Article and Recital which states that spectrum licence enforcement conditions must include \u2018use it or lose it\u2019 in all future radio spectrum band licences .",
+        "If applicable, set review date: 2025/2026 Does transposition go beyond minimum EU requirements?",
+        "Gaining knowledge and understanding of the different challenges and facets of 6G is crucial in meeting future communication requirements and addressing evolving quality of service (QoS) demands.",
+        "This survey comprehensively examines specifications, requirements, applications, and enabling technologies related to 6G.",
+        "\u201c6G Wireless Communication: Applications, Requirements, Technologies, and Research Directions,\u201d IEEE Open Journal of the Communications Society, vol.",
+        "Quantum Technologies for Beyond 5G and 6G Networks: Applications, Opportunities, and Challenges Abstract As the world prepares for the advent of 6G networks, quantum technologies are becoming critical enablers of the next generation of communication systems.",
+        "This survey paper investigates the convergence of quantum technologies and 6G networks, focusing on their applications, opportunities and challenges.",
+        "We begin with an examination of the motivations for integrating quantum technologies into 6G, investigating the potential to overcome the limits of classical computing and cryptography.",
+        "A comprehensive overview of quantum technologies relevant to 6G, including quantum communication devices, quantum computing paradigms, and hybrid quantum-classical approaches is provided.",
+        "A particular focus is on the role of quantum technologies in enhancing 6G Radio Access Networks (RAN), 6G core and edge network optimization, and 6G security.",
+        "This paper provides a comprehensive survey of the transition of wireless to 6G networks.",
+        "6G is expected to provide a highly intelligent, automated, and ultra-reliable communication system capable of handling a vast number of connected devices.",
+        "The paper identifies potential challenges that must be addressed to realize the promises of 6G.",
+        "6G will provide an intelligent fabric that is an open, secure, and interoperable infrastructure.",
+        "He\u2019s part of the 6G@UT research center, which will help lay the groundwork for 6G.",
+        "PQC and quantum communication technologies are thus critical to protecting the integrity, confidentiality, and availability of 6G data and services.",
+        "This Special Issue (SI) focuses on the unique intersection of PQC, quantum communication, and standardization within the context of 6G.",
+        "Through this issue, we aim to gather innovative and practical research that advances the development of secure, compliant, and energy-aware 6G ecosystems\u2014laying the groundwork for communication networks that are both future-proof and resilient in the quantum era."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 8': However, despite of all advancements made in wireless systems, particularly in 5G, achieving all these goals remains challenging. (and 11 related claims).",
+      "confidence": 92.6,
+      "confidence_explanation": "Calculated from: Avg Source Quality (70.6) | Diversity (7 domains) | Consensus (100.0%) | Volume (9 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.nature.com/collections/hbfcgcbggg",
+        "https://www.gihub.org/articles/5g-networks-bridging-the-infrastructure-gap",
+        "https://www.asme.org/topics-resources/content/getting-ready-for-the-6g-network",
+        "https://arxiv.org/html/2206.00868v2",
+        "https://arxiv.org/html/2412.16798v1",
+        "https://arxiv.org/html/2509.19646v1",
+        "https://www.ericsson.com/en/6g",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649491",
+        "https://www.idtechex.com/en/research-article/6g-key-hardware-technologies-and-future-development-roadmap/32034"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "However, despite of all advancements made in wireless systems, particularly in 5G, achieving all these goals remains challenging.",
+        "On Challenges of Sixth-Generation (6G) Wireless Networks: A Comprehensive Survey of Requirements, Applications, and Security Issues Abstract Fifth-generation (5G) wireless networks will likely offer high data rates, increased reliability, and low delay for mobile, personal, and local area networks.",
+        "To meet the challenges ahead, research communities and industry are exploring the sixth generation (6G) Terahertz-based wireless network that is expected to be offered to industrial users in just ten years.",
+        "Additionally, the shift towards new standards such as sixth-generation (6G) and beyond is accelerating the unification of heterogeneous networks into a single intelligent NoN.",
+        "OWC technology based on lasers, leveraging narrow-beam infrared (IR) lasers, has demonstrated significant potential for enabling ultra-high-speed data transmission in indoor multi-user wireless networks [2].",
+        "5G offers considerable advancements over LTE but may struggle to meet all requirements such as ultra-high reliability, seamless automation, and ubiquitous coverage.",
+        "6G is the next generation of mobile technology designed to create new opportunities and meet the demands of the coming decade.",
+        "Getting Ready for 6G Getting Ready for 6G The sixth-generation cellular communications network should be here by the end of the decade, with expanded bandwidth to support future AI, IoT, and other applications.",
+        "Researchers mostly agree that the sixth-generation cellular communications network, or 6G, will be here around the end of the decade.",
+        "The key objectives include: - Exploring THz and OWC as key enablers for 6G: Examining their role in delivering terabit-per-second (Tbps) data rates, ultra-low latency, and highly secure communication links.",
+        "Promising next-level capabilities compared to next generation, 6G will offer data rates reaching terabits per second (Tbps), microsecond-level latency, and ultra-high level of network reliability.",
+        "As the fifth-generation mobile network, 5G is designed to bring everyone and everything closer together[1] by processing high volumes of data with minimal delay,[2] enabling millions of devices to connect and interact."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 3': Keywords: open radio access networks, machine learning, artificial intelligence 1. (and 10 related claims).",
+      "confidence": 90.8,
+      "confidence_explanation": "Calculated from: Avg Source Quality (76.4) | Diversity (7 domains) | Consensus (100.0%) | Volume (7 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19646v1",
+        "https://www.ece.iastate.edu/shakil/ai-driven-reconfigurable-intelligent-surfaces-ris",
+        "https://www.ericsson.com/en/6g",
+        "https://www.comsoc.org/publications/journals/ieee-ojcoms/cfp/reconfigurable-holographic-mimo-surfaces-6g-wireless",
+        "https://researchers.mq.edu.au/en/publications/future-satellite-communications-satellite-constellations-and-conn",
+        "https://nilesecure.com/ai-networking/ai-automation",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649491"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Keywords: open radio access networks, machine learning, artificial intelligence 1.",
+        "Together, RIS and Massive MIMO provide a powerful foundation for next-generation wireless networks, reducing latency, optimizing resource allocation, and paving the way for 5G-Advanced, 6G, and beyond.",
+        "Until very recently, satellite communication systems and terrestrial 5/6G wireless networks have been complementary distinct entities.",
+        "By integrating seamlessly with terrestrial 5/6G networks and low altitude flying access points, future satellite networks promise to deliver universal connectivity on a global scale, overcoming geographical limitations.",
+        "Key enabling technologies for 6G include terahertz (THz) communications, intelligent reflecting surfaces, massive MIMO, and AI-driven networking.",
+        "6G technologies will include synchronized distributed massive MIMO, extreme MIMO, non-terrestrial networks, and integrated communication and sensing.",
+        "6G networks are expected to deliver much faster speeds than today\u2019s high-speed 5G networks while also providing a wider range of solutions to a larger customer base.",
+        "Reconfigurable holographic surfaces with multiple input multiple output setup (RHS-MIMO) will play a pivotal role in advanced 6G communications, which are composed of numerous metamaterial radiation elements integrated in a holographic pattern to generate beams with desirable directions.",
+        "Machine learning and artificial intelligence (AI) tools, and optimization-based algorithmic solutions can be explored in attaining sustainable RHS-MIMO aided 6G wireless communications.",
+        "Furthermore, novel multiple access schemes based on RHS-MIMO operation can be developed for advanced 6G wireless systems and neworking.",
+        "Additionally, AI-powered chatbots and virtual assistants can provide 24/7 customer service, ensuring immediate response times and a better overall customer experience."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 2': Along with the rapid growth of smart wireless sensing and communication technologies, data traffic has increased significantly and existing 5G networks are not able to fully support future massive data traffic for services, storage, and processing. (and 8 related claims).",
+      "confidence": 88.1,
+      "confidence_explanation": "Calculated from: Avg Source Quality (55.6) | Diversity (8 domains) | Consensus (100.0%) | Volume (8 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://scsp222.substack.com/p/5g6g-spectrum-strategy-securing-americas",
+        "https://www.cqc.org.uk/about-us/how-we-involve-you/consultations/ICS-fees/regulatory-impact-assessment",
+        "https://www.gsma.com/newsroom/press-release/6g-mobile-networks-will-need-up-to-three-times-todays-spectrum-to-meet-surging-data-demands-new-gsma-report-shows",
+        "https://www.asme.org/topics-resources/content/getting-ready-for-the-6g-network",
+        "https://www.meegle.com/en_us/topics/green-it-strategies/it-energy-efficient-hardware",
+        "https://www.idtechex.com/en/research-article/6g-key-hardware-technologies-and-future-development-roadmap/32034",
+        "https://arxiv.org/html/2206.00868v2",
+        "https://capacityglobal.com/news/maxing-out-5g-on-the-path-to-6g"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Along with the rapid growth of smart wireless sensing and communication technologies, data traffic has increased significantly and existing 5G networks are not able to fully support future massive data traffic for services, storage, and processing.",
+        "All these will rely on the marriage between the instant communications, sensing capabilities, and application upgrades, said Jeffrey Andrews, director of 6G@UT.",
+        "5G/6G Spectrum Strategy: Securing America\u2019s Digital High Ground I'm Ylli Bajraktari, President and CEO of the Special Competitive Studies Project.",
+        "Power supplies with high efficiency ratings, such as those certified 80 PLUS, ensure minimal energy loss during power conversion.",
+        "## Impact on innovation and economic growth In [our strategy](https://www.cqc.org.uk/about-us/new-strategy-changing-world-health-social-care-cqcs-strategy-2021) we commit to driving improvements across individual services and systems of care.",
+        "Operating within the terahertz (THz) spectrum, 6G isn't just about faster connections; it will enable new applications beyond communications, like energy harvesting, advanced sensing, and more.",
+        "It\u2019s first important to outline the three main communication capabilities targeted for 5G.",
+        "According to Massimo Fatato, head of networks at NTT Data UK&I, we already know that 5G works, we have the spectrum, the services, capabilities, and equipment.",
+        "Traffic growth will be driven by continued 5G adoption, increasing numbers of \u201cpower users\u201d, and new 6G-enabled applications including XR, integrated sensing and autonomous systems."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 4': A vision for 6G which could serve as a post-5 G study guide. (and 14 related claims).",
+      "confidence": 86.8,
+      "confidence_explanation": "Calculated from: Avg Source Quality (56.4) | Diversity (7 domains) | Consensus (100.0%) | Volume (7 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://techlteworld.com/6g-spectrum-bands-sub-thz-terahertz-and-optical",
+        "https://www.um.edu.mt/library/oar/bitstream/123456789/137186/1/A%206G%20network%20survey%20state%20of%20the%20art%20issues%20and%20future%20technologies%202025.pdf",
+        "https://scsp222.substack.com/p/5g6g-spectrum-strategy-securing-americas",
+        "https://www.mdpi.com/2071-1050/15/23/16387",
+        "https://www.gsma.com/newsroom/press-release/6g-mobile-networks-will-need-up-to-three-times-todays-spectrum-to-meet-surging-data-demands-new-gsma-report-shows",
+        "https://www.5gamericas.org/5g-advanced-and-6g-networks-will-need-additional-spectrum",
+        "https://capacityglobal.com/news/maxing-out-5g-on-the-path-to-6g"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "A vision for 6G which could serve as a post-5 G study guide.",
+        "To assist the vision, a formal architecture for predicting and subdividing future 6G deployment scenarios.",
+        "Next, we identify key potential 6G features and address the communication technologies needed.",
+        "wireless spectrum policy, analyzing its impact on America's leadership in 5G, 6G, and future wireless technologies, which are foundational to economic vitality and national security.",
+        "Decisions made today will define America\u2019s leadership in fifth-generation (5G), sixth-generation (6G), and future generations of advanced wireless technologies.",
+        "6G Spectrum Bands: Sub-THz, Terahertz & Optical (What, why, and how) Every wireless generation has been defined by its spectrum playground.",
+        "Let\u2019s break down the spectrum layers that will shape 6G.",
+        "**Table 1.** Evolution of wireless technologies.",
+        "Chris Pearson, President, 5G Americas said, \u201cReleasing more licensed spectrum for the wireless industry is critical for US leadership in technology, mobile communications and the economy.",
+        "5G Americas emphasizes identifying new spectrum integral to a U.S.",
+        "With most industry analysts predicting that 6G will become a reality by 2030 you\u2019d be forgiven for thinking that we\u2019re still firmly in the middle of building out 5G.",
+        "Coupled with Analysys Mason predicting that private LTE/5G network spend will reach USD7.7 billion by 2027, the question is, how do we get as much out of current 5G networks before starting on the journey to 6G?",
+        "Near-term government decisions to avoid future spectrum \u2018bottlenecks\u2019 are needed to benefit billions of consumers and businesses in a 6G world.",
+        "Compiled by analysts at GSMA Intelligence and the GSMA\u2019s global spectrum team, the study is designed to provide guidance to regulators and policymakers as the mobile industry prepares for wide-scale 6G deployments from 2030.",
+        "John Giusti, Chief Regulatory Officer, GSMA, said: \u201cThis study shows that the 6G era will require three times more mid-band spectrum than is available today."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 5': There have been significant standardization efforts in the area of optical wireless networking, notably the IEEE802.11bb and ITU-T G.hn standards. (and 13 related claims).",
+      "confidence": 84.3,
+      "confidence_explanation": "Calculated from: Avg Source Quality (59.0) | Diversity (5 domains) | Consensus (100.0%) | Volume (5 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.telecomhall.net/t/3gpp-and-itu-tutorial/6040",
+        "https://dimesociety.org/wp-content/uploads/FINAL-DRAFT-Digital-Health-Industry-Regulatory-Needs-Assessment.pdf",
+        "https://www.gaussianwaves.com/2022/06/5g-standardization-3gpp-and-itu",
+        "https://www.mdpi.com/2071-1050/15/23/16387",
+        "https://arxiv.org/html/2412.16798v1"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "There have been significant standardization efforts in the area of optical wireless networking, notably the IEEE802.11bb and ITU-T G.hn standards.",
+        "The IEEE802.11bb standard supports a wavelength range of 800 nm to 1000 nm, whereas the ITU-T G.hn standard, being a more general home networking standard, does not specify any particular spectrum range.",
+        "Established in 1998, 3GPP brings together various telecommunications standards organizations from around the world, including regional standards bodies and industry associations.",
+        "The 3GPP (3rd Generation Partnership Project) is a collaborative effort that includes over 600 companies as members through their respective regional standards organizations.",
+        "The primary goal of 3GPP is to develop and maintain standards for mobile communication systems.",
+        "3GPP specifications define the technical specifications, protocols, and interfaces that enable interoperability and compatibility among different vendors\u2019 network equipment and devices.",
+        "3GPP is not a part of the ITU, but it works closely with the ITU to ensure global interoperability and compatibility of mobile networks.",
+        "Once 3GPP completes the development of a new standard or specification, it submits the documentation to the ITU for consideration as an international standard.",
+        "Introduction The 3rd Generation Partnership Project (3GPP) is the organisation that creates and maintains the technical standards for global mobile communication technologies, including GSM, GPRS, EDGE, UMTS, HSPA, LTE, and future 5G technologies.",
+        "The ITU sets the guidelines and requirements by which 3GPP must work.",
+        "3GPP Members of 3GPP come from regional standardisation bodies, and from the radio communication industry, for example telecommunication service providers and manufacturers.",
+        "Acronyms Organisation 3GPP is divided into three Technical Specification Groups (TSG) , each one covering a broad aspect of mobile radio networks.",
+        "All these documents are publicly available through the 3GPP website.",
+        "In pursuit of this vision, FDA\u2019s CDRH has released 24 guidance documents with digital health content to date."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 20': Researcher \u2019s envision 6G undergoing an immense breakthrough and incorporating traditional mobile terrestrial networks with emerging space, orbital and submerged networks should provide internet connectivity anywhere at any time. (and 4 related claims).",
+      "confidence": 80.3,
+      "confidence_explanation": "Calculated from: Avg Source Quality (59.0) | Diversity (4 domains) | Consensus (100.0%) | Volume (5 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and",
+        "https://www.um.edu.mt/library/oar/bitstream/123456789/137186/1/A%206G%20network%20survey%20state%20of%20the%20art%20issues%20and%20future%20technologies%202025.pdf",
+        "https://www.comsoc.org/publications/journals/ieee-ojcoms/cfp/reconfigurable-holographic-mimo-surfaces-6g-wireless",
+        "https://www.asme.org/topics-resources/content/getting-ready-for-the-6g-network",
+        "https://www.gihub.org/articles/5g-networks-bridging-the-infrastructure-gap"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Researcher \u2019s envision 6G undergoing an immense breakthrough and incorporating traditional mobile terrestrial networks with emerging space, orbital and submerged networks should provide internet connectivity anywhere at any time.",
+        "You Might Also Enjoy: 6 Ways 5G Will Impact Mechanical Engineering This convergence will expand current mobile communications to include applications like virtual reality, self-driving cars, the Internet of Things, and even quantum computing.",
+        "RHS-MIMO can be also intertwined with emerging technologies such as internet-of-things (IoT), internet-ofeverything (IoE), internet-of-intelligent-things (IoIT), internet-of-space-things (IoST) and vehicle to everything (V2X).",
+        "As emerging applications, such as the Internet of Things (IoT), autonomous vehicles, and non-terrestrial networks (NTNs) become more prevalent, the need for secure, scalable, and standards-aligned 6G infrastructure becomes increasingly urgent.",
+        "One of the many uses of 5G is for good quality internet for households or micro businesses."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 15': Bibliographical note Copyright International Telecommunication Union 2024. (and 2 related claims).",
+      "confidence": 79.2,
+      "confidence_explanation": "Calculated from: Avg Source Quality (61.2) | Diversity (4 domains) | Consensus (100.0%) | Volume (4 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://researchers.mq.edu.au/en/publications/future-satellite-communications-satellite-constellations-and-conn",
+        "https://www.gsma.com/newsroom/press-release/6g-mobile-networks-will-need-up-to-three-times-todays-spectrum-to-meet-surging-data-demands-new-gsma-report-shows",
+        "https://scsp222.substack.com/p/5g6g-spectrum-strategy-securing-americas",
+        "https://www.5gamericas.org/5g-advanced-and-6g-networks-will-need-additional-spectrum"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Bibliographical note Copyright International Telecommunication Union 2024.",
+        "The International Telecommunication Union estimates network traffic could grow up to 100 times by 2030 compared to 2020.",
+        "This is particularly important as governments negotiate future mobile bands ahead of the crucial WRC-27 treaty conference held by the International Telecommunication Union in two years\u2019 time."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 17': 6G will support a wide range of applications and usage scenarios that benefit from the aforementioned technological advancements. (and 6 related claims).",
+      "confidence": 79.2,
+      "confidence_explanation": "Calculated from: Avg Source Quality (61.2) | Diversity (4 domains) | Consensus (100.0%) | Volume (4 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19646v1",
+        "https://www.ee.iitb.ac.in/~karandi/assets/attachment/Green%206G%20Energy%20Awareness%20in%20Design_Rashmi_Shwetha_Pranav_Abhay_Prasanna.pdf",
+        "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and",
+        "https://www.meegle.com/en_us/topics/green-it-strategies/it-energy-efficient-hardware"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "6G will support a wide range of applications and usage scenarios that benefit from the aforementioned technological advancements.",
+        "6G networks are expected to support a wide range of resource-constrained devices and energy-intensive applications.",
+        "IT energy-efficient hardware is defined as computing devices, servers, storage systems, and networking equipment designed to minimize energy consumption while maintaining or enhancing performance.",
+        "Google\u2019s data centers use AI\u2011driven energy management systems to reduce energy consumption by 30%.",
+        "Bank of America achieved a 50% reduction in energy usage across its data centers by adopting energy\u2011efficient servers and virtualization.",
+        "Dell\u2019s Green IT Initiative resulted in a 58% reduction in carbon emissions through energy\u2011efficient manufacturing processes and hardware.",
+        "The projects are part of the Green 6G Energy Awareness initiative."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 6': From existing experimental demonstrations, both technologies are capable of supporting multi-kilometer Tbit/s wireless data transmission[4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR4),[5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR5). (and 6 related claims).",
+      "confidence": 78.2,
+      "confidence_explanation": "Calculated from: Avg Source Quality (83.3) | Diversity (3 domains) | Consensus (100.0%) | Volume (3 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://assets.publishing.service.gov.uk/media/5d2cab0e40f0b64a85531592/EECC_Consultation_-_Spectrum_IA.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704",
+        "https://www.ericsson.com/en/6g"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "From existing experimental demonstrations, both technologies are capable of supporting multi-kilometer Tbit/s wireless data transmission[4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR4),[5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR5).",
+        "[9](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR9) and ref.",
+        "[10](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR10) present comprehensive comparisons of wireless communication across different spectrum bands, including sub-6 GHz, mmWave, THz, and optical frequencies.",
+        "[11](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR11) focuses on hybrid THz / visible light communication (VLC) network design and mobility-aware resource allocation in indoor scenarios.",
+        "OWC can be categorized into short-range indoor OWC, often referred to as LiFi, and long-distance free space optics (FSO)[12](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648704#CR12).",
+        "Government anticipates that the articles in question (Articles 47 and 54) will increase spectrum utilisation and promote efficient use, enable improved mobile coverage, support innovation, and help to facilitate 5G roll-out in the UK.",
+        "6G will enable advanced use cases powered by an evolved network platform and AI-native operations, as well as sustainable-by-design innovation."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 7': 1), as well as its ability to complement technologies such as radio frequency (RF) and optical fibre. (and 2 related claims).",
+      "confidence": 74.5,
+      "confidence_explanation": "Calculated from: Avg Source Quality (65.0) | Diversity (3 domains) | Consensus (100.0%) | Volume (3 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.nature.com/collections/hbfcgcbggg",
+        "https://www.idtechex.com/en/research-article/6g-key-hardware-technologies-and-future-development-roadmap/32034",
+        "https://arxiv.org/html/2412.16798v1"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "1), as well as its ability to complement technologies such as radio frequency (RF) and optical fibre.",
+        "As we move toward 6G and beyond, these technologies are expected to complement and surpass traditional radio frequency (RF) solutions, offering unprecedented data rates, energy efficiency, and security.",
+        "A crucial aspect of 6G is its use of new frequency bands."
+      ],
+      "resolution_status": "Consensus"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 9': Here are some significant advantages: ### Increased efficiency and productivity AI automation streamlines business processes by handling repetitive tasks quickly and accurately, freeing up human employees to focus on more strategic, creative, and complex tasks. (and 7 related claims).",
+      "confidence": 71.5,
+      "confidence_explanation": "Calculated from: Avg Source Quality (50.0) | Diversity (3 domains) | Consensus (100.0%) | Volume (3 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.aha.io/roadmapping/guide/product-strategy/what-are-some-examples-of-a-business-model",
+        "https://nilesecure.com/ai-networking/ai-automation",
+        "https://en.wikipedia.org/wiki/Business_model"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Here are some significant advantages: ### Increased efficiency and productivity AI automation streamlines business processes by handling repetitive tasks quickly and accurately, freeing up human employees to focus on more strategic, creative, and complex tasks.",
+        "This shift not only increases overall productivity but also significantly reduces the time and resources spent on routine operations, leading to cost savings and increased operational efficiency.",
+        "The bait-and-hook (razor-and-blades) business model was introduced in the early 20th century.",
+        "In the 1950s, new business models emerged from McDonald's Restaurants and Toyota.",
+        "In the 1960s, Wal\u2011Mart and hypermarkets were innovators of business models.",
+        "A successful platform business model consists of three elements.",
+        "Malone et al. found that certain business models performed better than others in a dataset of the largest U.S. firms during the period starting in 1998.",
+        "How to build a business model step by step Learn what a business model is \u2014 plus how to create one using guided templates Last updated: October 2025 A business model defines how a company creates value for customers and generates revenue."
+      ],
+      "resolution_status": "Consensus"
+    }
+  ],
+  "emerging_findings": [
+    {
+      "finding": "Consensus finding derived from 'Topic 14': The RAN evolution towards O-RAN started with disaggregation, defined by 3GPP in Release 15 [3], where the 5G NR RAN (more specifically gNB) functionalities split into three logical nodes: the Central Unit (CU), the Distributed Unit (DU), and the Radio Unit (RU). (and 2 related claims).",
+      "confidence": 70.5,
+      "confidence_explanation": "Calculated from: Avg Source Quality (100.0) | Diversity (1 domains) | Consensus (100.0%) | Volume (1 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10649491"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "The RAN evolution towards O-RAN started with disaggregation, defined by 3GPP in Release 15 [3], where the 5G NR RAN (more specifically gNB) functionalities split into three logical nodes: the Central Unit (CU), the Distributed Unit (DU), and the Radio Unit (RU).",
+        "In 2009, centralized or cloud RAN (C-RAN) has emerged as an efficient solution, exploiting disaggregation to move the BBU functionalities to a centralized location, called BBU pool, while leaving the RRU and antenna on cell site.",
+        "The principle design idea of C-RAN is to move some of RAN functionalities to the cloud infrastructure, the BBU pool could be implemented on a cloud platform [4]."
+      ],
+      "resolution_status": "Emerging"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 18': \u201cSky\u2019s the Limit: Navigating 6G with ASTAR-RIS for UAVs Optimal Path Planning,\u201d 2023 IEEE Symposium on Computers and Communications (ISCC), Gammarth, Tunisia, pp. (and 2 related claims).",
+      "confidence": 69.5,
+      "confidence_explanation": "Calculated from: Avg Source Quality (95.0) | Diversity (1 domains) | Consensus (100.0%) | Volume (1 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.ece.iastate.edu/shakil/ai-driven-reconfigurable-intelligent-surfaces-ris"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "\u201cSky\u2019s the Limit: Navigating 6G with ASTAR-RIS for UAVs Optimal Path Planning,\u201d 2023 IEEE Symposium on Computers and Communications (ISCC), Gammarth, Tunisia, pp.",
+        "\u201cBlockage Prediction for Mobile UE in RIS-Assisted Wireless Networks: A Deep Learning Approach,\u201d MILCOM 2022 \u2013 IEEE Military Communications Conference, Rockville, MD, USA, pp.",
+        "\u201cRIS Panel-Assisted Enhanced Edge Computing for Batteryless IoT Sensors,\u201d ICC 2022 \u2013 IEEE International Conference on Communications, Seoul, Korea, pp."
+      ],
+      "resolution_status": "Emerging"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 11': The projects described in the document vary in scale from a single volunteer downloading data to a small-but-critical site. (and 4 related claims).",
+      "confidence": 66.0,
+      "confidence_explanation": "Calculated from: Avg Source Quality (50.0) | Diversity (2 domains) | Consensus (100.0%) | Volume (2 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.ee.iitb.ac.in/~karandi/assets/attachment/Green%206G%20Energy%20Awareness%20in%20Design_Rashmi_Shwetha_Pranav_Abhay_Prasanna.pdf",
+        "https://www.cambridge.org/core/books/cambridge-handbook-of-technical-standardization-law/standards-and-standardization-in-the-marketplace/0DAE1E32D10F10071D07FF80E57FA5C7"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "The projects described in the document vary in scale from a single volunteer downloading data to a small-but-critical site.",
+        "More than 100 volunteers have stepped forward to acquire data for the projects.",
+        "The volunteers have acquired terabytes of user\u2011created data.",
+        "The acquired data is intended to be preserved for future generations.",
+        "Published online by Cambridge University Press: 21 December 2017 To save this book to your Kindle, first ensure no-reply@cambridge.org is added to your Approved Personal Document E-mail List under your Personal Document Settings on the Manage Your Content and Devices page of your Amazon account."
+      ],
+      "resolution_status": "Emerging"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 13': Title: From Efficiency to Sustainability: Exploring the Potential of 6G for a Greener Future URL Source: https://www.mdpi.com/2071-1050/15/23/16387 Published Time: 2023-11-28 Markdown Content: ## 1. (and 2 related claims).",
+      "confidence": 60.5,
+      "confidence_explanation": "Calculated from: Avg Source Quality (50.0) | Diversity (1 domains) | Consensus (100.0%) | Volume (1 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://www.mdpi.com/2071-1050/15/23/16387"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "Title: From Efficiency to Sustainability: Exploring the Potential of 6G for a Greener Future URL Source: https://www.mdpi.com/2071-1050/15/23/16387 Published Time: 2023-11-28 Markdown Content: ## 1.",
+        "[Table 1](https://www.mdpi.com/2071-1050/15/23/16387#table_body_display_sustainability-15-16387-t001) shows the evolution of wireless technologies over the years.",
+        "The 3rd Generation Partnership Project (3GPP) is a global collaboration and standardization organization [[2](https://www.mdpi.com/2071-1050/15/23/16387#B2-sustainability-15-16387)] responsible for developing and maintaining technical specifications for mobile communication systems."
+      ],
+      "resolution_status": "Emerging"
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 19': DiMe convened 86 individuals from across 66 organizations in a series of three workshops, followed by a follow-up survey to probe and quantify key themes and fi ndings. (and 1 related claims).",
+      "confidence": 60.5,
+      "confidence_explanation": "Calculated from: Avg Source Quality (50.0) | Diversity (1 domains) | Consensus (100.0%) | Volume (1 sources) | Penalty (-0.0 for 0 contradictions).",
+      "supporting_sources": [
+        "https://dimesociety.org/wp-content/uploads/FINAL-DRAFT-Digital-Health-Industry-Regulatory-Needs-Assessment.pdf"
+      ],
+      "contradicting_sources": [],
+      "supporting_claims": [
+        "DiMe convened 86 individuals from across 66 organizations in a series of three workshops, followed by a follow-up survey to probe and quantify key themes and fi ndings.",
+        "Once a device has been proven safe & e\ufffdective for a speci fi c condition, expansion to other similar conditions should have a reduced burden.\u201d Figure 3."
+      ],
+      "resolution_status": "Emerging"
+    }
+  ],
+  "disputed_findings": [
+    {
+      "finding": "Consensus finding derived from 'Topic 10': RHS-MIMO configurations can be applied across the radio spectrum, from sub-6 GHz to millimeter wave (mmWave) through to terahertz (THz) frequencies. (and 12 related claims).",
+      "confidence": 69.4,
+      "confidence_explanation": "Calculated from: Avg Source Quality (57.1) | Diversity (7 domains) | Consensus (87.5%) | Volume (7 sources) | Penalty (-15.0 for 1 contradictions).",
+      "supporting_sources": [
+        "https://assets.publishing.service.gov.uk/media/5d2cab0e40f0b64a85531592/EECC_Consultation_-_Spectrum_IA.pdf",
+        "https://techlteworld.com/6g-spectrum-bands-sub-thz-terahertz-and-optical",
+        "https://www.comsoc.org/publications/journals/ieee-ojcoms/cfp/reconfigurable-holographic-mimo-surfaces-6g-wireless",
+        "https://www.gihub.org/articles/5g-networks-bridging-the-infrastructure-gap",
+        "https://www.5gamericas.org/5g-advanced-and-6g-networks-will-need-additional-spectrum",
+        "https://www.idtechex.com/en/research-article/6g-key-hardware-technologies-and-future-development-roadmap/32034",
+        "https://capacityglobal.com/news/maxing-out-5g-on-the-path-to-6g"
+      ],
+      "contradicting_sources": [
+        "https://assets.publishing.service.gov.uk/media/5d2cab0e40f0b64a85531592/EECC_Consultation_-_Spectrum_IA.pdf"
+      ],
+      "supporting_claims": [
+        "RHS-MIMO configurations can be applied across the radio spectrum, from sub-6 GHz to millimeter wave (mmWave) through to terahertz (THz) frequencies.",
+        "- 4G pushed aggressively into 2\u20133 GHz for mobile broadband.",
+        "- 5G opened up mmWave (24\u2013100 GHz), introducing gigabit speeds but also coverage challenges.",
+        "It aims to explore sub-THz (90\u2013300 GHz), Terahertz (>300 GHz), and optical wireless (VLC, LiFi, FSO) bands, alongside continued use of upper-mid frequencies (6\u20138 GHz).",
+        "While 5G operates within the sub-6 GHz spectrum (3.5 to 6 GHz) and the millimeter wave (mmWave) band (24 to 100 GHz), 6G will expand into higher frequencies.",
+        "The potential spectrum for 6G includes the 7 to 20 GHz range for mobile coverage and broader applications, as well as the W-band (75 to 110 GHz) and D-band (110 to 175 GHz) for access networks and services like Fronthaul and backhaul, collectively known as Xhaul.",
+        "The upper mid-band spectrum, ranging from 7.125-15.35 GHz, is key to leveraging existing infrastructure for increased capacity.",
+        "\u201c5G Americas supports the 7.125 to 15.35 GHz spectrum range, especially below 10 GHz, for licensed mobile operations for its balance in capacity and coverage.",
+        "According a 2022 Global Mobile Suppliers Association report, only 70 countries had 5G networks with 493 operators in 150 countries and territories still investing in 5G.",
+        "5G networks: Bridging the infrastructure gap Changing how we connect and communicate 5G connectivity opens the door to new applications, sources of business, and cost reductions \u2013 with significant benefits for industries including logistics, transportation, health, and education.",
+        "Infrastructure limitations Universal coverage for 5G requires closing the large telecommunications infrastructure gap in areas where even previous standards have not been reached.",
+        "The availability of telecommunications networks providing 4G (the predecessor to 5G) varies between countries, with disparity for fixed broadband being far greater than mobile.",
+        "\u25cf Article 54: To allow the use of the 26.5-27.5 GHz of the 26 GHz band for mobile, subject to market demand and the absence of significant constraints and the need to protect essential defence functions."
+      ],
+      "resolution_status": "Partial Contradiction",
+      "opposing_evidence": "1 sources challenge this claim."
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 12': Swarm Technologies has filed FCC applications for a satellite constellation. (and 8 related claims).",
+      "confidence": 44.3,
+      "confidence_explanation": "Calculated from: Avg Source Quality (50.0) | Diversity (2 domains) | Consensus (66.7%) | Volume (2 sources) | Penalty (-15.0 for 1 contradictions).",
+      "supporting_sources": [
+        "https://www.eenewseurope.com/en/spacex-enters-satellite-iot-market-with-swarm-buy",
+        "https://www.newspace.im/constellations/swarm-technologies"
+      ],
+      "contradicting_sources": [
+        "https://www.newspace.im/constellations/swarm-technologies"
+      ],
+      "supporting_claims": [
+        "Swarm Technologies has filed FCC applications for a satellite constellation.",
+        "Each CubeSat in the constellation is 0.25U in size.",
+        "The constellation is intended for VHF and UHF frequency bands.",
+        "Swarm operates a constellation of 121 picosatellites in low Earth orbit.",
+        "SpaceX will integrate Swarm\u2019s 121\u2011satellite LEO constellation into its Starlink broadband data network.",
+        "Swarm was founded in 2016.",
+        "Swarm is headquartered in Palo Alto, California.",
+        "The SpaceX\u2011Swarm partnership creates a major challenger to European IoT satellite services such as OQ Technology and R3\u2011IoT.",
+        "The FCC applications cover 150 VHF CubeSats."
+      ],
+      "resolution_status": "Partial Contradiction",
+      "opposing_evidence": "1 sources challenge this claim."
+    },
+    {
+      "finding": "Consensus finding derived from 'Topic 16': Food and Drug Administration > Digital Health Industry Regulatory Needs Assessment 2 The digital health industry regulatory needs assessment was conducted between May and July 2023. (and 4 related claims).",
+      "confidence": 44.3,
+      "confidence_explanation": "Calculated from: Avg Source Quality (50.0) | Diversity (2 domains) | Consensus (66.7%) | Volume (2 sources) | Penalty (-15.0 for 1 contradictions).",
+      "supporting_sources": [
+        "https://www.cqc.org.uk/about-us/how-we-involve-you/consultations/ICS-fees/regulatory-impact-assessment",
+        "https://dimesociety.org/wp-content/uploads/FINAL-DRAFT-Digital-Health-Industry-Regulatory-Needs-Assessment.pdf"
+      ],
+      "contradicting_sources": [
+        "https://www.cqc.org.uk/about-us/how-we-involve-you/consultations/ICS-fees/regulatory-impact-assessment"
+      ],
+      "supporting_claims": [
+        "Food and Drug Administration > Digital Health Industry Regulatory Needs Assessment 2 The digital health industry regulatory needs assessment was conducted between May and July 2023.",
+        "All of the speed and support of the FDA is useless if the technology cannot be adopted.\u201d > Digital Health Industry Regulatory Needs Assessment 7 Figure 2.",
+        "The estimated total regulatory cost for 2024/25 (\u00a35.5 million) includes data from our integrated care system pilot assessments.",
+        "We used this data to financially model regulatory costs for 2024/25.",
+        "Proposed proportionate regulatory fee =\u00a346,620."
+      ],
+      "resolution_status": "Partial Contradiction",
+      "opposing_evidence": "1 sources challenge this claim."
+    }
+  ],
+  "total_findings": 20
+}

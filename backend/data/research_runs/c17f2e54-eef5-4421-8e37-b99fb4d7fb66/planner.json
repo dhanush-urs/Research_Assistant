@@ -1,0 +1,10 @@
+{
+  "research_goal": "Investigate the causes, impacts, and mitigation strategies for the thundering herd problem in distributed systems and high-concurrency applications.",
+  "tasks": [
+    "Conduct a literature review of academic papers, technical blogs, and industry case studies that define the thundering herd problem and describe its typical scenarios.",
+    "Identify and categorize the primary technical causes (e.g., cache stampede, lock contention, sudden traffic spikes) and map them to system architectures (web servers, databases, microservices, serverless).",
+    "Analyze existing mitigation techniques such as request coalescing, exponential backoff, token bucket rate limiting, lazy caching, and distributed locks, evaluating their trade\u2011offs and applicability.",
+    "Design and implement a set of benchmark experiments (e.g., using Locust or JMeter) to reproduce the thundering herd effect in a controlled environment and measure the effectiveness of each mitigation strategy.",
+    "Summarize findings into a best\u2011practice guide, including decision criteria, code snippets, and monitoring recommendations for practitioners facing the thundering herd problem."
+  ]
+}

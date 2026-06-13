@@ -1,0 +1,356 @@
+{
+  "sources": [
+    {
+      "title": "6G Technical Support Readiness: A Carrier Roadmap in 2026",
+      "url": "https://www.sequentialtech.com/blog/6g-technical-support-readiness",
+      "snippet": "6G technical support readiness is a multi-year program that builds contact center agent knowledge of sub-terahertz coverage, AI-native networks, digital twins,"
+    },
+    {
+      "title": "From 5G to 5.5G: The Bridge Toward 6G Readiness - Orbis Systems",
+      "url": "https://www.orbissystems.eu/from-5g-to-5.5g-the-bridge-toward-6g-readiness",
+      "snippet": "6G will deliver ultra-low latency, higher data rates, and AI-driven network management, enabling intelligent, adaptive, and energy-efficient"
+    },
+    {
+      "title": "6G: The Future of Mobile Connectivity & Wireless Tech | Qualcomm",
+      "url": "https://www.qualcomm.com/research/6g",
+      "snippet": "# 6G: The Future of Mobile Connectivity & Wireless Tech | Qualcomm. The 6G technology standard is expected to be finalized and ready for commercial adoption starting in 2029/2030 yet work to establish its technical foundation has been underway for some time. 6G will be more than just a new radio design \u2013 it is envisioned to integrate advanced capabilities including AI, sensing, digital twinning, and a variety of new system features enabling higher levels of efficiency and performance. 6G will be the innovation platform for an expansive intelligent edge in the decades to come. At Qualcomm, we are excited to lead this journey, developing essential technologies that will lay the groundwork for a more connected and intelligent future. This includes key areas of our 6G research in air interface design, scalable network architecture, AI-native system design, and a wide range of technologies that can enable the merging of the physical, digital, and virtual worlds."
+    },
+    {
+      "title": "6G - Follow the journey to the next generation networks - Ericsson",
+      "url": "https://www.ericsson.com/en/6g",
+      "snippet": "6G is the name for the sixth generation of cellular networks, expected to be ready for commercial markets by the early 2030s."
+    },
+    {
+      "title": "It\u2019s Not Too Early to Prepare for 6G PDF Asset Page | Keysight",
+      "url": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf",
+      "snippet": "But with ambitious goals that build upon the current generation, it\u2019s not too early to begin addressing the technological, regulatory, geographical, and educational challenges that will be required to make ubiquitous 6G a reality. And while AI is already being used in a wide range of industrial applications today, we need to make AI an integral part of 6G network architecture to dynamically optimize the performance, efficiency, and flexibility of complex 6G networks. Innovative initiatives like The 6G Flagship Program, a global research and co-creation ecosystem for 5G adoption and 6G innovation, is already bringing together a community of industry stakeholders to develop the fundamental technologies needed for 6G. All 6G participants \u2014 from mobile operators to suppliers and their customers to over-the-top (OTT) application developers \u2014 need to implement and adopt new security, testing, and training standards. Then, design cybersecurity into the software architecture and development lifecycle, with built-in protections that identify vulnerabilities and help networks quickly recover in the event of a breach in order to de-risk 6G development and operation across the ecosystem."
+    },
+    {
+      "title": "The shift to 6G communications: vision and requirements",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7750912",
+      "snippet": "# The shift to 6G communications: vision and requirements. A **.gov** website belongs to an official government organization in the United States. The sixth-generation (6G) wireless communication network is expected to integrate the terrestrial, aerial, and maritime communications into a robust network which would be more reliable, fast, and can support a massive number of devices with ultra-low latency requirements. The researchers around the globe are proposing cutting edge technologies such as artificial intelligence (AI)/machine learning (ML), quantum communication/quantum machine learning (QML), blockchain, tera-Hertz and millimeter waves communication, tactile Internet, non-orthogonal multiple access (NOMA), small cells communication, fog/edge computing, etc., as the key technologies in the realization of beyond 5G (B5G) and 6G communications. A tentative timeline for the implementation of 5G, B5G, and 6G standards by international standardisation bodies is shown in Fig.1 with respect to the vision of 6G wireless networks."
+    },
+    {
+      "title": "[PDF] 6G Vision, Requirements and Challenges",
+      "url": "https://wwwstatic.vivo.com.cn/vivoportal/files/resource/files/1658989951444/vivo6gvisionEN2020Oct.pdf",
+      "snippet": "Vision, requirements, and technology trend of 6G: How to tackle the challenges of system coverage, capacity, user data-rate and movement speed. IEEE Trans"
+    },
+    {
+      "title": "(PDF) Vision, Requirements, and Technology Trend of 6G: How to ...",
+      "url": "https://www.researchgate.net/publication/339370534_Vision_Requirements_and_Technology_Trend_of_6G_How_to_Tackle_the_Challenges_of_System_Coverage_Capacity_User_Data-Rate_and_Movement_Speed",
+      "snippet": "In this article, a comprehensive discussion of 6G is given based on the review of 5G developments, covering visions and requirements, technology trends and"
+    },
+    {
+      "title": "ITU's IMT-2030 Vision: Navigating Towards 6G in the Americas - 5G Americas",
+      "url": "https://www.5gamericas.org/itus-imt-2030-vision-navigating-towards-6g-in-the-americas",
+      "snippet": "# ITU\u2019s IMT-2030 Vision: Navigating Towards 6G in the Americas. The strategic vision for developing 6G mobile telecommunications systems is outlined by the International Telecommunication Union (ITU) IMT-2030 Framework, which sets the foundation for innovation, performance standards, and global cooperation. The ITU IMT-2030 vision framework emphasizes enhanced capabilities and new usage scenarios that extend the boundaries of current 5G technologies, providing a blueprint for the future of global mobile communication. \u201cThe IMT-2030 vision is a critical step toward enabling a future 6G ecosystem, setting a roadmap for the evolution of mobile systems beyond 5G. As the industry takes the first steps in the journey to 6G, the ITU IMT-2030 framework provides a crucial roadmap for global collaboration and innovation. The definition of new generation or \u201cG\u201d for mobile systems is a long and complex process which is centered around the ITU-R\u2019s creation of new IMT (International Mobile Telecommunications) radio-interface standards."
+    },
+    {
+      "title": "6G Spectrum Considerations - Next G Alliance",
+      "url": "https://nextgalliance.org/white_papers/6g-spectrum-considerations",
+      "snippet": "Given that the demand for spectrum has grown with every generation of commercial mobile cellular, harnessing the full potential of 6G requires a comprehensive examination of all potential spectrum. This white paper and its accompanying, soon to be published, companion white paper assesses potential 6G suitable spectrum bands based on applications and technology requirements, including required bandwidth/amount of spectrum. This paper focuses on a summary status for current allocations in Canada, Mexico, and the United States for 3G/4G/5G spectrum and a study of suitable bands for 6G. The companion paper will cover drivers for 6G spectrum needs and characteristics including target key performance indicators from a spectrum perspective for enabling technologies and applications performance requirements. The companion piece is intended to inform on the derivation of spectrum needs for 6G. Both this document and its companion document are meant to establish global consensus on 6G spectrum needs from the North American perspective. Please complete the form below to access this document."
+    },
+    {
+      "title": "[PDF] The development of 6G and possible implications for spectrum ...",
+      "url": "https://radio-spectrum-policy-group.ec.europa.eu/system/files/2023-06/RSPG23-026final-draft_RSPG_Opinion_on_6G_development_with_Annexes.pdf",
+      "snippet": "28 https://www.nordicsemi.com/Products/DECT-NR 29 See for example for 5G: EECC article 54, EP and Council decision on UHF-band (to make available 700 MHz band under EU harmonised technical conditions) RSPG23-026 FINAL 33 Annex 2: Summary of messages in presentations from workshop on 6G development European 6G Flagship Hexa-X Hexa-X is the European flagship research initiative to develop the foundation and contribute to industry consensus leading to 6G \u2022 The focus is on structuring, framing, and developing technology for connectivity needs in the 2030 timeframe \u2022 Funded through EU H2020 ICT-52 \u2022 25 partners o NW vendors o Operators o Industry o Academia o SMEs \u2022 Nokia is overall leader \u2022 Ericsson is technical manager \u2022 Horizon Europe - Smart Networks & Services Hexa-X vision on 6G \u2022 Connecting the physical, digital and human world \u2022 Key values: o Sustainability o Inclusion o Trustworthiness \u2022 Research challenges: o Connecting intelligence o Network of networks o Sustainability o Global service coverage o Extreme experience o Trustworthiness 6G will be much broader than the radio-access technology A flexible platform providing connectivity, data, compute, intelligence, and sensing \u2022 New results available at hexa-x.eu/deliverables/ o Expanded 6G vision, use cases and societal values \u2013 including aspects of sustainability, security and spectrum o Targets and requirements for 6G - initial E2E architecture o Initial radio models and analysis towards ultra-high data rate links in 6G o Localisation and sensing use cases and gap analysis o AI-driven communication & computation co-design: initial solutions RSPG23-026 FINAL 34 o Initial 6G architectural components and enablers o Design of service management and orchestration functionalities o Special-purpose functionalities: intermediate solutions 6G Flagship \u2013 University of Oulu \u2022 Sustainability as the key driver \u2022 6G R&D needs to translate into visible design criteria ensuring that our actions today support the range of economic, social, and environmental options open to future generations."
+    },
+    {
+      "title": "[PDF] Exploring the 6G Spectrum Landscape - TRS-Rentelco",
+      "url": "https://www.trsrentelco.com/sites/default/files/content/resource/pdf/2024-04/Exploring%20the%206G%20Spectrum%20Landscape.pdf",
+      "snippet": "Overview of 6G research topics and spectrum 6G research topics Mobile regulatory situation Technical challenges < 8 GHz x x x x x x x x Continued changes 4 \u2013 8 GHz 6 GHz: Unlicensed / licensed global variances Coverage spectral efficiency 8 \u2013 15 GHz x x x x x x x x Co-primary use regulation for most of the band Heavy DOD allocation passive (EES) satellite / radio astronomy coexistence Coexistence / sharing coverage and cell density 15 \u2013 24 GHz x x \u201cFR2-like\u201d (more than < 16 GHz) 24 \u2013 71 GHz x x x x x x 57 \u2013 71: Unlicensed 24 \u2013 52: Allocated or will be allocated to mobile use 52 \u2013 57: Still unclear Coverage Energy efficiency Mobility 71 \u2013 110 GHz x x x x x PTP and automotive radar (71 \u2013 86) Inadequate contiguous sub-bands Heavy constraints 90 \u2013 110 Coverage Energy efficiency Noise BW Mobility 110 \u2013 170 GHz x x x x x x x x Lightly regulated so far RR5.340 constraints: radio astronomy / EES Early discussion: WRC-23 (almost none) Most decisions: WRC-27 Coverage Energy efficiency Link budget Noise BW Mobility > 170 GHz x x x x x Lightly regulated so far RR5.340 constraints: radio astronomy / EES ITU decisions post WRC-27 NOMA Waveforms Channel coding Unlicensed / WiFi Advanced MIMO Satellite Mobility / coverage Radar / JACAS PA and LNA Antennae White Paper / Exploring the 6G Spectrum Landscape | 3 Frequency Bands Here is a closer look at the upper midband, the sub-terahertz bands, and the lower bands."
+    },
+    {
+      "title": "[PDF] WHITE PAPER ON RF ENABLING 6G - OuluREPO",
+      "url": "https://oulurepo.oulu.fi/bitstream/handle/10024/36613/isbn978-952-62-2841-9.pdf?sequence=1&isAllowed=y",
+      "snippet": "6G system and spectrum considerations and potential applications ... Wireless communication networks operate under three primary constraints:"
+    },
+    {
+      "title": "5G and Beyond: The Evolution Toward 6G Networks - IJRASET",
+      "url": "https://www.ijraset.com/research-paper/5g-and-beyond-the-evolution-toward-6g-networks",
+      "snippet": "This paper discusses the transition path from 5G to B5G and 6G, presents an analysis of the 6G network architecture evolution, and discusses new challenges"
+    },
+    {
+      "title": "5G and 6G Network Architecture: A Comprehensive Overview",
+      "url": "https://www.telecomgurukul.com/post/5g-and-6g-network-architecture-a-comprehensive-overview",
+      "snippet": "# 5G and 6G Network Architecture: A Comprehensive Overview. In the ever-evolving world of communication technology, network architecture plays a pivotal role in shaping the capabilities and performance of wireless networks. As 5G continues to gain global adoption, the next generation, 6G, is already in the early stages of development. This article provides a comprehensive overview of the network architecture of both 5G and the anticipated advancements in 6G. 3. Key Components of 5G Network Architecture. The network architecture of 5G is designed to meet the increasing demands of bandwidth, low latency, and connectivity. It consists of three main components: the user equipment (UE), the Radio Access Network (RAN), and the Core Network (CN). It acts as a communication interface between the user and the network. It connects the UE to the Core Network. Benefits and Challenges of 5G and 6G Network Architecture. The Importance of 5G and 6G in the Digital Age. Understanding the Basis of 6G: The Future of Wireless Communication."
+    },
+    {
+      "title": "[PDF] NETWORK EVOLUTION FOR THE 5.5G AND 6G ERA",
+      "url": "https://worldbroadbandassociation.com/wp-content/uploads/2024/06/WBBA-4-2024-Network-Evolution-FINAL-1.pdf",
+      "snippet": "\u25a1 Visualization: visualization of the perception of application-level and tenant-level experience and network KPIs associated with experience key quality indicators \u25a1 Automation: automatic inspection, optimization, and online configuration simulation \u25a1 Intelligent: AI capabilities, such as interactive intelligent diagnosis, predictive traffic grooming, and O&M efficiency improvement, in key scenarios \u25a1 Open northbound interface: Tenant-level end-to-end operation capabilities Edge computing UPF vNAS CDN AI inference AI training EVPN for all service Uni\ufb01ed SRv6 protocol End-to-end network slicing Internet Central DC 400GE Regional DC 100GE/400GE Edge DC Microwave Fiber Ubiquitous IP access 10Gbps Mobile 10Gbps Home 10Gbps Private line 10Gbps Campus UPF CPF vWAF Storage Game SERVICE BEARER LAYER MANAGEMENT LAYER PHYSICAL NETWORK LAYER OPEN API Network digital map EVPN EVPN EVPN EVPN SRv6 SRv6 12 NETWORK EVOLUTION FOR THE 5.5G AND 6G ERA DATA CENTER NETWORK The increasing utilization of generative AI will lead to increased requirements in data center design and efficient networking."
+    },
+    {
+      "title": "6G system architecture: where innovation meets evolution for a more sustainable and connected world | Nokia.com",
+      "url": "https://www.nokia.com/6g/6g-system-architecture-where-innovation-meets-evolution-for-a-more-sustainable-and-connected-world",
+      "snippet": "Discover and learn more about the latest advancements in connectivity for the AI era. 6G will not only build on the lessons learned from 5G research, standardization, implementation and commercial rollouts, but it will also leverage new technological advancements in cloud computing, proliferation of AI and a data-driven design to improve performance and network operational efficiency. This article presents a holistic blueprint on the 6G system architecture along with a set of key design principles and technical frameworks for a lean, resilient and secure 6G system architecture, which we propose as a foundation for the upcoming 6G standardization efforts in 3GPP, with the aim of shaping the future direction of the technology from 6G day one. To guide the standardization and development of a future-proof 6G system architecture, we recommend four design principles, which serve as overarching goals for simplicity, modularity, resiliency, and service-optimization, and six technical frameworks, which provide a more structured holistic approach to address specific technical areas, such as artificial intelligence, automation, exposure and programmability, data, security and privacy, and environmental sustainability."
+    },
+    {
+      "title": "6G | ShareTechnote",
+      "url": "https://www.sharetechnote.com/html/6G/6G_AI_ML.html",
+      "snippet": "| 6G AI/ML It is well known that Artificial Intelligence (AI) and Machine Learning (ML) will play a crucial role as key enablers in the development of 6G technology. However, the specific applications and use cases in which AI/ML will be integrated into 6G networks are still not clearly defined. Additionally, AI-driven edge computing, ultra-reliable low-latency applications, and autonomous decision-making systems are likely to be pivotal in shaping the future of 6G. While many questions remain unanswered - such as the extent to which AI will be embedded into the network fabric, its interaction with other emerging technologies like quantum computing and the metaverse, and the regulatory and ethical considerations - it is essential to consolidate potential use cases, explore AI/ML models, and analyze possible deployment scenarios. As AI/ML integration deepens in 6G networks, these models will play a crucial role in enhancing automation, reducing latency, and optimizing resource management."
+    },
+    {
+      "title": "Exploring The 6G Era Through Artificial Intelligence and Machine ...",
+      "url": "https://pubs.aip.org/aip/acp/article-pdf/doi/10.1063/5.0246560/20389623/020013_1_5.0246560.pdf",
+      "snippet": "The integration of 6G networks and artificial intelligence is a groundbreaking development in communication technology. This alliance enhances reliability"
+    },
+    {
+      "title": "AI and Machine Learning Integration in 6G - Digis Squared",
+      "url": "https://digis2.com/insights-and-events/ai-machine-learning-6g",
+      "snippet": "6G networks aim to deliver not just faster speeds but smarter and more adaptive communication. AI is the key enabler for these advancements,"
+    },
+    {
+      "title": "The Role of AI and Machine Learning in 6G - IEEE Xplore",
+      "url": "https://ieeexplore.ieee.org/document/10783133",
+      "snippet": "Various techniques are discussed in detail, emphasizing how AI and ML will support 6G networks by managing complex networks, enhancing network security,"
+    },
+    {
+      "title": "AI and ML for 6G networks | Rohde & Schwarz",
+      "url": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/ai-and-ml-for-6g-networks/ai-and-ml-for-6g-networks_257029.html",
+      "snippet": "AI and ML for 6G networks. ## Tech Talk | Exploring the role of AI in wireless communications. Learn how AI and ML are shaping the next generation of wireless communication. ## Artificial intelligence in wireless communication. It is, for instance, used to build systems that **learn from data sets** rather than from programmed instructions, thus leading to a learning process based on artificial multi-layer neural networks. Now, imagine a future wireless network that comes with an AI-native air interface, making radios capable of learning from the environment and from each other based on **trained neural networks**. **Neural networks** are in turn a subcategory of machine learning and relevant in wireless communication \u2013 as the following three examples of neural networks show:. Establishing an AI-native air interface for 6G networks means replacing blocks in the signal processing chain on the physical layer with trained machine learning models."
+    },
+    {
+      "title": "Edge Computing: A Distributed Computing Architecture",
+      "url": "https://copperpod.medium.com/edge-computing-a-distributed-computing-architecture-581b5ff5103e",
+      "snippet": "Edge computing is a distributed computing architecture that brings enterprise applications nearer to data sources like the Internet of Things devices or local"
+    },
+    {
+      "title": "What is Edge Computing \u2013 Distributed architecture - Cisco",
+      "url": "https://www.cisco.com/site/us/en/learn/topics/computing/what-is-edge-computing.html",
+      "snippet": "# What is edge computing? Edge computing is a distributed IT architecture that processes data close to its source using local compute, storage, networking, and security technologies. By being nearer to where\u00a0data is generated, edge computing reduces latency, improves real-time responsiveness, and lowers bandwidth costs. This is especially valuable for applications that require instant decision making, such as industrial automation, smart retail, and telemedicine. ## The emergence of AI at the edge. While model training predominantly occurs in the data center, test-time inference is increasingly shifting to the edge, making it the new frontier for enterprise AI. Processing real-time data closer to where it is generated reduces latency and enables faster insights and decision making, which are critical for time-sensitive applications. Edge cloud is a hybrid model that leverages the strengths of both edge computing and cloud technology by processing critical data at the edge while using cloud resources for more extensive data storage and complex analyses."
+    },
+    {
+      "title": "Edge Computing and Edge Networking: An Overview | Kentik",
+      "url": "https://www.kentik.com/kentipedia/edge-computing-and-edge-networking",
+      "snippet": "# Edge Computing and Edge Networking: An Overview. Edge ComputingWhat is an Edge Network? Edge ComputingWhat is Fog Computing? The Importance of Network Observability in Edge Computing and IoT Device TelemetryHow does Edge Computing Work? Use Cases and Applications of Edge ComputingUnderstanding the Pros and Cons of Edge ComputingAdvantagesChallengesKey Technologies in Edge ComputingEnhancing Edge Networking with KentikConnectivity CostsTraffic EngineeringPeering and InterconnectionObservability for the Network Edge and Beyond. This is where edge computing and edge networking come in. ## What is Edge Computing? Edge computing is a distributed computing paradigm that brings computation and data storage closer to data sources. Edge computing harnesses the \u201cnetwork edge\u201d \u2014 the area where a device or local network interfaces with the internet. An edge network is a distributed network architecture designed to provision computing resources at the \u201cedge\u201d of the network. In the context of edge computing, the network edge is the area where a device or local network interfaces with the internet."
+    },
+    {
+      "title": "What is edge architecture?",
+      "url": "https://www.redhat.com/en/topics/edge-computing/what-is-edge-architecture",
+      "snippet": "Build, deploy, and monitor AI models and apps. Simplify the way you build, deploy, and manage apps. Learn how to use our cloud products and solutions at your own pace in the Red\u00a0Hat\u00ae Hybrid Cloud Console. Develop and deploy AI solutions across the hybrid cloud. Discover resources and tools to help you build, deliver, and manage cloud-native applications and services. Edge architecture is a distributed computing architecture that encompasses all the components active in edge computing\u2014all the devices, sensors, servers, clouds, etc.\u2014wherever data is processed or used at the far reaches of the network. In the cloud, apps use artificial intelligence to learn from the data collected at the network edge and adjust recommendations, functions, and operations. Red Hat\u00ae Enterprise Linux\u00ae is the consistent and flexible operating system that can help you run enterprise workloads from\u00a0your datacenter to devices for modeling and analytics at the edge, while Red Hat\u00ae OpenShift\u00ae provides the platform you need to build, deploy, and manage container-based applications across any infrastructure or cloud\u2014including private and public datacenters and edge locations."
+    },
+    {
+      "title": "Distributed Edge Computing: What It Is And Benefits | SUSE Blog | SUSE Communities",
+      "url": "https://www.suse.com/c/distributed-edge-computing-unlocking-the-power-of-decentralized-networks-to-drive-innovation",
+      "snippet": "# Distributed Edge Computing: Unlocking the Power of Decentralized Networks To Drive Innovation. Distributed edge computing empowers organizations to handle data processing efficiently, flexibly and securely at scale. In this article, we will explore what distributed edge computing is, how it works, and how it compares to traditional edge strategies. Finally, you\u2019ll learn how distributed edge computing can help you unlock value right where your data is created. Distributed edge computing combines edge computing and distributed computing to bring data-processing capabilities closer to where data originates. However, now that more devices are generating data in real time, shipping all that information back to a central server can create latency, bandwidth\u00a0 and security issues. Distributed edge computing deploys compute and storage resources at or near the locations where data is generated. ### Edge computing. Edge computing refers to the practice of processing data as close as possible to the source of that data. This is where distributed edge computing comes in. ### Distributed computing."
+    },
+    {
+      "title": "Use Cases for Terahertz Communications: An Industrial Perspective",
+      "url": "https://arxiv.org/html/2501.03823v1",
+      "snippet": "Thanks to the vast amount of available resources and unique propagation properties, terahertz (THz) frequency bands are viewed as a key enabler for achieving ultrahigh communication performance and precise sensing capabilities in future wireless systems. Recently, the European Telecommunications Standards Institute (ETSI) initiated an Industry Specification Group (ISG) on THz which aims at establishing the technical foundation for subsequent standardization of this technology, which is pivotal for its successful integration into future networks. Starting from the work recently finalized within this group, this paper provides an industrial perspective on potential use cases and frequency bands of interest for THz communication systems. We first identify promising frequency bands in the 100 GHz - 1 THz range, offering over 500\u00a0GHz of available spectrum that can be exploited to unlock the full potential of THz communications. Then, we present key use cases and application areas for THz communications, emphasizing the role of this technology and its advantages over other frequency bands."
+    },
+    {
+      "title": "Wireless industry's newest gambit: terahertz communication bands",
+      "url": "https://engineering.nyu.edu/news/wireless-industrys-newest-gambit-terahertz-communication-bands",
+      "snippet": "The terahertz band (0.3 THz to 10 THz) is the next frontier in wireless communications for its ability to unlock significantly wider segments of unused"
+    },
+    {
+      "title": "Terahertz Band Communication - Lumenci",
+      "url": "https://lumenci.com/blogs/terahertz-band-communication",
+      "snippet": "Terahertz (THz) band communication is envisioned as a critical technology for 6G and beyond to meet the ever-increasing need for higher data-rate communication."
+    },
+    {
+      "title": "Terahertz Sensing and Communication Towards Future Intelligence Connected Networks - Huawei",
+      "url": "https://www.huawei.com/en/huaweitech/future-technologies/terahertz-sensing-communication",
+      "snippet": "This paper examines the latest progress on spectrum and potential application scenarios for the THz band. A hybrid channel modeling framework for the THz band is proposed to improve modeling accuracy and efficiency. The terahertz (THz) band (0.1\u201310 THz) is one of many promising pillar technologies that meets the requirements of 6G for 2030 and beyond, enabling a massive number of connected devices and providing ultra-high user data rates in the order of terabits per second (Tbit/s). It is also expected to be applied to scenarios such as holographic communication, small-scale communication, ultra-large-capacity data backhaul, and short-distance ultra-high-speed transmission. High-precision positioning and high-resolution sensing imaging of a network and/or a terminal device are performed by using a feature of extremely large bandwidth, which is also presents an opportunity to expand the application of THz communication. Because THz can be used for both communication and sensing, it is a strong candidate for ISAC."
+    },
+    {
+      "title": "Sub-terahertz communication in 6G - Ericsson",
+      "url": "https://www.ericsson.com/en/6g/spectrum/sub-thz",
+      "snippet": "6G connectivity will be able to operate in a wide range of frequency bands. This includes current frequencies in the sub-1 GHz range, 3.5-6 GHZ mid-band range"
+    },
+    {
+      "title": "Integration of Non-Terrestrial Networks with 5G and Beyond \u2013 ATIS",
+      "url": "https://atis.org/initiatives/non-terrestrial-networks-ntn-5g-integration",
+      "snippet": "Integration of Non-Terrestrial Networks with 5G and Beyond. 5G standards make Non-Terrestrial Networks (NTN) -including satellite segments \u2013 a recognized part of 5G connectivity infrastructure. However, there is more work to be done to ensure that satellite systems are integrated as an intrinsic part of the 5G ecosystem. Intelsat, a leading provider of satellite communication services, is the chair of the ATIS Working Group (WG) focused on this integration. The goal of the WG is to establish standards for satellite NTNs in 5G and beyond. This will be achieved by bringing together satellite operators and other organizations to develop technical positions and create aligned contributions to advance the support of NTNs in 3GPP. Integrating 5G Non-Terrestrial Networks (NTNs) with the terrestrial network has the potential to bring connectivity to the unconnected, delivering a future of unprecedented access to ICT services. ATIS\u2019 NTN Working Group is committed to fostering the convergence of ideas and technical solutions in this area \u2014 effectively bridging the gap between the satellite community and influential terrestrial 3GPP ecosystem contributors."
+    },
+    {
+      "title": "Solutions - Cisco Non-Terrestrial Networking Solution Overview - Cisco",
+      "url": "https://www.cisco.com/c/en/us/solutions/collateral/service-provider/networking/non-terrestrial-networks-so.html",
+      "snippet": "# Cisco Non-Terrestrial Networking Solution Overview. Cisco Non-Terrestrial Networking enables service providers to deliver seamless connectivity across both terrestrial and satellite networks. The satellite networking market is experiencing explosive growth, yet satellite network operators (SNOs), mobile network operators (MNOs), and wholesale network operators are facing significant challenges in integrating terrestrial and non-terrestrial networks while maintaining assured service levels across challenging global environments. Our comprehensive approach delivers unprecedented interoperability, end-to-end visibility, and optimized performance through a unified management framework that positions satellite connectivity as a natural extension of existing terrestrial services rather than a replacement. Cisco\u00ae Non-Terrestrial Networking uniquely bridges terrestrial and non-terrestrial networks through a comprehensive, unified approach that delivers unparalleled end-to-end visibility and performance across network domains. \u25cf\u00a0\u00a0\u00a0\u00a0  **Unified network convergence:** Leveraging decades of terrestrial networking leadership, Cisco Agile Services Networking provides an unprecedented architectural approach that creates a truly unified network ecosystem, drawing on Cisco\u2019s proven expertise in complex network design to eliminate traditional silos between terrestrial and non-terrestrial communication infrastructures."
+    },
+    {
+      "title": "Non-Terrestrial Network (NTN) - Mavenir",
+      "url": "https://www.mavenir.com/portfolio/mavair/non-terrestrial-network-ntn",
+      "snippet": "Connecting Beyond Boundaries   Continuous Innovation   An Evolving Vision   Cloud-Native Advantages for Non-Terrestrial Connectivity   NB-IoT and NR NTN RAN Solution   Regenerative NTN Architecture   Use Cases   News & Insights. # NON-TERRESTRIAL NETWORK (NTN). ## CONNECTING BEYOND BOUNDARIES: THE FUTURE OF NON-TERRESTRIAL CONNECTIVITY. Non-Terrestrial Networks (NTN) represent a transformative advance in global connectivity \u2013 extending the reach of network services beyond the constraints of traditional terrestrial infrastructure. By overcoming the geographic limitations of terrestrial networks, NTN offer significant promise for extending the reach of connectivity, lighting up new pathways to innovative IoT and network applications for mobile network operators. The 3GPP standards roadmap for Non-Terrestrial Network (NTN) is a testament to the ongoing collaborative effort between the mobile and satellite industries to smoothly integrate satellite communications within the global 5G ecosystem. ## NB-IOT AND NR NTN RAN SOLUTION FROM MAVENIR. Built to 3GPP standards for Non-Terrestrial Networks (NTN), Mavenir\u2019s NB-IoT and NR NTN RAN solution is engineered as a cloud-native, fully containerized platform."
+    },
+    {
+      "title": "Non-terrestrial networks (NTN)  | Rohde & Schwarz",
+      "url": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/5g-nr/non-terrestrial-networks-ntn/non-terrestrial-networks-ntn_256719.html",
+      "snippet": "# Non-terrestrial networks (NTN). Non-terrestrial networks (NTN) overview. 5G NTN-NR use cases. Test solutions for Non-terrestrial networks (NTN). Non-terrestrial networks (NTN) are wireless communication systems that operate above the Earth\u2019s surface, involving satellites at low Earth orbit (LEO), medium Earth orbit (MEO) and geostationary orbit (GEO), high-altitude platforms (HAPS) and drones. Such components are essential to realizing seamless coverage, bringing coverage even to remote areas that do not have access to traditional terrestrial networks. With NTN, all mobile devices will be connected to both terrestrial and satellite networks as part of the 3GPP ecosystem. General connectivity overview of non-terrestrial networks for seamless coverage even to remote areas with no access to traditional terrestrial networks. NTN-NR will directly link smartphones and other 5G devices such as devices using RedCap for non-terrestrial services. It will operate at the LEO altitude and enable low data services, voice and messaging for various use cases. Testing non-terrestrial networks: 5G NTN satellite infrastructure."
+    },
+    {
+      "title": "Non-Terrestrial Networks (NTN) - 3GPP",
+      "url": "https://www.3gpp.org/technologies/ntn-overview",
+      "snippet": "4. Non-Terrestrial Networks (NTN). Non-terrestrial networks (NTN) are networks or segments of networks that use either Uncrewed Aircraft Systems (UAS) operating typically between 8 and 50km altitudes, including High Altitude Platforms (HAPs) or satellites in different constellations to carry a transmission equipment relay node or a base station:. * **Non-regenerative payload**(also called \"bentpipe payload\" (considering the path from the gateway via spaceborne/airborne platform to the UE) or \"transparent mode\"): A spaceborne/airborne platform with no on-board processing capabilities that changes the frequency carrier of the received uplink RF signal, filters and amplifies it before transmitting it on the downlink, i.e. the platform corresponds to an analogue RF repeater;. Figures 4 and 5 show corresponding examples of **Non-Terrestrial Network (NTN) architectures** with a VSAT (Very Small Aperture Terminal) or a handheld/IoT device on the earth that communicates via a service link (also called user link) with a platform in the air or in space."
+    },
+    {
+      "title": "Holographic Communication - Tomorrow Bio",
+      "url": "https://www.tomorrow.bio/post/holographic-communication-unleashing-the-future-of-interactive-virtual-connections-2023-06-4732553236-futurism",
+      "snippet": "Holographic communication is a revolutionary technology that has the potential to transform the way we interact with one another in the digital age."
+    },
+    {
+      "title": "Enabling holographic communication with 5G technology - Ericsson",
+      "url": "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/holographic-communication-in-5g-networks",
+      "snippet": "Holographic communication refers to real-time capturing, encoding, transporting and rendering of 3D representations, anchored in space, of"
+    },
+    {
+      "title": "Holographic communication using programmable coding metasurface",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11635963",
+      "snippet": "We propose a holographic communication strategy that on-demand target information is firstly acquired and encoded via a depth camera integrated with modified"
+    },
+    {
+      "title": "On the Way to Holographic-Type Communications - IEEE Xplore",
+      "url": "https://ieeexplore.ieee.org/iel7/6287639/6514899/10507796.pdf",
+      "snippet": "Key observations include the anticipation of holographic technology and communication playing a central role in both social and professional contexts"
+    },
+    {
+      "title": "[PDF] HOLOGRAPHIC-TYPE COMMUNICATION - ITU",
+      "url": "https://www.itu.int/dms_pub/itu-s/opb/jnl/S-JNL-VOL3.ISSUE2-2022-A33-PDF-E.pdf",
+      "snippet": "HTC is an advanced technology that provides 3D immersive experiences, which will become the next research frontier. Keywords \u0202 6G and beyond, deterministic/time"
+    },
+    {
+      "title": "Quantum Communications \u2013 Quantum Battery Team",
+      "url": "https://research.csiro.au/quantumbattery/research/quantum-communications",
+      "snippet": "# Quantum Communications. Quantum communications is a field that explores using the principles of quantum physics to secure and enhance communication protocols. It leverages the unique properties of quantum systems, such as superposition and entanglement, to enable secure transmission and manipulation of information. The main motivation behind quantum communications is to address the challenge of secure communication in the presence of potential eavesdroppers or attackers. Quantum communications offers several key concepts and protocols:. We are interested in developing novel, reference frame independent protocols for quantum communication. The development of reference frame independent communication channels will ensure that information transferred between two parties shares the same security as in standard quantum communications, but doesn\u2019t require a previously agreed upon static reference frame of both parties. * Connect with us on Facebook. * Connect with us on Instagram. * Connect with us on LinkedIn. CSIRO acknowledges the Traditional Owners of the land, sea and waters, of the area that we live and work on across Australia."
+    },
+    {
+      "title": "Quantum Communications and Noise-Based Security Protocols",
+      "url": "https://link.springer.com/subjects/quantum-communications-and-noise-based-security-protocols",
+      "snippet": "Uncover the latest and most impactful research in Quantum Communications and Noise-Based Security Protocols. Explore pioneering discoveries, insightful ideas"
+    },
+    {
+      "title": "Quantum Communication & Security - CQT",
+      "url": "https://www.cqt.sg/research/quantum-communication-security",
+      "snippet": "CQT has expertise in both quantum key distribution (QKD) and post-quantum cryptography, two future-ready approaches to secure communication."
+    },
+    {
+      "title": "Quantum Communications and Noise-Based Security Protocols",
+      "url": "https://www.nature.com/nature-index/topics/l4/quantum-communications-and-noise-based-security-protocols",
+      "snippet": "By integrating quantum channels with noise-based countermeasures, hybrid architectures aim to bolster resilience against side-channel vulnerabilities and to"
+    },
+    {
+      "title": "Understanding Massive IoT: concepts, technology, applications",
+      "url": "https://www.bics.com/blog/understanding-massive-iot",
+      "snippet": "The era of Massive IoT is here, poised to transform industries by connecting billions of low-power, cost-effective devices. This guide explores the fundamental technologies that underpin this revolution, including Low Power Wide Area Networks (LPWANs) like LTE-M and NB-IoT, cellular connectivity, and embedded SIM technologies like eSIM and iSIM. This guide addresses key considerations such as handling high data traffic, ensuring data security and privacy, and maintaining reliable connectivity. As a trusted global connectivity partner, BICS offers comprehensive IoT solutions designed to navigate these complexities, providing the infrastructure and expertise necessary to successfully deploy, manage, and scale your Massive IoT initiatives on a global scale. ## **What is Massive IoT?**. Massive IoT, also known as massive Machine-Type Communications (mMTC) in the context of 5G, refers to the connection of many battery-driven devices that typically operate unattended, possess low complexity, are less latency sensitive, and transmit data at a low cost via cellular networks."
+    },
+    {
+      "title": "Massive IoT and 5G: What's Next for Large-Scale Cellular IoT",
+      "url": "https://www.telit.com/blog/massive-iot-5g-whats-next",
+      "snippet": "Home > Blog > Massive IoT and 5G: What\u2019s Next for Large-Scale Cellular IoT. # Massive IoT and 5G: What\u2019s Next for Large-Scale Cellular IoT. The Internet of Things (IoT) continues to evolve with advancements in LTE and 5G, enabling efficient and scalable connectivity. These networks support a wide range of use cases with:. These applications demand ultrareliable low-latency connectivity for bandwidth-intensive and fault-sensitive use cases. ### Massive IoT. Revenue is projected to more than double, rising from **$6.8 billion in 2024 to $15.9 billion by 2030.** This growth will be driven by a mix of 5G-enabled modules in applications such as:. ## The Challenges of Massive IoT. Massive IoT offers new developments in connectivity for devices worldwide. Data security will become a competitive differentiator for customers seeking to invest in IoT solutions. Each is essential for managing the complexity and scale of large deployments. ## Targeted RedCap Solutions for Critical and Massive IoT. ## Prepare for Large-Scale Cellular IoT with Telit Cinterion."
+    },
+    {
+      "title": "Mass-Scale IoT Solution Overview - Cisco",
+      "url": "https://www.cisco.com/c/en/us/solutions/collateral/internet-of-things/mass-scale-iot-so.html",
+      "snippet": "# Cisco Mass-Scale IoT Solution OverviewTransform critical infrastructure with Cisco\u2019s Mass Scale IoT solution: Efficient management for expansive smart meter and sensor networks. ### Transform critical infrastructure with Cisco\u2019s Mass Scale IoT solution: Efficient management for expansive smart meter and sensor networks. Built upon Cisco\u00ae IoT Control Center, Cisco\u00ae Mass-Scale IoT is a powerful solution that streamlines the secure deployment, onboarding, and management of wireless IoT-compliant devices such as smart meters and sensors at massive scale. As an optional capability of Cisco IoT Control Center, Cisco\u2019s Mass-Scale IoT solution provides an industry-leading connectivity platform to manage mass scale meter deployments across a variety of industries. \u25cf\u00a0\u00a0\u00a0\u00a0\u00a0 Cisco IoT Control Center is a market-leading Connectivity Management Platform (CMP). As the foundational component of Cisco\u2019s Mobility Services Platform, IoT Control Center stands as the industry\u2019s leading connectivity management platform, serving over 250 million connected devices today. Second, the critical nature of IoT devices in sectors like utilities and municipalities is the result of aging infrastructure, regulatory requirements, and the need for real-time monitoring and management of resources."
+    },
+    {
+      "title": "Massive scale IoT - What and why? | Haltian",
+      "url": "https://haltian.com/resources/massive-scale-iot-what-and-why",
+      "snippet": "# Massive scale IoT \u2013 What and why? IoT solutions can be used for fixing problems, limiting risks, increasing efficiency, and, of course, getting factual data to make better business decisions.**. Right now we are reaching the tipping point of IoT getting tested in some operations, to it being deployed in all sectors on a massive scale. In this article, two industry experts, Haltian\u00a0\u2013 the IoT platform provider, and\u00a0Wirepas\u00a0\u2013 the provider of Wirepas Mesh IoT connectivity, go through the meaning and implications of massive-scale IoT. ## The future of IoT will mean implementations on a massive scale. You will not only need data, but a clear business plan on what to do with said data. In addition to including a massive number of devices, these solutions will naturally produce massive loads of data that need to travel safely through the technology layers to the customer for analysis."
+    },
+    {
+      "title": "Ultra-Reliable Low Latency Communication - ScienceDirect.com",
+      "url": "https://www.sciencedirect.com/topics/engineering/ultra-reliable-low-latency-communication",
+      "snippet": "Ultra-Reliable and Low Latency Communication (URLLC) is defined as a critical service in 5G networks that ensures availability, latency, and reliability for"
+    },
+    {
+      "title": "What is URLLC? | Inseego",
+      "url": "https://inseego.com/resources/5g-glossary/what-is-urllc",
+      "snippet": "Inseego to acquire Nokia\u2019s fixed wireless access CPE business. Fast and secure broadband for primary connectivity. ###### Backup internet for business. Reliable, fast, and easy-to-deploy for multiple locations. ###### Instant internet for day-1 connectivity. Deploy instant, reliable broadband internet on day-1. Mission-critical connectivity with a reliable and compliant network. Easy to deploy internet for events, construction sites, and pop-ups. 5G cellular router for business. Reliability is a measure of how well a system can deliver data without errors, while latency is the time it takes for a packet of data to be sent from one point to another. \u2022 **Ultra-Reliable Low Latency Communications (URLLC):** URLLC is a key feature of 5G that enables high-reliability and low-latency communication for mission-critical applications such as factory automation, autonomous driving, and virtual/augmented reality. URLLC is also used in smart grids to enable reliable data transmission and low-latency communication. It is used for a variety of mission-critical applications, such as autonomous vehicles, industrial automation, healthcare, augmented/virtual reality, and smart grids."
+    },
+    {
+      "title": "Ultra Reliable and Low Latency Communications - 3GPP",
+      "url": "https://www.3gpp.org/technologies/urlcc-2022",
+      "snippet": "3. Ultra Reliable and Low Latency Communications. Ultra Reliable and Low Latency Communications (URLLC):. For instance, for remote control of process automation, a reliability of 99.9999% is expected, with a user experienced data rate up to 100 Mbps and an end-to-end latency of 50 ms. Up to Rel-14 (early 2014), the two aspects (reliability and latency) were treated rather independently, but with Rel-14 these needs started to be thought as a simultaneous request: e.g. the initial phase of V2X services mandated the (then 4G, LTE) radio to support \"Message transfer latency no longer than 100 ms with 20 ms maximum allowed latency in some specific use cases\", without any compromise on reliability. Putting higher reliability and lower latency together was one of the key expectations of 5G, so it is quite logical that Release 15 (defining the initial 5G Release) introduces \"EPC support for E-UTRAN Ultra Reliable Low Latency Communication\"."
+    },
+    {
+      "title": "Ultra-Reliable Low-Latency in 5G: A Close Reality or a Distant Goal?",
+      "url": "https://dl.acm.org/doi/10.1145/3696348.3696862",
+      "snippet": "Ultra-Reliable Low-Latency Communication (URLLC) was introduced in 5G to meet the demanding requirements of latencies as low as 0.5 ms and reliability of 99."
+    },
+    {
+      "title": "What is URLLC and How Does It Work?",
+      "url": "https://nybsys.com/what-is-urllc",
+      "snippet": "Foundational hardware and software for network connectivity. Smart building solutions for efficiency and automation. Technology solutions for enhanced urban living. Critical communication and safety solutions. Advanced technology for optimized manufacturing. What is URLLC\u00a0or Ultra-reliable low-latency communication? In short, it\u00a0 is a critical subset of 5G network architecture. On the other hand, low latency achieves end-to-end latency milliseconds, which is crucial for mission-critical applications. Right through this blog, you will learn about the concept of URLLC, its role in 5G, its benefits, challenges, and more. This technology is essential for applications demanding low latency and ultra-reliability. The application of advanced modulation and coding schemes helps in achieving the high reliability and low latency required for URLLC. These technologies support the high data rates and low latency needed for URLLC applications. It is critical for applications in automation, manufacturing, and transportation for continuous and reliable operation of industrial systems. ### Reliability and Latency in URLLC."
+    },
+    {
+      "title": "BLOG | Samsung Research",
+      "url": "https://research.samsung.com/blog/Network_Slicing%E2%80%93A_Service-Oriented_Network_Architecture_for_Industry_Verticals",
+      "snippet": "- Samsung R&D Institute Poland. - Samsung R&D Institute Ukraine. - Samsung R&D Institute Russia. - Samsung R&D Institute Israel. - Samsung R&D Institute Jordan. - Samsung R&D Institute India-Bangalore. # Network Slicing \u2013 A Service-Oriented Network Architecture for Industry Verticals. 5G networks, on the other hand, are more 'service-based', where each service can be deployed on a sub-network isolated from others. There could be one slice for providing service to a logistics enterprise, which wants to use the operator's network to track its fleet of trucks at any point of time, while another slice for retail customers interested to use operator's network for voice and data. Each network slice is identified by an S-NSSAI containing a Slice Service Type (SST) that identifies the service for which a network slice is suitable. The UE is configured with rules (USRP - UE Route Selection Policy) that allow it to select an S-NSSAI based on the application it wishes to use (depending on, e.g., QoS requirements of the application), as illustrated in the example."
+    },
+    {
+      "title": "What is Network Slicing - Netscout",
+      "url": "https://www.netscout.com/blog/what-network-slicing",
+      "snippet": "Network slicing is the killer app of 5G and is expected to present revenue opportunities for communications service providers (CSPs), while allowing enterprises to optimize services for customers via multiple isolated virtual networks. Network slicing is a virtual networking technique that creates multiple logical networks on the same physical network infrastructure, providing flexibility in the allocation and use of network resources. Figure 1 shows an example 5G mobile network slice architecture and configuration for Internet of Things (IoT) and gaming to help provide ultra-low latency and throughput capabilities for each service across the radio access network (RAN), core, and data networks (formerly known as access point networks [APNs]) to support the end-through-end subscriber experience. Network slicing is important in emerging telecommunications networks such as 5G because, unlike previous technologies, 5G architecture and specifications have the capabilities to implement and deploy independent virtual network slices supporting enterprise and consumer requirements for a variety of 5G use cases:."
+    },
+    {
+      "title": "Guide to Network Slicing for Industrial 5G",
+      "url": "https://firecell.io/guide-network-slicing-industrial-5g",
+      "snippet": "Home > Guide to Network Slicing for Industrial 5G. # Guide to Network Slicing for Industrial 5G. **Network slicing** is transforming industrial 5G by enabling multiple virtual networks to run on shared hardware. Each slice is tailored for specific needs, such as ultra-low latency for robotics or high bandwidth for video surveillance. This approach ensures performance consistency, security, and resource efficiency. * **What it does**: Creates isolated virtual networks (slices) on a single 5G infrastructure. 1. **Performance**: Guarantees latency, bandwidth, and reliability for industrial tasks. By combining advanced technologies and a multi-layer architecture, network slicing supports automation, logistics, and critical infrastructure, making it a cornerstone for Industry 4.0. 3-Layer Network Slicing Architecture for Industrial 5G. To fully tap into the performance potential and isolation capabilities of industrial 5G, a well-defined architectural framework is crucial. **Slice Isolation** is a critical feature of this architecture. ### 5G Network Functions for Slicing. Various 5G network functions work together to maintain the performance and isolation of network slices:."
+    },
+    {
+      "title": "Network slicing | Nokia.com",
+      "url": "https://www.nokia.com/network-slicing",
+      "snippet": "Interior of an AI and cloud data center. Scale the interconnection and operations of your network infrastructure with advanced optical, IP and datacenter switching technologies that help maximize the return on your AI investments. Advancing connectivity to secure the mission-critical environment in the AI era. Stay ahead in the AI supercycle with AI-native networks. Discover and learn more about the latest advancements in connectivity for the AI era. Working together to seize more opportunities in the AI era. With network slicing, CSPs can create multiple virtual networks, or network \u2018slices,\u2019 which can deliver application-specific network performance. It allows CSPs to operate a variety of network services with different services requirements -- such as bandwidth, latency, or availability -- on the same network infrastructure. With 5G, this is now possible for end-to-end services that span any combination of mobile, fixed, transport and core networks. For the network connectivity part of network slicing, Nokia has solutions in each of the network domains; access, transport and core."
+    },
+    {
+      "title": "Understanding 5G Service-Based Architecture (SBA)",
+      "url": "https://titaniumplatform.com/news-insights/understanding-5g-service-based-architecture-sba",
+      "snippet": "# Understanding 5G Service-Based Architecture (SBA). These networks allow us to connect our device with numerous other devices within milliseconds, making them ideal for IoT use. As such, 5G enables a degree of customization that was not possible with past generations of telecommunication networks. Furthermore, the 5G service-based architecture, SBA, is truly virtual, transferring all the processes to the cloud. In this article, we'll explain the concept of service-based architecture. ## **What is 5G Service-Based Architecture (SBA)?**. Service-based architecture (SBA) is a type of 5G network that allows network functions to communicate with each other through APIs over HTTP/2. Each network function is registered within the central NRF or Network Repository Function. Furthermore, the 5G core network can be used in conjunction with your current 4G LTE network as you prepare to make a full transition to a 5G network. ## **Key Principles of 5G Service-Based Architecture**. Titan.ium's network functions are tailor-made for service-based architecture, offering enormous flexibility to companies."
+    },
+    {
+      "title": "Green Communication Systems: Towards Sustainable Networking",
+      "url": "https://ieeexplore.ieee.org/iel8/10667475/10667476/10667574.pdf",
+      "snippet": "Green communication systems prioritize energy efficiency, renewable energy integration, and eco-friendly practices to minimize the industry's environmental"
+    },
+    {
+      "title": "How Green Communication Benefits Businesses",
+      "url": "https://www.computer.org/publications/tech-news/trends/power-of-green-communication",
+      "snippet": "# The Power of Green Communication (and How it Benefits Businesses). The power of green communicationWith the rise of power costs and increasing concerns regarding sustainability, there is a new drive towards energy-efficient solutions for the information and communication technologies sector (ICT). Green communication or green networking prioritizes the reduction of resources to maximize energy efficiency and reduce environmental impact. ## What is Green Communication? Green communication is an emerging strategy in the networking and telecommunications sector. The objective of this approach is to create a system with energy-efficient technologies and products. ## What are the Objectives of Green Communication? The overall objective of green communication is to cut energy consumption to reduce the environmental impact of communication products (be they hardware or software-based). While costs are likely to pay off in the long term, with more efficient use of resources and an enhanced brand reputation, it is important to view the benefits of green communication as quality-of-life improvements."
+    },
+    {
+      "title": "Balancing Explosive Growth with Dramatic Energy Efficiency Improvements: The Necessity for A Green Revolution in 5G and Beyond | IEEE Communications Society",
+      "url": "https://www.comsoc.org/publications/ctn/balancing-explosive-growth-dramatic-energy-efficiency-improvements-necessity-green",
+      "snippet": "The ever-increasing demand for connectivity and bandwidth by billions of devices worldwide has made it difficult for wireless networks and computing devices to limit the total communications energy consumption and associated carbon footprint. Green communications and computing is a field that aims to maximise the energy efficiency through system-level approaches. In this article, Hanna Bogucka, Filip Idzikowski, and Bartosz Bossy present an overview of Green communications and computing, summarizing techniques that have already shown great promise to maximize the energy efficiency in different layers of the network, and the resulting performance of such \"Green architectures\". They argue that these ongoing and future efforts are essential to limit and stabilise the carbon footprint of the ICT sector including wireless networks. ## Energy-Efficiency in Future Massive Communication and Computing Networks. Together with the rapid development of modern Information and Communication Technologies (ICT), energy consumption increases, although it is not easy to derive the exact translation of the data traffic volume to energy consumption (in particular fossil energy carriers consumption) and greenhouse gas (GHG) emissions2."
+    },
+    {
+      "title": "Greener, Energy-Efficient and Sustainable Networks: State-Of-The-Art and New Trends - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276",
+      "snippet": "# Greener, Energy-Efficient and Sustainable Networks: State-Of-The-Art and New Trends. This contribution will sustain since the increased demand for user\u2032s connectivity and an explosion of traffic volumes necessitate continuous expansion of current ICTs services and deployment of new infrastructures and technologies which must ensure the expected user experiences and performance. In this paper, analyses of costs for the global annual energy consumption of telecommunication networks, estimation of ICT sector CO2 footprint contribution and predictions of energy consumption of all connected user-related devices and equipment in the period 2011\u20132030 are presented. Since presented estimations of network energy consumption trends for main communication sectors by 2030 shows that highest contribution to global energy consumption will come from wireless access networks and data centres (DCs), the rest of the paper analyses technologies and concepts which can contribute to the energy-efficiency improvements of these two sectors. Additionally, approaches related to the DC resource management, DCs power management, green DC monitoring and thermal management in DCs have been discussed as promising approaches to improvement of DC power usage efficiency."
+    },
+    {
+      "title": "Energy Efficiency and Sustainability in Mobile Communications ...",
+      "url": "https://www.5gamericas.org/energy-efficiency-and-sustainability-in-mobile-communications-networks",
+      "snippet": "# Energy Efficiency and Sustainability in Mobile Communications Networks. In a world grappling with the significant challenge of climate change, the telecommunication sector emerges as a pivotal player in the quest for sustainability. This 5G Americas white paper provides in-depth analysis of the key strategies and technologies essential for energy-efficient operation of mobile networks. The paper delves into strategies like advanced RAN techniques, network slicing, virtualization, and application layer optimizations, alongside exploring site solutions for renewable energy integration. This white paper analyses the key strategies and technologies to enable energy-efficient operation of mobile networks, the potential inclusion of alternative or renewable energy solutions as part of mobile infrastructure, and the growing efficiency impact of connectivity solutions generally in all operations and services. The strategies and technologies discussed in this white paper are foundational to understanding the mobile industry\u2019s potential for enabling positive sustainability impact for planet and society."
+    },
+    {
+      "title": "[PDF] Innovative Approaches for 6G Security",
+      "url": "https://6g-ia.eu/wp-content/uploads/2025/01/wg_sec_position_paper-23.pdf",
+      "snippet": "Innovation SNS Project(s) AI-driven architectures for dynamic trust evaluation and continuous security valida-tion DESIRE-6G, iTrust6G, RIG-OROUS Holistic trustworthiness framework inte-grating safety, security, privacy, resilience, and reliability SAFE-6G Blockchain-enabled mutual remote attesta-tion (D-MUTRA) DESIRE-6G Zero-touch service provisioning and secu-rity validation across heterogeneous envi-ronments DESIRE-6G, ACROSS Dynamic service topology adaptation with modular trust frameworks iTrust6G, RIGOROUS AI-enhanced threat detection and classifi-cation using federated learning iTrust6G, PRIVATEER, HEXA-X-II, RIGOROUS Bio-inspired cybersecurity and resilience framework leveraging AI for real-time adap-tive responses NATWORK Physical Layer Security (PLS) enhancements using MIMO and Reconfigurable Intelligent Surfaces (RIS) NATWORK Post-Quantum Cryptography (PQC) and fed-erated learning for anomaly detection HEXA-X-II, NATWORK Privacy-friendly Cyber Threat Intelligence (CTI) sharing with federated learning and homomorphic encryption PRIVATEER, HEXA-X-II, RIG-OROUS Zero-trust principles and context-aware en-cryption mechanisms for node authentica-tion and interface management HEXA-X-II, 6G-BRICKS, RIG-OROUS, iTrust6G Security Intents for dynamic policy enforce-ment in zero-touch environments 6G-BRICKS, ACROSS Network Digital Twins (NDTs) for AI model validation and predictive maintenance ACROSS, DESIRE-6G Remote attestation frameworks ensuring cross-domain service integrity ACROSS, DESIRE-6G, RIGOR-OUS Decentralized privacy-aware orchestration and resource management RIGOROUS, PRIVATEER Dissemination level: Public - 29 6G-IA Security WG Innovative Approaches for 6G Security Physical Layer Deception (PLD) to counter eavesdropping HEXA-X-II Security-as-a-Service (SECaaS) for auto-mated security operations 6G-BRICKS, PRIVATEER Table 1: Innovations Across SNS Projects for 6G Development Dissemination level: Public - 30 6G-IA Security WG Innovative Approaches for 6G Security 8 CONCLUSIONS This paper presents a comprehensive analysis of the security, trust, and pri-vacy challenges in the 6G landscape, alongside innovative solutions to address them."
+    },
+    {
+      "title": "4 Enhancing Security and Privacy Frameworks in 6G Networks",
+      "url": "https://www.oreilly.com/library/view/security-and-privacy/9781394311002/c04.xhtml",
+      "snippet": "We have discussed four main areas of 6G communication networks: three-dimensional (3D) intercoms, real-time intelligent edge computing, distributed artificial"
+    },
+    {
+      "title": "From 5G to 6G: A Survey on Security, Privacy, and Standardization ...",
+      "url": "https://dl.acm.org/doi/10.1145/3785467",
+      "snippet": "On the other hand, 6G is envisioned to embed trust, security, and privacy as core architectural pillars, integrating zero-trust frameworks, AI-"
+    },
+    {
+      "title": "Addressing Security and Privacy Hurdles in 6G Networks",
+      "url": "https://journals.riverpublishers.com/index.php/JMM/article/view/25573/22529",
+      "snippet": "The article examines authentication, encryption, data protection, and AI-driven security mechanisms in the context of 6G. Additionally, it discusses emerging"
+    },
+    {
+      "title": "6G White Paper: Research Challenges for Trust, Security and Privacy",
+      "url": "https://www.6gflagship.com/6g-white-paper-research-challenges-for-trust-security-and-privacy",
+      "snippet": "# 6G White Paper: Research Challenges for Trust, Security and Privacy. ### 6G Research Visions, No. 9, led by Mika Ylianttila. The roles of trust, security and privacy are somewhat interconnected, but different facets of next generation networks. This white paper addresses fundamental research challenges in three key areas \u2013 trust, security and privacy. The future 6G network must support embedded trust for increased level of information security in 6G. ***Security:***\u00a0In the 6G era, the dependence of the economy and societies on IT and networks will deepen. The development towards cloud and edge native infrastructures is expected to continue in 6G networks, and we need holistic 6G network security architecture planning. **This white paper has been written by an international expert group, led by the Finnish 6G Flagship program at the University of Oulu, within a series of twelve 6G white papers published in their final format in 2020.**. * Mika Ylianttila, Centre for Wireless Communications, University of Oulu, Finland."
+    }
+  ],
+  "filtered_count": 3,
+  "duration": 6
+}

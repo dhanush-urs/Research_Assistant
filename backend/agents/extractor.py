@@ -7,6 +7,7 @@ from urllib.parse import urlparse
 from models.schemas import ExtractorOutput, ExtractedDocument, Source
 import time
 import trafilatura
+import traceback
 
 REMOVE_TAGS = ["nav", "header", "footer", "aside", "script", "style", "noscript", "iframe", "form", "button", "advertisement"]
 CONTENT_TAGS = ["article", "main", "section", "div[class*=content]", "div[class*=article]", "div[class*=post]", "div[class*=body]"]
@@ -85,38 +86,53 @@ def _compress_text(text: str, max_words: int = 500) -> str:
     return " ".join(extracted)
 
 def clean_content(html: str) -> Tuple[str, int, BeautifulSoup]:
+    if not html:
+        return "", 0, None
+        
     try:
         soup = BeautifulSoup(html, "lxml")
     except Exception:
-        soup = BeautifulSoup(html, "html.parser")
+        try:
+            soup = BeautifulSoup(html, "html.parser")
+        except Exception:
+            return "", 0, None
+
+    if soup is None:
+        return "", 0, None
         
-    extracted_text = trafilatura.extract(html, include_links=False, include_images=False, include_tables=False)
-    
-    if extracted_text:
-        text = extracted_text
-    else:
-        for tag in REMOVE_TAGS:
-            for element in soup.find_all(tag):
-                element.decompose()
+    try:
+        extracted_text = trafilatura.extract(html, include_links=False, include_images=False, include_tables=False)
+        
+        if extracted_text:
+            text = extracted_text
+        else:
+            for tag in REMOVE_TAGS:
+                for element in soup.find_all(tag):
+                    element.decompose()
+                    
+            content_container = None
+            for selector in CONTENT_TAGS:
+                if not selector:
+                    continue
+                content_container = soup.select_one(selector)
+                if content_container:
+                    break
+                    
+            if not content_container:
+                content_container = soup.find("body") or soup
                 
-        content_container = None
-        for selector in CONTENT_TAGS:
-            content_container = soup.select_first(selector)
-            if content_container:
-                break
-                
-        if not content_container:
-            content_container = soup.find("body") or soup
+            text = content_container.get_text(separator=" ", strip=True) if content_container else ""
             
-        text = content_container.get_text(separator=" ", strip=True)
+        text = re.sub(r'\s+', ' ', text)
         
-    text = re.sub(r'\s+', ' ', text)
-    
-    if len(text) > 20000:
-        text = text[:20000]
-    
-    word_count = len(text.split())
-    return text, word_count, soup
+        if len(text) > 20000:
+            text = text[:20000]
+        
+        word_count = len(text.split())
+        return text, word_count, soup
+    except Exception as e:
+        traceback.print_exc()
+        return "", 0, soup
 
 async def fetch_with_strategy(client: httpx.AsyncClient, url: str) -> str:
     """Waterfall extraction strategy handling 403, 429, and timeouts."""
@@ -162,6 +178,7 @@ async def process_source(client: httpx.AsyncClient, source: Source, emit_cb: Cal
         source_type=classify_source_type(source.url),
         word_count=0,
         extraction_status="failed",
+        domain=urlparse(source.url).netloc,
         quality_score=int(score_source_quality(source.url))
     )
     
@@ -186,8 +203,14 @@ async def process_source(client: httpx.AsyncClient, source: Source, emit_cb: Cal
         doc.extraction_status = "timeout"
         emit_cb("error", f"Timeout: {source.url[:60]}", "log")
     except Exception as e:
-        doc.extraction_status = "failed"
-        emit_cb("error", f"Error: {str(e)[:50]} — {source.url[:40]}", "log")
+        # Simple heuristic to guess if blocked based on exception or html
+        if "403" in str(e) or "401" in str(e) or "blocked" in str(e).lower():
+            doc.extraction_status = "blocked"
+            emit_cb("error", f"Blocked (403/401): {source.url[:60]}", "log")
+        else:
+            doc.extraction_status = "failed"
+            emit_cb("error", f"Error: {str(e)[:50]} — {source.url[:40]}", "log")
+            traceback.print_exc()
         
     return doc
 
@@ -200,6 +223,8 @@ async def run_extractor(sources: List[Source], emit_cb: Callable) -> ExtractorOu
     words_so_far = [0]
     success_count = [0]
     blocked_count = [0]
+    timeout_count = [0]
+    failed_count = [0]
     
     async def _tracked_fetch(client, src):
         doc = await process_source(client, src, emit_cb)
@@ -208,16 +233,21 @@ async def run_extractor(sources: List[Source], emit_cb: Callable) -> ExtractorOu
         if doc.extraction_status == "success":
             success_count[0] += 1
             words_so_far[0] += doc.word_count
-        elif doc.extraction_status in ("blocked", "timeout", "failed"):
+        elif doc.extraction_status == "blocked":
             blocked_count[0] += 1
+        elif doc.extraction_status == "timeout":
+            timeout_count[0] += 1
+        else:
+            failed_count[0] += 1
             
         if completed[0] % BATCH_REPORT_EVERY == 0 or completed[0] == total:
             emit_cb(
                 "running",
-                f"Extractor: {completed[0]}/{total} sources processed ({blocked_count[0]} failed)",
+                f"Extractor: {completed[0]}/{total} sources processed (Success: {success_count[0]}, Blocked: {blocked_count[0]}, Timeout: {timeout_count[0]}, Failed: {failed_count[0]})",
                 "progress",
                 current=completed[0],
                 total=total,
+                metrics={"words_extracted": words_so_far[0]}
             )
         return doc
     
@@ -242,7 +272,7 @@ async def run_extractor(sources: List[Source], emit_cb: Callable) -> ExtractorOu
     total_words = sum(d.word_count for d in documents if d.extraction_status == "success")
     elapsed = int(time.time() - start_time)
     
-    emit_cb("complete", f"Extractor: {successful}/{total} successful, {total_words} words, {elapsed}s time", "progress")
+    emit_cb("complete", f"Extraction Diagnostics: {successful} succeeded, {blocked_count[0]} blocked, {timeout_count[0]} timed out, {failed_count[0]} failed. {total_words} words total.", "progress")
     
     return ExtractorOutput(
         documents=documents,

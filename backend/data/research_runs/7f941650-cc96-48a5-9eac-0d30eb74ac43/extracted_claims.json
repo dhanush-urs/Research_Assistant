@@ -1,0 +1,1502 @@
+{
+  "claims": [
+    {
+      "id": "8c5ded5b-3265-492c-a5d6-2b791fa6a4a1",
+      "claim": "Finally, we extensively review standardization efforts by 3GPP, IEEE, and ITU, examining the transition of ISAC-related technologies and their implications for the deployment of 6G networks.",
+      "subject": "Fallback Extraction",
+      "value": "Finally, we extensively review standardization eff",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2504.06830v1"
+    },
+    {
+      "id": "6c49497d-1c83-4dc7-8b2c-6445b8c9afb0",
+      "claim": "This has led to the emergence of ISAC [5, 6].",
+      "subject": "Fallback Extraction",
+      "value": "This has led to the emergence of ISAC [5, 6].",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2504.06830v1"
+    },
+    {
+      "id": "9df133fd-0382-4dc1-8b6b-1b741912e51d",
+      "claim": "The integration and mutual support between S&C systems is widely recognized as a key principle in both the communication and radar industries [7].",
+      "subject": "Fallback Extraction",
+      "value": "The integration and mutual support between S&C sys",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2504.06830v1"
+    },
+    {
+      "id": "d2829b36-40ee-4b1a-99f7-1f438ff94d2c",
+      "claim": "Examples of industry adoption include Huawei\u2019s use of ISAC technologies in vehicular networks[22] and Ericsson\u2019s adoption in intelligent transportation and urban infrastructure[23].",
+      "subject": "Fallback Extraction",
+      "value": "Examples of industry adoption include Huawei\u2019s use",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2504.06830v1"
+    },
+    {
+      "id": "ed0d06ef-ee7c-41d6-be20-313f3771b1ff",
+      "claim": "Qualcomm has also explored the use of ISAC transmission in millimeter wave technology and spectrum sharing, particularly for autonomous vehicles and IIoT[24].",
+      "subject": "Fallback Extraction",
+      "value": "Qualcomm has also explored the use of ISAC transmi",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2504.06830v1"
+    },
+    {
+      "id": "f6c54b18-641a-41e1-ad71-1e2999a096ae",
+      "claim": "Robustness ensures high connectivity despite failures, while resilience reflects the network\u2019s capacity to adapt and recover from disruptions [1] [2].",
+      "subject": "Fallback Extraction",
+      "value": "Robustness ensures high connectivity despite failu",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2412.04874v1"
+    },
+    {
+      "id": "8342967d-2e95-42eb-9b84-f87e294f54c2",
+      "claim": "Distributed networks, where each node operates independently and without centralized control, play a crucial role in fields such as sensor networks [3], emergency response [4], Internet of Things (IoT) ecosystems [5], and autonomous systems [6].",
+      "subject": "Fallback Extraction",
+      "value": "Distributed networks, where each node operates ind",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2412.04874v1"
+    },
+    {
+      "id": "743073c2-2d4b-4c2b-b046-70e2d4af5272",
+      "claim": "At the same time, energy consumption remains a critical concern, particularly as many of these networks consist of energy-constrained devices with limited battery life [7].",
+      "subject": "Fallback Extraction",
+      "value": "At the same time, energy consumption remains a cri",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2412.04874v1"
+    },
+    {
+      "id": "328bff3a-10be-40dd-9c05-061e7337f308",
+      "claim": "Recent advancements in AI have opened new possibilities for enhancing the adaptability of network nodes, allowing them to autonomously optimize their behavior to improve overall network performance [8].",
+      "subject": "Fallback Extraction",
+      "value": "Recent advancements in AI have opened new possibil",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2412.04874v1"
+    },
+    {
+      "id": "8adcc1c8-4446-46b5-9c55-a1934275025d",
+      "claim": "In our prior work [9], we proposed a Hamiltonian-based methodology that enabled nodes to autonomously adjust their transmission power and form links based on transmission range and spatial proximity with neighbors.",
+      "subject": "Fallback Extraction",
+      "value": "In our prior work [9], we proposed a Hamiltonian-b",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2412.04874v1"
+    },
+    {
+      "id": "8ceb7ac3-d204-49aa-8735-637f35808827",
+      "claim": "Otherwise, carriers will repeat the costly support gap that hit them when 5G launched.",
+      "subject": "Fallback Extraction",
+      "value": "Otherwise, carriers will repeat the costly support",
+      "claim_type": "fact",
+      "source_id": "https://www.sequentialtech.com/blog/6g-technical-support-readiness"
+    },
+    {
+      "id": "611b6d0c-6ded-4f72-a755-4203167ff94e",
+      "claim": "6G technical support readiness is a multi-year program that builds contact center agent knowledge of sub-terahertz coverage, AI-native networks, digital twins, and reconfigurable intelligent surfaces before commercial 6G launches around 2030.",
+      "subject": "Fallback Extraction",
+      "value": "6G technical support readiness is a multi-year pro",
+      "claim_type": "fact",
+      "source_id": "https://www.sequentialtech.com/blog/6g-technical-support-readiness"
+    },
+    {
+      "id": "8da14bbf-20bb-4fe6-84c4-137e8c832531",
+      "claim": "6G technical support readiness avoids this trap.",
+      "subject": "Fallback Extraction",
+      "value": "6G technical support readiness avoids this trap.",
+      "claim_type": "fact",
+      "source_id": "https://www.sequentialtech.com/blog/6g-technical-support-readiness"
+    },
+    {
+      "id": "fb721cbe-1d47-42ff-9d9b-e422c1d12cc6",
+      "claim": "Why 6G readiness cannot wait until launch 4G launched with agents who could not explain why data speeds varied.",
+      "subject": "Fallback Extraction",
+      "value": "Why 6G readiness cannot wait until launch 4G launc",
+      "claim_type": "fact",
+      "source_id": "https://www.sequentialtech.com/blog/6g-technical-support-readiness"
+    },
+    {
+      "id": "a7961b67-962c-4f93-94e8-2ec1dd895c9e",
+      "claim": "Then 5G NSA launched with agents who could not address battery drain.",
+      "subject": "Fallback Extraction",
+      "value": "Then 5G NSA launched with agents who could not add",
+      "claim_type": "fact",
+      "source_id": "https://www.sequentialtech.com/blog/6g-technical-support-readiness"
+    },
+    {
+      "id": "0919efa9-4245-4f52-be23-c3004a92f4c9",
+      "claim": "5.5G, or 5G-Advanced, enhances bandwidth, reduces latency, and introduces AI-driven network optimization, paving the way for 6G.",
+      "subject": "Fallback Extraction",
+      "value": "5.5G, or 5G-Advanced, enhances bandwidth, reduces ",
+      "claim_type": "fact",
+      "source_id": "https://www.orbissystems.eu/from-5g-to-5.5g-the-bridge-toward-6g-readiness"
+    },
+    {
+      "id": "0769dfbd-9df5-4702-b0f8-2f3fa28e06c2",
+      "claim": "Orbis Systems delivers advanced OTA chambers and antenna positioners for accurate sub-6 GHz and mm Wave testing.",
+      "subject": "Fallback Extraction",
+      "value": "Orbis Systems delivers advanced OTA chambers and a",
+      "claim_type": "fact",
+      "source_id": "https://www.orbissystems.eu/from-5g-to-5.5g-the-bridge-toward-6g-readiness"
+    },
+    {
+      "id": "79fb871a-5f3c-41a4-b623-912ff96a7bcf",
+      "claim": "Understanding the shift from 5G to 6G As wireless technology continues to evolve, the transition from 5G to 6G represents more than just faster data speeds\u2014it\u2019s about creating smarter, more responsive, and interconnected networks.",
+      "subject": "Fallback Extraction",
+      "value": "Understanding the shift from 5G to 6G As wireless ",
+      "claim_type": "fact",
+      "source_id": "https://www.orbissystems.eu/from-5g-to-5.5g-the-bridge-toward-6g-readiness"
+    },
+    {
+      "id": "2f9d5949-40a6-4de5-a72f-fdbe47623058",
+      "claim": "Orbis Systems is leading this evolution by providing next-generation test and measurement solutions designed to bridge the gap between today\u2019s 5G performance and tomorrow\u2019s 6G innovation.",
+      "subject": "Fallback Extraction",
+      "value": "Orbis Systems is leading this evolution by providi",
+      "claim_type": "fact",
+      "source_id": "https://www.orbissystems.eu/from-5g-to-5.5g-the-bridge-toward-6g-readiness"
+    },
+    {
+      "id": "cdc5f185-dbf0-461e-9656-e37f15c2aad6",
+      "claim": "With deep expertise in RF and OTA validation, Orbis Systems enables manufacturers, network operators, and research institutions to test new 5G and emerging 6G technologies with exceptional accuracy, consistency, and automation.",
+      "subject": "Fallback Extraction",
+      "value": "With deep expertise in RF and OTA validation, Orbi",
+      "claim_type": "fact",
+      "source_id": "https://www.orbissystems.eu/from-5g-to-5.5g-the-bridge-toward-6g-readiness"
+    },
+    {
+      "id": "ee553986-1fbc-42f1-9ed4-00e415da79e8",
+      "claim": "Delivering extraordinary performance and a multi-purpose platform, 6G will unleash new possibilities across telecom, technology sectors, wider industry and society.",
+      "subject": "Fallback Extraction",
+      "value": "Delivering extraordinary performance and a multi-p",
+      "claim_type": "fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "ac41b785-3e34-432e-9eca-e0e45d85094c",
+      "claim": "6G is the next generation of mobile technology, designed to create new opportunities and meet the demands of the coming decade.",
+      "subject": "Fallback Extraction",
+      "value": "6G is the next generation of mobile technology, de",
+      "claim_type": "fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "7906f921-cf98-4c03-932c-b51e67e10213",
+      "claim": "As AI, cloud, and mobile evolve together, 6G will provide an intelligent fabric: an open, secure, and interoperable infrastructure.",
+      "subject": "Fallback Extraction",
+      "value": "As AI, cloud, and mobile evolve together, 6G will ",
+      "claim_type": "fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "a1109126-71f5-4af0-985f-9726323b893c",
+      "claim": "6G will open up new possibilities for industries and society, from advanced use cases powered by an evolved network platform and AI-native operations to sustainable-by-design innovation.",
+      "subject": "Fallback Extraction",
+      "value": "6G will open up new possibilities for industries a",
+      "claim_type": "fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "df8e9815-1170-4cb1-92b8-17187a03e46f",
+      "claim": "An entirely new wave of use cases and devices will be made possible by 6G technologies, including synchronized distributed massive MIMO, extreme MIMO, non-terrestrial networks, integrated communication and sensing..",
+      "subject": "Fallback Extraction",
+      "value": "An entirely new wave of use cases and devices will",
+      "claim_type": "fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "def21dee-793b-4139-9d6e-99932cd19f61",
+      "claim": "Article Reprints It\u2019s Not Too Early to Prepare for 6G By Ron Nersesian, Chairman, President, and Chief Executive Officer Keysight Technologies With 5G still in phased stages of development and deployment, it may seem premature to plan for the next generation of wireless communication technology.",
+      "subject": "Fallback Extraction",
+      "value": "Article Reprints It\u2019s Not Too Early to Prepare for",
+      "claim_type": "fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "7dd08e89-2152-4395-a6c4-5f3bda8c24d0",
+      "claim": "But with ambitious goals that build upon the current generation, it\u2019s not too early to begin addressing the technological, regulatory, geographical, and educational challenges that will be required to make ubiquitous 6G a reality.",
+      "subject": "Fallback Extraction",
+      "value": "But with ambitious goals that build upon the curre",
+      "claim_type": "fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "cb50b544-3d30-4aeb-85ca-31e25025d5de",
+      "claim": "Historically, technology research begins 10-15 years prior to the development of new industrial standards.",
+      "subject": "Fallback Extraction",
+      "value": "Historically, technology research begins 10-15 yea",
+      "claim_type": "fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "dc4dadf1-3c97-4652-bc08-c7580b654293",
+      "claim": "Like 5G, some of 6G will be an evolution but some will be revolutionary, and taken as a whole, we can expect a step-function increase in technical capability.",
+      "subject": "Fallback Extraction",
+      "value": "Like 5G, some of 6G will be an evolution but some ",
+      "claim_type": "fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "ee278968-1002-405a-b5da-bb7ac85d16c3",
+      "claim": "6G will accelerate the digitalization of economies and society, moving the world significantly closer to becoming a truly global and digital community.",
+      "subject": "Fallback Extraction",
+      "value": "6G will accelerate the digitalization of economies",
+      "claim_type": "fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "0991f5a7-acc0-4f58-8210-4e24fb2ef56c",
+      "claim": "- mmWave typically refers to frequencies between around 24 and 300 GHz, with wavelengths measuring between 1 and 10 mm.",
+      "subject": "Fallback Extraction",
+      "value": "- mmWave typically refers to frequencies between a",
+      "claim_type": "fact",
+      "source_id": "https://allspectrumhub.org/2025/11/10/mmwave-and-thz-understanding-the-differences"
+    },
+    {
+      "id": "b51d1a28-bedc-4d2e-ba43-dcd04adea90f",
+      "claim": "mmWave is already being commercially deployed in US 5G networks (with the UK moving towards implementation) and is a core part of the discussion around 6G.",
+      "subject": "Fallback Extraction",
+      "value": "mmWave is already being commercially deployed in U",
+      "claim_type": "fact",
+      "source_id": "https://allspectrumhub.org/2025/11/10/mmwave-and-thz-understanding-the-differences"
+    },
+    {
+      "id": "d6e9e1ec-2709-4213-af52-59e07801e51e",
+      "claim": "- THz generally refers to frequencies from 100 GHz up to 10 THz (10,000 GHz), with wavelengths between 3 mm and 30 \u00b5m.",
+      "subject": "Fallback Extraction",
+      "value": "- THz generally refers to frequencies from 100 GHz",
+      "claim_type": "fact",
+      "source_id": "https://allspectrumhub.org/2025/11/10/mmwave-and-thz-understanding-the-differences"
+    },
+    {
+      "id": "b2e0b8ad-e854-4004-b007-6136da2600a7",
+      "claim": "However, mmWave and THz also have key differences: - Data rates: whilst mmWave could deliver high-speed connectivity to modern networks, the capabilities of THz far exceed this, with the potential for ultra-high data rates exceeding 100 Gbit/second.",
+      "subject": "Fallback Extraction",
+      "value": "However, mmWave and THz also have key differences:",
+      "claim_type": "fact",
+      "source_id": "https://allspectrumhub.org/2025/11/10/mmwave-and-thz-understanding-the-differences"
+    },
+    {
+      "id": "c0c6fda5-f7d2-4290-bc12-39f8ac5aeb6b",
+      "claim": "This means that while they can transmit vast amounts of data, their range is more limited.",
+      "subject": "Fallback Extraction",
+      "value": "This means that while they can transmit vast amoun",
+      "claim_type": "fact",
+      "source_id": "https://allspectrumhub.org/2025/11/10/mmwave-and-thz-understanding-the-differences"
+    },
+    {
+      "id": "ce75e126-9474-4b71-9d63-3667fcfac90d",
+      "claim": "Peaks in absorption at specific frequencies are a problem, due to atmosphere constituents such as [water](https://en.wikipedia.org/wiki/Water \"Water\") vapour (H 2 O) and molecular [oxygen](https://en.wikipedia.org/wiki/Oxygen \"Oxygen\") (O 2).",
+      "subject": "Fallback Extraction",
+      "value": "Peaks in absorption at specific frequencies are a ",
+      "claim_type": "fact",
+      "source_id": "https://en.wikipedia.org/wiki/Extremely_high_frequency"
+    },
+    {
+      "id": "18d830b4-25e9-437c-aeba-f17d49134de5",
+      "claim": "The 71\u201376, 81\u201386 and 92\u201395 GHz bands are also used for [point-to-point](https://en.wikipedia.org/wiki/Point-to-point_(telecommunications) \"Point-to-point (telecommunications)\") high-bandwidth communication links.",
+      "subject": "Fallback Extraction",
+      "value": "The 71\u201376, 81\u201386 and 92\u201395 GHz bands are also used",
+      "claim_type": "fact",
+      "source_id": "https://en.wikipedia.org/wiki/Extremely_high_frequency"
+    },
+    {
+      "id": "236680d3-38ad-4a8d-8cec-ffef2cb57003",
+      "claim": "There are plans for 10 Gbit/s links using these frequencies as well.",
+      "subject": "Fallback Extraction",
+      "value": "There are plans for 10 Gbit/s links using these fr",
+      "claim_type": "fact",
+      "source_id": "https://en.wikipedia.org/wiki/Extremely_high_frequency"
+    },
+    {
+      "id": "37575642-210b-4f43-bf3f-65b73b856e15",
+      "claim": "[WirelessHD](https://en.wikipedia.org/wiki/WirelessHD \"WirelessHD\") is another recent technology that operates near the 60 GHz range.",
+      "subject": "Fallback Extraction",
+      "value": "[WirelessHD](https://en.wikipedia.org/wiki/Wireles",
+      "claim_type": "fact",
+      "source_id": "https://en.wikipedia.org/wiki/Extremely_high_frequency"
+    },
+    {
+      "id": "1d6d7cd8-00f7-40a1-aa31-4b44fb3b7e56",
+      "claim": "Wireless networks are evolving toward 6G.",
+      "subject": "Wireless networks",
+      "value": "evolving toward 6G",
+      "claim_type": "Fact",
+      "source_id": "https://govwhitepapers.com/whitepapers/transforming-industries-with-integrated-sensing-and-communications"
+    },
+    {
+      "id": "767ebc34-77fb-4a96-8730-32369a77f3e7",
+      "claim": "Integrated Sensing and Communications (ISAC) is emerging as a breakthrough capability.",
+      "subject": "Integrated Sensing and Communications (ISAC)",
+      "value": "emerging as a breakthrough capability",
+      "claim_type": "Fact",
+      "source_id": "https://govwhitepapers.com/whitepapers/transforming-industries-with-integrated-sensing-and-communications"
+    },
+    {
+      "id": "7bf5e8bb-b7c2-4dc2-80e1-3185cdec54fe",
+      "claim": "ISAC blends data transmission with real-time environmental awareness.",
+      "subject": "ISAC",
+      "value": "blends data transmission with real-time environmental awareness",
+      "claim_type": "Definition",
+      "source_id": "https://govwhitepapers.com/whitepapers/transforming-industries-with-integrated-sensing-and-communications"
+    },
+    {
+      "id": "1237eddb-571d-4053-a47f-8ece44818340",
+      "claim": "Read our privacy policy Authors (all from Huawei 6G research team): Alireza Bayesteh 1, Jia He 2, Yan Chen 1, Peiying Zhu 1, Jianglei Ma 1, Ahmed Wagdy Shaban 1, Ziming Yu 2, Yunhao Zhang 2, Zhi Zhou 2, Guangjian Wang 2 - Ottawa Wireless Advanced System Competency Centre - Wireless Technology Lab 1.",
+      "subject": "Fallback Extraction",
+      "value": "Read our privacy policy Authors (all from Huawei 6",
+      "claim_type": "fact",
+      "source_id": "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+    },
+    {
+      "id": "b071a6cd-5f89-4e66-8e42-858f77a6b00a",
+      "claim": "Table 1 ISAC use cases as new services in 6G according to different categories 3GPP has initiated some preliminary study on use cases and potential ISAC requirements using the air interface of 5G advanced.",
+      "subject": "Fallback Extraction",
+      "value": "Table 1 ISAC use cases as new services in 6G accor",
+      "claim_type": "fact",
+      "source_id": "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+    },
+    {
+      "id": "7ab727c7-6340-4a47-ba7f-251fdf92327f",
+      "claim": "6G ISAC systems will, however, be further optimized, fully integrated, and will not be constrained by the limitations of the current 5G system.",
+      "subject": "Fallback Extraction",
+      "value": "6G ISAC systems will, however, be further optimize",
+      "claim_type": "fact",
+      "source_id": "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+    },
+    {
+      "id": "92cf5db3-ca17-4b67-afee-57a62d0edb9e",
+      "claim": "The sensing use cases offered by future 6G ISAC systems will most likely include ultra-high accuracy localization and tracking, simultaneous imaging, mapping, and localization, augmented human sensing, gesture and activity recognition, as illustrated in Table 1.",
+      "subject": "Fallback Extraction",
+      "value": "The sensing use cases offered by future 6G ISAC sy",
+      "claim_type": "fact",
+      "source_id": "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+    },
+    {
+      "id": "1a5ffc8c-8166-4a43-b62c-3ceadd506896",
+      "claim": "The use cases and performance requirements will be further discussed in Section 2.",
+      "subject": "Fallback Extraction",
+      "value": "The use cases and performance requirements will be",
+      "claim_type": "fact",
+      "source_id": "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice"
+    },
+    {
+      "id": "ce697260-7545-4572-be89-3a713db74d98",
+      "claim": "6G presents a unique opportunity to design energy-efficiency into the system from day one",
+      "subject": "6G",
+      "value": "unique opportunity to design energy-efficiency from day one",
+      "claim_type": "definition",
+      "source_id": "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+    },
+    {
+      "id": "e136abda-4c1d-46de-9fca-a0e095104ff6",
+      "claim": "Energy Saving architecture outlines a comprehensive roadmap for achieving 30% or more power reduction compared to 5G",
+      "subject": "Energy Saving architecture",
+      "value": "30% or more power reduction compared to 5G",
+      "claim_type": "statistic",
+      "source_id": "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+    },
+    {
+      "id": "62534172-f315-4117-9228-5a59dfb9fd0f",
+      "claim": "5G NR introduced specific low\u2011power modes such as the RRC_INACTIVE state to enhance UE power efficiency",
+      "subject": "5G NR",
+      "value": "RRC_INACTIVE state low\u2011power mode",
+      "claim_type": "capability",
+      "source_id": "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+    },
+    {
+      "id": "24d9c179-fb48-4f21-856d-d2dfcedb1a6b",
+      "claim": "5G introduced both short and long DRX cycles to balance latency and energy efficiency",
+      "subject": "5G",
+      "value": "short and long DRX cycles",
+      "claim_type": "capability",
+      "source_id": "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+    },
+    {
+      "id": "ad8e6697-ac80-48c8-92ed-457f639b4b1e",
+      "claim": "Later releases of 5G further strengthened energy\u2011saving capabilities, including the introduction of On\u2011Demand SIB1 (OD\u2011SIB1) transmission",
+      "subject": "Later 5G releases",
+      "value": "OD\u2011SIB1 transmission",
+      "claim_type": "capability",
+      "source_id": "https://research.samsung.com/blog/Energy-Saving-for-6G-Network-Part-I"
+    },
+    {
+      "id": "41f0c9c5-aa23-485d-b639-2b0463b4d089",
+      "claim": "5G is the fifth-generation mobile communication system",
+      "subject": "5G",
+      "value": "fifth-generation mobile communication system",
+      "claim_type": "definition",
+      "source_id": "https://mc.net.ist.osaka-u.ac.jp/en/projects/nict-isac"
+    },
+    {
+      "id": "1c0439fa-cfc2-4452-8b77-cde13db8d21a",
+      "claim": "5G enables high-speed and low-latency wireless communications",
+      "subject": "5G",
+      "value": "high-speed and low-latency wireless communications",
+      "claim_type": "fact",
+      "source_id": "https://mc.net.ist.osaka-u.ac.jp/en/projects/nict-isac"
+    },
+    {
+      "id": "3cd0af63-a0ba-44be-9761-fd4c21b6ede0",
+      "claim": "5G has become a fundamental infrastructure supporting daily life and various industries",
+      "subject": "5G",
+      "value": "fundamental infrastructure supporting daily life and various industries",
+      "claim_type": "fact",
+      "source_id": "https://mc.net.ist.osaka-u.ac.jp/en/projects/nict-isac"
+    },
+    {
+      "id": "28a7ffba-0a8e-4675-81a3-e18f43a614d1",
+      "claim": "ISAC is regarded as a key enabling technology for Beyond 5G (B5G) and 6G",
+      "subject": "ISAC",
+      "value": "key enabling technology for Beyond 5G (B5G) and 6G",
+      "claim_type": "fact",
+      "source_id": "https://mc.net.ist.osaka-u.ac.jp/en/projects/nict-isac"
+    },
+    {
+      "id": "ff75d36b-10c4-4984-a7ea-af864d930a14",
+      "claim": "The research aims to establish control methods and computational platforms that satisfy the performance requirements of both communication and sensing for deploying ISAC in practical B5G network environments",
+      "subject": "Research",
+      "value": "establish control methods and computational platforms that satisfy performance requirements of both communication and sensing for deploying ISAC in practical B5G network environments",
+      "claim_type": "conclusion",
+      "source_id": "https://mc.net.ist.osaka-u.ac.jp/en/projects/nict-isac"
+    },
+    {
+      "id": "8a606b84-fc9a-472c-97a8-d18f4c9aa9e1",
+      "claim": "Robustness ensures that the network remains functional despite node failures, while resilience enables it to adapt and recover from disruptions1,2.",
+      "subject": "Fallback Extraction",
+      "value": "Robustness ensures that the network remains functi",
+      "claim_type": "fact",
+      "source_id": "https://www.nature.com/articles/s41598-025-28035-0"
+    },
+    {
+      "id": "a0fdf4b3-a05a-445b-a382-3f11904f6acc",
+      "claim": "Distributed networks, where each node operates independently and without centralized control, play a crucial role in wireless sensor networks (WSNs)3, emergency response systems4, Internet of Things (IoT) ecosystems5, and autonomous systems6.",
+      "subject": "Fallback Extraction",
+      "value": "Distributed networks, where each node operates ind",
+      "claim_type": "fact",
+      "source_id": "https://www.nature.com/articles/s41598-025-28035-0"
+    },
+    {
+      "id": "88e38dfd-f029-4007-abc3-e295d85c5090",
+      "claim": "However, energy consumption remains a major concern, as many of these networks consist of energy-constrained devices with limited battery life7.",
+      "subject": "Fallback Extraction",
+      "value": "However, energy consumption remains a major concer",
+      "claim_type": "fact",
+      "source_id": "https://www.nature.com/articles/s41598-025-28035-0"
+    },
+    {
+      "id": "f1ad702d-132a-4feb-8286-e26f935ad0ed",
+      "claim": "Barab\u00e1si and Albert8 introduced scale-free networks, demonstrating how preferential attachment enables resilient structures that maintain connectivity despite node failures.",
+      "subject": "Fallback Extraction",
+      "value": "Barab\u00e1si and Albert8 introduced scale-free network",
+      "claim_type": "fact",
+      "source_id": "https://www.nature.com/articles/s41598-025-28035-0"
+    },
+    {
+      "id": "0c329acc-737e-49e2-9c33-6115ed9dbcd9",
+      "claim": "Later studies9 explored local decision-making for achieving global resilience, particularly in mobile ad-hoc networks (MANETs)10 and WSNs11, where optimizing communication protocols has been crucial for improving network efficiency and longevity12.",
+      "subject": "Fallback Extraction",
+      "value": "Later studies9 explored local decision-making for ",
+      "claim_type": "fact",
+      "source_id": "https://www.nature.com/articles/s41598-025-28035-0"
+    },
+    {
+      "id": "6ec96202-b30c-4e2f-8659-6cdd2399c65e",
+      "claim": "Artificial Intelligence Self-Organising (AI-SON) Frameworks for 5G-Enabled Networks: A Review () 1.",
+      "subject": "Fallback Extraction",
+      "value": "Artificial Intelligence Self-Organising (AI-SON) F",
+      "claim_type": "fact",
+      "source_id": "https://www.scirp.org/journal/paperinformation?paperid=124539"
+    },
+    {
+      "id": "21bb7029-9362-4115-a71e-b78cd75567ae",
+      "claim": "Introduction The fifth-generation (5G) wireless network is a significant evolution of 4G LTE networks.",
+      "subject": "Fallback Extraction",
+      "value": "Introduction The fifth-generation (5G) wireless ne",
+      "claim_type": "fact",
+      "source_id": "https://www.scirp.org/journal/paperinformation?paperid=124539"
+    },
+    {
+      "id": "a3973b40-c3be-49e0-8bcf-3187e9324038",
+      "claim": "5G is designed to support considerable growth in data and connectivity in a demanding networked society.",
+      "subject": "Fallback Extraction",
+      "value": "5G is designed to support considerable growth in d",
+      "claim_type": "fact",
+      "source_id": "https://www.scirp.org/journal/paperinformation?paperid=124539"
+    },
+    {
+      "id": "74e21b17-2edd-41c4-a10a-b8cfce55fd83",
+      "claim": "There will be more than 50 billion linked devices by 2023, according to predictions [1] , and 5G network traffic will amount to tens of Exabytes (10006 Bytes) each month.",
+      "subject": "Fallback Extraction",
+      "value": "There will be more than 50 billion linked devices ",
+      "claim_type": "fact",
+      "source_id": "https://www.scirp.org/journal/paperinformation?paperid=124539"
+    },
+    {
+      "id": "0d1f4074-4c74-419e-87ec-63980d3f4504",
+      "claim": "With this traffic, 5G networks are estimated to deliver 1000 times the capacity of current cellular systems [2] .",
+      "subject": "Fallback Extraction",
+      "value": "With this traffic, 5G networks are estimated to de",
+      "claim_type": "fact",
+      "source_id": "https://www.scirp.org/journal/paperinformation?paperid=124539"
+    },
+    {
+      "id": "c79d1861-27b2-4fe1-8de6-99563d6de518",
+      "claim": "With the rapid expansion of self organizing networks 5g, private LTE deployments, and the Internet of Things (IoT), traditional manual Self-Organizing Network 5g management approaches are no longer efficient.",
+      "subject": "Fallback Extraction",
+      "value": "With the rapid expansion of self organizing networ",
+      "claim_type": "fact",
+      "source_id": "https://horizonpowered.com/self-organizing-network"
+    },
+    {
+      "id": "784edc66-375e-480b-a194-8ddb459b4f2e",
+      "claim": "SON plays a critical role in modern wireless ecosystems, particularly in self organizing network 5g, private enterprise connectivity, and next-generation network automation.",
+      "subject": "Fallback Extraction",
+      "value": "SON plays a critical role in modern wireless ecosy",
+      "claim_type": "fact",
+      "source_id": "https://horizonpowered.com/self-organizing-network"
+    },
+    {
+      "id": "30974237-b474-4cab-b55b-ea131628712e",
+      "claim": "SON was first introduced by the 3rd Generation Partnership Project (3GPP) during the LTE era as part of the effort to create more adaptive and self-sustaining networks.",
+      "subject": "Fallback Extraction",
+      "value": "SON was first introduced by the 3rd Generation Par",
+      "claim_type": "fact",
+      "source_id": "https://horizonpowered.com/self-organizing-network"
+    },
+    {
+      "id": "4594b2a6-6b6c-45d0-b145-203bcbe2c6f6",
+      "claim": "Over time, SON has evolved to become an essential component of 5G, private networks, and next-generation wireless systems, ensuring seamless connectivity, improved reliability, and cost-effective network management.",
+      "subject": "Fallback Extraction",
+      "value": "Over time, SON has evolved to become an essential ",
+      "claim_type": "fact",
+      "source_id": "https://horizonpowered.com/self-organizing-network"
+    },
+    {
+      "id": "601dc1e8-1f92-4847-9c62-893b53946bd3",
+      "claim": "Core capabilities of SON SON operates based on three fundamental functionalities that allow networks to configure, optimize, and heal themselves dynamically: 1.",
+      "subject": "Fallback Extraction",
+      "value": "Core capabilities of SON SON operates based on thr",
+      "claim_type": "fact",
+      "source_id": "https://horizonpowered.com/self-organizing-network"
+    },
+    {
+      "id": "ba312729-515e-4029-af13-b47898b2329b",
+      "claim": "The rise of 5G and beyond, with its ultra-dense deployments, new spectrum bands, and diverse service requirements, demands intelligent, automated solutions.",
+      "subject": "Fallback Extraction",
+      "value": "The rise of 5G and beyond, with its ultra-dense de",
+      "claim_type": "fact",
+      "source_id": "https://www.innovile.com/resources/articles/ai-in-self-organizing-networks-revolutionizing-telecom-automation"
+    },
+    {
+      "id": "0d0e93a4-0e24-4331-9c8c-f38471705cfa",
+      "claim": "Authoritative Content: Benefit from a well-researched document citing reputable sources like 3GPP and leading industry publications.",
+      "subject": "Fallback Extraction",
+      "value": "Authoritative Content: Benefit from a well-researc",
+      "claim_type": "fact",
+      "source_id": "https://www.innovile.com/resources/articles/ai-in-self-organizing-networks-revolutionizing-telecom-automation"
+    },
+    {
+      "id": "a1c4eb05-f737-4c07-9937-22fd2b840854",
+      "claim": "Graphene receivers bring energy-efficient 6G hardware closer to reality Sadie Harley scientific editor Robert Egan associate editor Thanks to the 5th generation (5G) technology, we now enjoy unprecedented levels of connectivity.",
+      "subject": "Fallback Extraction",
+      "value": "Graphene receivers bring energy-efficient 6G hardw",
+      "claim_type": "fact",
+      "source_id": "https://techxplore.com/news/2026-03-graphene-energy-efficient-6g-hardware.html"
+    },
+    {
+      "id": "0e805911-6ebc-4b60-89a2-a7e55dc6af61",
+      "claim": "Nevertheless, wireless data traffic is facing an increasing demand for an even higher capacity and faster data transfer\u2014a demand that, according to Edholm's law, could exceed the terabit per second before 2035.",
+      "subject": "Fallback Extraction",
+      "value": "Nevertheless, wireless data traffic is facing an i",
+      "claim_type": "fact",
+      "source_id": "https://techxplore.com/news/2026-03-graphene-energy-efficient-6g-hardware.html"
+    },
+    {
+      "id": "f5c68a81-8222-4c46-8fe5-9082676e2a86",
+      "claim": "Scientists are thus beginning to develop 6G, a technology that will accommodate higher speeds (around 1 terabit per second), ultra-low latency (below a millisecond), and advanced wireless connectivity.",
+      "subject": "Fallback Extraction",
+      "value": "Scientists are thus beginning to develop 6G, a tec",
+      "claim_type": "fact",
+      "source_id": "https://techxplore.com/news/2026-03-graphene-energy-efficient-6g-hardware.html"
+    },
+    {
+      "id": "0a14907b-9e47-4f4a-bdf6-ee55f64bc92c",
+      "claim": "Transitioning from 5G to 6G, however, entails one major challenge: moving from the microwave to the sub-terahertz (sub-THz) frequency range, where data signals can meet the demanding requirements in both capacity and reduced signal attenuation.",
+      "subject": "Fallback Extraction",
+      "value": "Transitioning from 5G to 6G, however, entails one ",
+      "claim_type": "fact",
+      "source_id": "https://techxplore.com/news/2026-03-graphene-energy-efficient-6g-hardware.html"
+    },
+    {
+      "id": "bf03bc3d-01fc-42e3-8ccf-bf231dd326fd",
+      "claim": "The study was conducted in collaboration with ETH Zurich, the University of Ioannina, the Catalan Institute of Nanoscience and Nanotechnology (ICN2), and other institutions.",
+      "subject": "Fallback Extraction",
+      "value": "The study was conducted in collaboration with ETH ",
+      "claim_type": "fact",
+      "source_id": "https://techxplore.com/news/2026-03-graphene-energy-efficient-6g-hardware.html"
+    },
+    {
+      "id": "811c5a09-5d6a-47b9-96e3-1264bcb7d867",
+      "claim": "In 5G networks, URLLC is achieved by introducing several new features that enhance the performance of the network.",
+      "subject": "Fallback Extraction",
+      "value": "In 5G networks, URLLC is achieved by introducing s",
+      "claim_type": "fact",
+      "source_id": "https://www.telcomaglobal.com/p/ultra-reliable-low-latency-communications-urllc-nr"
+    },
+    {
+      "id": "0fa8d007-dd7e-4d40-8a2d-7f74783861d0",
+      "claim": "This paper will discuss the technical aspects of URLLC in New Radio (NR) and how it is supported in 5G networks.",
+      "subject": "Fallback Extraction",
+      "value": "This paper will discuss the technical aspects of U",
+      "claim_type": "fact",
+      "source_id": "https://www.telcomaglobal.com/p/ultra-reliable-low-latency-communications-urllc-nr"
+    },
+    {
+      "id": "3635f7da-eb15-492c-8f0b-9c9e0037e235",
+      "claim": "Overview of URLLC in 5G URLLC is one of the three use cases in 5G networks.",
+      "subject": "Fallback Extraction",
+      "value": "Overview of URLLC in 5G URLLC is one of the three ",
+      "claim_type": "fact",
+      "source_id": "https://www.telcomaglobal.com/p/ultra-reliable-low-latency-communications-urllc-nr"
+    },
+    {
+      "id": "8270ceb0-01da-4143-afd2-5a024c9bab79",
+      "claim": "In 5G networks, URLLC is achieved by introducing several new features that enhance the performance of the network.",
+      "subject": "Fallback Extraction",
+      "value": "In 5G networks, URLLC is achieved by introducing s",
+      "claim_type": "fact",
+      "source_id": "https://www.telcomaglobal.com/p/ultra-reliable-low-latency-communications-urllc-nr"
+    },
+    {
+      "id": "bf6f404c-489e-4561-a215-16e9c346582c",
+      "claim": "These features include: - Ultra-Reliable Low-Latency Communication (URLLC) framework: The URLLC framework defines the requirements for ultra-reliable and low-latency communication in 5G networks.",
+      "subject": "Fallback Extraction",
+      "value": "These features include: - Ultra-Reliable Low-Laten",
+      "claim_type": "fact",
+      "source_id": "https://www.telcomaglobal.com/p/ultra-reliable-low-latency-communications-urllc-nr"
+    },
+    {
+      "id": "3f66604b-660d-4f4f-b31d-52bc54b6caa2",
+      "claim": "More from the 5G glossary View all 5G glossary entriesWhat is URLLC?",
+      "subject": "Fallback Extraction",
+      "value": "More from the 5G glossary View all 5G glossary ent",
+      "claim_type": "fact",
+      "source_id": "https://inseego.com/resources/5g-glossary/what-is-urllc"
+    },
+    {
+      "id": "8e8d8af9-f2e1-411a-9e67-457ebbebd93f",
+      "claim": "It is a new type of communication that is being developed to meet the needs of Industry 4.0 and the Internet of Things by the 3GPP.",
+      "subject": "Fallback Extraction",
+      "value": "It is a new type of communication that is being de",
+      "claim_type": "fact",
+      "source_id": "https://inseego.com/resources/5g-glossary/what-is-urllc"
+    },
+    {
+      "id": "575dcdd5-257c-412c-89e1-829b01f323da",
+      "claim": "Key features for reliability & latency in 5G: The 3GPP enforced features to create a reliable and low-latency environment for 5G NR.",
+      "subject": "Fallback Extraction",
+      "value": "Key features for reliability & latency in 5G: The ",
+      "claim_type": "fact",
+      "source_id": "https://inseego.com/resources/5g-glossary/what-is-urllc"
+    },
+    {
+      "id": "35674e5d-10ef-4740-b072-5eae28e8f92b",
+      "claim": "It provides a guaranteed quality of service (QoS) with extremely low latency (1 ms) and high reliability.",
+      "subject": "Fallback Extraction",
+      "value": "It provides a guaranteed quality of service (QoS) ",
+      "claim_type": "fact",
+      "source_id": "https://inseego.com/resources/5g-glossary/what-is-urllc"
+    },
+    {
+      "id": "c01029a9-99b8-418f-9987-04ba7d64406b",
+      "claim": "\u2022 Enhanced Mobile Broadband (eMBB): eMBB is another key feature of 5G that enables faster and more reliable mobile broadband services.",
+      "subject": "Fallback Extraction",
+      "value": "\u2022 Enhanced Mobile Broadband (eMBB): eMBB is anothe",
+      "claim_type": "fact",
+      "source_id": "https://inseego.com/resources/5g-glossary/what-is-urllc"
+    },
+    {
+      "id": "96e8f1ab-d650-4dc2-b91a-f5f2f8341b1d",
+      "claim": "Healthcare IoT use cases require latency as low as 1 ms",
+      "subject": "Healthcare IoT use cases",
+      "value": "1 ms",
+      "claim_type": "Fact",
+      "source_id": "https://www.mdpi.com/1424-8220/25/11/3474"
+    },
+    {
+      "id": "088428c9-d47b-40ac-b0e8-9fb3ffa05dde",
+      "claim": "Healthcare IoT use cases require near\u2011perfect reliability up to 99.999\u202f%",
+      "subject": "Healthcare IoT use cases",
+      "value": "99.999\u202f%",
+      "claim_type": "Fact",
+      "source_id": "https://www.mdpi.com/1424-8220/25/11/3474"
+    },
+    {
+      "id": "f1dd7dcb-2756-47e4-a522-bba9380b8dff",
+      "claim": "Most H\u2011IoT devices such as wearable sensors, implantable monitors, and body area network nodes operate under severe energy constraints",
+      "subject": "H\u2011IoT devices",
+      "value": "severe energy constraints",
+      "claim_type": "Fact",
+      "source_id": "https://www.mdpi.com/1424-8220/25/11/3474"
+    },
+    {
+      "id": "c02e4820-ab93-4c34-a4e8-16b8698bcc6e",
+      "claim": "Healthcare traffic ranges from life\u2011critical ECG signals to non\u2011urgent temperature readings, necessitating a context\u2011aware and differentiated resource allocation approach",
+      "subject": "Healthcare traffic",
+      "value": "life\u2011critical ECG to non\u2011urgent temperature readings",
+      "claim_type": "Fact",
+      "source_id": "https://www.mdpi.com/1424-8220/25/11/3474"
+    },
+    {
+      "id": "80c7b12b-2936-4455-9409-9fe377855e44",
+      "claim": "The proposed architecture uses an edge\u2011enabled smart healthcare node connected to a hospital network via a 5G link and protected by a firewall",
+      "subject": "Proposed architecture",
+      "value": "edge node + 5G + firewall",
+      "claim_type": "Fact",
+      "source_id": "https://www.mdpi.com/1424-8220/25/11/3474"
+    },
+    {
+      "id": "492e58dd-ce4d-4ce9-ad9d-7ef13d726f5c",
+      "claim": "mMTC in 5G: The Backbone of the IoT Revolution 5G is reshaping the digital landscape with its three core pillars: enhanced Mobile Broadband (eMBB), ultra-Reliable Low Latency Communications (uRLLC), and massive Machine Type Communications (mMTC).",
+      "subject": "Fallback Extraction",
+      "value": "mMTC in 5G: The Backbone of the IoT Revolution 5G ",
+      "claim_type": "fact",
+      "source_id": "https://www.cambridgewireless.co.uk/resource/mmtc-in-5g--the-backbone-of-the-iot-revolution.html"
+    },
+    {
+      "id": "feb96a3c-5610-43df-993f-f12b5b0773d9",
+      "claim": "Massive Machine Type Communications (mMTC) is a key capability within 5G that supports the seamless connectivity of countless IoT devices.",
+      "subject": "Fallback Extraction",
+      "value": "Massive Machine Type Communications (mMTC) is a ke",
+      "claim_type": "fact",
+      "source_id": "https://www.cambridgewireless.co.uk/resource/mmtc-in-5g--the-backbone-of-the-iot-revolution.html"
+    },
+    {
+      "id": "c99f4644-4b52-4f26-9cda-680e43cf280e",
+      "claim": "mMTC addresses this need by enabling the connection of up to 1 million devices per square kilometre, ensuring uninterrupted functionality even in environments with high device density.",
+      "subject": "Fallback Extraction",
+      "value": "mMTC addresses this need by enabling the connectio",
+      "claim_type": "fact",
+      "source_id": "https://www.cambridgewireless.co.uk/resource/mmtc-in-5g--the-backbone-of-the-iot-revolution.html"
+    },
+    {
+      "id": "70e899a3-2a15-4390-86f6-4f0aa2290efc",
+      "claim": "The Defining Features of mMTC mMTC stands out in 5G networks due to its unique attributes: Massive Scalability: Handles millions of device connections simultaneously.",
+      "subject": "Fallback Extraction",
+      "value": "The Defining Features of mMTC mMTC stands out in 5",
+      "claim_type": "fact",
+      "source_id": "https://www.cambridgewireless.co.uk/resource/mmtc-in-5g--the-backbone-of-the-iot-revolution.html"
+    },
+    {
+      "id": "960d5200-2f73-4acc-be82-d53f939d1a71",
+      "claim": "The magic of mMTC lies in its integration with advanced 5G technologies, including: Massive MIMO: Enhances spectral efficiency to accommodate dense device networks.",
+      "subject": "Fallback Extraction",
+      "value": "The magic of mMTC lies in its integration with adv",
+      "claim_type": "fact",
+      "source_id": "https://www.cambridgewireless.co.uk/resource/mmtc-in-5g--the-backbone-of-the-iot-revolution.html"
+    },
+    {
+      "id": "65b1ca20-b549-485d-9df4-2291b7e54c15",
+      "claim": "Ericsson offers a Dynamic Network Slicing solution as part of its Business and Operations Support Systems portfolio.",
+      "subject": "Dynamic Network Slicing",
+      "value": "Offered by Ericsson within its B/OSS portfolio",
+      "claim_type": "Capability",
+      "source_id": "https://www.ericsson.com/en/portfolio/cloud-software-and-services/business-and-operations-support-systems/orchestration/dynamic-network-slicing"
+    },
+    {
+      "id": "3a83fa06-a296-4879-95bf-eee39e53bb7e",
+      "claim": "Ericsson provides multiple contact methods to ensure customers reach the appropriate representative quickly.",
+      "subject": "Customer contact options",
+      "value": "Various ways to contact Ericsson are available",
+      "claim_type": "Fact",
+      "source_id": "https://www.ericsson.com/en/portfolio/cloud-software-and-services/business-and-operations-support-systems/orchestration/dynamic-network-slicing"
+    },
+    {
+      "id": "d6a95815-c35d-45bb-8556-7aeb2276f71f",
+      "claim": "Massive Machine-Type Communications (mMTC) is one of three core 5G service areas.",
+      "subject": "Fallback Extraction",
+      "value": "Massive Machine-Type Communications (mMTC) is one ",
+      "claim_type": "fact",
+      "source_id": "https://www.antenova.com/what-is-mmtc-in-5g-how-does-it-work"
+    },
+    {
+      "id": "971e563c-2c9f-4eb5-88e9-0ff8fa3bb1b9",
+      "claim": "The 5G network architecture has been designed with three key service areas in mind: - Massive Machine-Type Communications (mMTC).",
+      "subject": "Fallback Extraction",
+      "value": "The 5G network architecture has been designed with",
+      "claim_type": "fact",
+      "source_id": "https://www.antenova.com/what-is-mmtc-in-5g-how-does-it-work"
+    },
+    {
+      "id": "98420830-b826-4c22-b0c6-606a214c392b",
+      "claim": "It provides speeds of up to 10Gbps for high bandwidth usage such as HD video streaming or VR/AR gaming, providing faster download speeds and improved user experiences.",
+      "subject": "Fallback Extraction",
+      "value": "It provides speeds of up to 10Gbps for high bandwi",
+      "claim_type": "fact",
+      "source_id": "https://www.antenova.com/what-is-mmtc-in-5g-how-does-it-work"
+    },
+    {
+      "id": "f212c4a9-30d7-4231-98c5-c4731af9919c",
+      "claim": "URLLC is ideal for mission-critical applications where network reliability and low-latency (less than 1 ms) is paramount.",
+      "subject": "Fallback Extraction",
+      "value": "URLLC is ideal for mission-critical applications w",
+      "claim_type": "fact",
+      "source_id": "https://www.antenova.com/what-is-mmtc-in-5g-how-does-it-work"
+    },
+    {
+      "id": "083c439c-a9c6-4362-aad6-d964c4009648",
+      "claim": "This is over ten times higher than 4G LTE network capability.",
+      "subject": "Fallback Extraction",
+      "value": "This is over ten times higher than 4G LTE network ",
+      "claim_type": "fact",
+      "source_id": "https://www.antenova.com/what-is-mmtc-in-5g-how-does-it-work"
+    },
+    {
+      "id": "fd4c0175-7672-4bdf-879c-47f22d4ac42e",
+      "claim": "PQC and quantum communication technologies are thus critical to protecting the integrity, confidentiality, and availability of 6G data and services.",
+      "subject": "Fallback Extraction",
+      "value": "PQC and quantum communication technologies are thu",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+    },
+    {
+      "id": "e8f415df-a23e-4b3d-ae23-1504c5f7912a",
+      "claim": "6G networks are expected to support a wide range of resource-constrained devices and energy-intensive applications.",
+      "subject": "Fallback Extraction",
+      "value": "6G networks are expected to support a wide range o",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+    },
+    {
+      "id": "3d07f546-2f08-4be1-8a4c-3a8528f824f7",
+      "claim": "This Special Issue (SI) focuses on the unique intersection of PQC, quantum communication, and standardization within the context of 6G.",
+      "subject": "Fallback Extraction",
+      "value": "This Special Issue (SI) focuses on the unique inte",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+    },
+    {
+      "id": "582f9f00-b33d-4f8a-930c-dc47ab088db2",
+      "claim": "As emerging applications, such as the Internet of Things (IoT), autonomous vehicles, and non-terrestrial networks (NTNs) become more prevalent, the need for secure, scalable, and standards-aligned 6G infrastructure becomes increasingly urgent.",
+      "subject": "Fallback Extraction",
+      "value": "As emerging applications, such as the Internet of ",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+    },
+    {
+      "id": "428d216f-992b-4e37-afd2-cae49657c689",
+      "claim": "Through this issue, we aim to gather innovative and practical research that advances the development of secure, compliant, and energy-aware 6G ecosystems\u2014laying the groundwork for communication networks that are both future-proof and resilient in the quantum era.",
+      "subject": "Fallback Extraction",
+      "value": "Through this issue, we aim to gather innovative an",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-communications-standards-magazine/cfp/postquantum-cryptography-and"
+    },
+    {
+      "id": "dc19bd29-8937-480e-8f03-edc2dd0909ad",
+      "claim": "Quantum-Safe Networks for 6G: An Integrated Survey on PQC, QKD, and Satellite QKD with Future Perspectives.",
+      "subject": "Fallback Extraction",
+      "value": "Quantum-Safe Networks for 6G: An Integrated Survey",
+      "claim_type": "fact",
+      "source_id": "https://www.scifiniti.com/3104-4719/2/2025.0015"
+    },
+    {
+      "id": "8968154f-e033-4d9a-bf9b-bcaed4e6db40",
+      "claim": "Computing&AI Connect, 2 (Article ID: 0015).",
+      "subject": "Fallback Extraction",
+      "value": "Computing&AI Connect, 2 (Article ID: 0015).",
+      "claim_type": "fact",
+      "source_id": "https://www.scifiniti.com/3104-4719/2/2025.0015"
+    },
+    {
+      "id": "fa7b5fc6-1f10-4e30-aca3-459d8849ed38",
+      "claim": "https://doi.org/10.69709/CAIC.2025.102135MLA Style Shiang-Jiun Chen, Yi-Hsueh Tsai.",
+      "subject": "Fallback Extraction",
+      "value": "https://doi.org/10.69709/CAIC.2025.102135MLA Style",
+      "claim_type": "fact",
+      "source_id": "https://www.scifiniti.com/3104-4719/2/2025.0015"
+    },
+    {
+      "id": "a50fa649-6f71-4a25-85fe-44e3903003b5",
+      "claim": "\"Quantum-Safe Networks for 6G: An Integrated Survey on PQC, QKD, and Satellite QKD with Future Perspectives\".",
+      "subject": "Fallback Extraction",
+      "value": "\"Quantum-Safe Networks for 6G: An Integrated Surve",
+      "claim_type": "fact",
+      "source_id": "https://www.scifiniti.com/3104-4719/2/2025.0015"
+    },
+    {
+      "id": "fd957c87-425d-4375-a73f-5de50f460319",
+      "claim": "2, 2025, Article ID: 0015, https://doi.org/10.69709/CAIC.2025.102135.Chicago Style Shiang-Jiun Chen, Yi-Hsueh Tsai.",
+      "subject": "Fallback Extraction",
+      "value": "2, 2025, Article ID: 0015, https://doi.org/10.6970",
+      "claim_type": "fact",
+      "source_id": "https://www.scifiniti.com/3104-4719/2/2025.0015"
+    },
+    {
+      "id": "aa34180a-801b-46f9-9caf-4e20d7a0651f",
+      "claim": "Post-Quantum Security (PQS) refers to the development of cryptographic methods that can withstand attacks from quantum computers.",
+      "subject": "Post-Quantum Security (PQS)",
+      "value": "cryptographic methods that can withstand attacks from quantum computers",
+      "claim_type": "definition",
+      "source_id": "https://www.6gacademy.com/what-it-is-post-quantum-security"
+    },
+    {
+      "id": "95e243b8-12f9-4419-a663-93825c381083",
+      "claim": "6G is expected to bring ultra-reliable, low-latency communications (URLLC) and enable revolutionary technologies such as autonomous transportation and real-time remote surgery.",
+      "subject": "6G",
+      "value": "ultra-reliable, low-latency communications (URLLC) and enable autonomous transportation and real-time remote surgery",
+      "claim_type": "fact",
+      "source_id": "https://www.6gacademy.com/what-it-is-post-quantum-security"
+    },
+    {
+      "id": "1bc786ce-0c3d-4f23-8406-e1d97b29c22e",
+      "claim": "The distributed nature of 6G means that data processing will occur both in the cloud and at the network edge, making vulnerabilities at any point in the system potentially catastrophic.",
+      "subject": "6G architecture",
+      "value": "distributed processing in cloud and network edge with catastrophic vulnerability risk",
+      "claim_type": "fact",
+      "source_id": "https://www.6gacademy.com/what-it-is-post-quantum-security"
+    },
+    {
+      "id": "2b54f1df-0b9f-4a0e-93ba-0fded6acd6e3",
+      "claim": "In August 2024, NIST released its first three finalized post-quantum cryptography standards, including CRYSTALS-Kyber for key encapsulation as a replacement for RSA key exchange.",
+      "subject": "NIST post-quantum cryptography standards",
+      "value": "first three finalized standards released in August 2024, including CRYSTALS-Kyber for key encapsulation",
+      "claim_type": "fact",
+      "source_id": "https://www.6gacademy.com/what-it-is-post-quantum-security"
+    },
+    {
+      "id": "dbd24b14-67ef-436f-addb-cd95ca9916e6",
+      "claim": "Data flowing through 5G or future 6G networks today could be vulnerable to quantum attacks in the future.",
+      "subject": "Data security in 5G/6G",
+      "value": "potential vulnerability to quantum attacks",
+      "claim_type": "conclusion",
+      "source_id": "https://www.6gacademy.com/what-it-is-post-quantum-security"
+    },
+    {
+      "id": "218cfede-b9f8-43e1-a316-fd95b18a5fb5",
+      "claim": "Anticipating the Next-Generation Network Security As 2024 heralds the advent of 6G technology, the focus on its security architecture becomes paramount.",
+      "subject": "Fallback Extraction",
+      "value": "Anticipating the Next-Generation Network Security ",
+      "claim_type": "fact",
+      "source_id": "https://decentcybersecurity.eu/evaluating-the-security-of-6g-networks-with-post-quantum-cryptography-in-2024"
+    },
+    {
+      "id": "ecc437c9-6e31-455f-b0de-1c3159ec87f5",
+      "claim": "The integration of post-quantum cryptography into 6G networks represents a forward-thinking approach to safeguarding this emerging technology against future cryptographic threats, particularly those posed by quantum computing.",
+      "subject": "Fallback Extraction",
+      "value": "The integration of post-quantum cryptography into ",
+      "claim_type": "fact",
+      "source_id": "https://decentcybersecurity.eu/evaluating-the-security-of-6g-networks-with-post-quantum-cryptography-in-2024"
+    },
+    {
+      "id": "c36b52b6-12d8-4ce0-920e-dc3a7a397118",
+      "claim": "The Need for Enhanced Security in 6G Networks 6G networks promise unprecedented speed and connectivity, but they also introduce new security vulnerabilities.",
+      "subject": "Fallback Extraction",
+      "value": "The Need for Enhanced Security in 6G Networks 6G n",
+      "claim_type": "fact",
+      "source_id": "https://decentcybersecurity.eu/evaluating-the-security-of-6g-networks-with-post-quantum-cryptography-in-2024"
+    },
+    {
+      "id": "530361b5-7451-465a-b347-c702712dc313",
+      "claim": "Quantum computers have the potential to break many of the encryption protocols on which modern network security relies, including those used in 5G and earlier generations.",
+      "subject": "Fallback Extraction",
+      "value": "Quantum computers have the potential to break many",
+      "claim_type": "fact",
+      "source_id": "https://decentcybersecurity.eu/evaluating-the-security-of-6g-networks-with-post-quantum-cryptography-in-2024"
+    },
+    {
+      "id": "cb4093b2-657a-4af0-ac17-d6caadf09e92",
+      "claim": "Post-Quantum Cryptography in 6G Networks In response, the implementation of post-quantum cryptography in 6G networks is being actively pursued.",
+      "subject": "Fallback Extraction",
+      "value": "Post-Quantum Cryptography in 6G Networks In respon",
+      "claim_type": "fact",
+      "source_id": "https://decentcybersecurity.eu/evaluating-the-security-of-6g-networks-with-post-quantum-cryptography-in-2024"
+    },
+    {
+      "id": "d97e12c6-db74-421b-a2f5-71cf144e2e1f",
+      "claim": "Edge computing becomes essential for 6G's goals, reducing reliance on distant data centers to meet demands for speed and responsiveness.",
+      "subject": "Fallback Extraction",
+      "value": "Edge computing becomes essential for 6G's goals, r",
+      "claim_type": "fact",
+      "source_id": "http://eitc.org/research-opportunities/5g-and-beyond-mobile-wireless-technology/b5g-and-6g-wireless-technology/6g-cloud-and-edge-computing"
+    },
+    {
+      "id": "c54d99ed-4e9f-4f41-9e8e-8e5e4ef1c58e",
+      "claim": "Intelligence on the Edge Strategic Research Area 3 Distributed Intelligence Guided by Associate Professor Miguel Bordallo L\u00f3pez, this strategic research area recognises data as the cornerstone of the future digital society.",
+      "subject": "Fallback Extraction",
+      "value": "Intelligence on the Edge Strategic Research Area 3",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/6g-research/strategic-research-areas/distributed-intelligence"
+    },
+    {
+      "id": "099a55be-a9de-4ee6-a784-a2ff74ba0530",
+      "claim": "Along the continuum, novel distributed paradigms for AI/ML model training and inference are required, leveraging the capabilities of advanced 6G networks to enhance privacy and data locality.",
+      "subject": "Fallback Extraction",
+      "value": "Along the continuum, novel distributed paradigms f",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/6g-research/strategic-research-areas/distributed-intelligence"
+    },
+    {
+      "id": "d1ca78cb-8f8d-460b-b9a7-5c55f04769e4",
+      "claim": "With the advent of 6G, these solutions will help complement human decision-making, construct autonomous systems from small devices to whole factories, and optimize network performance and marshal billions of devices.",
+      "subject": "Fallback Extraction",
+      "value": "With the advent of 6G, these solutions will help c",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/6g-research/strategic-research-areas/distributed-intelligence"
+    },
+    {
+      "id": "7a61a7b1-d81d-4ba7-9335-023fe158626c",
+      "claim": "Theme Leader Sumudu Samarakoon View bioMultimodal sensing and modelling 6G relies on multimodal sensor data to detect and model the surroundings.",
+      "subject": "Fallback Extraction",
+      "value": "Theme Leader Sumudu Samarakoon View bioMultimodal ",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/6g-research/strategic-research-areas/distributed-intelligence"
+    },
+    {
+      "id": "e9f14e36-cb30-4773-969d-dde0ea410e04",
+      "claim": "6G is intended to natively allow radio-based sensing and support ultra-dense sensor and actuator networks, enabling hyper-local and real-time sensing, communication, and interaction.",
+      "subject": "Fallback Extraction",
+      "value": "6G is intended to natively allow radio-based sensi",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/6g-research/strategic-research-areas/distributed-intelligence"
+    },
+    {
+      "id": "ef3e2635-d3d3-444d-b8c3-a6a12f83eedf",
+      "claim": "To empower 6G networks with AI capabilities, large volumes of multi-modal data (e.g., user behavior records, audios, and videos) of physical surroundings will be continuously generated by the mobile and IoT devices which reside at the network edge.",
+      "subject": "Fallback Extraction",
+      "value": "To empower 6G networks with AI capabilities, large",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/journals/ieee-tnse/cfp/nexus-between-edge-computing-and-ai-6g-networks"
+    },
+    {
+      "id": "d30ab5aa-73f8-4402-9b75-11caade2d4a5",
+      "claim": "Driving by this trend, there is an urgent need to push the AI frontiers to the network edge so as to fully unleash the potential 6G networks.",
+      "subject": "Fallback Extraction",
+      "value": "Driving by this trend, there is an urgent need to ",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/journals/ieee-tnse/cfp/nexus-between-edge-computing-and-ai-6g-networks"
+    },
+    {
+      "id": "c7720713-665c-4d39-9f5b-17fd493b4746",
+      "claim": "To meet this demand, edge computing, an emerging paradigm that pushes computing tasks and services from the network core to the network edge, has been widely recognized as an indispensable part for the upcoming 6G networks.",
+      "subject": "Fallback Extraction",
+      "value": "To meet this demand, edge computing, an emerging p",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/journals/ieee-tnse/cfp/nexus-between-edge-computing-and-ai-6g-networks"
+    },
+    {
+      "id": "e729710e-a762-4147-8b3d-dd056055ac51",
+      "claim": "While recognizing the benefits of edge computing for endowing the AI capabilities of 6G networks, the great potential of edge computing empowered by AI for 6G networks cannot be ignored.",
+      "subject": "Fallback Extraction",
+      "value": "While recognizing the benefits of edge computing f",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/journals/ieee-tnse/cfp/nexus-between-edge-computing-and-ai-6g-networks"
+    },
+    {
+      "id": "ac4fe2c7-03cb-46ac-926d-f0f171d46517",
+      "claim": "Specifically, with ubiquitous IoT devices as well as densely deployed and geographically distributed edge nodes, 6G networks will run on-top of distributed infrastructures across the cloud-edge-device hierarchy.",
+      "subject": "Fallback Extraction",
+      "value": "Specifically, with ubiquitous IoT devices as well ",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/journals/ieee-tnse/cfp/nexus-between-edge-computing-and-ai-6g-networks"
+    },
+    {
+      "id": "1fac337e-ebbd-40bf-b3d1-9b0e43bc8563",
+      "claim": "Abstract Business models in mobile communication have remained surprisingly stable up to 4G.",
+      "subject": "Fallback Extraction",
+      "value": "Abstract Business models in mobile communication h",
+      "claim_type": "fact",
+      "source_id": "https://link.springer.com/chapter/10.1007/978-3-031-33191-6_6"
+    },
+    {
+      "id": "9e9406b3-fbc3-46ee-aa50-18f98ecea603",
+      "claim": "5G and beyond generations will bring a fundamental change to how mobile connectivity is deployed and commercialized.",
+      "subject": "Fallback Extraction",
+      "value": "5G and beyond generations will bring a fundamental",
+      "claim_type": "fact",
+      "source_id": "https://link.springer.com/chapter/10.1007/978-3-031-33191-6_6"
+    },
+    {
+      "id": "18cf86c8-d5c0-45df-878a-110315922c22",
+      "claim": "This chapter explores value capture on 5G and 6G by looking at the business opportunities, business models, and changing platform-based business ecosystems of the future that extend beyond traditional company boundaries.",
+      "subject": "Fallback Extraction",
+      "value": "This chapter explores value capture on 5G and 6G b",
+      "claim_type": "fact",
+      "source_id": "https://link.springer.com/chapter/10.1007/978-3-031-33191-6_6"
+    },
+    {
+      "id": "2e81159c-3714-45fa-a54d-b9aee2edaad0",
+      "claim": "Combining technology and strategy perspectives, six baseline business models are presented for 5G: General bit-pipe, Segmented specialized service, Wholesale service local operator, Retail service local operator, Vertical service operator, and Context service local operator.",
+      "subject": "Fallback Extraction",
+      "value": "Combining technology and strategy perspectives, si",
+      "claim_type": "fact",
+      "source_id": "https://link.springer.com/chapter/10.1007/978-3-031-33191-6_6"
+    },
+    {
+      "id": "71b8cacd-5432-48a2-8a73-fe3a6974a202",
+      "claim": "Additionally, 6GMNO, OTT operator, Edge operator, Telco broker, and Service-flow business models are envisioned for 6G.",
+      "subject": "Fallback Extraction",
+      "value": "Additionally, 6GMNO, OTT operator, Edge operator, ",
+      "claim_type": "fact",
+      "source_id": "https://link.springer.com/chapter/10.1007/978-3-031-33191-6_6"
+    },
+    {
+      "id": "f9f79c9e-5611-4283-887d-a10fac72347b",
+      "claim": "The amount of spectrum available for license-exempt use has remained largely unchanged for many years, with limited amounts of spectrum available in the 2.4GHz and 5GHz ranges.",
+      "subject": "Fallback Extraction",
+      "value": "The amount of spectrum available for license-exemp",
+      "claim_type": "fact",
+      "source_id": "https://www.internetsociety.org/resources/policybriefs/doc/2025/spectrum-policy"
+    },
+    {
+      "id": "08e703f5-4157-45f3-afb4-d128f59870bb",
+      "claim": "This changed dramatically in 2020 when the United States communication regulator opened 1200MHz of the 6GHz band for license-exempt use.",
+      "subject": "Fallback Extraction",
+      "value": "This changed dramatically in 2020 when the United ",
+      "claim_type": "fact",
+      "source_id": "https://www.internetsociety.org/resources/policybriefs/doc/2025/spectrum-policy"
+    },
+    {
+      "id": "d38bdd48-642b-4922-aa15-7e00859998e5",
+      "claim": "This decision sparked a global debate on the use of the 6GHz band.",
+      "subject": "Fallback Extraction",
+      "value": "This decision sparked a global debate on the use o",
+      "claim_type": "fact",
+      "source_id": "https://www.internetsociety.org/resources/policybriefs/doc/2025/spectrum-policy"
+    },
+    {
+      "id": "53378644-4367-4d07-a9b1-ef8fed9720e3",
+      "claim": "Many countries have since followed the lead of the US, while others have taken more conservative steps and set aside only the lower half of the 6GHz band for license-exempt use.",
+      "subject": "Fallback Extraction",
+      "value": "Many countries have since followed the lead of the",
+      "claim_type": "fact",
+      "source_id": "https://www.internetsociety.org/resources/policybriefs/doc/2025/spectrum-policy"
+    },
+    {
+      "id": "3f634f03-0530-48a5-b47c-761def1e416d",
+      "claim": "Expanding Wi-Fi into the 6GHz band is likely to increase the ability of wireless Internet Service Providers (ISPs) to deliver services more affordably and competitively.",
+      "subject": "Fallback Extraction",
+      "value": "Expanding Wi-Fi into the 6GHz band is likely to in",
+      "claim_type": "fact",
+      "source_id": "https://www.internetsociety.org/resources/policybriefs/doc/2025/spectrum-policy"
+    },
+    {
+      "id": "2ca417e5-3c6e-4c86-a800-2dc3d1c2f213",
+      "claim": "This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.",
+      "subject": "Fallback Extraction",
+      "value": "This can and does cause downtime for the websites,",
+      "claim_type": "fact",
+      "source_id": "https://www.econstor.eu/bitstream/10419/238052/1/Schoentgen-Wilkinson.pdf"
+    },
+    {
+      "id": "d27968a6-1e76-4c91-ba3d-b96670504b71",
+      "claim": "Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.",
+      "subject": "Fallback Extraction",
+      "value": "Ultimately, this is a placeholder solution so that",
+      "claim_type": "fact",
+      "source_id": "https://www.econstor.eu/bitstream/10419/238052/1/Schoentgen-Wilkinson.pdf"
+    },
+    {
+      "id": "31d12467-97e1-4467-8799-a6710659099e",
+      "claim": "As of 2023, 2.6 billion people remained offline, down from 2.9 billion in 2021.",
+      "subject": "Global offline population",
+      "value": "2.6 billion (2023)",
+      "claim_type": "Statistic",
+      "source_id": "https://ixdf.org/literature/topics/digital-inclusion"
+    },
+    {
+      "id": "fce52ed9-c7cc-4c45-82c6-2be8acbbb0fb",
+      "claim": "As of 2023, 746 million people still lived without electricity.",
+      "subject": "Global electricity access",
+      "value": "746 million (2023)",
+      "claim_type": "Statistic",
+      "source_id": "https://ixdf.org/literature/topics/digital-inclusion"
+    },
+    {
+      "id": "ba58e245-eb9c-4c2f-bdf7-148052730a58",
+      "claim": "1.3 billion people, or 1 in 6, live with significant disabilities worldwide.",
+      "subject": "Global disability population",
+      "value": "1.3 billion (1 in 6)",
+      "claim_type": "Statistic",
+      "source_id": "https://ixdf.org/literature/topics/digital-inclusion"
+    },
+    {
+      "id": "62641623-0ecf-436e-b6ea-0ad2d2037974",
+      "claim": "McDonald\u2019s, in partnership with CDS in the United Kingdom, ran two rounds of usability testing with 225 users to improve the McDonald\u2019s app.",
+      "subject": "McDonald\u2019s app usability testing",
+      "value": "225 users, two rounds of testing",
+      "claim_type": "Fact",
+      "source_id": "https://ixdf.org/literature/topics/digital-inclusion"
+    },
+    {
+      "id": "a368d37d-c21a-4a2b-aab3-56058f868b79",
+      "claim": "Accessibility standards such as Web Content Accessibility Guidelines (WCAG) 2.1 are implemented to guarantee usable digital products with accessible visual design for people with disabilities.",
+      "subject": "Accessibility standards",
+      "value": "WCAG 2.1",
+      "claim_type": "Fact",
+      "source_id": "https://ixdf.org/literature/topics/digital-inclusion"
+    },
+    {
+      "id": "d6c03fad-bc10-499d-bcf3-ba771b4aeceb",
+      "claim": "How can I be confident about the quality of work in IDTechEx reports?",
+      "subject": "Fallback Extraction",
+      "value": "How can I be confident about the quality of work i",
+      "claim_type": "fact",
+      "source_id": "https://www.idtechex.com/en/research-report/6g-market/1126"
+    },
+    {
+      "id": "1390950d-9862-412a-b868-8d504daa298b",
+      "claim": "How can I justify the ROI of this report?",
+      "subject": "Fallback Extraction",
+      "value": "How can I justify the ROI of this report?",
+      "claim_type": "fact",
+      "source_id": "https://www.idtechex.com/en/research-report/6g-market/1126"
+    },
+    {
+      "id": "e3dadb42-99a5-4253-95ba-db153c7786f6",
+      "claim": "Before purchasing, I have some questions about the report, can I speak to someone?",
+      "subject": "Fallback Extraction",
+      "value": "Before purchasing, I have some questions about the",
+      "claim_type": "fact",
+      "source_id": "https://www.idtechex.com/en/research-report/6g-market/1126"
+    },
+    {
+      "id": "8e193931-8887-4b56-aae3-198f336c01fa",
+      "claim": "While 5G networks are still expanding, companies have already set their sights on 6G.",
+      "subject": "Fallback Extraction",
+      "value": "While 5G networks are still expanding, companies h",
+      "claim_type": "fact",
+      "source_id": "https://greyb.com/blog/6g-companies"
+    },
+    {
+      "id": "86254ff5-9664-4768-9295-a480944189d2",
+      "claim": "Instead of guesswork, a deep dive into patents, collaborations, and industry trends reveals where 6G is heading.",
+      "subject": "Fallback Extraction",
+      "value": "Instead of guesswork, a deep dive into patents, co",
+      "claim_type": "fact",
+      "source_id": "https://greyb.com/blog/6g-companies"
+    },
+    {
+      "id": "0fd6d79b-1820-4dcb-b88c-35a8f4aab508",
+      "claim": "The evolution from 3G to 4G to 5G followed a clear pattern\u20146G will be no different.",
+      "subject": "Fallback Extraction",
+      "value": "The evolution from 3G to 4G to 5G followed a clear",
+      "claim_type": "fact",
+      "source_id": "https://greyb.com/blog/6g-companies"
+    },
+    {
+      "id": "35f6f8bb-fd17-46ed-98bf-fea224e2465f",
+      "claim": "In 5G research, one of the most critical areas has been Standard Essential Patents (SEPs).",
+      "subject": "Fallback Extraction",
+      "value": "In 5G research, one of the most critical areas has",
+      "claim_type": "fact",
+      "source_id": "https://greyb.com/blog/6g-companies"
+    },
+    {
+      "id": "f0e0c034-35d3-40fa-87ef-51fd12e639c1",
+      "claim": "A detailed analysis of 12,000+ 5G declared patents uncovered the core essential 5G patents and the companies leading in 5G SEPs.",
+      "subject": "Fallback Extraction",
+      "value": "A detailed analysis of 12,000+ 5G declared patents",
+      "claim_type": "fact",
+      "source_id": "https://greyb.com/blog/6g-companies"
+    },
+    {
+      "id": "38271fd5-ac95-444e-8b08-46f6080e8cca",
+      "claim": "6G Visions on paper 6G RESEARCH VISIONS White Paper Series 70 experts imagined the world in 6G.",
+      "subject": "Fallback Extraction",
+      "value": "6G Visions on paper 6G RESEARCH VISIONS White Pape",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/white-papers"
+    },
+    {
+      "id": "0424fc62-f67f-4c50-ba3a-14b358b8eaee",
+      "claim": "As a result, the first 6G White Paper in the world was born.",
+      "subject": "Fallback Extraction",
+      "value": "As a result, the first 6G White Paper in the world",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/white-papers"
+    },
+    {
+      "id": "aeaab6d6-dc05-4182-8010-a80aaaa0d0aa",
+      "claim": "Since then, 6G Flagship has brought together over 300 experts from more than 30 countries to produce fifteen 6G White Papers, furthering the 6G vision.",
+      "subject": "Fallback Extraction",
+      "value": "Since then, 6G Flagship has brought together over ",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/white-papers"
+    },
+    {
+      "id": "69cc8b7f-6070-4c20-ab4f-644642716423",
+      "claim": "+300 Experts\u2019 Visions on 6G Since the world\u2019s first 6G White Paper was published in September 2019, the series has become one of the most widely read bodies of 6G research literature, with over a million downloads.",
+      "subject": "Fallback Extraction",
+      "value": "+300 Experts\u2019 Visions on 6G Since the world\u2019s firs",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/white-papers"
+    },
+    {
+      "id": "8616a3ec-87fe-4038-8cfd-b1391f5745c1",
+      "claim": "Twelve expert groups, 255 participants, 108 organisations.",
+      "subject": "Fallback Extraction",
+      "value": "Twelve expert groups, 255 participants, 108 organi",
+      "claim_type": "fact",
+      "source_id": "https://www.6gflagship.com/white-papers"
+    },
+    {
+      "id": "889b61fc-c7f2-47f6-b670-6f310804c899",
+      "claim": "6G IA Reports and Publications For all the reports and publications listed here, please click the title to download the document.",
+      "subject": "Fallback Extraction",
+      "value": "6G IA Reports and Publications For all the reports",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/plans-papers"
+    },
+    {
+      "id": "d6e6278e-0093-40ac-a133-8a0348f1b735",
+      "claim": "It introduces a B5G service framework that supports a transition away from the traditional function-centric view of services by developing a clear understanding of the value created through deploying B5G services.",
+      "subject": "Fallback Extraction",
+      "value": "It introduces a B5G service framework that support",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/plans-papers"
+    },
+    {
+      "id": "0b72f9cf-e2b9-4943-a518-0785d542b33a",
+      "claim": "European SME Expertise in 5G & Beyond \u2013 2025 Brochure Now Available The 2025 edition of the European SME Expertise in 5G & Beyond brochure is now online, offering an updated and comprehensive view of the organisations driving innovation across next-generation connectivity.",
+      "subject": "Fallback Extraction",
+      "value": "European SME Expertise in 5G & Beyond \u2013 2025 Broch",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/plans-papers"
+    },
+    {
+      "id": "70143285-17e3-44ef-8e57-809b5c522b46",
+      "claim": "Inside the 2025 edition, you will find: More than 80 SME profiles, insights into SME roles & technical strengths, and SME success stories as part of the updated online SME catalogue.",
+      "subject": "Fallback Extraction",
+      "value": "Inside the 2025 edition, you will find: More than ",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/plans-papers"
+    },
+    {
+      "id": "862d4e6f-4bef-4ec7-8abd-aa625d52991f",
+      "claim": "6G IA POSITION PAPER: Research Priorities Microelectronics for 6G This report highlights the research and innovation (R&I) priorities needed at the European level in the field of microelectronics for 6G connectivity.",
+      "subject": "Fallback Extraction",
+      "value": "6G IA POSITION PAPER: Research Priorities Microele",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/plans-papers"
+    },
+    {
+      "id": "31969293-7efd-4e14-a36b-4c7486fa5f69",
+      "claim": "We endeavor to provide an accurate summary of the standardization work in this article, including the delineation of activates between ITU-R and 3GPP.",
+      "subject": "Fallback Extraction",
+      "value": "We endeavor to provide an accurate summary of the ",
+      "claim_type": "fact",
+      "source_id": "https://techblog.comsoc.org/2026/01/02/roles-of-3gpp-and-itu-r-wp-5d-in-the-imt-2030-6g-standards-process"
+    },
+    {
+      "id": "8e0e3f94-6880-4bd9-aa8a-67d11c5782f3",
+      "claim": "**Executive Summary:** As we\u2019ve explained in numerous **IEEE Techblog** posts (see **References** below),**ITU-R** establishes the technical requirements and minimal performance objectives for IMT 2030 (6G) Radio Interface Technologies (RITs), and Sets of RITs (SRITs).",
+      "subject": "Fallback Extraction",
+      "value": "**Executive Summary:** As we\u2019ve explained in numer",
+      "claim_type": "fact",
+      "source_id": "https://techblog.comsoc.org/2026/01/02/roles-of-3gpp-and-itu-r-wp-5d-in-the-imt-2030-6g-standards-process"
+    },
+    {
+      "id": "8cdf0b0e-d204-437c-b780-d9d05735f258",
+      "claim": "As in IMT 2020 (5G RITs/SRITs), **3GPP** develops the actual RIT/SRIT specifications, which are then contributed to ITU-R WP 5D (via ATIS) where they are discussed and agreed upon as a candidate ITU-R IMT 2030 RIT/SRIT for the forthcoming recommendation (i.e.",
+      "subject": "Fallback Extraction",
+      "value": "As in IMT 2020 (5G RITs/SRITs), **3GPP** develops ",
+      "claim_type": "fact",
+      "source_id": "https://techblog.comsoc.org/2026/01/02/roles-of-3gpp-and-itu-r-wp-5d-in-the-imt-2030-6g-standards-process"
+    },
+    {
+      "id": "bc42affe-a52f-46e2-bf8a-e24f0f98d21e",
+      "claim": "Other IMT 20230 RIT/SRITs might also be considered by 5D.",
+      "subject": "Fallback Extraction",
+      "value": "Other IMT 20230 RIT/SRITs might also be considered",
+      "claim_type": "fact",
+      "source_id": "https://techblog.comsoc.org/2026/01/02/roles-of-3gpp-and-itu-r-wp-5d-in-the-imt-2030-6g-standards-process"
+    },
+    {
+      "id": "5cc2a46b-16c1-4292-ba3f-f86126ef4688",
+      "claim": "**Author\u2019s Note on IMT 2020**: In addition to the 3GPP 5G-NR specs included in IMT 2020 standard (ITU-R M.2150), there were also two others (5Gi/LMLC and ETSI/DECT 5G-SRIT) which have not been widely deployed (ETSI/DECT 5G-SRIT) or deployed at all (5Gi/LMLC).",
+      "subject": "Fallback Extraction",
+      "value": "**Author\u2019s Note on IMT 2020**: In addition to the ",
+      "claim_type": "fact",
+      "source_id": "https://techblog.comsoc.org/2026/01/02/roles-of-3gpp-and-itu-r-wp-5d-in-the-imt-2030-6g-standards-process"
+    },
+    {
+      "id": "6f62e291-6d93-456d-9597-135f1cb6b540",
+      "claim": "Another example, the 3 rd Generation Partnership Project (3GPP) is a group that publishes the specifications for mobile technologies, including those beyond 3G (3GPP 2024).",
+      "subject": "Fallback Extraction",
+      "value": "Another example, the 3 rd Generation Partnership P",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/technical-standards-for-upcoming-technologies-2"
+    },
+    {
+      "id": "764cf6ba-d8c0-468c-8411-6a94afc038a1",
+      "claim": "ITU-R has been the primary source of the basic specifications for IMT-2000 (3G), IMT-Advanced (4G), IMT-2020 (5G), IMT\u20112030 (6G), Digital Television and sound Radio, High Definition Television (HDTV), Ultra High Definition Television (UHDTV) and HDR specifications for the world.",
+      "subject": "Fallback Extraction",
+      "value": "ITU-R has been the primary source of the basic spe",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/technical-standards-for-upcoming-technologies-2"
+    },
+    {
+      "id": "734730bf-445a-490c-ae99-b6c49da0744d",
+      "claim": "Their work is organized by the [World Telecommunication Standardization Assembly](https://www.itu.int/wtsa/2024/) (WTSA), which is held every four years.",
+      "subject": "Fallback Extraction",
+      "value": "Their work is organized by the [World Telecommunic",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/technical-standards-for-upcoming-technologies-2"
+    },
+    {
+      "id": "41aafad7-1585-43ce-8651-19389e38fa05",
+      "claim": "Recently revised recommendations include \u201cSignaling architecture of WLAN access networks for interworking with 5G networks\u201d, \u201cEnvironmental performance scoring of smartphones\u201d, and \u201cGuidance on complying with limits for human exposure to electromagnetic fields\u201d.",
+      "subject": "Fallback Extraction",
+      "value": "Recently revised recommendations include \u201cSignalin",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/technical-standards-for-upcoming-technologies-2"
+    },
+    {
+      "id": "ddcf405e-6be3-4f7e-ac14-e62871f41834",
+      "claim": "[The 3 rd Generation Partnership Project](https://www.3gpp.org/about-3gpp) (3GPP) is a global forum that brings together seven regional technical standards organizations, including ETSI, to develop reports and specifications that inform technical standards for telecommunications.",
+      "subject": "Fallback Extraction",
+      "value": "[The 3 rd Generation Partnership Project](https://",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/technical-standards-for-upcoming-technologies-2"
+    },
+    {
+      "id": "549a6475-2766-4930-ad7c-9a47ddf3c3c0",
+      "claim": "6G is not yet standardized and does not have a finalized commercial mobile system or complete protocol-level definition.",
+      "subject": "6G",
+      "value": "Not standardized; no finalized commercial system; no complete protocol definition",
+      "claim_type": "Fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "abf59220-5ec1-47ff-93c8-bf5662fd2126",
+      "claim": "The International Telecommunication Union Radiocommunication Sector (ITU\u2011R) is leading the 6G framework through the IMT\u20112030 initiative.",
+      "subject": "ITU\u2011R",
+      "value": "Leading 6G framework via IMT\u20112030",
+      "claim_type": "Fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "416de47c-4521-4cd4-8de4-8a4b5d024ce2",
+      "claim": "3GPP is conducting early 6G studies in Release 20 and is expected to begin normative 6G work in Release 21.",
+      "subject": "3GPP",
+      "value": "Early 6G studies in Release 20; normative work expected in Release 21",
+      "claim_type": "Fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "0e819071-492c-44ed-a462-2c9a3771eb3e",
+      "claim": "Most timelines anticipate that 6G deployment will occur around the year 2030, contingent on standards, spectrum, devices, and cost.",
+      "subject": "6G deployment timeline",
+      "value": "Target around 2030, dependent on standards, spectrum, devices, cost",
+      "claim_type": "Fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "397388d2-841b-4430-b8fa-d64364168854",
+      "claim": "The current reference baseline for 6G development remains the existing 5G system.",
+      "subject": "Reference baseline for 6G",
+      "value": "5G hub",
+      "claim_type": "Fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    }
+  ],
+  "total_extracted": 187,
+  "duration": 99
+}

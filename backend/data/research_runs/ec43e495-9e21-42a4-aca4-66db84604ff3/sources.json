@@ -1,0 +1,356 @@
+{
+  "sources": [
+    {
+      "title": "6G - Follow the journey to the next generation networks - Ericsson",
+      "url": "https://www.ericsson.com/en/6g",
+      "snippet": "6G is the name for the sixth generation of cellular networks, expected to be ready for commercial markets by the early 2030s."
+    },
+    {
+      "title": "Getting Ready for the 6G Network - ASME",
+      "url": "https://www.asme.org/topics-resources/content/getting-ready-for-the-6g-network",
+      "snippet": "The sixth-generation cellular communications network should be here by the end of the decade, with expanded bandwidth to support future AI,"
+    },
+    {
+      "title": "6G: The Future of Mobile Connectivity & Wireless Tech | Qualcomm",
+      "url": "https://www.qualcomm.com/research/6g",
+      "snippet": "# 6G: The Future of Mobile Connectivity & Wireless Tech | Qualcomm. The 6G technology standard is expected to be finalized and ready for commercial adoption starting in 2029/2030 yet work to establish its technical foundation has been underway for some time. 6G will be more than just a new radio design \u2013 it is envisioned to integrate advanced capabilities including AI, sensing, digital twinning, and a variety of new system features enabling higher levels of efficiency and performance. 6G will be the innovation platform for an expansive intelligent edge in the decades to come. At Qualcomm, we are excited to lead this journey, developing essential technologies that will lay the groundwork for a more connected and intelligent future. This includes key areas of our 6G research in air interface design, scalable network architecture, AI-native system design, and a wide range of technologies that can enable the merging of the physical, digital, and virtual worlds."
+    },
+    {
+      "title": "6G Network: Get Ready for a Mobile Communications Revolution",
+      "url": "https://www.keysight.com/blogs/en/tech/educ/6g-network",
+      "snippet": "Key takeaways: 6G is the next-generation wireless communication technology set for rollout in 2030. 6G is expected to have breathtakingly"
+    },
+    {
+      "title": "What is 6G and are we ready for it? - IEC",
+      "url": "https://www.iec.ch/blog/what-6g-and-are-we-ready-it",
+      "snippet": "Yes, initial testing on pre-6G networks indicates that 6G will be safe. Decades of research into the effects of radio frequencies and"
+    },
+    {
+      "title": "IMT-2030: Technical requirements for the 6G future - ITU",
+      "url": "https://www.itu.int/hub/2026/03/imt-2030-technical-requirements-for-the-6g-future",
+      "snippet": "IMT-2030: Technical requirements for the 6G future. Mobile communications experts at the International Telecommunication Union (ITU) have agreed on the performance requirements for IMT-2030, also known as 6G. The draft requirements, adopted by consensus by a key ITU expert group in February, mark a major step forward in shaping the next generation of wireless connectivity and communication systems. Working Party 5D, part of the ITU Radiocommunication Sector (ITU-R), finalized these as unified requirements to evaluate the 6G radio interfaces, with formal approval expected to follow when the parent study group meets in December. The working party\u2019s draft new report, *\u201cMinimum requirements related to technical performance for IMT\u20112030 radio interface(s),\u201d* outlines 20 technical performance requirements (TPR). IMT-2030: Technical performance requirements. The newly defined 6G requirements build on the IMT\u20112030 framework that ITU first published in December 2023 as a globally harmonized foundation for next\u2011generation connectivity (Recommendation ITU\u2011R M.2160). The cookie is used to store the user consent for the cookies in the category \"Performance\"."
+    },
+    {
+      "title": "[PDF] white paper - 6g kpis \u2013definitions and target values - SNS JU",
+      "url": "https://smart-networks.europa.eu/wp-content/uploads/2025/02/white-paper-kpis_17_2_2025_for-rel_.pdf",
+      "snippet": "This family comprises four KPIs from the IMT-2030 wheel, i.e. user experienced data rate, peak data rate connection density, and area traffic"
+    },
+    {
+      "title": "Performance evaluation and optimization for 6G networks: A survey ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405959525002103",
+      "snippet": "The ITU-R, has designated 6G as IMT-2030, proposing 15 KPIs, as illustrated in Fig. 6. Among these, the first six KPIs are newly introduced, while the remaining"
+    },
+    {
+      "title": "IMT-2030 (\u201c6G\u201d) Minimum Technology Performance Requirements for Radio Interface Technologies \u2013 IEEE ComSoc Technology Blog",
+      "url": "https://techblog.comsoc.org/2026/03/17/update-imt-2030-6g-minimum-technology-performance-requirements",
+      "snippet": "# IMT-2030 (\u201c6G\u201d) Minimum Technology Performance Requirements for Radio Interface Technologies. At its **February 2026** meeting in Geneva, ITU-R WP 5D reached agreement on the **technical performance requirements for IMT-2030**, also known as 6G. It was clarified that these requirements are to be evaluated according to the criteria defined in **Report ITU-R M.[IMT 2030.EVAL]** and **M.[IMT 2030.SUBMISSION].** They are used **only** for development of IMT-2030 radio interface technologies (RIT/SRITs). The working party\u2019s draft new report,\u00a0*\u201c**Minimum requirements related to technical performance for IMT\u20112030 radio interface(s)**,\u201d* outlines 20 technical performance requirements (TPR). Those IMT 2030 technical performance requirements will be used as unified requirements to evaluate the 6G radio interfaces (RITs/SRITs). The newly defined 6G requirements build on the IMT\u20112030 framework that ITU first published in December 2023 as a globally harmonized foundation for next\u2011generation connectivity (Recommendation\u00a0ITU\u2011R M.2160). ## ITU-R WP 5D reports on: IMT-2030 (\u201c6G\u201d) Minimum Technology Performance Requirements; Evaluation Criteria & Methodology. ## One thought on \u201cIMT-2030 (\u201c6G\u201d) Minimum Technology Performance Requirements for Radio Interface Technologies\u201d."
+    },
+    {
+      "title": "Spectrum Allocation to Get a Strategic Overhaul | MITRE",
+      "url": "https://www.mitre.org/news-insights/impact-story/spectrum-allocation-get-strategic-overhaul",
+      "snippet": "Analysis and Prototyping: MITRE studies the technical, regulatory, and policy aspects of spectrum sharing to facilitate coexistence between"
+    },
+    {
+      "title": "[PDF] NATIONAL SPECTRUM STRATEGY - Aspen Institute",
+      "url": "https://www.aspeninstitute.org/wp-content/uploads/2022/09/Spectrum-Report_9_13_22.pdf",
+      "snippet": "BAND CURRENT USE(S) HYPOTHESIS UHF TV Band Broadcasting, Unlicensed Increased liberalization/flexibility for incumbents; potential voluntary channel reconfiguration; consider potential for overlay licenses coupled with incumbent flexibility 900 MHz Narrowband licenses, Unlicensed Band reconfiguration 1300\u20131350 MHz FAA Radar Restart the SENSR process 1920\u20131930 MHz Unlicensed PCS Modernize the rules 3000\u20133450 GHz DoD Radars Currently under study, likely a shared band 3 GHz (Overall) DoD, Flexible Use, CBRS Rationalize band by consolidating \u201clike\u201d next to \u201clike\u201d 4.4\u20134.9 GHz U.S. Government Shared use 51 Toward a National Spectrum Strategy Appendix BAND CURRENT USE(S) HYPOTHESIS 5030\u20135091 MHz Allocated for UAV Move to authorization / assignment for UAV 7125\u20138500 MHz Federal (Fixed Service, Satellite, Space Research) Pool federal and non-federal (6 GHz) fixed uses in the same band or offload to other facilities to reduce fixed microwave allocation overall 10.0\u201310.5 GHz Federal Radar, Amateur Shared use 12.75\u201313.25 GHz Cable Television Relay Service, Broadcast Auxiliary Service, Fixed Satellite Service Migrate to alternate facilities, liberalize including for possible 6G use 14.5\u201315.35 GHz Federal Fixed, Mobile, Space Research Shared use 25.75\u201327.5 GHz Federal (SRS, EESS) Sharing, align with European Band 37\u201337.6 GHz UMFUS (shared band) Two-way licensed sharing 40\u201342 GHz FSS Shared use 50.4\u201352.6 GHz FSS Shared use 70/80/90 GHz Shared Band Upgrade/modernize rules to expand automated access 95 GHz \u2013 3 THz Vacant, Unlicensed, Passive, Experimental Expand Unlicensed (or GAA) throughout band Expand Satellite Use The following bands were identified for potentially increased/expanded satellite use: h 17.3\u201317.7 GHz h 18.6\u201318.8 GHz h 20.2\u201321.1 GHz h 30\u201331 GHz h 40\u201350 GHz h 71\u201376 GHz h 81\u201386 GHz Table 2."
+    },
+    {
+      "title": "[PDF] CTIA-Comments-on-NTIA-National-Spectrum-Strategy-230417.pdf",
+      "url": "https://api.ctia.org/wp-content/uploads/2023/04/CTIA-Comments-on-NTIA-National-Spectrum-Strategy-230417.pdf",
+      "snippet": "4 CTIA calls on NTIA to take the following steps as it develops the National Spectrum Strategy: \u2022 Replenish the spectrum pipeline in the short- to medium-term by identifying and scheduling auctions for at least 1,500 megahertz of mid-band spectrum for licensed, full-power commercial wireless use, including in the Lower 3 GHz band (3.1-3.45 GHz), the Mid 4 GHz band (4.4-4.94 GHz), and the 7/8 GHz band (7.125-8.4 GHz); \u2022 Embrace global band ranges identified for 5G to advance U.S. national security and economic interests; \u2022 Adopt the RFC\u2019s definition of \u201cSpectrum Sharing\u201d; \u2022 Examine spectrum utilization and the efficiency of incumbent operations in candidate bands; \u2022 Ensure the Spectrum Relocation Fund (\u201cSRF\u201d) meets agencies\u2019 needs; and \u2022 Recognize NTIA\u2019s role as the voice of the Executive Branch on federal spectrum and affirm the FCC\u2019s and NTIA\u2019s authority to adjudicate spectrum matters."
+    },
+    {
+      "title": "National Spectrum Strategy | National Telecommunications and Information Administration",
+      "url": "https://www.ntia.gov/programs-and-initiatives/national-spectrum-strategy",
+      "snippet": "An official website of the United States government. A **.gov** website belongs to an official government organization in the United States. # National Spectrum Strategy. As required by the Presidential Memorandum titled *Modernizing United States Spectrum Policy and Establishing a National Spectrum Strategy*, the Secretary of Commerce, through the National Telecommunications and Information Administration (NTIA), prepared this National Spectrum Strategy to both promote private-sector innovation and further the missions of federal departments and agencies, submitting it to the President through the Assistant to the President for National Security Affairs, the Assistant to the President for Economic Policy, and the Director of the Office of Science and Technology Policy. **The United States needs a comprehensive strategy to modernize spectrum policy and make the most efficient use possible of this vital national resource.**. As required by the Presidential Memorandum titled Modernizing United States Spectrum Policy and Establishing a National Spectrum Strategy, the Secretary of Commerce, through the National Telecommunications and Information Administration (NTIA), prepared this National Spectrum Strategy."
+    },
+    {
+      "title": "Multi-Carrier Waveforms and Multiple Access Strategies in Wireless ...",
+      "url": "https://ieeexplore.ieee.org/iel7/6287639/9668973/09713895.pdf",
+      "snippet": "Similarly, modulation and multiple access methods have evolved from generation to generation to meet the demands of each of the mobile eras."
+    },
+    {
+      "title": "Constructing Air-Interface Links for Mobile Communications: From {0 ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2095809924006313",
+      "snippet": "More specifically, the coding and modulation techniques for air-interface links have continuously evolved along with the development of mobile communication"
+    },
+    {
+      "title": "[PDF] Radio design and spectrum access requirements and key enablers ...",
+      "url": "https://hexa-x-ii.eu/wp-content/uploads/2023/11/Hexa-X-II-D4.2-summary-slides_final.pdf",
+      "snippet": "WPO 4.2: Provide a suitable channel model and develop novel broadband air-interface techniques to enable ... \u2022 Waveforms and modulation schemes"
+    },
+    {
+      "title": "Evolution of air interface towards 5G : radio access technology and ...",
+      "url": "https://dokumen.pub/evolution-of-air-interface-towards-5g-radio-access-technology-and-performance-analysis-9788793609815-8793609817.html",
+      "snippet": "The sixth chapter explains energy saving methods for radio access network design through multi-objective optimization. The final chapter introduces"
+    },
+    {
+      "title": "(PDF) IEEE Access Special Section Editorial: New Waveform Design ...",
+      "url": "https://www.researchgate.net/publication/344819586_IEEE_Access_Special_Section_Editorial_New_Waveform_Design_and_Air-Interface_for_Future_Heterogeneous_Network_Towards_5G",
+      "snippet": "SPECIAL SECTION ON NEW WAVEFORM DESIGN AND AIR-INTERFACE FOR FUTURE. HETEROGENEOUS NETWORK TOWARDS 5G ; Date of current version September 15,"
+    },
+    {
+      "title": "5G Massive MIMO Made Simple : Learn All About Massive MIMO & Beam-Forming In 30 minutes! - 5G NR - telecomHall Forum",
+      "url": "https://www.telecomhall.net/t/5g-massive-mimo-made-simple-learn-all-about-massive-mimo-beam-forming-in-30-minutes/14687",
+      "snippet": "# 5G Massive MIMO Made Simple : Learn All About Massive MIMO & Beam-Forming In 30 minutes! Youtube: 5G Massive MIMO Made Simple : Learn All About Massive MIMO & Beam-Forming In 30 minutes! 5G Massive MIMO Made Simple : Learn All About Massive MIMO &amp; Beam-Forming In 30 minutes! Massive MIMO is an advanced antenna technology used in 5G networks to significantly boost network capacity, coverage, and data rates. **Massive MIMO** :muscle::satellite:: Massive MIMO (Multiple Input Multiple Output) is an extension of MIMO technology, where a large number of antennas are used at the base station (gNodeB) to transmit and receive data from multiple user devices simultaneously :iphone::computer:. In summary, Massive MIMO is a key antenna technology in 5G networks that utilizes a large number of antennas to improve capacity, coverage, and data rates. Massive MIMO is an advanced antenna technology used in 5G networks to significantly boost network capacity\u2026."
+    },
+    {
+      "title": "Extreme Massive MIMO - Wireless Future Blog",
+      "url": "https://ma-mimo.ellintech.se/2016/11/29/extreme-massive-mimo",
+      "snippet": "A Basic Way to Quantify the Massive MIMO Gain \u00b7 Holographic Beamforming versus Massive MIMO \u00b7 Origin of the \u201cMassive MIMO\u201d Name \u00b7 Massive MIMO"
+    },
+    {
+      "title": "Volumetric beam focusing: a new paradigm in extreme MIMO - Nature",
+      "url": "https://www.nature.com/articles/s44459-026-00026-1",
+      "snippet": "The rise of massive MIMO in fourth generation (4G)/fifth generation (5G) has greatly enhanced SDMA by enabling narrower beams, allowing a larger"
+    },
+    {
+      "title": "[PDF] Extreme massive MIMO for macro cell capacity boost in 5G ... - Nokia",
+      "url": "https://www.nokia.com/asset/i/210786",
+      "snippet": "The target is to increase the average spectral efficiency from 10 bps/Hz to 50 bps/Hz by using very narrow beams in extreme MIMO antennas, which will allow"
+    },
+    {
+      "title": "Radio Propagation Measurements and Channel Modeling",
+      "url": "https://books.google.com/books/about/Radio_Propagation_Measurements_and_Chann.html?id=Rz98EAAAQBAJ",
+      "snippet": "This book offers comprehensive, practical guidance on RF propagation channel characterization at mmWave and sub-terahertz frequencies."
+    },
+    {
+      "title": "Channel Modeling and Signal Processing for Terahertz Communications | IEEE Communications Society",
+      "url": "https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/channel-modeling-and-signal-processing",
+      "snippet": "+ Best Practices and Guidelines for IEEE ComSoc Publications. # Channel Modeling and Signal Processing for Terahertz Communications. Among the available frequency bands, the Terahertz (0.1-10 THz) band has been identified as the most promising one to address the spectrum scarcity and capacity limitations of current wireless systems (though millimetre-wave communications have been officially adopted in recent 5G cellular systems). Since wireless channels are the foundation for designing a wireless communication system in the new spectrum and new environments, it is imperative to study the THz radio propagation channels for 6G future wireless communications. This Feature Topic (FT) aims to bring together researchers, industry practitioners, and individuals working on the channel modeling and signal processing for terahertz communications, sensing and localization to share their new ideas, latest findings, and state-of- the-art results. * Wireless channel measurement, simulation and modeling for THz communications. Manuscripts should conform to the standard format as indicated in the Information for Authors section of the Manuscript Submission Guidelines."
+    },
+    {
+      "title": "best practices for millimeter-wave and sub-terahertz frequencies",
+      "url": "https://researchrepository.rmit.edu.au/discovery/fulldisplay?docid=alma9922203672201341&context=L&vid=61RMIT_INST%3ARMITU&lang=en&search_scope=Everything_Including_FigShare&adaptor=Local+Search+Engine&tab=Everything_Including_Figshare&query=sub%2Cexact%2CSubmillimeter+waves+--+Mathematical+models%2CAND&mode=advanced&offset=0",
+      "snippet": "\"This book offers comprehensive, practical guidance on RF propagation channel characterization at mmWave and sub-terahertz frequencies, with an overview of both"
+    },
+    {
+      "title": "Best Practices for Millimeter-Wave and Sub-Terahertz Frequencies",
+      "url": "https://www.cambridge.org/core/books/radio-propagation-measurements-and-channel-modeling-best-practices-for-millimeterwave-and-subterahertz-frequencies/C70F5473706B04311368964C0443533F",
+      "snippet": "Radio Propagation Measurements and Channel Modeling: Best Practices for Millimeter-Wave and Sub-Terahertz Frequencies"
+    },
+    {
+      "title": "Sub-THz and THz Radio Propagation: Measurements and Characterization",
+      "url": "https://ieeeaps.org/sub-thz-and-thz-radio-propagation-measurements-and-characterization",
+      "snippet": "+ AP-S Field of Interest. + AP-S Research and Travel Grants. IEEE Open Journal of Antennas and Propagation. # Sub-THz and THz Radio Propagation: Measurements and Characterization. Sub-THz and THz Radio Propagation: Measurements and Characterization**Aims & Scope:** Due to ramp-up of research towards sixth-generation (6G) cellular mobile systems, there is a high interest on sub-Terahertz (sub-THz) and THz channel measurements and characterization. More specifically, frequency bands from 80 GHz to 300 GHz are of particular interest for the coming years for the research of new radio systems, while the \u201ctrue\u201d THz bands beyond 300 GHz leave many open research questions as to channel characteristics and feasibility of cellular mobile at the band. 1. Sub-THz and THz radio propagation. * Call For Proposals: Special Sections of the IEEE Open Journal of Antennas and Propagation. Call For Proposals: Special Sections of the IEEE Open Journal of Antennas and Propagation Deadline for submissions: 15 June 2026."
+    },
+    {
+      "title": "Smart Radio Environments Empowered by Reconfigurable ...",
+      "url": "https://research.aalto.fi/en/publications/smart-radio-environments-empowered-by-reconfigurable-intelligent-",
+      "snippet": "Reconfigurable intelligent surfaces (RISs) are an emerging transmission technology for application to wireless communications."
+    },
+    {
+      "title": "Best Readings in Reconfigurable Intelligent Surfaces | IEEE Communications Society",
+      "url": "https://www.comsoc.org/publications/best-readings/reconfigurable-intelligent-surfaces",
+      "snippet": "# Best Readings in Reconfigurable Intelligent Surfaces. The question is, however, whether these technologies will be suf\ufb01cient to meet the requirements of future wireless networks that integrate communications, sensing, and computing in a single platform. As such, RISs have the potential to change how wireless networks are designed, usher in that hoped-for wireless future, and are regarded as an enabling technology for realizing the emerging concept of smart radio environments (SREs). With the above vision, this Best Readings of the IEEE Communications Society is aimed at gathering the latest and most promising research advances on the modeling, analysis, design, and implementation of RIS-empowered wireless networks. More precisely, this collection of Best Readings titled \u201cReconfigurable Intelligent Surfaces\u201d offers a selection of highly selected papers that are conveniently organized in main thematic areas of research, as well at reports the list of past and upcoming special issues related to the topic. Tretyakov, \u201c****Smart Radio Environments Empowered by Reconfigurable Intelligent Surfaces: How it Works, State of Research, and Road Ahead****\u201d, *IEEE Journal on Selected Areas in Communications*.**."
+    },
+    {
+      "title": "[PDF] Smart Surface Radio Environments - EurAAP",
+      "url": "https://www.euraap.org/web/content/2857?unique=edb3058559d22c9f89512cd4f491fb9102af250c&download=true",
+      "snippet": "This Roadmap takes the reader on a journey through the research in electromagnetic wave propagation control via reconfigurable intelligent surfaces."
+    },
+    {
+      "title": "Pervasive Machine Learning for Smart Radio Environments Enabled ...",
+      "url": "https://www.6gflagship.com/publications/pervasive-machine-learning-for-smart-radio-environments-enabled-by-reconfigurable-intelligent-surfaces",
+      "snippet": "The emerging technology of reconfigurable intelligent surfaces (RISs) is provisioned as an enabler of smart wireless environments offering a"
+    },
+    {
+      "title": "[PDF] Reconfigurable Intelligent Surfaces and Smart Environments Track",
+      "url": "https://icc2023.ieee-icc.org/sites/icc2023.ieee-icc.org/files/symposium-cfps/Revised%20ICC2023-CFP-SAC-RIS.pdf",
+      "snippet": "RISs are man-made surfaces of electromagnetic material that are electronically controlled with integrated electronics and wireless communication capabilities."
+    },
+    {
+      "title": "Integrated Sensing and Communication Technical Working Group | IEEE Signal Processing Society",
+      "url": "https://signalprocessingsociety.org/community-involvement/technical-working-groups/integrated-sensing-and-communication-technical",
+      "snippet": "IEEE Signal Processing Society publications, tools, and author resources. Signal processing education and professional development program for all career levels. The IEEE Signal Processing Society is dedicated to supporting the professional growth and career advancement of its members in the dynamic field of signal processing. Signal Processing for Communication and Networking (SPCOM). **Integrated Sensing and Communication (ISAC)** refers to the technologies that combine sensing and communication systems to utilize wireless resources efficiently, realize wide area environment sensing, and even to pursue mutual benefits. The technological advances on signal processing and wireless communication have made ISAC a reality. The ISAC TWG will bring together academic and industrial researchers in the SPS and related societies to identify and discuss the significant technical challenges, recent breakthroughs, and promote novel applications related to ISAC. ### IEEE Signal Processing Society on YouTube. A public charity, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity."
+    },
+    {
+      "title": "Integrated Sensing and Communication (ISAC) \u2014 From Concept to Practice - Huawei",
+      "url": "https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice",
+      "snippet": "[](https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice). This article introduces the concept of integrated sensing and communication (ISAC) and typical use cases, and provides two case studies of how to use 6G ISAC to improve localization accuracy and perform millimeter level imaging using future portable devices. [](https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice). *   [](https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice# \"Linkedin\"). *   [](https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice# \"Facebook\"). *   [](https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice# \"Twitter\"). ![Image 11: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/2e1764b177764146aba2fca79222f115.png). 6G-based super-resolution and high accuracy sensing applications open up a range of possibilities in 3D indoor imaging and mapping, which in turn enable various applications, such as scene reconstruction, spatial localization, and navigation for indoor scenarios, and help provide the most up-to-date knowledge of an environment for networks and devices. ![Image 12: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/ec5b7f3b0b094c249e0e0560e73ff03f.png). ![Image 13: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/8e8cb76f4b384af2af63a93e6ff5d432.png). ![Image 14: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/8d87088adef246238145e23bd78f933b.png). ![Image 15: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/d33a1386d83c4f1c94f49dd7b157daff.png). ![Image 17: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/4c9041f8adb44eaca86b3a5b31e58e85.png). ![Image 18: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/7bde66bf9c3546beb3b49d1bc59fd65f.png). ![Image 19: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/28b7d631ab364da99b2e9a38c4fcf67b.png). ![Image 20: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/bd3c7ce665d048b494957d2e5bfc7c7b.png). ![Image 22: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/d2ecb94de8bc464eafa25b8b051effbe.png). ![Image 23: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/62f4df8df4b1441cb08be1a4d6312567.png). ![Image 24: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/7dd215fbfb71402b8759b44c7747d1fa.png). ![Image 25: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/8ada1ffd71374aadb26db8377e54e286.png). ![Image 26: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/f52669b1dab04b66bb72dd4ed4751ff5.png). ![Image 27: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/021dd8ea0f354315a7b41456b66a92c5.png). ![Image 28: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/9bb60bff61e24f76a3db55803d8d42df.png). ![Image 30: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/d8f10bbcd03e483d8247d72c51468927.png). ![Image 31: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/8884830c7897410fb266dbb3fab6533a.png). ![Image 32: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/e106ef72edcf4d1687b035fb9eab56ec.png). ![Image 33: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/effb975793ac4d8a972257c20e0292c6.png). ![Image 34: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/242a4f6eabb140a684779dc7124b0861.png). ![Image 35: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/a9fa47d2f1b947dbb8697c47616968c7.png). ![Image 37: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/ca724af6854d4f1a8fff5c5e12205939.png). ![Image 38: 6G,ISAC](https://www-file.huawei.com/dam/asset/view/29d4f7425d294b98a1c9aa44ea61f953.png). [](https://www.huawei.com/en/huaweitech/future-technologies/integrated-sensing-communication-concept-practice#)[](javascript:;)."
+    },
+    {
+      "title": "ISAC: Integrated Sensing and Communication - Ericsson",
+      "url": "https://www.ericsson.com/en/blog/2024/6/integrated-sensing-and-communication",
+      "snippet": "ISAC integrates sensing and spatial location of passive (not connected) objects into the mobile communication network, expanding the network's functionality"
+    },
+    {
+      "title": "6G ISAC insights for future mobile connectivity | Qualcomm",
+      "url": "https://www.qualcomm.com/research/6g/isac",
+      "snippet": "ISAC: 6G Integrated sensing\u2028and communication. The next generation of wireless systems is set to enhance our perception of the world, enabling richer interactions with our environment. By integrating sensing and communication, we unlock transformative applications, from smarter healthcare monitoring to advanced drone detection, and more. Wireless sensing is a cutting-edge technology that uses RF signals to detect and analyze the environment without requiring active electronics on the sensing target. It works by analyzing variations in RF signals as they travel from a transmitter to a receiver. The convergence of wireless sensing and communication presents an exciting opportunity, particularly as we approach the advent of 6G. From day one, 6G is expected to leverage the transformative potential of AI and advanced computing, while also incorporating wireless sensing capabilities.\u200b. The importance of 6G ISAC\u200b. The integration of sensing into 6G represents a significant advance in both economic and operational efficiency. Additionally, the combination of sensing capabilities with digital twin networks can intensely boost network efficiency."
+    },
+    {
+      "title": "Integrated sensing and communication (ISAC) - Rohde & Schwarz",
+      "url": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/integrated-sensing-and-communication-isac/integrated-sensing-and-communication-isac_257028.html",
+      "snippet": "ICAS uses signals from communication devices \u2013 both infrastructure and end user devices \u2013 to sense or detect objects in the environment. The data gathered from"
+    },
+    {
+      "title": "AI-Native RAN Architecture and Key Technologies for 6G | IEEE/CIC International Conference on Communications in China",
+      "url": "https://iccc2025.ieee-iccc.org/ai-native-ran-architecture-and-key-technologies-6g",
+      "snippet": "IEEE/CIC International Conference on Communications in China. 10\u201313 August 2025 // Shanghai, China. # AI-Native RAN Architecture and Key Technologies for 6G. **IEEE ICCC 2025 Workshop on**. **Shanghai, China|10-13 August 2025**. The rapid advancements in Artificial Intelligence (AI), particularly in Generative AI (GenAI), are shaping the vision of an AI-native Radio Access Network (RAN). Ultimately, the transition toward\u00a0AI-native RAN architecture promises a more resource-efficient, cost-effective, and user-centric ecosystem tailored to the demands of 6G networks. This workshop is the 5-th consecutive workshop on emerging RAN technologies in the IEEE/CIC ICCC, and it seeks original unpublished papers focusing on novel AI-native architectures and emerging technologies for 6G. 1. Novel Architecture and Protocol\u00a0Design for\u00a0AI-native RAN. 3. Cloud-Native RAN Design for\u00a0AI-native RAN. 5. AI-Enhanced Channel Estimation and CSI Acquisition\u00a0for AI-native RAN. AI-Based\u00a0Joint Communication and Sensing Design\u00a0for AI-native RAN. AI-Enhanced Security and Privacy\u00a0for AI-native RAN. AI-Enhanced Virtualization and Network Slicing\u00a0for AI-native RAN."
+    },
+    {
+      "title": "AI RAN for smarter network connectivity",
+      "url": "https://www.ericsson.com/en/ai/ran",
+      "snippet": "native RAN transforms mobile networks by embedding intelligence directly into the RAN architecture, enabling real-time optimization of performance and energy"
+    },
+    {
+      "title": "Towards AI-Native RAN: An Operator\u2019s Perspective of 6G Day 1 Standardization",
+      "url": "https://arxiv.org/html/2507.08403v1",
+      "snippet": "# Towards AI-Native RAN: An Operator\u2019s Perspective of 6G Day 1 Standardization. Based on our extensive mobile network operation and standardization experience from 2G to 5G, this paper explores the design and standardization principles of AI-Native radio access networks (RAN) for 6G, with a particular focus on its critical Day 1 architecture, functionalities and capabilities. We investigate the framework of AI-Native RAN and present its three essential capabilities to shed some light on the standardization direction; namely, AI-driven RAN processing/optimization/automation, reliable AI lifecycle management (LCM), and AI-as-a-Service (AIaaS) provisioning. The standardization of AI-Native RAN, in particular the Day 1 features, including an AI-Native 6G RAN architecture, were proposed. For validation, a large-scale field trial with over 5000 5G-A base stations have been built and delivered significant improvements in average air interface latency, root cause identification, and network energy consumption with the proposed architecture and the supporting AI functions. This paper aims to provide a Day 1 framework for 6G AI-Native RAN standardization design, balancing technical innovation with practical deployment."
+    },
+    {
+      "title": "A Task-Driven Design Approach for 6G AI-Native Architecture",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2095809925005673",
+      "snippet": "by X Wang \u00b7 2025 \u00b7 Cited by 4 \u2014 A 6G AI-native architecture should be designed to solve two categories of scenarios in a unified manner: AI-empowered networks and network-enabled AI. The core"
+    },
+    {
+      "title": "AI-RAN | Nokia.com",
+      "url": "https://www.nokia.com/mobile-networks/ran/ai-ran",
+      "snippet": "Scale the interconnection and operations of your network infrastructure with advanced optical, IP and datacenter switching technologies that help maximize the return on your AI investments. Advancing connectivity to secure the mission-critical environment in the AI era. Stay ahead in the AI supercycle with AI-native networks. Explore Bell Labs' century of innovation, from pioneering the transistor, shaping communications to driving future technologies with real-world impact. Discover and learn more about the latest advancements in connectivity for the AI era. Working together to seize more opportunities in the AI era. # AI-RAN. AI-RAN is the powerful fusion of artificial intelligence and radio access networks (RAN) \u2014 the critical infrastructure that powers wireless services. Driven by the AI supercycle, the deeper and wider use of AI is now stepping alongside openness and cloud technologies to deliver a new level of performance, efficiency, and intelligence to RAN. ## What is Nokia\u2019s position in AI-RAN?"
+    },
+    {
+      "title": "5G Makes a Cloud-Native Application Architecture Vital | F5",
+      "url": "https://www.f5.com/resources/articles/5g-makes-a-cloud-native-application-architecture-vital",
+      "snippet": "# 5G Makes a Cloud-Native Application Architecture Vital. Transforming towards a cloud-native architecture brings service providers many advantages and challenges. Service providers continue the 5G journey by building out microservices-based, cloud-native infrastructure from the core to the edge of the network. Service providers are defining and deploying a cloud-native infrastructure across the entire network from the core to the far edge. Supporting a cloud-native SBA brings new requirements for the control, coordination, and orchestration of disaggregated network functions that are distributed across the network. Cloud-native, service-based architecture introduces a paradigm shift that enables service providers to migrate from a vertical to a horizontal stack implementation. With a horizontal stack, service providers gain a consistent cloud-native infrastructure (telco cloud) implemented across core, edge, and far-edge sites\u2014supporting vRAN, a standalone (SA) 5G Core, internal applications, and enterprise- and consumer-facing applications 5G allows service providers to move to a horizontal stack approach, making it possible to scale edge sites as needed for subscribers."
+    },
+    {
+      "title": "Service-Based Architecture for 6G RAN: A Cloud Native Platform That Provides Everything as a Service",
+      "url": "https://www.mdpi.com/1424-8220/25/14/4428",
+      "snippet": "permission is required to reuse all or part of the article published by MDPI, including figures and tables. articles published under an open access Creative Common CC BY license, any part of the article may be reused without. To address this, this paper analyzes the experience and insights from 5G SBA and conducts a systematic study on the service-based RAN, including service definition, interface protocol stacks, impact analysis on the air interface, radio capability exposure, and joint optimization with CN. 6G; service-based RAN; cloud-native; service-based architecture. Although the 5G core network (CN) has revolutionarily adopted a service-based architecture (SBA) to enable independent scaling, tailoring, evolution, and on-demand deployment of network functions (NFs) for supporting vertical applications, the radio access network (RAN) keeps the traditional integrated and rigid architecture and suffers the difficulties in customizing and personalizing the functions and capabilities, which puts a constraint on the penetration of 5G networks in vertical and enterprise use cases."
+    },
+    {
+      "title": "What is Open RAN | Open RAN Architecture | Open RAN Security | Cloud Native Open RAN",
+      "url": "https://symphony.rakuten.com/blog/open-ran-explained-all-you-need-to-know-and-more",
+      "snippet": "The short answer: Open RAN is a revolution in mobile network architecture. The long answer: Open RAN disaggregates traditional monolithic, single-vendor radio access networks (RAN)\u00a0into a distributed unit (DU), centralized unit (CU) and radio unit (RU) and connects these elements using open standard interfaces. We know all of this from first-hand experience: the Rakuten Mobile network is the first fully virtualized, cloud-native Open RAN network in the world. For the first time, Open RAN puts the mobile network operator (MNO) in control of their network with more transparency, technology choice and competition, resulting in lower costs and more agile networks. Open RAN constitutes a radical transformation of the RAN technology with a new Open RAN architecture and a broad and deep Open RAN ecosystem of companies that provide new Open RAN 4G and 5G networks that are flexible, cost-effective and innovative. Rakuten Symphony is a leader in this technology having built the world\u2019s first nationwide cloud-native Open RAN-based mobile network."
+    },
+    {
+      "title": "Cloud Native in Telecom: Unlock 5G's Potential - Ericsson",
+      "url": "https://www.ericsson.com/en/cloud-native",
+      "snippet": "Cloud native architecture enables CSPs to distribute network functions closer to the edge for near real-time processing, creating a programmable, data-centric"
+    },
+    {
+      "title": "Cloud-native disaggregation: Transforming organisations",
+      "url": "https://stlpartners.com/articles/network-innovation/cloud-native-disaggregation",
+      "snippet": "Cloud-native disaggregation is about improving the operating of networks, but it brings with it the opportunity to work in innovative ways."
+    },
+    {
+      "title": "Edge Computing: The Complete Technical Guide to Distributed Intelligence - DEV Community",
+      "url": "https://dev.to/mohitdecodes/edge-computing-the-complete-technical-guide-to-distributed-intelligence-3nm",
+      "snippet": "# Edge Computing: The Complete Technical Guide to Distributed Intelligence. By bringing computation and data storage closer to the sources where data is generated, edge computing addresses the critical challenges of latency, bandwidth limitations, and real-time processing requirements that traditional cloud-centric architectures struggle to meet. In this comprehensive guide, we'll explore every aspect of edge computing - from its core architecture and components to real-world implementations across industries, security considerations, market trends, and future prospects. Edge computing is a distributed IT architecture that processes data closer to its source rather than relying on centralized cloud data centers. Unlike traditional cloud computing models where data travels potentially thousands of miles to remote servers for processing, edge computing brings the necessary computational resources to the \"edge\" of the network - as close as possible to where data is generated. **Edge Device Layer**: Edge devices provide the first level of data processing and filtering."
+    },
+    {
+      "title": "Convergence of Collaborative Distributed Machine Learning and Edge Computing Towards Intelligent Networking | IEEE Communications Society",
+      "url": "https://www.comsoc.org/publications/journals/ieee-tccn/cfp/convergence-collaborative-distributed-machine-learning-and-edge",
+      "snippet": "# Convergence of Collaborative Distributed Machine Learning and Edge Computing Towards Intelligent Networking. With various applications of Internet of Things (IoT) and smart city technologies flourishing nowadays, an enormous amount of data is being generated continually by tens of billions of mobile devices at the network edge, which give rise to challenges and opportunities for sensed data management and utilization in practical systems. The fusion of CD-ML and edge computing can benefit each other and realize the applications of \u201cedge computing for CD-ML\u201d and \u201cCD-ML for edge computing\u201d, which will contribute to the achievement of \u201cedge intelligence\u201d and \u201cintelligent edge\u201d, respectively. This special issue will bring together leading researchers from both the industry and academia and solicit their original research and practical contributions on novel architectures, applications, and technologies of the convergence of CD-ML and edge computing towards the realization of \u201cedge intelligence\u201d and/or \u201cintelligent edge\u201d. * Applications of the convergence of CD-ML and edge computing in intelligent communications."
+    },
+    {
+      "title": "(PDF) Edge Computing and Distributed Intelligence - ResearchGate",
+      "url": "https://www.researchgate.net/publication/340849467_Edge_Computing_and_Distributed_Intelligence",
+      "snippet": "The integration of edge computing with 5G networks is transforming the Internet of Things (IoT) landscape by enabling faster data processing, reduced latency,"
+    },
+    {
+      "title": "What Is Edge Computing? \u2013 Intel",
+      "url": "https://www.intel.com/content/www/us/en/learn/what-is-edge-computing.html",
+      "snippet": "You can easily search the entire Intel.com site in several ways. You can also try the quick links below to see results for most popular searches. *   Edge computing accelerates analytics by moving compute resources closer to where data is generated, making insights available in near-real time. *   Processing data at the edge of the network, as opposed to in the cloud, lowers latency, reduces bandwidth usage, and bolsters network reliability. Edge computing refers to processing, analyzing, and storing data closer to where it is generated\u2014at the edge of the network. Artificial intelligence (AI)analysis of that image and sensor data happens at the edge in the car\u2019s central computing system, rather than being sent to and from the cloud. The exponential growth in data collected by billions of distributed devices is driving a shift from sending data to the cloud for processing and storage to a distributed model where some computing occurs at the edge of the network, closer to where the data is created."
+    },
+    {
+      "title": "Integrating Terrestrial and Non-Terrestrial Networks - ResearchGate",
+      "url": "https://www.researchgate.net/publication/366431226_Integrating_Terrestrial_and_Non-terrestrial_Networks_3D_Opportunities_and_Challenges",
+      "snippet": "Such an integration of satellites, high-altitude platforms (HAPs), and unmanned aerial vehicles (UAVs) with terrestrial infrastructure enables ubiquitous"
+    },
+    {
+      "title": "[PDF] Terrestrial/Non-Terrestrial Integrated Networks for Beyond 5G ...",
+      "url": "https://telematics.poliba.it/wp-content/uploads/publications/2024/Chapter%20for%20ESA%20Book%20on%20Space%20Data%20Management.pdf",
+      "snippet": "The satellite backbone can increase the coverage an airborne network, including drones, HAPS, and UAV; proper coordination among different SNOs."
+    },
+    {
+      "title": "Non-Terrestrial Networks (NTN)",
+      "url": "https://www.3gpp.org/technologies/ntn-overview",
+      "snippet": "4. Non-Terrestrial Networks (NTN). Non-terrestrial networks (NTN) are networks or segments of networks that use either Uncrewed Aircraft Systems (UAS) operating typically between 8 and 50km altitudes, including High Altitude Platforms (HAPs) or satellites in different constellations to carry a transmission equipment relay node or a base station:. * **Non-regenerative payload**(also called \"bentpipe payload\" (considering the path from the gateway via spaceborne/airborne platform to the UE) or \"transparent mode\"): A spaceborne/airborne platform with no on-board processing capabilities that changes the frequency carrier of the received uplink RF signal, filters and amplifies it before transmitting it on the downlink, i.e. the platform corresponds to an analogue RF repeater;. Figures 4 and 5 show corresponding examples of **Non-Terrestrial Network (NTN) architectures** with a VSAT (Very Small Aperture Terminal) or a handheld/IoT device on the earth that communicates via a service link (also called user link) with a platform in the air or in space."
+    },
+    {
+      "title": "[PDF] Integrating Terrestrial and Non-terrestrial Networks: 3D ... - arXiv",
+      "url": "https://arxiv.org/pdf/2207.10385",
+      "snippet": "Integrating Terrestrial and Non-terrestrial Networks: 3D Opportunities and Challenges Giovanni Geraci, David L\u00f3pez-P\u00e9rez, Mohamed Benzaghta, and Symeon Chatzinotas Abstract\u2014Integrating terrestrial and non-terrestrial networks has the potential of connecting the unconnected and enhancing the user experience for the already-connected, with technological and societal implications of the greatest long-term signi\ufb01cance. A convergence of ground, air, and space wireless communications also represents a formidable endeavor for the mobile and satellite communications industries alike, as it entails de\ufb01ning and intel-ligently orchestrating a new 3D wireless network architecture. By considering two multi-operator paradigms, we also showcase how terrestrial networks could be ef\ufb01ciently re-engineered to cater for aerial services, or opportunistically complemented by non-terrestrial infrastructure to augment their current capabilities. At \ufb01rst glance, terrestrial networks (TNs) could be: (i) re-engineered and optimized to support aerial users [5], [6], or (ii) complemented by NTN infrastructure such as low Earth orbit (LEO) satellite constellations or aerial base stations (BSs) to further enhance performance [7], [8]."
+    },
+    {
+      "title": "[PDF] A Converged Optical and Wireless Solution for 5G Transport Networks",
+      "url": "https://upcommons.upc.edu/bitstreams/dcf06f2c-6aa1-4c90-a226-1e2b99a9f6d9/download",
+      "snippet": "This solution is able to support the flexible backhaul and fronthaul \u2013 X-Haul \u2013 options required to tackle the future challenges imposed by 5G radio access"
+    },
+    {
+      "title": "New deliverables available for 5G-XHaul! - 6G IA",
+      "url": "https://6g-ia.eu/new-deliverables-available-for-5g-xhaul",
+      "snippet": "In view of this, this deliverable reports on the optical/wireless backhaul and fronthaul 5G-XHaul architecture. In addition, a detailed"
+    },
+    {
+      "title": "5G Transport Architecture: xHaul Transport - CalSoft Inc.",
+      "url": "https://www.calsoftinc.com/blog/5g-transport-architecture-xhaul-transport",
+      "snippet": "Integrated Access Backhaul (IAB): A wireless backhaul solution ideal for dense 5G deployments. It offers flexible, scalable connectivity while maintaining"
+    },
+    {
+      "title": "(PDF) Xhaul: Toward an integrated fronthaul/backhaul architecture ...",
+      "url": "https://www.researchgate.net/publication/283695371_Xhaul_Toward_an_integrated_fronthaulbackhaul_architecture_in_5G_networks",
+      "snippet": "The Xhaul architecture presented in this article is aimed at developing a 5G integrated backhaul and fronthaul transport network enabling flexible and"
+    },
+    {
+      "title": "5G-XHaul",
+      "url": "https://5g-ppp.eu/5g-xhaul",
+      "snippet": "Here flexible wireless solutions are required for dynamic backhaul and fronthaul architectures alongside very high capacity optical inter-connects. However,"
+    },
+    {
+      "title": "Post-Quantum Cryptography (PQC) | Crypto-Agility",
+      "url": "https://www.qusecure.com",
+      "snippet": "Seamlessly transition to post-quantum cryptography and enhance zero-trust security across all systems. Rapidly remediate cryptographic risk with clicks"
+    },
+    {
+      "title": "Post Quantum Cryptography: An Urgent Global Cybersecurity Imperative",
+      "url": "https://www.forescout.com/blog/post-quantum-cryptography-an-urgent-global-cybersecurity-imperative",
+      "snippet": "As nations race to develop quantum technologies, the very foundations of our current encryption systems are at risk. One pressing concern is the strategic collection and storage of encrypted data by foreign entities with the intent to decrypt it once quantum capabilities render current ciphers obsolete. The transition from classical to quantum-resistant cryptography is not merely a technical upgrade but a fundamental overhaul of our security infrastructure. The time and resources required to implement new cryptographic standards across global networks are substantial, and the window to do so before quantum computers become a practical threat is narrowing. One of the most alarming concerns is the strategic interception and storage of encrypted data by nation-states with the expectation of future decryption capabilities. ## Post Quantum Cryptography Implications for National Security and Privacy. The potential for future decryption of today\u2019s encrypted data has significant national security implications."
+    },
+    {
+      "title": "What post-quantum means for cybersecurity | PQShield",
+      "url": "https://pqshield.com/what-post-quantum-means-for-cyber-security",
+      "snippet": "# What \u2018post-quantum\u2019 means for cybersecurity. The term post-quantum cryptography (PQC) is appearing more frequently in cybersecurity discussions, boardroom conversations, and long-term risk planning. Once confined to academic cryptography circles, it is now firmly on the radar of CISOs, CTOs and security leaders across regulated and long-lifecycle industries. It is a cybersecurity issue with implications for data protection, trust, compliance and operational resilience. For many organizations, the challenge is not understanding that quantum risk exists but understanding what it means in practice. This is one of the reasons post-quantum has become a cybersecurity concern, rather than a purely technical one. \u2018Post-quantum\u2019 refers to security technologies that are designed to remain secure, even in the presence of powerful quantum computers. Rather than referring to a time \u2018after quantum computers exist\u2019 the term post-quantum refers to cryptography in security systems today, which will remain trustworthy as the threat landscape evolves. Crucially, the application of post-quantum security is not about predicting when quantum computers will become a threat."
+    },
+    {
+      "title": "Conventional cryptography is under threat. Upgrade to post ...",
+      "url": "https://blog.cloudflare.com/post-quantum-zero-trust",
+      "snippet": "Conventional cryptography is under threat. Upgrade to post-quantum cryptography with Cloudflare Zero Trust. 2025-03-17. Sharon Goldberg."
+    },
+    {
+      "title": "Preparing for 'Q Day': A Primer on the Quantum Threat and the Strategic Shift to Post-Quantum Cryptography | Zscaler",
+      "url": "https://www.zscaler.com/blogs/product-insights/primer-quantum-threat-strategic-shift-post-quantum-cryptography-pqc",
+      "snippet": "Provide users with seamless, secure, reliable access to applications and data. Provide zero trust connectivity for IoT and OT devices and secure remote access to OT systems. Provide zero trust site-to-site connectivity and reliable access to B2B apps for partners. # Preparing for 'Q Day': A Primer on the Quantum Threat and the Strategic Shift to Post-Quantum Cryptography. As organizations evaluate their readiness for the quantum era, it is vital to first understand the cryptographic techniques used today and assess their vulnerability to quantum computers. This is the first entry in a series of blogs that will help organizations prepare for the Post-Quantum Era. Future entries will cover a variety of topics:. Cryptographic systems in cybersecurity fall into four major categories: key exchange methods, symmetric ciphers, cryptographic hash functions, and digital signatures. While not as destructive to cryptographic standards as Shor\u2019s Algorithm, Grover's Algorithm significantly reduces the efficacy of symmetric encryption and cryptographic hash functions, presenting substantial challenges in the post-quantum era."
+    },
+    {
+      "title": "What is sustainable networking? | Glossary | HPE MIDDLE EAST",
+      "url": "https://www.hpe.com/emea_middle_east/en/what-is/sustainable-networking.html",
+      "snippet": "Try viewing your cart in the HPE Store or check back later. GreenLake is the cloud delivering a unified platform experience\u2014enabling you to simplify IT, reduce costs and transform faster. Supercharge your IT operations with a mesh of intelligent AI agents that can reason to solve problems across your hybrid IT estate. Sustainable networking, sometimes referred to as green networking or green IT, is an approach for computer networking that focuses on reducing the amount of equipment, energy and resources consumed over time, with a goal of minimizing its carbon footprint and environmental impact over the course of its life. * Energy efficiency: Sustainable networking technologies focus on reducing energy consumption through energy-efficient hardware, such as switches, routers, and servers, and optimize network protocols and algorithms to minimize power usage during data transmission and processing. * Green data centers: Sustainable networking technologies emphasize the use of energy-efficient data center designs, cooling systems, and server consolidation techniques to reduce power consumption and carbon footprint."
+    },
+    {
+      "title": "Green Networking: Sustainable Approaches for Energy-Efficient ...",
+      "url": "https://www.ijarcst.org/index.php/ijarcst/article/view/19",
+      "snippet": "Green networking focuses on designing, implementing, and operating networking infrastructures with minimal environmental impact by reducing"
+    },
+    {
+      "title": "Green Network Index | GSMA Intelligence",
+      "url": "https://www.gsmaintelligence.com/green-index",
+      "snippet": "# Green network index (GNI). ## The GNI is a global, data\u2011driven benchmark that measures the environmental sustainability of mobile and fixed telecom networks. Developed by GSMA Intelligence, the index provides a single, comparable score that captures how efficiently networks use energy and resources, how effectively they decarbonise, and how sustainability aligns with network performance and availability. ## The industry\u2019s most comprehensive effort to date to measure and compare network sustainability at scale, covering. ## What is the Green Network Index? The Green Network Index translates complex sustainability data into a 0\u2013100 score, enabling consistent comparison across markets, technologies and operators. It addresses a long\u2011standing industry challenge: the lack of a unified, holistic measure of environmental sustainability for telecom networks. The GNI is designed to:. #### For mobile and fixed network operators. GSMA Intelligence is deeply grateful to all participating network operators for their valuable contributions. The Green Network Index reflects GSMA Intelligence\u2019s independent role and analytical expertise in supporting the industry\u2019s transition towards more sustainable networks."
+    },
+    {
+      "title": "Greener, Energy-Efficient and Sustainable Networks - PMC - NIH",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276",
+      "snippet": "Lastly, an overview of the accepted papers in the Special Issue dedicated to the green, energy-efficient and sustainable networks is presented. Keywords: energy"
+    },
+    {
+      "title": "What is Green Networking? | Definition from TechTarget",
+      "url": "https://www.techtarget.com/searchnetworking/definition/green-networking",
+      "snippet": "# What is green networking? Green networking is the practice of selecting energy-efficient networking technologies and products to minimize resource use whenever possible. Green networking practices include the following:. * Updating IT policies to support the use of green technologies and resources. * Updating office space and data centers to be more energy-efficient, such as implementing network virtualization and practicing server consolidation. ## What is the goal of green networks? A green data center typically houses the nerve center of a company's networking infrastructure. The physical components of the building structure -- environmental and security systems, lighting, electrical and computing resources -- are selected and deployed to minimize the environmental effect, while maximizing energy efficiency. Green data centers, which also house network operations centers (NOCs), use the following technologies and strategies:. For businesses, the goal of green networks is to cut energy consumption and emissions to improve air quality and the overall environment. Figure 1 depicts a data center with a green NOC that has energy-efficient systems and technologies to improve the building's environmental footprint."
+    }
+  ],
+  "filtered_count": 5,
+  "duration": 6
+}

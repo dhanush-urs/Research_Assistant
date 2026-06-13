@@ -1,17 +1,17 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { Button } from "./ui/button";
-import { Skeleton } from "./ui/skeleton";
-import { Copy, Download } from "lucide-react";
+import { Copy, Download, BookOpen } from "lucide-react";
+import { ScrollArea } from "./ui/scroll-area";
+import { motion } from "framer-motion";
 
 interface ReportViewerProps {
   report: string;
   isGenerating: boolean;
-  extractionStats?: { sources: number; words: number; time: number } | null;
-  reportData?: { factCheck?: any; analysis?: any; evidence?: any; claims?: any; duration?: number } | null;
+  statusMessage?: string;
+  hasError?: boolean;
 }
 
-export default function ReportViewer({ report, isGenerating, extractionStats, reportData }: ReportViewerProps) {
+export default function ReportViewer({ report, isGenerating, statusMessage, hasError }: ReportViewerProps) {
   const handleCopy = () => {
     navigator.clipboard.writeText(report);
   };
@@ -30,72 +30,79 @@ export default function ReportViewer({ report, isGenerating, extractionStats, re
 
   if (isGenerating && !report) {
     return (
-      <div className="space-y-4 p-6 border rounded-lg bg-white shadow-sm h-full">
-        <Skeleton className="h-8 w-3/4" />
-        <Skeleton className="h-4 w-full" />
-        <Skeleton className="h-4 w-5/6" />
-        <Skeleton className="h-4 w-full" />
-        <div className="pt-4 space-y-2">
-          <Skeleton className="h-6 w-1/2" />
-          <Skeleton className="h-4 w-full" />
-          <Skeleton className="h-4 w-full" />
-          <Skeleton className="h-4 w-4/5" />
+      <div className="flex flex-col items-center justify-center h-full p-8 space-y-6">
+        <div className="relative flex items-center justify-center w-24 h-24">
+          <motion.div 
+            animate={{ rotate: 360 }} 
+            transition={{ repeat: Infinity, duration: 8, ease: "linear" }}
+            className="absolute inset-0 rounded-full border border-dashed border-white/20"
+          />
+          <motion.div 
+            animate={{ rotate: -360 }} 
+            transition={{ repeat: Infinity, duration: 4, ease: "linear" }}
+            className="absolute inset-2 rounded-full border-t-2 border-r-2 border-red-600/50"
+          />
+          <BookOpen className="w-8 h-8 text-red-600" />
         </div>
+        <div className="text-center space-y-2">
+          <h3 className="text-xl font-medium text-white/90 tracking-tight">Synthesizing Intelligence</h3>
+          <p className="text-sm text-white/40 animate-pulse">{statusMessage || "Planning research strategy..."}</p>
+        </div>
+      </div>
+    );
+  }
+
+  if (hasError) {
+    return (
+      <div className="flex flex-col items-center justify-center h-full p-8 text-red-400">
+        <div className="w-16 h-16 rounded-full bg-red-500/10 flex items-center justify-center mb-6">
+          <BookOpen className="w-8 h-8 opacity-50" />
+        </div>
+        <h3 className="text-xl font-medium mb-2">Pipeline Execution Halted</h3>
+        <p className="text-sm text-red-400/70 max-w-md text-center">{report || statusMessage || "An unknown error occurred during generation."}</p>
       </div>
     );
   }
 
   if (!report) {
     return (
-      <div className="flex items-center justify-center h-full p-6 border rounded-lg bg-white shadow-sm text-gray-400">
-        The research report will appear here.
+      <div className="flex flex-col items-center justify-center h-full p-8 text-white/20">
+        <BookOpen className="w-12 h-12 mb-4 opacity-20" />
+        <p>Awaiting report generation.</p>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-col h-full border rounded-lg bg-white shadow-sm">
-      <div className="flex justify-between items-center p-4 border-b">
-        <h3 className="font-semibold text-lg">Research Report</h3>
-        {!reportData && extractionStats && (
-          <div className="hidden lg:flex items-center space-x-4 text-sm font-medium text-gray-600 bg-gray-50 px-3 py-1 rounded-full border">
-            <span>📄 {extractionStats.sources} sources read</span>
-            <span>📝 {extractionStats.words.toLocaleString()} words analyzed</span>
-            <span>⏱ {extractionStats.time}s extraction time</span>
-          </div>
-        )}
-        <div className="space-x-2">
-          <Button variant="outline" size="sm" onClick={handleCopy}>
-            <Copy className="w-4 h-4 mr-2" />
+    <div className="flex flex-col h-full bg-[#09090B] relative">
+      <div className="flex justify-between items-center p-4 border-b border-white/5 bg-[#111113]/50 backdrop-blur-md absolute top-0 w-full z-10">
+        <div className="flex items-center space-x-2">
+          <BookOpen className="w-4 h-4 text-red-600" />
+          <h3 className="font-semibold text-sm text-white/80">Final Document</h3>
+        </div>
+        <div className="flex space-x-2">
+          <button onClick={handleCopy} className="flex items-center px-3 py-1.5 rounded-md hover:bg-white/5 text-white/60 hover:text-white transition-colors text-xs font-medium border border-transparent hover:border-white/10">
+            <Copy className="w-3.5 h-3.5 mr-1.5" />
             Copy
-          </Button>
-          <Button variant="outline" size="sm" onClick={handleDownload}>
-            <Download className="w-4 h-4 mr-2" />
-            Download
-          </Button>
+          </button>
+          <button onClick={handleDownload} className="flex items-center px-3 py-1.5 rounded-md hover:bg-white/5 text-white/60 hover:text-white transition-colors text-xs font-medium border border-transparent hover:border-white/10">
+            <Download className="w-3.5 h-3.5 mr-1.5" />
+            Export
+          </button>
         </div>
       </div>
-      {reportData && (
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 p-4 border-b bg-gray-50 text-sm">
-          <div className="flex flex-col"><span className="text-gray-500">Sources Found</span><span className="font-semibold">{extractionStats?.sources || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Pages Extracted</span><span className="font-semibold">{extractionStats?.sources || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Words Compressed</span><span className="font-semibold">{reportData.evidence?.words_compressed?.toLocaleString() || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Duplicates Removed</span><span className="font-semibold">{reportData.factCheck?.duplicates_removed || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Claims Extracted</span><span className="font-semibold">{reportData.claims?.total_extracted || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Claims Verified</span><span className="font-semibold">{reportData.claims?.verified_claims?.length || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Claims Rejected</span><span className="font-semibold">{reportData.claims?.total_rejected || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Conflicts Found</span><span className="font-semibold">{reportData.claims?.conflicts?.length || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Findings Gen.</span><span className="font-semibold">{(reportData.analysis?.consensus_findings?.length || 0) + (reportData.analysis?.conflicting_findings?.length || 0)}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Avg Source Quality</span><span className="font-semibold">{reportData.factCheck?.average_quality_score ? Math.round(reportData.factCheck.average_quality_score) : 0}/100</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Avg Confidence</span><span className="font-semibold">{reportData.analysis?.average_confidence ? Math.round(reportData.analysis.average_confidence) : 0}%</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Verification Cov.</span><span className="font-semibold">{reportData.claims?.total_extracted ? Math.round(((reportData.claims?.verified_claims?.length || 0) / reportData.claims.total_extracted) * 100) : 0}%</span></div>
-        </div>
-      )}
-      <div className="p-6 overflow-y-auto prose prose-sm sm:prose-base max-w-none">
-        <ReactMarkdown remarkPlugins={[remarkGfm]}>
-          {report}
-        </ReactMarkdown>
-      </div>
+      
+      <ScrollArea className="flex-1 mt-14 custom-scrollbar">
+        <motion.div 
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="p-8 md:p-12 lg:px-24 pb-32 prose prose-invert prose-slate prose-headings:font-semibold prose-a:text-red-600 hover:prose-a:text-red-500 max-w-4xl mx-auto"
+        >
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>
+            {report}
+          </ReactMarkdown>
+        </motion.div>
+      </ScrollArea>
     </div>
   );
 }

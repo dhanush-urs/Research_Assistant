@@ -1,0 +1,1598 @@
+{
+  "claims": [
+    {
+      "id": "48e90b50-8e27-43e8-91e3-4eb5769101e2",
+      "claim": "UIC aims to be an international leader in teaching, research, scholarship, and innovation to address 21st\u2011century challenges and opportunities.",
+      "subject": "UIC International Collaboration Policy",
+      "value": "International leadership in teaching, research, scholarship, and innovation",
+      "claim_type": "Definition",
+      "source_id": "https://policies.uic.edu/uic-policy-library/global/international-collaboration-policy"
+    },
+    {
+      "id": "27e3716b-45a5-49a1-9530-82b07ede72e2",
+      "claim": "The UlC Internationalization and Global Engagement Task Force Report was released on June 29, 2018.",
+      "subject": "UlC Task Force Report",
+      "value": "June 29, 2018",
+      "claim_type": "Date",
+      "source_id": "https://policies.uic.edu/uic-policy-library/global/international-collaboration-policy"
+    },
+    {
+      "id": "41a07839-e0c8-4e65-a3b4-8be79ed960c7",
+      "claim": "The UlC Task Force Report recommended creating an International Partnership Policy and an online proposal and review process.",
+      "subject": "UlC Task Force Recommendations",
+      "value": "Creation of International Partnership Policy and online proposal & review process",
+      "claim_type": "Fact",
+      "source_id": "https://policies.uic.edu/uic-policy-library/global/international-collaboration-policy"
+    },
+    {
+      "id": "cb2ae995-04ac-435d-bf76-3dee0b81ed96",
+      "claim": "The International Advisory Council unanimously approved the International Collaboration Policy on February 27, 2019.",
+      "subject": "International Advisory Council",
+      "value": "February 27, 2019",
+      "claim_type": "Date",
+      "source_id": "https://policies.uic.edu/uic-policy-library/global/international-collaboration-policy"
+    },
+    {
+      "id": "f632a1bd-cb8f-423c-901e-5835932d7344",
+      "claim": "The Committee on Policy approved the International Collaboration Policy on March 14, 2019.",
+      "subject": "Committee on Policy",
+      "value": "March 14, 2019",
+      "claim_type": "Date",
+      "source_id": "https://policies.uic.edu/uic-policy-library/global/international-collaboration-policy"
+    },
+    {
+      "id": "86e08c74-c82f-4b6c-b65b-90e055950ab1",
+      "claim": "Green Communication Systems apply environmentally sustainable practices in the design, deployment, and operation of communication networks and technologies",
+      "subject": "Green Communication Systems",
+      "value": "apply environmentally sustainable practices in design, deployment, and operation of communication networks and technologies",
+      "claim_type": "definition",
+      "source_id": "https://ieeexplore.ieee.org/iel8/10667475/10667476/10667574.pdf"
+    },
+    {
+      "id": "8bc0f073-ce7f-453f-8b33-91d7efb42c29",
+      "claim": "Green Communication Systems aim to reduce energy consumption",
+      "subject": "Green Communication Systems",
+      "value": "reduce energy consumption",
+      "claim_type": "fact",
+      "source_id": "https://ieeexplore.ieee.org/iel8/10667475/10667476/10667574.pdf"
+    },
+    {
+      "id": "03b79d6b-f3ab-40a7-9619-0378b4cda480",
+      "claim": "Green Communication Systems aim to reduce carbon emissions",
+      "subject": "Green Communication Systems",
+      "value": "reduce carbon emissions",
+      "claim_type": "fact",
+      "source_id": "https://ieeexplore.ieee.org/iel8/10667475/10667476/10667574.pdf"
+    },
+    {
+      "id": "9a2e26ca-f169-412a-a964-3fbd139a71ec",
+      "claim": "Green Communication Systems aim to reduce other environmental impacts associated with telecommunications infrastructure and services",
+      "subject": "Green Communication Systems",
+      "value": "reduce other environmental impacts associated with telecommunications infrastructure and services",
+      "claim_type": "fact",
+      "source_id": "https://ieeexplore.ieee.org/iel8/10667475/10667476/10667574.pdf"
+    },
+    {
+      "id": "b94d53bc-da12-4a6e-9d22-54712a30d6e4",
+      "claim": "The document is \u00a9 Copyright 2026 IEEE - All rights reserved, including rights for text and data mining and training of artificial intelligence and similar technologies",
+      "subject": "Document copyright",
+      "value": "\u00a9 Copyright 2026 IEEE - All rights reserved, including rights for text and data mining and training of artificial intelligence and similar technologies",
+      "claim_type": "fact",
+      "source_id": "https://ieeexplore.ieee.org/iel8/10667475/10667476/10667574.pdf"
+    },
+    {
+      "id": "fd7cc92b-9f0a-451a-b7d5-6eda93584082",
+      "claim": "Product viability refers to the potential that business products have to generate demand in the market and be profitable.",
+      "subject": "Product viability",
+      "value": "potential to generate demand and be profitable",
+      "claim_type": "Definition",
+      "source_id": "https://www.business.qld.gov.au/starting-business/starting-buying/planning/feasibility-analysis"
+    },
+    {
+      "id": "20053bf4-a70b-4fd0-b516-fb11fd1a87df",
+      "claim": "Product viability is assessed by evaluating whether products and services will remain viable over a 5\u201310 year period.",
+      "subject": "Product viability assessment",
+      "value": "5\u201310 year viability",
+      "claim_type": "Fact",
+      "source_id": "https://www.business.qld.gov.au/starting-business/starting-buying/planning/feasibility-analysis"
+    },
+    {
+      "id": "5a13d1c2-3704-4531-aa81-614044f26fb8",
+      "claim": "Product viability assessment includes consideration of whether market trends will diminish the value of products and services.",
+      "subject": "Market trend impact",
+      "value": "trends may diminish product value",
+      "claim_type": "Fact",
+      "source_id": "https://www.business.qld.gov.au/starting-business/starting-buying/planning/feasibility-analysis"
+    },
+    {
+      "id": "8211ca7e-953b-4bfa-bb7a-902b6418cbb7",
+      "claim": "Product viability assessment also considers whether the products and services will still be available in 5\u201310 years.",
+      "subject": "Availability over time",
+      "value": "availability in 5\u201310 years",
+      "claim_type": "Fact",
+      "source_id": "https://www.business.qld.gov.au/starting-business/starting-buying/planning/feasibility-analysis"
+    },
+    {
+      "id": "675eec50-f29b-444d-9a01-a0f5e25e5b4c",
+      "claim": "Feasibility analysis for new businesses includes evaluating product viability as a key component.",
+      "subject": "Feasibility analysis",
+      "value": "includes product viability evaluation",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.business.qld.gov.au/starting-business/starting-buying/planning/feasibility-analysis"
+    },
+    {
+      "id": "b5e7f1b2-871c-44bc-ad8e-288ac7441092",
+      "claim": "Advancement of 6G Telecommunications Technology AGENCY: National Telecommunications and Information Administration, U.S.",
+      "subject": "Fallback Extraction",
+      "value": "Advancement of 6G Telecommunications Technology AG",
+      "claim_type": "fact",
+      "source_id": "https://www.ntia.gov/federal-register-notice/2024/advancement-6g-telecommunications-technology"
+    },
+    {
+      "id": "caecdddd-9154-4eb7-8fc8-cd051c933a8d",
+      "claim": "As potential requirements for 6G are being developed by industry, governmental, academic, and civil society stakeholders, NTIA hopes to hear from the public on the following questions to inform our own future engagement in support of 6G development and deployment.",
+      "subject": "Fallback Extraction",
+      "value": "As potential requirements for 6G are being develop",
+      "claim_type": "fact",
+      "source_id": "https://www.ntia.gov/federal-register-notice/2024/advancement-6g-telecommunications-technology"
+    },
+    {
+      "id": "996f997d-a1a2-4bd9-bcb8-efe4db84612a",
+      "claim": "DATES: Comments are due on or before August 21, 2024.",
+      "subject": "Fallback Extraction",
+      "value": "DATES: Comments are due on or before August 21, 20",
+      "claim_type": "fact",
+      "source_id": "https://www.ntia.gov/federal-register-notice/2024/advancement-6g-telecommunications-technology"
+    },
+    {
+      "id": "5d5f2f64-af1c-4737-926f-f9f6ebf02bba",
+      "claim": "ADDRESSES: All electronic public comments on this action, identified by Regulations.gov docket number NTIA-2024-0001., may be submitted through the Federal e-Rulemaking Portal.",
+      "subject": "Fallback Extraction",
+      "value": "ADDRESSES: All electronic public comments on this ",
+      "claim_type": "fact",
+      "source_id": "https://www.ntia.gov/federal-register-notice/2024/advancement-6g-telecommunications-technology"
+    },
+    {
+      "id": "12b7b6b5-98f0-4f05-9c0f-661a3451ed83",
+      "claim": "The docket established for this rulemaking can be found at www.Regulations.gov, NTIA-2024-0001.",
+      "subject": "Fallback Extraction",
+      "value": "The docket established for this rulemaking can be ",
+      "claim_type": "fact",
+      "source_id": "https://www.ntia.gov/federal-register-notice/2024/advancement-6g-telecommunications-technology"
+    },
+    {
+      "id": "be12e7f0-3215-4f42-b0b3-6007a7f8d07c",
+      "claim": "Title: Radio Spectrum Allocation URL Source: https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation Published Time: Sat, 13 Jun 2026 06:21:00 GMT Markdown Content: The radio spectrum is the radio frequency (RF) portion of the electromagnetic spectrum.",
+      "subject": "Fallback Extraction",
+      "value": "Title: Radio Spectrum Allocation URL Source: https",
+      "claim_type": "fact",
+      "source_id": "https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation"
+    },
+    {
+      "id": "b9f04adc-7946-4f11-95ac-31ba94e10f58",
+      "claim": "Currently only frequency bands between 8.3 kHz and 275 GHz have been allocated (_i.e._, designated for use by one or more terrestrial or space radiocommunication services or the radio astronomy service under specified conditions).",
+      "subject": "Fallback Extraction",
+      "value": "Currently only frequency bands between 8.3 kHz and",
+      "claim_type": "fact",
+      "source_id": "https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation"
+    },
+    {
+      "id": "d3be9bc8-dbc0-45f6-b64d-8fdd8111a4de",
+      "claim": "The FCC's Table of Frequency Allocations is codified at Section 2.106 of the Commission's Rules.",
+      "subject": "Fallback Extraction",
+      "value": "The FCC's Table of Frequency Allocations is codifi",
+      "claim_type": "fact",
+      "source_id": "https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation"
+    },
+    {
+      "id": "946824d4-774b-4868-9fe5-e2c111a5bf9c",
+      "claim": "Note: The print edition of Title 47 of the Code of Federal Regulations is revised yearly to include all final rules that amended the Table of Frequency Allocations and that were published in the Federal Register prior to October 1st.",
+      "subject": "Fallback Extraction",
+      "value": "Note: The print edition of Title 47 of the Code of",
+      "claim_type": "fact",
+      "source_id": "https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation"
+    },
+    {
+      "id": "911291c0-3703-4f23-b245-152e6f97a73f",
+      "claim": "Note: On October 4, 2004 , the format of the History File was revised and some of the features described above are only available as of that date.",
+      "subject": "Fallback Extraction",
+      "value": "Note: On October 4, 2004 , the format of the Histo",
+      "claim_type": "fact",
+      "source_id": "https://www.fcc.gov/engineering-technology/policy-and-rules-division/general/radio-spectrum-allocation"
+    },
+    {
+      "id": "ce0932e5-1dce-493b-80f1-6e3d51f46851",
+      "claim": "In this paper, analyses of costs for the global annual energy consumption of telecommunication networks, estimation of ICT sector CO 2 footprint contribution and predictions of energy consumption of all connected user-related devices and equipment in the period 2011\u20132030 are presented.",
+      "subject": "Fallback Extraction",
+      "value": "In this paper, analyses of costs for the global an",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276"
+    },
+    {
+      "id": "941b14e8-f20c-4a4e-b269-17a4d37f8411",
+      "claim": "**Keywords:**energy-efficiency, wireless, green, sustainable, data centre, networks, ICT, 5G, power, wired access, IoT ## [](https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276)1.",
+      "subject": "Fallback Extraction",
+      "value": "**Keywords:**energy-efficiency, wireless, green, s",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276"
+    },
+    {
+      "id": "1a91f2d8-9462-4637-9dc6-850a972f8287",
+      "claim": "The role of ICTs is twofold; while ICTs and networking currently contribute non-negligibly to the global energy consumption and carbon dioxide (CO 2) emissions, they will also contribute to the reduction of carbon dioxide (CO 2) and energy consumption of other industry sectors.",
+      "subject": "Fallback Extraction",
+      "value": "The role of ICTs is twofold; while ICTs and networ",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276"
+    },
+    {
+      "id": "1035d67b-175d-468a-a339-6e03ac4f3ff0",
+      "claim": "This means that ICTs will yield the 20% reduction of global CO 2e emissions by 2030 ([Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276#sensors-19-04864-f001)a).",
+      "subject": "Fallback Extraction",
+      "value": "This means that ICTs will yield the 20% reduction ",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276"
+    },
+    {
+      "id": "caae9960-a44d-4aa2-8f43-900ba4a6c6d3",
+      "claim": "According to estimates of GeSI, the ICT sector will give by 2030 significantly higher contribution to CO 2e emission reductions when compared with other industry sectors (e.g., mobility, manufacturing, agriculture, buildings, etc.).",
+      "subject": "Fallback Extraction",
+      "value": "According to estimates of GeSI, the ICT sector wil",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891276"
+    },
+    {
+      "id": "5a0504ed-dec6-4de6-896d-db11f95b9e9a",
+      "claim": "We have driven the standardization of key elements of small cell technology including Iuh, FAPI, nFAPI, SON, services APIs, TR-069 evolution and the enhancement of the X2 interface.",
+      "subject": "Fallback Extraction",
+      "value": "We have driven the standardization of key elements",
+      "claim_type": "fact",
+      "source_id": "https://bouldercounty.gov/wp-content/uploads/2019/10/dc-19-0001-joint-study-session-telecommunications-20191015-small-cell-siting-challenges-recommendations.pdf"
+    },
+    {
+      "id": "4da816d0-d8dc-487c-b3e8-d9979c021645",
+      "claim": "\u00a92007-201 8 All rights reserved in respect of articles, drawings, photographs etc published in hard copy form or made available in electronic form by Small Cell Forum Ltd anywhere in the world.",
+      "subject": "Fallback Extraction",
+      "value": "\u00a92007-201 8 All rights reserved in respect of arti",
+      "claim_type": "fact",
+      "source_id": "https://bouldercounty.gov/wp-content/uploads/2019/10/dc-19-0001-joint-study-session-telecommunications-20191015-small-cell-siting-challenges-recommendations.pdf"
+    },
+    {
+      "id": "cfe0b92e-9b54-4386-98a3-bde1af72a097",
+      "claim": "The organization's mission is to advocate for and foster the advancement and full capabilities of LTE wireless technologies and their evolution to 5G, throughout the ecosystem's networks, services, applications and wirelessly connected devices in the Americas.",
+      "subject": "Fallback Extraction",
+      "value": "The organization's mission is to advocate for and ",
+      "claim_type": "fact",
+      "source_id": "https://bouldercounty.gov/wp-content/uploads/2019/10/dc-19-0001-joint-study-session-telecommunications-20191015-small-cell-siting-challenges-recommendations.pdf"
+    },
+    {
+      "id": "f7336fcb-35b0-47aa-a3b7-52c76ffc0e3b",
+      "claim": "5G Americas is invested in developing a connected wireless community while leading 5G development for all the Americas.",
+      "subject": "Fallback Extraction",
+      "value": "5G Americas is invested in developing a connected ",
+      "claim_type": "fact",
+      "source_id": "https://bouldercounty.gov/wp-content/uploads/2019/10/dc-19-0001-joint-study-session-telecommunications-20191015-small-cell-siting-challenges-recommendations.pdf"
+    },
+    {
+      "id": "3f5222cb-4284-4b88-a198-1fc9c2cf3f8c",
+      "claim": "5G Americas' Board of Governors members include: AT&T, Cisco, CommScope, Ericsson, Intel, Kathrein, Mavenir, Nokia, Qualcomm Incorporated, Samsung, Shaw Communications Inc., Sprint, T-Mobile US, Inc., Telef\u00f3nica and WOM.",
+      "subject": "Fallback Extraction",
+      "value": "5G Americas' Board of Governors members include: A",
+      "claim_type": "fact",
+      "source_id": "https://bouldercounty.gov/wp-content/uploads/2019/10/dc-19-0001-joint-study-session-telecommunications-20191015-small-cell-siting-challenges-recommendations.pdf"
+    },
+    {
+      "id": "154aed6d-fae4-43fd-b873-2c808cac971f",
+      "claim": "**Keywords:**digital twin, artificial intelligence, smart manufacturing, predictive maintenance, process optimization, quality control ## [](https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485)1.",
+      "subject": "Fallback Extraction",
+      "value": "**Keywords:**digital twin, artificial intelligence",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485"
+    },
+    {
+      "id": "9e9d1734-aed1-4f41-bfa4-9f000c119974",
+      "claim": "However, much of this information remains underutilized and locked away in \u201cdark data\u201d silos [[3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485#B3-sensors-26-00124),[4](https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485#B4-sensors-26-00124)].",
+      "subject": "Fallback Extraction",
+      "value": "However, much of this information remains underuti",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485"
+    },
+    {
+      "id": "ea2ff6a6-0d2a-4e6b-b200-aa0bab3cbb11",
+      "claim": "One of the key components supporting this technological transformation is the Digital Twin (DT) [[5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485#B5-sensors-26-00124)].",
+      "subject": "Fallback Extraction",
+      "value": "One of the key components supporting this technolo",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485"
+    },
+    {
+      "id": "614e07ef-7acf-4631-bcff-25a96902b402",
+      "claim": "First introduced by Grieves in 2002 [[6](https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485#B6-sensors-26-00124)], DTs serve as virtual replicas of physical systems or processes, continuously updated through data exchange with their real-world counterparts.",
+      "subject": "Fallback Extraction",
+      "value": "First introduced by Grieves in 2002 [[6](https://p",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485"
+    },
+    {
+      "id": "a00bdb75-1076-42a1-8653-eeacc7ea75e3",
+      "claim": "This combination of physical and virtual spaces provides manufacturers with more clear and detailed information of system operations [[7](https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485#B7-sensors-26-00124)].",
+      "subject": "Fallback Extraction",
+      "value": "This combination of physical and virtual spaces pr",
+      "claim_type": "fact",
+      "source_id": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787485"
+    },
+    {
+      "id": "fdf57927-a309-4640-93fa-c57176362df3",
+      "claim": "This type of network architecture is critical to deploy the next generation of pre -6G networks.",
+      "subject": "Fallback Extraction",
+      "value": "This type of network architecture is critical to d",
+      "claim_type": "fact",
+      "source_id": "https://upcommons.upc.edu/bitstreams/148381b6-95d5-4dba-b075-4f61ff086e50/download"
+    },
+    {
+      "id": "7cb1e5d8-8fe3-41fc-a38a-823c7ce37470",
+      "claim": "Keywords : network slicing, intelligence, latency, pre -6G netwo rks, architecture, optimization.",
+      "subject": "Fallback Extraction",
+      "value": "Keywords : network slicing, intelligence, latency,",
+      "claim_type": "fact",
+      "source_id": "https://upcommons.upc.edu/bitstreams/148381b6-95d5-4dba-b075-4f61ff086e50/download"
+    },
+    {
+      "id": "d2c0cb7e-1566-4a5f-8673-682db40a2566",
+      "claim": "INTRODUCTION Core optical networks play a crucial role in the deployment of 6G networks, as they provide the backbone for high - speed data transfer across large geographical distances.",
+      "subject": "Fallback Extraction",
+      "value": "INTRODUCTION Core optical networks play a crucial ",
+      "claim_type": "fact",
+      "source_id": "https://upcommons.upc.edu/bitstreams/148381b6-95d5-4dba-b075-4f61ff086e50/download"
+    },
+    {
+      "id": "3a34dd7e-84f5-4832-88e7-9605e46d9eb8",
+      "claim": "However, the sheer volume of traffic ge nerated by 6G applications and services necessitates efficient management at the network edge.",
+      "subject": "Fallback Extraction",
+      "value": "However, the sheer volume of traffic ge nerated by",
+      "claim_type": "fact",
+      "source_id": "https://upcommons.upc.edu/bitstreams/148381b6-95d5-4dba-b075-4f61ff086e50/download"
+    },
+    {
+      "id": "d2c5568c-49dd-4ae9-a11c-aa5182271922",
+      "claim": "The integration of core optical networks and MEC nodes is essential for the successful deployment of 6G networks.",
+      "subject": "Fallback Extraction",
+      "value": "The integration of core optical networks and MEC n",
+      "claim_type": "fact",
+      "source_id": "https://upcommons.upc.edu/bitstreams/148381b6-95d5-4dba-b075-4f61ff086e50/download"
+    },
+    {
+      "id": "590ed506-5daa-4aaa-a63c-63d26ec99fb2",
+      "claim": "Technology research typically begins 10\u201315 years before new industrial standards are developed.",
+      "subject": "Technology research timeline",
+      "value": "10\u201315 years prior to standard development",
+      "claim_type": "Fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "bd6962fe-55ff-45b9-b6e4-5403d97e1e0b",
+      "claim": "6G is expected to enable a data\u2011driven society with near\u2011instant, unlimited wireless connectivity by the year 2030.",
+      "subject": "6G societal impact timeline",
+      "value": "by 2030",
+      "claim_type": "Prediction",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "2f6f56c3-22e0-481b-ac00-9685764afcbc",
+      "claim": "The transition from 5G to 6G will involve both evolutionary and revolutionary changes, resulting in a step\u2011function increase in technical capability.",
+      "subject": "6G technical evolution",
+      "value": "step\u2011function increase in capability",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "e520b2ae-17ef-4ebe-8574-f9346069862b",
+      "claim": "6G will accelerate the digitalization of economies and society, moving the world significantly closer to a truly global and digital community.",
+      "subject": "6G impact on digitalization",
+      "value": "accelerates economic and societal digitalization",
+      "claim_type": "Fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "b3122092-2621-4d44-847d-7977c1a1a13d",
+      "claim": "6G will serve as the foundation for sophisticated emergency and disaster management systems.",
+      "subject": "6G application in emergency management",
+      "value": "foundation for advanced emergency/disaster management",
+      "claim_type": "Fact",
+      "source_id": "https://www.keysight.com/us/en/assets/7122-1018/article-reprints/It-s-Not-Too-Early-to-Prepare-for-6G.pdf"
+    },
+    {
+      "id": "e58190e3-98e8-40a4-88c4-acd075c3d49e",
+      "claim": "In 2024, Asia Pacific held a dominant market position, capturing more than a 39.2% share, holding USD 93.45 million in revenue.",
+      "subject": "Fallback Extraction",
+      "value": "In 2024, Asia Pacific held a dominant market posit",
+      "claim_type": "fact",
+      "source_id": "https://market.us/report/6g-wireless-technology-market"
+    },
+    {
+      "id": "4c880a2b-031a-47b1-a248-031d8865c34e",
+      "claim": "6G Wireless Technology Market is shaping up to be a revolutionary step in wireless communications.",
+      "subject": "Fallback Extraction",
+      "value": "6G Wireless Technology Market is shaping up to be ",
+      "claim_type": "fact",
+      "source_id": "https://market.us/report/6g-wireless-technology-market"
+    },
+    {
+      "id": "bb61b6d6-bfec-4a72-87cf-a3cbcbffd0ca",
+      "claim": "It will offer speeds up to 1 terabit per second, ultra-low latency below one millisecond, and vastly expanded network capacity.",
+      "subject": "Fallback Extraction",
+      "value": "It will offer speeds up to 1 terabit per second, u",
+      "claim_type": "fact",
+      "source_id": "https://market.us/report/6g-wireless-technology-market"
+    },
+    {
+      "id": "c492c265-17d2-41b9-a588-41bb0393e15a",
+      "claim": "Industries deploying autonomous machines, cloud robotics, real-time monitoring, and advanced simulation systems are beginning to exceed the limits of 5G.",
+      "subject": "Fallback Extraction",
+      "value": "Industries deploying autonomous machines, cloud ro",
+      "claim_type": "fact",
+      "source_id": "https://market.us/report/6g-wireless-technology-market"
+    },
+    {
+      "id": "b0a870b2-3071-4600-b239-67a758eb455f",
+      "claim": "National competitiveness is also a major catalyst, with multiple countries treating 6G as part of their long-term digital sovereignty strategy.",
+      "subject": "Fallback Extraction",
+      "value": "National competitiveness is also a major catalyst,",
+      "claim_type": "fact",
+      "source_id": "https://market.us/report/6g-wireless-technology-market"
+    },
+    {
+      "id": "c7d611e5-71ed-473f-b582-fe459cc612c8",
+      "claim": "6G is the name for the sixth generation of cellular networks, expected to be ready for commercial markets by the early 2030s.",
+      "subject": "6G",
+      "value": "expected to be ready for commercial markets by the early 2030s",
+      "claim_type": "Fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "2b403fd0-4138-4a3a-921d-406e8453dcfd",
+      "claim": "6G will build on 5G, evolving from today\u2019s networks towards the needs of 2030 and beyond.",
+      "subject": "6G",
+      "value": "build on 5G and evolve towards the needs of 2030 and beyond",
+      "claim_type": "Fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "507d81bb-f5e2-4516-a9f5-25d562e9fbae",
+      "claim": "The first wave of 6G will advance technologies and use cases already introduced in the 5G era, delivering essential support for key services and deployment scenarios from day one.",
+      "subject": "First wave of 6G",
+      "value": "advance technologies and use cases from 5G era, delivering essential support for key services and deployment scenarios from day one",
+      "claim_type": "Fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "aea6b803-4f29-40cc-b160-b81a5353e0eb",
+      "claim": "As 6G develops, new network technologies will begin to redefine service possibilities, moving networks into new paradigms of ultra lean design, limitless connectivity, integrated sensing and communication, and seamless ground, air and satellite coverage.",
+      "subject": "6G network technologies",
+      "value": "redefine service possibilities with ultra lean design, limitless connectivity, integrated sensing and communication, and seamless ground, air and satellite coverage",
+      "claim_type": "Fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "38ee39ea-da8c-4642-be36-4ab0e029fe6a",
+      "claim": "Use cases such as massive digital twinning, autonomous mobility and wide area mixed reality are all expected to break the commercial mainstream in the 6G era.",
+      "subject": "6G use cases",
+      "value": "massive digital twinning, autonomous mobility and wide area mixed reality expected to break the commercial mainstream",
+      "claim_type": "Fact",
+      "source_id": "https://www.ericsson.com/en/6g"
+    },
+    {
+      "id": "f04bad8b-cd1b-47fd-9e08-9efeb298eb00",
+      "claim": "Reconfigurable intelligent surfaces (RIS) consist of a large number of independently controllable passive elements that provide high passive beamforming gain.",
+      "subject": "Reconfigurable intelligent surfaces (RIS)",
+      "value": "large number of independently controllable passive elements; high passive beamforming gain",
+      "claim_type": "Definition",
+      "source_id": "https://www.sciopen.com/article/10.23919/ICN.2022.0007"
+    },
+    {
+      "id": "23e8482f-10ca-418a-9f4e-39ba8d41361a",
+      "claim": "RIS devices have no dedicated radio\u2011frequency (RF) chain, unlike conventional active phased antenna arrays.",
+      "subject": "RIS devices",
+      "value": "no dedicated RF chain",
+      "claim_type": "Capability",
+      "source_id": "https://www.sciopen.com/article/10.23919/ICN.2022.0007"
+    },
+    {
+      "id": "15edcfff-a12f-47a1-96e4-2633514b044a",
+      "claim": "Because RIS lacks an RF chain, it does not add additional noise while retransmitting incident waves.",
+      "subject": "RIS operation",
+      "value": "no additional noise introduced during retransmission",
+      "claim_type": "Limitation",
+      "source_id": "https://www.sciopen.com/article/10.23919/ICN.2022.0007"
+    },
+    {
+      "id": "91b9d1e5-2a97-4364-bb37-b126033f89df",
+      "claim": "RIS technology can be deployed in both indoor and outdoor environments to dynamically manipulate the propagation environment.",
+      "subject": "RIS deployment",
+      "value": "applicable to indoor and outdoor scenarios; dynamic manipulation of propagation",
+      "claim_type": "Application",
+      "source_id": "https://www.sciopen.com/article/10.23919/ICN.2022.0007"
+    },
+    {
+      "id": "52fd84cf-29de-4f47-bad9-da88e6f88570",
+      "claim": "The article reviews recent advances in RIS, covering system and channel models, information\u2011theoretic analysis, physical design, signal\u2011processing techniques (precoding, channel estimation), and prototyping.",
+      "subject": "Article content",
+      "value": "covers system/channel models, info\u2011theoretic analysis, design, precoding, channel estimation, prototyping",
+      "claim_type": "Fact",
+      "source_id": "https://www.sciopen.com/article/10.23919/ICN.2022.0007"
+    },
+    {
+      "id": "765bf507-b749-4d78-980c-91df3df557eb",
+      "claim": "The road to 6G 6G: The future of wireless communication The next generation of wireless communication relies on revolutionary technology components that call for new ways of testing.",
+      "subject": "Fallback Extraction",
+      "value": "The road to 6G 6G: The future of wireless communic",
+      "claim_type": "fact",
+      "source_id": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/6g-overview_253278.html"
+    },
+    {
+      "id": "25ea6706-dfd5-4219-b6e6-4f99640ae494",
+      "claim": "While the 5G New Radio (5G NR) network rollouts are in full swing, 6G is already starting to take shape and is expected to be launched around 2030.",
+      "subject": "Fallback Extraction",
+      "value": "While the 5G New Radio (5G NR) network rollouts ar",
+      "claim_type": "fact",
+      "source_id": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/6g-overview_253278.html"
+    },
+    {
+      "id": "bc0d1898-9511-489a-ab02-643fc6de4bf5",
+      "claim": "Rohde & Schwarz has been closely involved in this process right from the start and actively supports the ongoing fundamental research activities at 6G organizations, universities and research institutes across Europe, in the US and Japan.",
+      "subject": "Fallback Extraction",
+      "value": "Rohde & Schwarz has been closely involved in this ",
+      "claim_type": "fact",
+      "source_id": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/6g-overview_253278.html"
+    },
+    {
+      "id": "6751e292-4a4e-492a-9d73-f428596fb4f3",
+      "claim": "Together with our partners and customers, we are actively adapting our test solutions to support this early research phase and to identify technology components which might ultimately become part of a 6G standard.",
+      "subject": "Fallback Extraction",
+      "value": "Together with our partners and customers, we are a",
+      "claim_type": "fact",
+      "source_id": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/6g-overview_253278.html"
+    },
+    {
+      "id": "c1b27f47-8624-4711-a1ba-132633ad20ed",
+      "claim": "Looking to the future, Rohde & Schwarz is also a contributing partner in several 6G research projects funded by the German government.",
+      "subject": "Fallback Extraction",
+      "value": "Looking to the future, Rohde & Schwarz is also a c",
+      "claim_type": "fact",
+      "source_id": "https://www.rohde-schwarz.com/us/solutions/wireless-communications-testing/wireless-standards/6g/6g-overview_253278.html"
+    },
+    {
+      "id": "6fe78845-28fd-4226-aa5c-3161fa359635",
+      "claim": "Mobile broadband requires sufficient spectrum for International Mobile Telecommunications (IMT) use \u2013 commonly known as 3G, 4G, 5G, and 6G for terrestrial and satellite systems (multi-satellite constellations).",
+      "subject": "Fallback Extraction",
+      "value": "Mobile broadband requires sufficient spectrum for ",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/spectrum-management-key-applications-and-regulatory-considerations-driving-the-future-use-of-spectrum-2"
+    },
+    {
+      "id": "522f0e75-521c-48d1-a88a-8ba10e4bd13d",
+      "claim": "For example, in addition to terrestrial 5G networks, applications such as high-altitude platform stations (HAPS) and satellites in non-geostationary orbit (non-GSO) have also evolved to support the expansion of coverage of existing telecommunication services.",
+      "subject": "Fallback Extraction",
+      "value": "For example, in addition to terrestrial 5G network",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/spectrum-management-key-applications-and-regulatory-considerations-driving-the-future-use-of-spectrum-2"
+    },
+    {
+      "id": "0fe7c936-3d5d-4c81-b892-c0102d5f8e35",
+      "claim": "For example, IMT applications using 5G now compete with incumbent services in low-, mid-, and high-band spectrum.",
+      "subject": "Fallback Extraction",
+      "value": "For example, IMT applications using 5G now compete",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/spectrum-management-key-applications-and-regulatory-considerations-driving-the-future-use-of-spectrum-2"
+    },
+    {
+      "id": "511e8e66-c31e-463c-9f3e-3cbacbd09133",
+      "claim": "While the most common frequency bands for mobile networks to date have been focused on low- and mid-band spectrum, the use of the high-bands for 5G, such as millimetre wave (mmWave) between 24 GHz and 86 GHz, has put them in focus as well.",
+      "subject": "Fallback Extraction",
+      "value": "While the most common frequency bands for mobile n",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/spectrum-management-key-applications-and-regulatory-considerations-driving-the-future-use-of-spectrum-2"
+    },
+    {
+      "id": "c2397857-6fb8-4722-a671-3f7ac23bc59c",
+      "claim": "As 6G development continues, regulators and industry are further exploring the use of mid- and high-band spectrum.",
+      "subject": "Fallback Extraction",
+      "value": "As 6G development continues, regulators and indust",
+      "claim_type": "fact",
+      "source_id": "https://digitalregulation.org/spectrum-management-key-applications-and-regulatory-considerations-driving-the-future-use-of-spectrum-2"
+    },
+    {
+      "id": "2a06d5d3-866c-4b2c-a36f-22094d86e638",
+      "claim": "By the end of 2013 it was estimated that greater than 50 percent of wireless broadband use was for video.1 This is expected to continue to be the greatest driver of additional wireless broadband demand.",
+      "subject": "Fallback Extraction",
+      "value": "By the end of 2013 it was estimated that greater t",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/read/21729/chapter/9"
+    },
+    {
+      "id": "829f3210-a2c5-4f57-98cd-2ac213019933",
+      "claim": "___________ 1 Sandvine, Global Internet Phenomena Report, 2013, https://www.sandvine.com/downloads/general/global-internet-phenomena/2013/2h-2013-global-internet-phenomena-report.pdf.",
+      "subject": "Fallback Extraction",
+      "value": "___________ 1 Sandvine, Global Internet Phenomena ",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/read/21729/chapter/9"
+    },
+    {
+      "id": "cffece49-6199-4add-ae89-2bd3b5d11299",
+      "claim": "spectrum policy is driven by its broader broadband policy, which can be summarized as \u201cmore is better.\u201d In 2010, the U.S.",
+      "subject": "Fallback Extraction",
+      "value": "spectrum policy is driven by its broader broadband",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/read/21729/chapter/9"
+    },
+    {
+      "id": "d7a9c2e0-f1ce-4d08-85c6-2e7a050d1645",
+      "claim": "Federal Communications Commission (FCC) issued a National Broadband Plan (NBP).2 This plan set a goal of allocating an additional 500 MHz of RF spectrum to mobile broadband uses over the next 10 years.",
+      "subject": "Fallback Extraction",
+      "value": "Federal Communications Commission (FCC) issued a N",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/read/21729/chapter/9"
+    },
+    {
+      "id": "eee6a991-9ae1-473e-a463-0bae14e86b56",
+      "claim": "Two significant reallocations meet a portion of this goal and will be available in the next few years: These two allocations, however, comprise less than 200 MHz of new spectrum for mobile broadband.",
+      "subject": "Fallback Extraction",
+      "value": "Two significant reallocations meet a portion of th",
+      "claim_type": "fact",
+      "source_id": "https://www.nationalacademies.org/read/21729/chapter/9"
+    },
+    {
+      "id": "dcc31354-516b-4f7c-adde-f1f429071e87",
+      "claim": "Reconfigurable Intelligent Surfaces: The Next Beamforming Revolution JUL 14, 2025 | The advent of 5G and beyond has heralded a new era in wireless communication, marked by unprecedented data rates, ultra-reliable low-latency communications, and massive connectivity.",
+      "subject": "Fallback Extraction",
+      "value": "Reconfigurable Intelligent Surfaces: The Next Beam",
+      "claim_type": "fact",
+      "source_id": "https://eureka.patsnap.com/article/reconfigurable-intelligent-surfaces-the-next-beamforming-revolution"
+    },
+    {
+      "id": "8ac6533f-7c21-4152-aeaf-9f0b2245b880",
+      "claim": "This means that they don't require any power to amplify signals, which significantly reduces energy consumption in wireless networks.",
+      "subject": "Fallback Extraction",
+      "value": "This means that they don't require any power to am",
+      "claim_type": "fact",
+      "source_id": "https://eureka.patsnap.com/article/reconfigurable-intelligent-surfaces-the-next-beamforming-revolution"
+    },
+    {
+      "id": "dbc21e1a-f4f8-4c93-b121-8a6667cb2933",
+      "claim": "For R&D teams and IP professionals, tracking protocol shifts, understanding standards like 3GPP and IEEE 802, and monitoring the global patent race are now mission-critical.",
+      "subject": "Fallback Extraction",
+      "value": "For R&D teams and IP professionals, tracking proto",
+      "claim_type": "fact",
+      "source_id": "https://eureka.patsnap.com/article/reconfigurable-intelligent-surfaces-the-next-beamforming-revolution"
+    },
+    {
+      "id": "b60a932b-d032-489d-a666-7513a1dd584a",
+      "claim": "Small cells, massive MIMO, millimeter-wave communications are three fundamental technologies that will spearhead the emergence of 5G wireless networks \u2013 Their advantages are undeniable.",
+      "subject": "Fallback Extraction",
+      "value": "Small cells, massive MIMO, millimeter-wave communi",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/best-readings/reconfigurable-intelligent-surfaces"
+    },
+    {
+      "id": "4dcb3b81-0a15-4980-b41d-12fce65a8d10",
+      "claim": "Di Renzo et al., \u201cSmart Radio Environments Empowered by AI Reconfigurable Meta-Surfaces: An Idea Whose Time Has Come,\u201d EURASIP Journal on Wireless Communications and Networking, article 129, May 2019.",
+      "subject": "Fallback Extraction",
+      "value": "Di Renzo et al., \u201cSmart Radio Environments Empower",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/best-readings/reconfigurable-intelligent-surfaces"
+    },
+    {
+      "id": "098b58c2-0350-4d88-9507-cbc9a08d9ba3",
+      "claim": "Debbah, \u201cHolographic MIMO Surfaces for 6G Wireless Networks: Opportunities, Challenges, and Trends,\u201d IEEE Wireless Communications.",
+      "subject": "Fallback Extraction",
+      "value": "Debbah, \u201cHolographic MIMO Surfaces for 6G Wireless",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/best-readings/reconfigurable-intelligent-surfaces"
+    },
+    {
+      "id": "371a0922-f1bc-4853-83b2-17a020d88acd",
+      "claim": "Al-Dhahir, \u201cRecon\ufb01gurable Intelligent Surfaces: Principles and Opportunities\u201d, arXiv, July 2020.",
+      "subject": "Fallback Extraction",
+      "value": "Al-Dhahir, \u201cRecon\ufb01gurable Intelligent Surfaces: Pr",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/best-readings/reconfigurable-intelligent-surfaces"
+    },
+    {
+      "id": "a3be79ce-b327-4ee9-89b3-62d547825db4",
+      "claim": "Liu, \u201cReconfigurable-Intelligent-Surface Empowered 6G Wireless Communications: Challenges and Opportunities,\u201d arXiv, January 2020.",
+      "subject": "Fallback Extraction",
+      "value": "Liu, \u201cReconfigurable-Intelligent-Surface Empowered",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/best-readings/reconfigurable-intelligent-surfaces"
+    },
+    {
+      "id": "d00d96a5-b972-4b37-ad25-c68d28327a7d",
+      "claim": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj <>/Metadata 599 0 R/ViewerPreferences 600 0 R>> endobj 2 0 obj <> endobj 3 0 obj <>/ExtGState<>/Font<>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group<>/Tabs/S/StructParents 0>> endobj 4 0 obj <> stream x\ufffd\ufffd][o\u001b9\ufffd~\u000f\ufffd\ufffd \ufffdt\u0010w\ufffd\ufffd\ufffd^ \u0002$\ufffd$\ufffd\u0759\uc735g\u0016\u0007\ufffd}Pd\ufffd\ufffd3\ufffd\ufffd\ufffd\ufffd$\ufffd\ufffd\ufffd\ufffdH\ufffd\ufffdT \ufffd:\u0001bKM6/\ufffdb\ufffdW\u0017\ufffd/_o\ufffd\ufffdj\ufffdh&?\ufffd\ufffd\ufffdu\ufffd\ufffd\u00177\ufffd\ufffd\u027f^^l\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd/\ufffd\ufffdz=o\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0006 \ufffde9\ufffd\\n_\ufffd\ufffd\ufffdy{:y\ufffd\ufffd\ufffd\ufffd\\\ufffd?\ufffd\ufffd\ufffdg\ufffd$\ufffdr\ufffdO\ufffd\\\ufffd\ufffdf|RT|\ufffd]>\u007f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd?c\ufffdg\ufffdW'\ufffd\u0014:Sj\ufffdE\ufffd\u0015\u6562\u02a4\ufffd,n\ufffd?{yv;\ufffd^\ufffd\ufffd\ufffd\ufffd\u4fe9q|-\ufffdL\ufffdy\ufffd\ufffd7\u0017\ufffdwl\ufffdX\ufffd\ufffd\ufffd\u0155\ufffd\ufffd\ufffd\ufffd'l\" \ufffd Fm\ufffd\ufffd\ufffd-\ufffd\ufffd\ufffdT~\u007f\ufffdr y>y\ufffd\ufffd\u067f\ufffd\ufffd\u067f'\u0017\u007f}\ufffd\ufffdG\ufffd\u04a3\ufffd\ufffd\ufffdq\ufffd\ufffd\ufffd\u0018\ufffd\ufffd*'ZW\u0019\ufffd\u02ce\ufffdl\ufffd\ufffdN\ufffdt\ufffd\ufffd\ufffd\ufffd\ufffdz\ufffd\ufffdt\ufffd\u030ai \u000f7\ufffd\ufffdjVN'\u007f\ufffd\ufffdo\ufffds([\ufffd\ufffd\ufffdf\ufffd\ufffd\ufffdjv\"\ufffd\\\u0327\u007f\ufffd\ufffdt\ufffd\ufffd\ufffd\ufffd\u0418y\ufffd\u0016\ufffd\u032a\ufffd\ufffd\ufffd\ufffd|\ufffd\ufffd\u075a\u03ee \ufffd\ufffd\ufffd\u05d3 gLO\ufffdf\u0757\u02d9\ufffdn\ufffdSe\ufffdNp\u0010\ufffd\u02d9\ufffd|1\ufffd\ufffd\u96f5\ufffd\ufffd \ufffd\u00186\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd2N%Y\u0016\ufffd\ufffd1*\ufffd\ufffd\ufffdY^d\u032c\ufffd\u0499(G\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdP\u0014\ufffd\ufffdD\u0005Z\ufffd\ufffdS\ufffd\u0001\ufffd\ufffd0S\ufffd!\ufffd\u0004\ufffd_\ufffd\ufffd\ufffd\ufffdecJ\ufffd\ufffd\u01bcr\ufffd_\ufffd8\ufffd\ufffdg\ufffd\ufffd \ufffdB\ufffd]\"\ufffdt\ufffd\ufffd%\ufffdx\u0015\ufffd\ufffdI\u028et\ufffd\ufffdXGZ \u0005S\ufffd\ufffd\ufffd\u0016\u04ff#\u0007\u0002w\u0013/.\ufffd 3S2\ufffd \ufffd\ufffdr\ufffd=2\uf129\u0017\ufffd3S\ufffd\ufffd\ufffd\ufffd%\ufffd-\ufffd/&\ufffd 9\ufd9e\u0234Cx\u000e\u000f\ufffd6- 8\ufffd*\ufffdtov*WY\ufffdc\ufffd;\ufffdA'?\ufffdl\ufffdjD2\ufffd\ufffd4\ufffd\ufffd6.\ufffd\ufffdm6\ufffd\u0017\u038f\ufffd\ufffd\u0018O\ufffdWe&+3;#4\ufffd`Z\ufffd\u0013h\ufffd*\ufffd~\\\ufffdk\ufffd\ufffd8\ufffd\ufffd\ufffd^\u0005\u0013Y!\u00bd>\ufffd\ufffd\ufffd\ufffd\ufffdw\ufffd5P\ufffd\ufffd\u04f3\ufffd\ufffd\ufffd\ufffdOs#\u03cc\ufffd;9\ufffd0\ufffdNZI\ufffdDC\u000e\u0007%V\u0289\ufffdU\ufffd\u0007~\ufffd\ufffd7\ufffd\ufffdA\u0014b\ufffd\ufffdJ\ufffdI \ufffd\u02e8 \u0014> x\ufffd\ufffd\ufffd\ufffdh 1\ufffd7F|\ufffd'\ufffd\ufffd\ufffd`| \ufffd2\ufffdW\ufffd\ufffdq\ufffd \ufffd\ufffdr\u0002\ufffd\ufffd\ufffdl\ufffd\ufffd\ufffd\ufffd=H\ufffdz} j#\ufffd@\ufffd,\ufffd\ufffd\ufffd\u0006\ufffdP77\u0013\ufffd\ufffd\ufffd{\u0010 / ]\ufffd\ufffd\ufffd\ufffdK\ufffdy\u0019\ufffd\u0087e\ufffd`\ufffd\ufffdl\u007f\ufffd \ufffde\ufffd\ufffd\u0014\ufffdYQ\ufffda6\ufffd\ufffd\u0654P\ufffd\ufffd2\u06c0\ufffd\ufffd\ufffd\u019e\ufffd\ufffdBh\ufffds\ufffd\u0010:/\ufffdb,!~\ufffd\u0381\ufffd\u001a\ufffd\ufffd(\ufffd\u007f\ufffd\ufffd\ufffd fLM\ufffd[X\ufffd\ufffd\ufffdf\ufffd\ufffd\ufffd\ufffd\ufffd \ufffdH\ufffdI\u0006od\ufffdh(\ufffd\ufffd\ufffd\ufffd-q\u07bfIB\ufffd\ufffd\ufffd\ufffd*F\ufffd\u0017\ufffdX/\ufffd\u000e\ufffd\ufffd\ufffd\u0014C\u0012\ufffd@\u001a\ufffd\ufffdt>\u0007}| K\ufffd5J\ufffd\ufffd\ufffd\u0006\ufffd\u0003 }\ufffdu\u000e\ufffd\u0002\ufffdv\ufffdu\u0013F\ufffd\ufffd\"\ufffdn p\ufffd\u0007\u0006\ufffd9\ufffdX\u0011\u0019\u82c4\ufffd\ufffdLW\ufffdn\ufffd\ufffd/\ufffdE\ufffdY\ufffd\u001b$g\u0006?\ufffd#\ufffdz\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd&\ufffd\ufffdM\ufffd4\ufffd\ufffdn\ufffd\ufffd\u0594\ufffd\ufffd=\ufffd\ufffdrk\ufffd$\ufffd\ufffd\u000e\ufffd\ufffdU\ufffd\ufffdcQ\ufffd\ufffd\ufffd \ufffd\ufffdz\ufffd\u0003~\ufffd|v\ufffd\u000f\ufffd_\ufffd\ufffd\ufffd\ufffd\ufffdt\ufffd.\u0002\u0733F\u0003\ufffd\ufffd\ufffd4\ufffd\ufffdTt\u0005\ufffd\u001095lV7_\u000e\ufffd\ufffd\u000e\ufffd\ufffd\ufffd\ufffd w \ufffd\ufffd \ufffd\ufffdB\u0013,D|/\ufffd\ufffd i\ufffd\u0013 \ufffdDv\ufffd\ufffdnQ\ufffd~6?",
+      "subject": "Fallback Extraction",
+      "value": "%PDF-1.7 %\ufffd\ufffd\ufffd\ufffd 1 0 obj <>/Metadata 599 0 R/ViewerP",
+      "claim_type": "fact",
+      "source_id": "https://www.ijrdet.com/files/Volume15Issue4/IJRDET_0426_87.pdf"
+    },
+    {
+      "id": "758b4ae4-3407-42ee-b725-60d2c8f2ea12",
+      "claim": "\ufffd\ufffd\u0013t\ufffd \ufffd\u0703\ufffd,\ufffd5d>\ufffd\u0201A)\ufffd\ufffda\ufffd|\ufffd\ufffd!\u050d\ufffd8>\ufffdy\ufffd\ufffd\\.yH\ufffd\ufffd\ufffdf2T\u010dR\ufffd\ufffd\"\ufffd\ufffdL\ufffdX\ufffd\ufffd\ufffd\u0019\ufffd) \ufffd\ufffdTC\ufffda\ufffd\ufffd\ufffd:\ufffd\u01fe\ufffd\u05df`\ueec6 \ufffd\u0002t\ufffdad\u0018\ufffdZ\ufffd\u00048B\u0762\ufffd\ufffdT\ufffd\u0241L5\ufffdN\u01fb{\u0014\ufffd\ufffdSl\">\u0018 \ufffd+\ufffd\ufffd\ufffdhNW\u001b\ufffd\ufffd@\ufffdK+\ufffd\u0019g\u001a\ufffd\u000f%\ufffd\ufffd \ufffd\u0004\ufffd45\ufffd\ufffd5|\ufffd\ufffd\u0012W}\u000ex|\ufffd\u021a\\\ufffd\ufffd\ufffd\ufffd\u0001\ufffd\u000f\\\ufffd\u1138\u0011\ufffd\ufffd\ufffd\ufffd\u0013:\ufffd-9\ufffd\ufffd\ufffd \ufffd}9\ufffdn\ufffd`\ufffdHC\u0004\ufffd$Rh\ufffd\ufffd\ufffd\u000e\ufffd \ufffd\ufffd\u0018I\ufffd\ufffd\u0012*\u0015\ufffd\u0013h\ufffdL\u03f7\ufffdC\ufffdJ\ufffd\ufffdPYK?\ufffd\u0013\ufffd$\ufffd\ufffdu\ufffd\u000e\ufffdy\u0610\ufffde )x\ufffd\ufffd e>\ufffd\ufffd/n\ud84d\udf5b{\ufffd\ufffd\ufffd{B\ufffd\ufffd\ufffd\u0737|\ufffds6\ufffd86|\ufffd\ufffd\u0004M#\ufffd\uad61\ufffdc \ufffd\ufffd\ufffd\ufffd\ufffd3V&&\ufffdT\ufffdP#Z50\u0016 \u060d'\u0011R\ufffdl\u0002e\u01f7\u0004L \u0018)\ufffd\ufffd/\ufffdg\ufffd\ufffdg(\ufffd\ufffd + h\\\u007f\ufffd!",
+      "subject": "Fallback Extraction",
+      "value": "\ufffd\ufffd\u0013t\ufffd \ufffd\u0703\ufffd,\ufffd5d>\ufffd\u0201A)\ufffd\ufffda\ufffd|\ufffd\ufffd!\u050d\ufffd8>\ufffdy\ufffd\ufffd\\.yH\ufffd\ufffd\ufffdf2T\u010dR\ufffd\ufffd\"\ufffd",
+      "claim_type": "fact",
+      "source_id": "https://www.ijrdet.com/files/Volume15Issue4/IJRDET_0426_87.pdf"
+    },
+    {
+      "id": "5f386ed1-c566-4399-9191-23efce2adc15",
+      "claim": "\ufffd\ufffd*\ufffd~s\ufffdn \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0005P\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u018am\ufffd\ufffd\ufffd4\u0010o\ufffd5\ufffd,\ufffd\ufffd\u0016.n\ufffd>KKD\ufffdV\ufffd5i\ufffd\ufffd[\ufffd\u0011\ufffdw\u062c\ufffd\ufffd\ufffd\ufffd|\ufffdH\ufffd \ufffd{\u0002\u0007 \ufffd\ufffd[.\ufffd3ld\ufffd \ufffdKa\ub073\ufffdm\ufffd\ufffd\ufffdK \ufffd\ufffd Y\ufffd\ufffd\ufffd] \ufffdu\ufffd\u0002\u007f\ufffd\ufffd\ufffdY\ufffd\ufffdL\b\ufffdjD?\ufffd\u062a9\u0014\u0006\u000f\ufffd\u0485\u0011\ufffd\ufffd\ufffd\u0012\ufffd\ufffd\"\ufffd\u05c9YRC\ufffd\u0007`\u01f2\ufffd\ufffd\ufffd \ufffd!\ufffd\ufffd\ufffd\ufffd\ufffd\u0002\ufffd (\u0017\ufffd\ufffdM\ufffd\ufffd\u007f\ufffdf\ufffdL\u001a\ufffd\ufffd\u0214`F\ufffdD\ufffd\ufffd\ufffda@\ufffd1\ufffd(\ufffdv\u0007\ufffd\ufffd\ufffdq\u001b\ufffd\ufffd?\u0003\ufffd\ufffd\"\ufffd]\ufffd\u0017w\ufffd\ufffd&2\ufffd\ufffdD\u0225\ufffd \u007f\u0006^(tO s\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdX\ufffdtD\ufffdjeW\ufffd\ufffd\ufffd/{\u0003\"\u0010L0\ufffdY\ufffd(\ufffd\u0016\u0018'\ufffd2\u0011\ufffd\u0010_l\ufffd\bXX\u0011kl~e\ufffd@A\ufffdd \ufffdr1cV\ufffd\u05fbn+\ufffdD\ufffdJ\ufffd\u0016\ufffd\ufffd?<\ufffdYyA\ufffd\ufffd95\ufffdS\ufffdX\ufffd`\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdD\ufffd\\d\ufffdX_\ufffd\u4bfc\ufffd5\ufffd\ufffd\ufffdwd\ufffd{\"\ufffdWP\ufffd\ufffd<\ufffdo =\ufffd\u000e\ufffd\u0013e\ufffd/\"\ufffdVB\ufffdVz4\ufffd\uda53\ude9du\ufffdl\ufffd\ufffdDs\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdM\ufffda\ufffd\u000f(\ufffdB\ufffd\ufffd:KV\"\ufffdc\ufffd\ufffd\u0007I\u0011<[t\\\u0006Q \ufffd\ufffd\ufffdU\ufffd\ufffd\ufffd\u0003[\ufffd\ufffdb\ufffd\\W\ufffd>\ufffd\ufffd\ufffdH\ufffd\ufffde\ufffd\ufffdf\ufffd\bs\ufffdHiN\ufffd\u0005'K\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u001b\ufffd\ufffdwa\u0005\ufffdw\ufffd\ufffd\ufffd6\ufffdh\ufffd\u067a\ufffdc\ufffd\ufffd\ufffd(P\ufffd\ufffdF\ufffds\ufffdi\ufffd\ufffdcs \ufffd\ufffd\ufffd\ufffd\ufffdJ\ufffd\ufffd\ufffd,8\ufffd\u0005\ufffd\u0014\u070b\\X\ufffd\ufffd\ufffd;\u007f\ufffd\ufffd\ufffdq7XMz\ufffdj\ufffd\u007fe\u0341\ufffdI\u0885\ufffd\ufffd\u000e)\u0019\ufffd]\u048e\ufffd`[ \ufffd\ufffd\ufffd\u01bd`\ufffd\ufffdvMDz\ufffd\u0004\u0002\ufffd\ufffd\u0017{U\ufffd\ufffd\ufffdXh\ufffd\ufffdLm\u0018I\ufffd\ufffd 8\ufffdeG\ufffd\u032d\ufffd\ufffd\ufffd-\ufffd\u2ea6pu\ufffdc6 M\ufffd\ufffdZ\u0004\ufffdw8\ufffd\ufffd\u0013\ufffd\u009c\ufffd#)g\ufffdy\ufffd\u0012@\ufffdi \ufffd #z\u0011\u0012\ufffd\ufffd\ufffdY\ufffd\ufffd\u0013\ufffd\ufffd-\ufffd\ufffdR \ufffd\ufffdM(ou\ufffd\ufffd\u0012\ufffdM_we$=S\ufffd\ufffd\u0019 \ufffdK\ufffd\ufffd\ufffd\ufffd0\u037bV\u0005|\ufffdi\u0017\ufffdO4`\ufffd\u0003(IR\ufffdT\ufffd3\u0011\u001b`*\ufffd\u02aax \u0003\ufffd 3 ;p4w\u00b7\ufffd>\ufffd\ufffdd\u001a2\ufffd\ufffd<\ufffd\ufffd\ufffd\ufffd M\ufffdab\ufffd\ufffdp2\ufffdg \u001a\ufffd]\u0019\ufffd\ufffd\ufffdt\u07bd\ufffd\ufffd\ufffd\ufffdv\ufffd5%\ufffddY1\u05b7\u007f\ufffd P'k\ufffdW\ufffd\u0015\ufffd\u001b\ufffd\u0013\ufffdG\ufffdA\u0302m\ufffd\u001b\ufffd\u0716l\ufffd\ufffd\ufffd5{\ufffd\ufffd \ufffdw\ufffdDW\ufffdxU\ufffd\ufffd\ufffd8\ufffd\ufffdP)\u0013NB\ufffd\u0015B\ufffd\ufffd\ufffdsi6(\ufffdSRT\ufffdL\ufffd\ufffdo\ufffd=\u00ed\u0017\ufffd;\u0018\ufffd\ufffd\u001a\ufffdXi\ufffd66V\ufffd\ufffdDCEn\ufffdD\ufffdD\ufffd-\u0419\u001b\u0019|2\u0013\ufffd\ufffd\u9929o\ufffd\ufffdGk\ufffdM.2\ufffdj\ufffd\ufffd\ufffd8\u000f\u034f\ufffdy\u0016\ufffd\ufffd\ufffd\ufffdEn?\ufffd\ufffd\ufffdq@\ufffdsq \u0004w\ufffd\ufffd\ufffd\ufffd!8\ufffd\ufffdX\ufffd}v\ufffd\ufffdt\ufffdb\ufffd\u0635\u0012]\ufffd\ufffd=Yn\ufffdo=\ufffdj\ufffd>\ufffd\ufffd\u02e3e 4\ufffdo\u0697i\ufffdV\u0012\ufffd \ufffd\ufffd~t6\ufffd\ufffd\ufffd\u0013\u0018 \u001b\ufffd \ufffd\ufffd\u00030\u0015-M\ufffdK J\ufffdV\ufffd<\ufffdU\u05a3V\ufffd\u0474t\u0005\ufffd0\u0016\ufffd}\ufffd\u073bD\ufffd0\ufffd\ufffd\ufffd\ufffd\ufffd-\ufffd\ufffd]\ufffd\ub16f\ufffdl\ufffd\u00014\u0005\ufffdN\ufffd\ufffd((z]\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdJu d\u0180\ufffd\ufffd\u0526`\ufffd1$\ufffdQ\ufffd\u06capwZ\ufffd\ufffd9$\u000f\ufffd\u0012\ufffd\ufffd\ufffd;2o\ufffd\ufffd\ufffd\ufffd\ufffd<\ufffd\ufffd>NO10\ufffd\ufffd\ufffd\u0017>\ufffd O`\ufffdg\ufffd\ufffd\ufffd\u00045e \u0004\u0004\ufd0f\ufffd\ufffd\u000f\ufffdt\ufffdV\u001a\ufffd\ufffde\ufffdD\ufffd8\ufffd\ufffd.\ufffdt24[\ufffd\ufffd\u0006\ufffd\ufffd\ufffd\ufffdc\ufffd\ufffd5\ufffd\u0007\ufffd(\ufffd\ufffdi\ufffds\ufffd\ufffd!v\ufffd3q\ufffdA\ufffd\ufffd3w\ufffd'\ufffd\ufffd0\ufffdC\ufffdAd\u0002\ufffd\ufffd\u0114\ufffd\ufffd\ufffdH'4\ufffd\u009a|\ufffd;\ufffdL\ufffdo4Z\ufffd(\ufffdL\ufffd\ufffdF{\ufffd\u0005\ufffd@P\u0016\ufffd\u000f)\ufffd\ufffd\ufffd;.\ufffd\ufffd^.Q\ufffdi\ufffd\ufffdL\ufffdE$\ufffd\ufffd\ufffd\u0005 1'7\ufffd\ufffdU\ufffd\ufffd\ufffd31\ufffd\u0313\ufffd\ufffdj#\ufffd\u0006a\ufffd\ufffd\ufffd\ufffd\u064b\u0002\ufffdn\u0017\ufffd\ufffd\ufffd9\ufffdZ$\u0006\ufffd\ufffd\ufffd\u06c6P\ufffd\u001b\ufffdq\ufffd\u0641\ufffd\ufffd:#\ufffd\u001b P\ufffd!\ufffd&\ufffd\ufffd 5J\ufffd.\ufffd\ufffd\ufffd\ufffd\ufffdE\u0017V\ufffd\ufffd=\ufffdz\ufffd \ufffdT{\ufffdQ\ufffdF\ufffd\u05ddh\ufffd\ufffd\ufffd[c1\ufffd\ufffdJ\ufffdPi \ufffdnkW\ued4f\ufffd\u000f\ufffd~C\ufffd\ufffd\ufffd@:\ufffdZ\"\ufffd\u0012\ufffd\ufffd\u0003\ufffd@X\ufffd\ufffd\u0015\ufffd\ufffd\ufffdtg\ufffd\ufffd\ufffd\u0792\ufffdw\ufffd2 \ufffd\ufffd\ufffd*!(\ufffd\ufffd\ufffdm\ufffd\ufffd\ufffdS\u000e\ufffdnn\ufffd\ufffdK\u000f7 4w\ufffd\ufffd\ufffd+`\ufffd\u0726\ufffd\ufffdK\ufffdb\ufffd\ufffd1\ufffdT\ufffd\ufffd\ufffd\ufffd~\ufffd~\u0004\ufffd\ufffd\ufffdr\ufffd\u0013\ufffd]\u0b05 K\ufffd\ufffd\ufffd<#\ufffd\ufffd\ufffdyF:q+@[\ufffd+ \ufffd\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0014p\ufffd\ufffdsf<\ufffd\ufffd\ufffd\ufffd\ufffd.\u03b8u\u000f\ufffdP\ufffd8\u0017\ufffd/\ufffd\ufffdT\u000eJ\u0006\ufffd>\"\ufffd~D\ufffd\ufffdL #\u0011\ufffd\ufffd\ufffd\ufffd\ufffd90\u007f|\ufffd\u0005\ufffd\ufffdM\ufffd\u0013\ufffd\u0016\ufffdL2\ufffd\u0014\u0003s\u0729\ufffd\ufffd\ufffd\ufffd\ufffd\u0006?X3|\ufffd\ufffd\ufffd- 9C+\ufffdzk$\ufffd\ufffdTW\u0785\ufffd\u0002x\ufffd\ufffd%#y\u0007\u046e\ufffd\ufffd\ufffdB\u0006Jw\u0001\ufffd>\ufffd\ufffd/x \u0007M\ufffda\ufffdK/J 1\ufffdT \ufffd\ufffd 5\u007f?+\ufffd\uffd7\u02e4\ufffd\ufffd\ufffd\ufffd{\u0007\ufffd\u0013\u0018\ufffd\ufffd \ufffd\ufffdn\ufffd \ufffd8\ufffd\ufffd\ufffd\u0002\ufffdO\ufffd\ufffdh% \ufffdZ\ufffdt\ufffdf\ufffd{\ufffd\ufffdV\ufffdF\ufffd\ufffd\ufffd6 \ufffdG\ufffd;Z\u0014c \u024c\ufffdw\ufffd: \u0003\ufffd\u039b\u0001\ufffd\ufffd\ufffdSv\ufffd\ufffd\ufffd\ufffd\\\ufffd\ufffd\u001a6\u0006:v)\boy\ufffdI$_\ufffdn\ufffd\ufffd\u057c\ufffd],D\ufffdurn'b0l\b}|\u041aW\ufffd\u0016}\ufffdH \ufffd\u0010y\ufffd\ufffdt\ufffd\ufffd\ufffd9'y\ufffd)\ufffd \ufffd \ufffd\b\\Xt9\ufffdj\ufffd\ufffd8|\u0007ATc\ufffda+u\ufffd\ufffde\ufffd\ufffd\ufffdj\ufffd\ufffd`\ufffdd\ufffd\ufffdhvy\ufffd?}\ufffd\ufffdW:\ufffd\ufffd\u0012\ufffd,\ufffd \ufffd\ufffd 3\ufffd=\ufffdY/2hc\ufffd\ufffd%\ufffd,m\ufffd\u0004\u0241]\ufffd\ufffd\u001a\u001a*\ufffd]\ufffd\u01e6\ufffd(\ufffd_\ufffd\ufffd\u001a\ufffd\ufffd\ufffd8P\u05a3\ufffd\u05b1g\u05c4\u07e5%\\\ufffd\ufffd\ufffdC\u008d\ufffdG\ufffd\u000f|\ufffdIY\ufffd\u0012)I\u0683\ufffd_\ufffd\ufffd9 +g\u0011\u000e\ufffdR\u0006\ufffdj\ufffd;\ufffd\ufffdv\ufffd\u0006\u0007\ufffd\ufffdO\ufffdJ`El\ufffd F\ufffd\ufffd\ufffd$\ufffd\ufffdxi\ufffd\ufffdM\u01e4\u0019\u0525\u0002\ufffd\ufffdq\ufffdl\ufffd B~cY\ufffd7\ufffd\ufffdg\ufffd\ufffd\u0248H\ufffd \u0019\ufffd\ufffd%\u0015\u0019\ufffd#\ufffdc\ufffd\ufffd\ufffd\u0004W \u0002\ufffd\ufffd\ufffd\ufffd\ufffd\\ r\ufffd@G\ufffd.I\ufffd\u007f\ufffd\ufffdu\ufffdB\ufffd\u05ff~\ufffd\ufffd\u0006\ufffd\ufffd p\ufffdEl\ufffdp\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdS\ufffd\u0011\ufffd\ufffd8H\ufffd\ufffdF\ufffd\u0006g N\u0006 Dx>\ufffd\ufffd\u022f\u0002\ufffdQ 3\ufffd U\b |\ufffd\ufffd <\u0017\ufffd\ufffd\u001a\ufffdR\ufffdP\ufffd\ufffd7\ufffd\ufffd{\u0662\ufffd \ufffd\u0011\ufffd\ufffd(l %\ufffd\ufffd\u018cu\ufffdK\ufffd;\ufffd\"\ufffd\ufffde\u0018[h#\ufffd\ufffd\u0006\u0691\ufffd\ufffd\u001b\ufffd\ufffd\ufffd\u001b\ufffd\u0016P2\u0018\ufffd R\ufffdP\ufffd\ufffdE\u0001B\ufffdn\ufffd\u0589\u03a7 \u0011\ufffd\ufffd\ufffd\ufffd\ufffd\u0019\ufffd\ufffd \ufffd\ufffd|\ufffd[\ufffdx\ufffd\ufffd\u0005\ufffdh\ufffd|\ufffd\u0019:U\ufffd\u000f\ufffd~\ufffdOpuO\ufffdtP\ufffd\ufffdW\ufffdmcii\ufffdeV\ufffdU\ufffdx^\ufffd\ufffd\ufffd6|$\u076a\ufffd\ufffd`\ufffd'\u0005\ufffds\u0007\u0010\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\"!\ufffd\ufffd\u0016\bqE\ufffd\ufffdF\ufffde\ufffd\ufffd:\ufffd\ufffd\ufffd;\ufffd\ufffd\u0011T\ufffdd1\ufffd\ufffdU\ufffd \ufffd3}\ufffd\ufffdQV\ufffd\u43ec\ufffd\ufffd\ufffd\ufffdm|\ufffdN\ufffd\u0015` \ufffd\ufffd`S\ufffd\ufffdT \ufffd\ufffd\ufffdb6\ufffd\u05f3\ufffd\ufffdq$\ufffd\ufffd\ufffd)\ufffd&*\ufffdm\ufffd\ufffd\u04dfas\ufffdx\ufffdlt\ufffd3\ufffd\ufffd5j\ufffd\ufffd\ufffd\ufffdueS#\ufffd8\ufffd\u02ac(\ufffd}\ufffd\ufffd}\ufffd\ufffd\ufffdh\ufffda\ufffd\u0013\ufffd\u000e X\ufffd\u0774\ufffds\ufffdZz>\u000f1=\ufffdI\ufffd\ufffd\ufffd>\u0002\ufffd<\ufffdb\ufffdq\ufffd\u0018^X\u0010\ufffd\\\u0018\ufffd\ufffd\u048eE|\ufffd%(\ufffd\ufffd \u0018\ufffd\u001a\ufffd\ufffd||\u0007J\ufffd\ufffd\u0003!o\u0019\ufffd\ufffd\ufffd\u0014\ufffd\ufffd\ufffd@lhjR\u0002\ufffd\ufffd\ufffds\ufffd\ufffdf\ufffdrt\u06d4\u0011O\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdZ\u00025\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd?E\ufffd~6c\u0015>\ufffd\ufffdl\ufffd \ufffdf\u0005\ufffd \u0016c\u0004}\ufffdFT\ufffd\ufffd \ufffd\ufffd\u0012h\ufffd;\ufffd\ufffd\ufffd\u0003\ufffd\u0311\ufffd\ufffd\ufffd?\ufffd\ufffd T\ufffd\ufffd\ufffd%o\b] \ufffdn\ufffdU\ufffdR \ufffd\ufffdct\ufffd}\ufffd (\ufffdB\ufffdU\u0014@\ufffd\u0224\u000e\ufffd|\ufffd~\ufffd2Ve\ufffd\ufffd\ufffd^\ufffd\ufffd&\ufffd\ufffd@}-=%\ufffd\ufffdw\ufffd\ufffd \ufffdnUK7K\ufffd\ufffd\u001aj] \ufffd\ufffd\u0018\u00186\ufffd \ufffdDV\ufffdG\ufffd\ufffd@\ufffd\ufffd\ufffdV\ufffd\u0005\ufffd\ufffd\ufffdK\ufffdQ\ufffd\ufffd:\ufffd\ufffd2c\ufffd^,\u0451\ufffdJ\ufffd9}+h\ufffd\ufffd~\ufffd\ufffd+`'3\ufffd5\ufffd3W_ \u000f\ufffd\ufffd\u0012k\ufffdwm-\ufffdd\ufffd\u001a\ufffd\u007f \ufffd\ufffdU\ufffd\ufffdk\ufffdg\ufffd7\ufffd\ufffdT\ufffd\u001a\ufffd\ufffd\u0011HD\ufffd\ufffdC\u0012]Y3J\ufffdn\ufffd4.m\ufffd\ufffdG{\ufffd\ufffd\u04c1)\u1071\u0018\ufffdY\ufffd\ufffd`\ufffdqsYe\"\ufffd\ufffd\u0003\u02c1\u033a\\\ufffd\ufffd\ufffdZ\ufffd0{\ufffd\ufffdrU\ufffd?\ufffd\ufffdA\ufffd\ufffd\ufffdL+\u0010.\ufffd\u0018\ufffd\ufffd\ufffd\ufffd\u0002Wz\u0005/\u0019P\ufffd\u0112\u02b2\ufffd-\ufffd\ufffdbz\ufffdy\ufffdm\u00130.\u000e7\ufffd\ufffd\ufffd-\ufffd \ufffd\ufffdm\ufffd\ufffd\ufffd\ufffdy\ufffd\ufffd6\ufffd\u000fS\ufffd\ufffd\ufffd\ufffd'\ufffd\u0006\ufffdF+2\u0001q\ufffd\ufffd\u0013~%l\ufffd\u0005\ufffd\u0002\ufffd)!\u001b\ufffdU \ufffd\u0002\ufffd$8b?\u00134\ufffd\u014d\ufffd\u0003\ufffdu\ufffdZ\ufffd\ufffd\ufffd\ufffd6T\ufffd\ufffd\u0578Y\ufffdJ\ufffd\b\ufffd\ufffd\u0578\ufffdp\ufffdl\ufffd \ufffd\ufffd\u0012\u0005 \u0019\ufffd9 ]Ey\ufffdm\ufffdG\"\ufffd\ufffd\ufffd t\u0015\ufffd\ufffd1\ufffdI\u0569\ufffd;qc9\ufffd<\ufffd\ufffd\ufffd\ufffdZ\ufffd{2\ufffd`+`\ufffd$\u0011\ufffd\u0007*\ufffdt\ufffd\u0004\ufffdP\ufffd#\ufffdN\ufffd\u078c\ufffd\u0010e\ufffd\u001b\ufffdHt\u0474\ufffd\ufffd\u0014\ufffd%\ufffd!a \u000e\ufffd!\u0005\ufffd %\u0007\u001b\u0291\ufffd\ufffd\ufffd\ufffd?\ufffd\ufffd\ufffdb\ufffd\u0005\u07019J^\ufffd\u06f2I\ufffd\ufffd@\u00062 \ufffd\ufffd\ufffd\u0011\ufffd9]t4\u0012W\ufffd\ufffd\ufffd\u0007\ufffd]\ufffd\ufffdWX\u0007\ufffdh\ufffd)\u00a1;\u0012\ufffd\ufffdA*H\ufffd\ufffdd\ufffdM\ufffd\u0665\ufffd\ufffdV\ufffd\ufffd6\ufffdK\ufffd\u001a\ufffdm\ufffdg\u0344vda\u0010i\u0011\ufffdN\u009doL\ufffd\ufffd\ufffd\ufffdA\ufffd\ufffdw \u073b\ufffdz\ufffd+\ufffdey\ufffd\ufffd \ufffd\ufffd\\F=\ufffd\u0003Z\ufffd\ufffdL\u000e\ufffd\ufffd?`\ufffd\ufffd\ufffd\u0001?\ufffd\u0006n\\}\ufffdL\ufffd\ufffd\u0007\ufffdk\ufffd\ufffdg\ufffd\u0005Z\ufffd\ufffd\ufffd\u0013%\ufffd\ufffd\ufffdO@%\ufffd\u0012\ufffd @\ufffd\ufffd=~Q\u0012\ufffd\ufffd \ufffd1\ufffd\"\ufffd\u0010\u0006((\u0018\ufffd5a2\u0453s@\ufffd\u0001=\ufffdNR\ufffd\ufffd$!d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd=\ufffd\ufffd\u000e\ufffdu^\ufffd\ufffd \ufffd\ufffd\u0015s\ufffd\u0361j\ufffd \ufffd8\u0011yi\ufffd\ufffdn\ufffd\ufffd\u0002\u0014\ufffdxpp\ufffd\u007f\ufffd\ufffd \ufffd\u4195\ufffd\b\ufffd?\ufffdM\ufffd\ufffdEoV\ufffd\ufffdV\ufffd \ufffd~B\ufffd=D0\ufffdn\u0017nQ\u0013p \ufffd\ufffd\ufffdZ\ufffdO'\ufffd XZ\ufffd\ufffdI^\ufffd\ufffd,h\"\ufffdk\u06ed\ufffd\ufffd\ufffd2\u9b9d\ufffdXPB\u0011\u0001\ufffd\b\ufffd \ufffd\"1\ufffdlw7\ufffdB\ufffd\ufffd\ufffdtQ7\ufffd\ufffdd\ufffdm\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdox\ufffdC$\ufffd\ufffdd\ufffdM\ufffdi\ufffd\ufffd\u0015\ufffd\u0010\ufffdhT/ C(\u0543\ufffd\ufffd=$Y\ufffd \ufffd\ufffd\ufffd?wuVK\ufffdk\ufffd\ufffd.-\ufffd\u0002\ufffdO\ufffd\ufffdr \ufffd\u0010BY\ufffd\u0011 l\ufffdt\ufffd\ufffdv|4n\ufffd\u000f\ufffd \ufffdd\u0006;\u0006.Z\ufffd\ufffdU}\ufffd\ufffd,4\ufffd\u0002/z\ufffd \ufffd1\u0012\ufffdI\ufffd\ufffd\ufffdP\u0006\ufffd\u0005\u000e7\ufffd\ufffd$ Ik\ufffd\u0017\ufffd\ufffd\ucb7b\ufffd\ufffd\u1ccf9Xei:\ufffd\ufffd\u0019\ufffd1(Nn\u0016xAH\ufffd\"\ufffdEM\ufffd` \ufffd I\ufffd\ufffd\ufffdyN@\u02beO\ufffd\ufffd\u0002\ufffd\ufffdEX\ufffdzz\ufffd\ufffd\ufffdA \ufffd#\ufffd4 rc\ufffd\u01c5\u0019\ufffd\ufffdc\u0012ZtP\ufffd\ufffd vdi\ufffd^8\ufffd\ufffdp<\ufffdfP\ufffd =pw\ufffd\ufffddR\ufffd\u00179@\ufffdZX\ufffd _\u0014\u007f\ufffd\ufffd \uf719!4O\b\ufffd\u01a9$\ufffd\ufffd\ufffd1\ufffd\uef32\ufffd\u06514@w\ufffd\ufffde\ufffd\ufffd}\ufffdn\ufffd\u0015 !#\ufffdI\ufffdOE\ufffd\ufffd\ufffd\ufffdH?- #\ufffda\ufffds6\u0015I\ufffd\ufffd|a\ufffd\ufffdt\ufffd\ufffd\ufffd\u0616x\ufffd _\ufffd\ufffd6\ufffd\ufffd\ufffdO\ufffd$o\ufffd\u007f\ufffd\u0014\u0003\ufffd%7\ufffd+p\ufffd \ufffd\ufffdl\ufffd};\ufffdF\ufffd\ufffd\ufffd %\ufffd\ufffd\u001a\ufffd\u0004\ufffd\ufffd\ufffd\ufffd\u0005)V% \ufffdV+P\ufffd\u000f>^\ufffd_\ufffd\ufffd<\ufffd\u001a\u0471\ufffd\u01d9\ufffd\ufffd\u0270u\u0014\ufffdm4\ufffd\ufffdO\u0001\ufffd\ufffdL!BZ\ufffd\ufffd \ufffd*\ufffd4\ufffdr\ufffd\ufffdE\ufffd\u4cfb\ufffdzuoC\ufffdv\ufffd0\ufffd\ufffdDIH\ufffd\ufffd\ufffdW\ufffd\ufffd\ufffd\ufffd\ufffd\u00118\ufffdE:z\ufffd\ufffd\ufffdP\ufffdW\ufffdk\b\ufffd\ufffdw\ufffd`\u07acADX\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffdC@\ufffd)\ufffdYH+\u0197VJ\ufffd&$\u000e'\ufffd\ufffd,\u0017\ufffd=\ufffd\u0003q ` [V\ufffd\u0014\ufffdx%\u05ba\ufffd\u059d\u01bc\ufffd\ufffd\u0017\ufffd3\ufffd8\ufffd\ufffd\ufffd\ufffd\ufffd\b\u0011;\ufffd0\\\ufffd\ufffd\ufffdP\ufffd \ufffd\ufffdLE \ufffd!\ufffd \ufffdMB\u0011f\ufffd@\u0005\u000f9\ufffd\ufffd\ufffd\ufffd`\ufffd\u06ff\ufffd(\ufffd\u0014Z\ufffdF#}\ufffd\ufffd6\ufffdX\ufffd\ufffd.\ufffdC\ufffd\ufffd\ufffd0\ufffdE\ufffd'7\ufffd8\u000f\ufffd`\ufffd\ufffd\ufffdf\ufffdF\ufffd\ufffd\ufffd\ufffd\u0001?'\ufffd;?4\ufffdu\u000f=D\u0019R\ufffd \ufffd \ufffd\u0001?r\ufffd\ufffd6\ufffd\ufffd\u0016 GjW \ufffd06\u007f\ufffdK w\ufffdy\ufffd \ufffd\u0011\ufffd\u011d\ufffd\ufffd\ufffd\u0017\ufffd\ufffd\u0007\ufffd\ufffd\"\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdRr \ufffd\u0014\u0016&Az\ufffd\ufffdEH{\ufffd\u0005\u0019\ufffd\ufffdU\ufffdC;f\ufffd\u0005\ufffd\ufffd\u0751\ufffd\ufffd \ufffd%\ufffd\ufffd\ufffd\u000f\ufffd\ufffd\ufffd;\ufffd\ufffd*\ufffdPXY\u0006\ufffd\u0012\ufffd\ufffd\ufffd+\u029f\ufffdtY\ufffd\ufffd\ufffd\ufffd\ufffd=\u0001iJ{\ufffd\ufffdPt\ufffd8\ufffd\ufffd\ufffd\ufffd\ufffd h\u0384\ufffd\ufffd\u00bf.\u0012\ufffd\ufffd1\ufffd\u02d3.\ufffd\ufffd\ufffd.\u0012\u0012-\u0002\ufffd\u0303PP\ufffd\u0017\ufffd/NJ\ufffd>\ufffdr2f\ufffdu\ufffd\u0699\ufffd\ufffd\ufffd\ufffdBZ _\ufffds<\ufffd\ufffd\ufffd\ufffdk\ufffdo\ufffd\u000e\ufffd\ufffdW\ufffd\ufffd\ufffd+w8p2\u0018\ufffd\u0007u\u05a29 X\u0013\u0015\u000f)\ufffd\ufffd\u001b\u02b4\ufffd\ufffdD \u001b\ufffd\ufffd\ufffd\ufffd\u02ce \ufffd \u02c4\ufffd=\ufffdP\ufffd[\ufffd\ufffd\u001b\ufffd\u0342\ufffdd\ufffdr\u02f3!\ufffd\u0572\ufffd\u000e\ufffd\ufffd'\ufffdpH\u0006\ufffd\ufffd\ufffd)\ufffd\ufffd\ufffd`G\ufffd\ufffd\ufffd4\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd+J\ufffd\ufffdX\ufffd\u0007\ufffd\u0775 \ufffd \u009d\ufffdk\u0017\ufffd\ufffd\ufffd\u007f\ufffd\ufffd\ufffd .\ufffd'\ufffd\ufffd\ufffd\ufffd\ufffdCOit\ufffd\ufffd\ufffdVp \ufffdFf\u04d3LWp0`\ufffd\ufffd1\ufffd\u001b\ufffd\u0012\ufffd\ufffd Y)\u0016\ufffd\ufffd\u0019 \ufffd\ufffd\u0018'\ufffd\u0001R|\ufffd\u0007\u0002^~l:\ufffd\u00c3\ufffd\u0019\ufffdt\ufffd\ufffd\ufffd|E>\ufffd\u0002|\ufffd\u0007_k\ufffd\ufffd\\F\ufffd\u00062\ufffd\ufffd\u0016\ufffd\ufffd=G\ufffd \ufffdq\u0745\ufffd\ufffdy\ufffd\ufffd \ufffd*AxD\u0006\ufffd\u000e\u0015\u021c\ufffd \ufffd\ufffd~\ufffd\ufffd(\ufffd\ufffd8\u06de\u0013\u000f\ufffd\ufffd\u0017#p\ufffds\ufffd\ufffdWZ\u0007|\ufffd![\ufffd3I1\ufffd\ufffd\ufffd \ufffd\ufffd\u0351I \ufffdc\ufffdf\u0019 \ufffd \u0013\ufffdj\u036b\ufffd\u0185{\u0007q)[k\ufffd\ufffd\u033fq\ufffd\ufffdS|\ufffd\u047aE:\ufffd\ufffdX\u891b\u00e0\ufffd1]u \ufffdK\u0011\u04b5$\u0017;~o/\ufffd\ufffdy\u0012\ufffd\ufffd\ufffd#x\u001bA'\ufffd\ufffd\ufffd\u0005\ufffd\ufffd\ufffd\ufffd^\ufffd\u0010$\u007f\ufffdk\bk\ufffd}O$\ufffd\ufffd\ufffdwu\ufffd\ufffd\u0019\ufffd 8S\u0014\ufffdt:\ufffd\ufffdx\u000e\u007f\u0001<\ufffdO\u001b\u0233\u0006`\ufffd\ufffd\ufffd\ufffdc@\u0004\ufffdh!p\u0001\ufffd\ufffd\ufffd{\ufffd!h\u000e\u0017\ufffdF\ufffd\ufffd\u0018\ufffdY \u0007cr\ufffdB\u0001|\ufffd\ufffd\u03ed\u000f\u0288\u0010\ufffd\ufffd;\u0014gMu\ufffd\ufffd \ufffdn\u04c0s\ufffd\ufffd\ufffd\ufffd~\ufffd\ufffd\ufffdA\ufffd8@>\ufffd\u0002\u0005<\ufffdT\u0013\ufffd\ufffdw\ufffd\u0003 \ufffdS\ufffd\u0001\u0013}$\u0019\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd4+G\u000e\ufffdA\ufffd \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdnI.3 E1\ufffd \u007f\ufffd\u0381*\".\u0005p\ufffd\ufffd\u0005h\ufffdC\u000f7\ufffdO s\ufffdJJLo\ufffdo\ufffd\u0005k\ufffd\u037c\u0018F\ufffd\ufffd\ufffd\u001a\u0014fU\u0011J\ufffd\ufffd\ufffd\u0018\ufffdB`\u0016\u000f\ufffd\ufffdb_,\u0017\ufffd\ufffd \u0002_\ufffd\ufffd\ufffd\ufffd6I>C\ufffdm\ufffd\ufac1\ufffd;\ufffd\ufffd\u0014\ufffd+\u001a\ufffdwBA+\ufffdL\ufffdX?\ufffd3\ufffd3m\ufffd\ufffd%\ufffd\ufffd\u0017.\ufffd\u0019'\ub4a5\ufffd\u0001\ufffdp\ufffd\ufffd\ufffdi:v\ufffd\ufffdS\ufffd\ufffd\ufffd\u0505\ufffd\ufffd5\ufffd\ufffd\ufffd\ufffd\u0259\ufffd\u0757\ufffdt\ufffd\u0014iX\ufffd\ufffdV\ufffd#\\Py\ufffd7\ufffd\u02a1c\u0010\u000er\ufffdc\ufffd(j\ufffd\ufffdK\ufffd\ufffd\ufffd/\ufffde\ufffdH\ufffd\ufffd\ufffd\ufffd\ufffd\u0013?\ufffd\ufffd1\ufffd\ufffd\u010b\ua76c\ufffd\ufffd\ufffdEW\ufffd\ufffd\ufffd P\ufffd\ufffd\\\ufffd\ufffd\ufffdr\ufffd\ufffd\ufffdh_5\u0010\ufffd9\ufffd\ufffd\u001a\u076f\ufffd\u0004\be\ufffd\ufffd\u0007\ufffd\ufffd\ufffd9\u0007\u0015\ufffd\ufffd\u0013\u0463\ufffd\ufffd9\ufffd\ufffd\ufffd\ufffd{Y\ufffd\ufffd}\ufffd\u000f\ufffd\ufffdS\ufffd\ufffd\u060b3:\ufffdr\u5b40\ufffd\u0666t\ufffd\b\ufffd\ufffd7 1 S\ufffd\u0011\u0408\ufffd\u01c1FL\ufffd\ufffd_\ufffd>O\ufffd\u000fs\u0011\ufffdf|,\ufffd\ufffd\u0003\ufffd\ufffd <8\u0016\ufffd \u0011L_\ufffdnh\ufffd\ufffd\u06b9\u0006\ufffd\u0014\ufffd=\ufffd\ufffddO\u0002P \ufffd\ufffdq\ufffd\ufffd\ufffdB\ufffd+\u0014\ufffd\ufffdi\ufffd)S\ufffd\u065e!<\ufffd9\ufffdS\ufffd\ufffd\ufffd3'\ufffd\ufffd#\ufffd?\ufffdyQ~\ufffd\ufffd-\u039f2\ufffd\ufffd\ufffd\u0011B`\ufffdyxP\ufffdrD\ufffd\u000f\ufffd\ufffd X\ufffdb\ufffd\ufffd\ufffd\u06d3u\ufffd\ufffdLG\ufffdw\ufffd\ufffd \ufffdS\b\ufffd\b\ufffd~>\ufffd K`\u000f}vg\ufffd\ufffd\ufffd\ufffds\ufffd\ufffd\\\ufffd\ufffd\ufffd \u000f\ufffdq\ufffd\ufffd*\ufffd\u000f\ufffd\ufffdzP\ufffdo\ufffd\ufffd\ufffd(\ufffd\ufffd{A\ufffd\ufffd1*\ufffd\u06cbQ|\ufffd 2\ufffd\u0732\\\ufffdx\ufffdh\ufffd\ufffd\ufffd\ufffdt>\ufffdH+\u0015\ufffd8!\ufffd3\ufffd\ufffdR\ufffd~\ufffd\ufffd@ZT*\u007f\ufffd\ufffd\ufffd5\ufffd\ufffd7\ufffd\ufffd\ufffd\ufffd\ufffdEF\u0010\ufffd\ufffd2\ufffd\ufffd\ufffd\ufffd5.+s\ufffdx'\ufffd\ufffd\u0641>\ufffdr\ufffd\ufffd\ufffdY\ufffd@tP=\ufffd\ufffd\ufffd\ufffdn\ufffd\ufffd)\ufffd\ufffd \ufffd\u007fn/8\ufffd\ufffd\ufffdW\u00ef\ufffdW\ufffd\u007f\ufffd*/z)\ufffd\ufffd\u05b5es{Q@\ufffd9\u00057P\ufffd\ufffd\ufffd\ufffdIpN\ufffd-!\u0012\ufffd\ufffd \ufffd\ufffd\u0016\ufffd\u0620Y}G\u0010\u0007\ufffd \ufffd\ufffd=6\u00011C\ufffd:\ufffd 0\ufffd/U\ufffd\u0018\ufffd\ufffd@u2\ufffd\ufffdn\ufffd/=\ufffd,f{\ufffd\u02a2\ufffd\u001a/\ufffdH\u001a\ufffd#:\u0014e\ufffd\ufffdq \ufffd\ufffd_\ufffd > stream x\ufffd\ufffd\u0005x\u0014W\ufffd\ufffdgfwgv\ufffd\ufffdD\b$\ufffd\ufffd\ufffd\ufffd\u0017Z(P\ufffd\u0520J\ufffdR -\u0014\ufffdQ\ufffd\ufffd\ufffdKqwHB\ufffd\u0013H\ufffd\ufffd\u0017w(.\ufffd\ufffd\ufffd\u007f\ufffd\ufffdn\ufffdI\ufffd\ufffd\ufffd \ufffd\ufffd?\ufffd\ufffd\ufffd\ufffd\u07b9\ufffd{\ufffd=wv\ufffd\u1e17\ufffd\ufffd^\ufffd `\ufffdjs5_/\ufffdN\ufffd4\ufffdUj\ufffd\ufffd0\ufffd+^\ufffd\ufffd\ufffd\ufffd(+S\ufffds\ufffd(\ufffdN\u0014\ufffd\ufffd\ufffd\ufffd\ufffd[\ufffd}3\ufffds\ufffd.\ufffd\ufffdm\ufffdJr\ufffd\ufffdr\ufffd\ufffd\ufffd\ufffd \ufffdo \ufffd\ufffd 3\ufffd?Vr_ \ufffd\\\ufffd\u0017uor3\ufffd\ufffd\ufffd\ufffd \ufffd\ufffdl\ufffd\u027d\ufffd\ufffdR\ufffd\ufffd\ufffd\ufffd}?\ufffdp@_\u000e\u007f\u1c96l\ufffd\ufffd\ufffdM}C\ufffd\u001a\ufffd\ufffd\ufffd7\ufffdoF\u0017\ufffdR\u0005\u0007\ufffd\ufffd \ufffd\ufffd+E\ufffd'\ufffd9\ufffdq \ufffd\ufffdv\uccc1\ufffdl(\ufffd\u000e\u0015\ufffda\ufffd}1\ufffd\ubfca]\ufffd*\ufffd/\ufffd\ufffd\ufffd\ufffdq\u001a\ufffd\ufffd;V\ufffd,\ufffd\u0017\ufffdy\ufffd\ufffd\ufffd\ufffd\ufffds0\ufffd\ufffd\ufffd\ufffd?\ufffd\u0221\ufffd?p&\ufffd\"\ufffd\u0015\ufffdn\ufffd3Y@\ufffdJ]d\ufffdyn&\ufffd\\\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd*6x\ufffd\ufffd\ufffdy\ufffd\ufffd>\udb8f\udc40\ufffd\ufffd\ufffd\u0013T\u03fb3\u0005e\ufffd\ufffd\ufffdV\ufffdJT|\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd \u0007\ufffd\ufffdB\u001a\ufffd\ufffd\u0016&\ufffd+\ufffd\ufffd\ufffd\ufffd}YN\u0016\ufffd\u001b\ufffd\ufffdE=\ufffd@\u0013\ufffd\ufffdZ,\ufffd\ufffd>\ufffd\ufffd?m\ufffdq\ufffd\ufffd=\ufffdH\ufffd\ufffdk\ufffd-\ufffd\u007f57`\ufffd\ufffd\ufffd\u001b\ufffdm\ufffdz\u0014W\ufffd\ufffd\u00bdFt\ufffdz\u0013\ufffd\ufffd\ufffd\\@(B\ufffdp\ufffd\ufffd\u03c3:\ufffda\ufffd\u0017\u000e\u0007\ufffd\ufffdMW\ufffdf\ufffdj?\ufffdHA\ufffd5\ufffdd\ufffd\ufffdo\u0679`\ufffd\ufffd\ufffd\u0017\ufffdB}\ufffd\ufffdX\ufffd\ufffd~\u0007K\u0003^\"/\u0016P\ufffd6\ufffd>\u000fv\ufffd\ufffdZ\ufb42\ufffd\ufffd3\u001a\ufffd\u0667\u07005\\\ufffd\ufffd\ufffd[\ufffd\ufffd\u000f\ufffd\u001a\ufffdOG\ufffd,\ufffd\ufffd \ufffd\ufffdm\ufffd9\ufffd\u0016@'\ufffd\u0016\ufffdx\ufffdd\ufffd}\ufffd,\ufffd\ufffd*\u0017 \ufffd\ufffd?\ufffdl\ufffd\ufffd?\u001b@G\"K\ufffd\ufffd\u05a8=7p-\ufffdat\ufffd\ufffdX\ufffd\ufffd\ufffd#\ufffdZ\ufffdM\ufffd\u0002\ufffdj\u0004W\ufffd\ufffdce\ufffd\ufffd\ufffdT5Z\ufffd\ufffd\ufffd\ufffds\ufffdR\ufffd\ufffd\u9dd2\ufffde>\ufffd\ufffdae\ufffd*\ufffd\u0011\u04ef\ufffd\ufffdFS\ufffd\ufffduV\ufffdF\ufffd*\ufffd\u7475\ufffd\ufffd\ufffd\u0018\ufffd?\ufffdZ\u001by\u0286\ufffd\ufffd\ufffd\\\ufffd\ufffdT'?\ufffd\ufffd\ufffd\u04ba\ufffdk\ufffdmm\ufffd\u0017G\u007f\ufffd\u0015\ufffdm W6\ufffd\ufffdS\ufffd\ufffd'(A\ufffde \ufffd\ufffd hej\u0475 ZO\ufffds=\ufffdc\u0006W\ufffd\u0005'\ufffdV\ufffd\ufffdT\ufffd\ufffd\ufffdu\ufffd\u02cai].t:\ufffd\ufffd\ufffd \ufffd\ufffdW\ufffd\ufffd\ufffdO\ufffdV'd\u04ea\ufffd\u0019\ufffd\ufffd\ufffd\ufffd\ufffd\u0650\ufffd\ufffd\ufffdz\ufffd\ufffd\u0004\ufffdq?Ng|\ufffd\u0001+\\C\ufffdb\ufffd\u0007o\ufffdj\ufffd\u0006\ufffd\ufffdJ\ufffdC \ufffd\ufffd_wn\ufffd\ufffd`\u0011l\ufffd\u0005\ufffds6 \ufffd\u0010\u0321?\ufffdED\ufffdr\ufffd\ufffd\ufffd\ufffdA\ufffd\ufffd\ufffd3\uede5\ufffd\ufffdhM\ufffd\ufffdC64l\ufffd\u007f\ufffd\ufffdK *^\ufffd\ufffdb\ufffd0+\ufffd\ufffd\ufffdpjM\ufffd \ufffd\ufffd\u001a\ufffd\ufffdF\ufffd<\u007f\ufffdI\ufffdi 7d\u00137d#\ufffd6\ufffd\ufffd\u03fd\u0649\"\ufffd\u03de\ufffd\u00118\ufffd\ufffd\ufffd\ufffd\ufffd\u000f\ufffdD\ufffdtdGi\u0007\ufffd\ufffd\b\ufffdH\ufffd\u0013\u0006\ufffd\ufffdR9\ufffdu\u0004\u04f8\ufffdW4\ufffd\ufffd\ufffd(\ufffdU)7:(\ufffdP \ufffdr\ufffdl\ufffd\ufffd \ufffdn8\u0016\ufffde6\u0016\ufffd}6\ufffd\ufffd<8\ufffd\ufffd\u0013\ufffd\ufffd\ufffd\u000f\ufffdP\ufffdL aR\ufffd\ufffd\ufffd(\ufffdJV\ufffd{V9\ufffdWx\"\ufffd\ufffdJ\ufffd\ufffd^t\ufffd\u0002\ufffd\ufffd\ufffd\ufffd\u001b9\ufffd2\ufffd\b\ufffd`\ufffd|\ufffd\u0015\\\ufffd7\ufffd\ufffd(\ufffd5\ufffd\ufffd'\u0016k\u0005\ufffd0 \ufffd\ufffdI\ufffds \u0004\u0016\ufffd\ufffd\ufffd\ufffd\u02f9\ufffd\ufffdPiM\ufffd\u0005l\ufffdE\ufffdn8c?\ufffd\ufffd<\u0002j5W\ufffdE\ufffd\ufffd\ufffd(Mk(\ufffd_ \ufffd\u0437\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd(\ufffd\ufffd1\ufffd*\u0018\ufffda\u0001\ufffd\ufffd\ufffd\u000f\ufffd\ufffd\ufffd?",
+      "subject": "Fallback Extraction",
+      "value": "\ufffd\ufffd*\ufffd~s\ufffdn \ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0005P\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u018am\ufffd\ufffd\ufffd4\u0010o\ufffd5\ufffd,\ufffd\ufffd\u0016.n\ufffd>KKD\ufffdV\ufffd5",
+      "claim_type": "fact",
+      "source_id": "https://www.ijrdet.com/files/Volume15Issue4/IJRDET_0426_87.pdf"
+    },
+    {
+      "id": "8279c2d9-a167-401c-8877-de7a2df0c717",
+      "claim": "\ufffdC\ufffdK\ufffd\u001a\ufffd\ufffd\ufffd\ufffd]\b\ufffd\ufffdU\ufffd\u03fd\ufffd>\u05f6+\ufffd\ufffdp\ufffd\ufffd\ufffd\u008d\ufffdM\u0002\u001a\ufffd\u0011<\ufffdmR\ufffd\ufffd\ufffdak\ufffd0Ed\ufffd\ufffd,gopY\u0001a\ufffd\u007f7\ufffdb u\ufffd\ufffdl\u0006'\u03ab,\ufffd\ufffdX\ufffd~]\ufffd%\ufffd\ufffd\u4102P\ufffd\ufffd\u000e\ufffd_L- \ufffd\ufffd \ufffdr\ufffd\u02e7 \ufffdp\u001a^\u007fJ\ufffd\ufffd\ufffd\ufffd\ufffd\u0010\ufffd\u0003Vq#6s#\u0002\ufffd\ufffd\ufffd\ufffdl\ufffd\ufffd\u0015\u0005Xw(H\ufffd\b\ufffd259\ufffd\ufffd\u0006\u0016h\ufffd+\ufffd\ufffd C\ufffd\u0004\u0016e\u0002\ufffd\u001b\ufffd\ufffd\u0010\u00029\u0013 \ufffd\u0006\ufffd\ufffd\u0004%\ufffd\b\u0007\ufffdx\ufffd\"\ufffdH\ufffd\ufffd\ufffd\ufffdc\ufffd\ufffd~\ufffd^\ufffd\ufffd\ufffd\u0003l`\ufffd\ufffd`n rqQ\ufffd\ufffd\ufffd:\u000f\ufffdz\u03f5\u0016u\u0003\ufffd$\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffd\u00dc \ufffd C\u0006\ufffd5\ufffdz \" p \ufffdZ~I \u0001\ufffd\ufffd\ufffd4\ufffd\ufffd \ufffd\ufffd\u044a\ufffd\ufffdPR\ufffd\ufffd\u02cf \ufffdG\u0005s\ufffd\ufffd\ufffd\ufffdA\ufffd\ufffd\ufffd\u001a#\ufffd q6O\u001a\u0001 H3\u0016\ufffdO\u01df\ufffd7>\ufffd\ufffd\ufffd\ufffdKY\ufffd\ufffd\u0006o# \ufffda\ufffdV \ufffd\ufffd\ufffd1\ufffd s\ufffda\u01ff\ufffd bG\ufffd#\ufffd(\ufffd\ufffd/\ufffd?\ufffd\ufffd\ufffd\ufffdx {\ufffd\ufffd.\ufffd\ufffd&48\u0015\ufffd\ufffd\\*\ufffd\u072a;k\ufffd\ufffd\ufffd\" \ufffdJV\u00c0\ufffd\ufffd\ufffd*.;>\u0014\ufffdm\ufffd+@\u000ed\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd \u01da\ufffdg.?\ufffd\ufffd-\u0006\ufffd\ufffd\\\ufffd^<|\ufffd\ufffdiu\u0717\ufffd\ufffd1\ufffd\ufffd\ufffd\u0010\ufffdF\ufffdP\b\ufffd\u001a\u0015\ufffd4\ufffdm}$\u0018\u0012\ufffd-\u0013\ufffd\u001b\u02ff\ufffdy.[]g\u000f\ufffd\ufffd\ufffdy\ufffd\ufffd\ufffd\ufffdp(\ufffd \ufffd)\ufffdR\\\ufffd\ufffd \ufffd\ufffd\ufffd0T\u0011\ufffd\ufffd\ufffdk\ufffd\ufffd\u0749\ufffd\ufffd\"u\ufffd\ufffd_}\u0007{\u0007\u15c5\b \u0015\u0016\ufffdA\ufffd\u0015/Pc=?\ufffdX\ufffdX\ufffd\ufffd3.v\ufffdd\ufffd\ufffdQ\ufffd\u062bn4\u001a\ufffd\ufffd\ufffd0\ufffdgi\ufffd<\ufffd\ufffd\ufffd'\u00115\ufffdt\u0005x\ufffdZ\u0010\ufffd\u000fz \u0018\u007f$\u0019\u0014W\b\ufffd\ufffdsh`\u01c4 c\u00b8Q!\ufffdo\ufffd\ufffdM\ufffd\u001aM8Q\u02f5\ufffd\ufffd \u001bn\ufffd8\ufffd\b\u0588\ufffd|d\ufffd\ufffd\ufffdc\ufffdT\ufffd \u0013\u018f\ufffd\u000fU<$\ufffd\u000e\u0011\ufffd\ufffd\u00140\ufffd\ufffdf\ufffd\u001a *\ufffd\ufffd\u007f\ufffd>\ufffdT#\ufffdT#\u0003!\ufffd\ufffd \ufffd\u07be\ufffd\u001b\ufffd\u0001\u0005\ufffd\ufffd\ufffd\ufffd0\ufffd \u00120b k\u007f#\ufffd\u035b\u007f\ufffd\ufffd\ufffd{\u000e \ufffd\ufffdM\ufffd!\ufffd6Z5\u0018\ufffd\ufffdca\ufffd\ufffd\ufffd]\ufffdm\u07aeu\ufffd\ufffd\ufffd?Q\ufffdD\ufffd[\ufffd%\ufffd\ufffdp\u0014\ufffd\ufffd~[\ufffd \ufffdlMn\ufffdj\ufffd\ufffd\ufffd\ufffd\ufffdJ\ufffd\ufffd\ufffd\uda21\udc18\u00ed\ufffd\ufffd>\ufffd\ufffd\ufffd\u007f\ufffd;?&D\u0018\u0017nS\u0004\ufffd\ufffd?\ufffds\ufffd\ufffd\ufffd\ufffd#\ufffd PT\u0016E\ufffd\ufffdG\ufffd\ufffdT\ufffdH\ufffd\ufffd\ufffdP\u0014A\u001a\u0017\ufffd\u001a\u0017\u000e@\ufffdq\u0011\ufffd\ufffd\ufffd0a\ufffd\ufffd\ufffd\ufffd0\ufffdt\ufffdl\u0158gi\ufffd\ufffdd\ufffd\ufffd\u0010\ufffd\ufffd`\u0015\ufffdbG\u06e6X\ufffd\ufffd\ufffd\u007fS\ufffd\bT\ufffd\b\ufffd\ufffd\ufffd\u0016\u0010e\ufffd!\ufffd\ufffd\\\ufffd\u0016_\b\ufffd.R0e \ufffd\u0014.\ufffd#\ufffd\ufffdLF\u028fhl\ufffdx+\ufffd v\u046e\ufffdI\u0007Jt\u0003V\ufffdG\ufffd3m\ufffd\u0005\ufffd\ufffd\ufffdh\u0011\u0001\ufffd\ufffd]\ufffd\u0007\u007f;\ufffd+]\ufffdn\ufffd\ufffde\u001a\ufffd\u007f\ufffd\ufffd0l\u0013\ufffd\ufffdo\ufffd\ufffd\ufffd\ufffd)\u0468 \ufffd\ufffdb~l\ufffd0!Z\ufffd\u0010%L\ufffd\u0016&\u0150\u0418\ufffdF,\ufffd\ufffdI\ufffd\ufffd\ufffdX5k\ufffdA5\ufffd\u064f\u0013\u0015E+R)\ufffd vE\ufffd\ufffdG*R\ufffd\ufffd,\ufffd\ufffdF1l\ufffdb%U=\ufffd\ufffd\u01c6\ufffd\u01c4R\ufffdW\ufffd\ufffdG\ufffd\ufffd\"0R\ufffd A\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\"_\ufffd\ufffd\ufffd\ufffd\\\ufffd\ufffd@\u0006 \ufffdL\u001a `\ufffd?\ufffda\ufffdL~\ufffdb\u0019\u000f^=\ufffdZ<\u06341\ufffd\u0006g\ufffdi\ufffd\ufffd^\ufffd%\ufffd}\u0611\u7fdf@\ufffd \ufffd \u0019\ufffd\u01c5 m>\ufffd\ufffdXO=|\ufffd\ufffd}T\ufffd\ufffd\u0518\ufffd\ufffdf\ufffd\ufffd\ufffd(L\ufffd\ufffd \ufffd^\ufffd\b\ufffd\ufffd8\u0001\ufffd\u0012\ufffdH55^ ?e \ufffd\ufffdh\ufffd\ufffd-\ufffdTj\ufffd\ufffdn\ufffd\ufffd4\ufffd8\ufffd\ufffd8\ufffd\ufffd8\ufffd\u0014\ufffdI\ufffd$\u0005\ufffdd\ufffdl\u0012#5)Z\ufffd\ufffd<\ufffdR\ufffd \ufffdUF\ufffd\ufffdB\ufffd\ufffdk6U \ufffd4R\ufffd\ufffd\ufffdT\ufffd\ufffd\ufffd\ufffd\u0014s\ufffdP\ufffd\ufffd\u0013\ufffd\ufffdft0\u0004X\ufffdQA\ufffdZ\ufffd#\u00035`\u0004?b\ufffd\ufffd1\"?",
+      "subject": "Fallback Extraction",
+      "value": "\ufffdC\ufffdK\ufffd\u001a\ufffd\ufffd\ufffd\ufffd]\b\ufffd\ufffdU\ufffd\u03fd\ufffd>\u05f6+\ufffd\ufffdp\ufffd\ufffd\ufffd\u008d\ufffdM\u0002\u001a\ufffd\u0011<\ufffdmR\ufffd\ufffd\ufffdak\ufffd0Ed\ufffd\ufffd,",
+      "claim_type": "fact",
+      "source_id": "https://www.ijrdet.com/files/Volume15Issue4/IJRDET_0426_87.pdf"
+    },
+    {
+      "id": "10935bdf-d1b5-430b-8349-560759d40340",
+      "claim": ">@3\ufffd\u0004R\u001aD\ufffdp\u007f$@\ufffd\u0006K\ufffd.JM\ufffd,D]\ufffd\ufffd\ufffd)_7\ufffdM\ufffdOe\ufffd\ufffd \ufffdP \udacd\udc07\ufffd\ufffd\ufffd\ufffd\ufffdP\u0016\u0013\ufffdvT\ufffd_\ufffd\u0019\u0017\ufffd\u0019\u000fE \ufffd\ufffd\ufffd\ufffd\ufffd\u078f\ufffd\ufffd\ufffdP\ufffdo\ufffdU\ufffd2Z\ufffdm\ufffdj\ufffdf\u0015\ufffd\u0005P\ufffdn\ufffdLO\ufffdLO\ufffd\u0017\ufffd`r\ufffdjl\ufffdz\ufffd:\ufffd/\ufffd &\ufffd~\ufffd\ufffd\ufffdu\ufffdj\ufffd*\ufffd\ufffdM\ufffd\u76a9[\ufffdH\ufffd\u0015\ufffd\ufffd\u0006\u0011)\ufffdT\ufffdkl\ufffd\ufffd\ufffd\u0003{\u0019\ufffdWm\ufffdB\ufffd|\ufffdKk\ufffd_{O\u0003v\u0018\ufffd\ufffdu\ufffd\u0007\ufffdTV\ufffd\ufffd\u03ae\"B36T3\ufffd\ufffd1P\ufffdft\ufffd\u0002\u020ai\ufffd:u\ufffd\u066a\ufffd\ufffd\ufffd\ufffd \ufffd\ufffda\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd}\ufffd\u007f]\ufffdF\ufffd\u0664\ufffd\ufffd\ufffd\ufffd\ufffdtU\ufffd\ufffdj\ufffdy_ \u0016:\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u05can*Jr>\ufffd\ufffdWo\" \\\ufffdbX\ufffd#\u0002x\u0510O\ufffd\ufffd6\ufffd\ufffd\ufffd\ufffd \u0011\ufffd \ufffdt\ufffdH \ufffdf\b\ufffd\ufffd\ufffd}\ufffd\ufffd\ufffd\ufffd+\u0004Q\ufffdz\ufffd2\ufffd Z\ufffd\ufffd\u0011Zv\u0016\ufffdt\u0011\ufffdt\u0010^m\ufffd\ufffdm\ufffdW}\ufffd\ufffd\ufffdD\ufffd D\ufffd\ufffdD\ufffd\ufffd]\ufffd/S\ufffd\ufffd\ufffd\u0018\u01e8>\ufffd\ufffdy \ufffdB3#\ufffd8\ufffdL\ufffd\ufffdH`\ufffdJ\ufffd\ufffd\ufffd)^h\ufffd\u057e| { \ufffd%@\ufffdJ\u0571\ufffdfb$_\ufffd\ufffd\ufffdW5\ufffdj\u0006\ufffd\u0010'E\ufffd&F\ufffd\u0013\ufffd\ufffdq\ufffdfB\ufffd8!R \u001b&\ufffd\u0450\ufffd\ufffd\ufffd\u01a8Z|\ufffdWn\u023b\ufffd\u0410\ufffd8tr\ufffd\ufffd@\ufffd\ufffd] \u05dbM\ufffd\ufffd\ufffd+\b\u01c8\ufffd\ufffd\ufffd\u0550'KU\u0015Z}\ufffd\ufffd:V5x\ufffdz\u0014\"q\ufffd\ufffd\ufffd\ufffd'\ufffd\u0004\ufffd\ufffdSw\ufffd-M\ufffd\ufffd&\ufffdHSb\ufffd)q\ufffd\ufffd8\u0011su\ufffd:\ufffd\ufffd\u0003\ufffd\ufffd\ufffd \ufffd\u0019\u0006\ufffd\u0153\ufffd\ufffd\ufffd\u0431\ufffdz\ufffd&\ufffd\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffd1\ufffdD\ufffd\ufffd\u0018M\ufffd\"|\ufffd\ufffdZ,9\ufffd \ufffd[\u0012\u000e\u0660\ufffd6^\ufffdy\ufffd\ufffd\ufffd\u0017\uafa9\u0019\ufffd'M\ufffd\ufffd\ufffd)1\ufffdd\\E\ufffd49Z\ufffd \ufffd\ufffd\u048c\ufffdG\u0012\ufffd8\ufffd\ufffd.\u0733\ufffdV\ufffd\ufffd \ufffd\ufffd\ufffd \ufffd\ufffd`\u0004\ufffd \ufffd\ufffd'\ufffdP\u0004_\ufffd\ufffd49F\ufffd@HS\ufffdH\u04f7J3\u0012\ufffd\u0019\ufffd\"\u0006dR\ufffd\ufffd\ufffd\ufffdB\ufffdO2\ufffd\ufffd\ufffd5\ufffd\ufffd\ufffdW\u057e\ufffdf\\\ufffd\ufffd\ufffdNq\ufffd\u000e\ufffd\ufffdlc\ufffd.\ufffd\u06a6j\ufffd\ufffduK\ufffdp1:\ufffd\ufffd\b\u06d6 U\u001bI\ufffd\u0003\ufffd\ufffd\ufffd2:<=\ufffd4-N\ufffd\u0016\ufffdxq\ufffd:U\ufffd\ufffdx\ufffd\ufffdA\ufffd\u0709u\ufffd\u0014\ufffd}\ufffdF\ufffd1\ufffd_ \u001b\ufffd\u0014\ufffdaBC=\ufffd\u000f)\ufffdiN+\u001b\u011e\u04f4\u04f7\ufffd\u04f7jq]3\ufffdH\ufffd\ufffdI\ufffd1,;!\u034c$ \ufffd\ufffd\ufffd\ufffd\ufffdr\ufffds\ufffdY\ufffd\ufffdF\ufffd\ufffdK\ufffd:\ufffd\ufffdp\u0010\ufffd\ufffd\ufffd\ufffd\ufffd+\ufffd\u06ed\ufffd\ufffdG\ufffd\ufffd 0\"\"\ufffd\ufffdf \ufffd\ufffd\ufffd\u0782\ufffd}+KC\ufffdJ\ufffd\ufffd\ufffdY\ufffd\ufffdLt;A\ufffd\ufffd\u0004I3\ufffdj\u0011\u001a\ufffd\ufffd\ufffd\ufffdK\u0016\ufffd'v\ufffd'*WK\ufffd^O\u0340\ufffdX\ufffd\ufffd \ufffd\ufffd`\ufffd\ufffd~\ufffd|?.\ufffd\ufffd~BS\ufffd\ufffd\ufffd<#Q\ufffd\ufffd(\ufffd\u06a6\ufffd\ufffd];g\ufffdv\ufffd\u000ei\ufffd.\ufffd\ufffd\u04bc=\ufffd8\u007f\ufffd\ufffd`?\u04bb\ufffd\ufffd\u0014\ufffd^ Z\u000e \ufffdx\u0001\ufffdQ\u001a\ufffd'/<@Z\ufffd_\ufffd\ufffd\ufffd\ufffd\u0010\u0002\ufffd\ufffd\ufffd\u000e69\ufffd}f\ufffd\u007f\ufffd\ufffd\ufffd\ufffd\ufffdtsv\ufffdf\ufffd\ufffd\ufffd[\ufffd\u0564P@\ufffdB\ufffdV\ufffdwc\ufffdQ\u0001\u04a4h\ufffd&FY5\ufffd\ufffd\u001ax<\ufffdF\ufffdi\ufffd\ufffd,% [\ufffd\ufffd\ufffdM\ufffd\ufffd]\ufffd\ufffdC;w\ufffd\u0016\ufffds\ufffd LTi\ufffd>i\ufffd\u0001\u0011ZtP\ufffd\ufffd\ufffdv\ufffda\u0352#H\u05eaV_\ufffdYt_\ufffd@\ufffdw\ufffd\u0016{L\ufffd.\ufffd'/>\ufffdtH^t\u0010\u0012\u007f\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u00bd\ufffd\ufffd$\u0742=:\ufffd\ufffd\ufffd$~>\ufffd\ufffd?\ufffd\ufffd\ufffd`\ufffdW7\ufffdT\ufffdc\ufffd\ufffdEj2 \ufffd]\ufffd\u0006<\ufffd \ufffd\ufffd\ufffdB\ufffd[zH\ufffd\ufffd\u0001Z \ufffdM\ufffdTUiXP/*\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd -I\ufffd V\ufffd\u0751\u065e\ufffd=gc\ufffdv \ufffd)\ufffdK\ufffdfp\ufffd'\ufffd\ufffdE \ufffdy\ufffd{\u0003&\ufffdC\ufffd\ufffd\ufffdu\u02ce\ufffd+\ufffd\ufffd+N\ufffd+\ufffd\ufffdW\ufffd\ufffdW\ufffd\ufffd\u05dc\ufffd\u05de\ufffd*\b\u059dg\ufffd m\ufffd n\ufffd(n\ufffdd\ufffd\ufffd\ufffd\ufffd\ufffd\u007f\ufffd#\ufffd\u06b6\ufffd>\u007f\ufffd\u0014\ufffd\ufffd \ufffd\ufffd\ufffd\ufffda\ufffd\u0019\ufffd\ufffd3R\ufffd\ufffdR\ufffd\u0460cXs\u02b8\ufffd$\ufffd\ufffd\u001a\ufffd\ufffd\\\u0010\ufffd\ufffd\ufffd&u\ufffd\u0016R\ufffdq\ufffdP\ufffd\u00bd\ufffd\u0005{\ufffd\ufffd{ \ufffd\ufffd\ufffd\ufffd\ufffdM\ufffd\u0013\ufffd](!\ufffdmbm<\ufffd\u000e@[\u0762`r\ufffdP\ufffd\ufffdnJ\ufffd~\ufffdQ=\ufffd6X\ufffd =\ufffd\ufffd*?\ufffd6\u000eX`\ufffd\ufffd\ufffd@\ufffd\ufffd\ufffd\ufffd\u001b\ufffd\ufffd\ufffd\ufffd4\ufffd\ufffdcz\ufffd\ufffdU'u\ufffdO\u0013\ufffdugAA^\u007f\u0001\ufffdn\ufffd\ufffd\ufffdxI\ufffd\ufffd \ufffd\ufffd\ufffd\ufffd\u0004\u0005\ufffdu]\ufffd|]\ufffd\u0019\ufffd\ufffd6\ufffd\ufffdk\ufffd\ufffd\u0015i\ufffd\u0011\ufffd\u03f3\ufffd\ufffd>\ufffd\ufffd\u0618!;\ufffdS\" \ufffd.\u0019I\u0017\ufffd\u001b/(2\ufffd9\ufffdi\ufffd\ufffd\ufffd_\ufffdFB^\u0012\ufffd\u0018\ufffd\ufffdS\ufffd[~\ufffdX/\ufffd?l\ufffd_v\u0220h\ufffdA\ufffd\ufffdC\ufffd\u07ba\ufffd\u0007\ufffd\ufffdL\ufffd\u0017\u0011A=\u001a\ufffd\u000f\ufffd\ufffd }\ufffd.\ufffd\ufffd\ufffd\ufffdy\ufffd\u038f$\ufffd\u6d0ee'\u0002\ufffd\u10bc\ufffd\u0012)+\ufffd\ufffd\ufffdI\ufffd7DEA7!m\ufffd R\ufffd\ufffd[\u001b\ufffd\ufffd!\ufffd\ufffdS\ufffd\ufffd\u0015\u0005\u02d3\u007f\b \ufffd2 5\ufffd_\ufffdL\ufffd\ufffdL\ufffd\ufffd\ufffd\ufffd.H\ufffd~}\ufffdk\u474a\ufffd\u001b\ufffd\ufffd\ufffd\ufffdeXq\u0738\ufffd\ufffdq\ufffd\u07c88\ufffd\ufffdc\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdB\u0006\u016f\ufffd\ufffda\ufffd\u0011x*\ufffd):J %\ufffd2\ufffd\ufffd;\ufffd_z\u0004\ufffdM\u0560\ufffd\ufffd\ufffd*\ufffd\ufffd\ufffd\\\ufffdq\ufffd\ufffd5\ufffd\ufffd\ufffd\ufffd\ufffd\u05df\u04ed?/o\ufffd\u0005\u0002!\ufffd_\ufffd\ufffd\ufffd\u04f4\u000f\ufffd\u0011\ufffd\ufffdnHA7\ufffd\ufffd[\"\u0014r\u001b^\u001br[\u001b|K \ufffd\ufffd\ufffd\ufffd3\u0005\ufffd\ufffdA\ufffd3w\ufffd\ufffd\ufffd\u0018\ufffdV\ufffd\u01ef\ufffd1zR\ufffd\u07cc\u001bN\ufffd\ufffd\ufffd3]s\b\ufffdj\ufffd\ufffd>\ufffd\ufffd\u0482\ufffd\u0012|+\ufffd\ufffdw\u05cd\ufffdd\\\u007f\ufffd\ufffd\ufffd\ufffdi\ufffdi\ufffd\u001a\u015f2\ufffd\ufffd[\ufffd\ufffdo\ufffdU'\ufffdB\ufffd@\ufffdD\u0005^\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd Zy\u0002)E;d \u05a0\ufffd\u0019\ufffd\ufffdM\ufffd\ufffd \ufffd\ufffda\ufffdy\ufffd\ufffd :D\ufffd\ufffdey\u0013\ufffd\ufffd\u0003\ufffd\ufffdn\ufffd\u0001I\ufffdDA\u0011@\ufffd\ufffd\u0018rG\u001bzG \ufffd\ufffdH\u001brG\ufffdI\u000e\ufffd\ufffd#\ufffd&\u0005\ufffd\u0585\ufffd\u0585\u0756\ufffd.ICW\ufffd\ufffd\ufffd\ufffd{\ufffd\ufffd\ufffd!\ufffd\u0010\ufffd\ufffd\ufffd\u001b\ufffd\ufffd\u0010z\ufffd\u0014r\ufffd\ufffd\ufffdi\ufffdI\"\u0012|\ufffd\u0001h\ufffd\ufffd\u0017\ufffd~\ufffd\ufffd\ufffd6\ufffd\ufffd\ufffd\ufffdL\ufffd6\ufffd\ufffd\ufffdv\u04e6 \ufffdM\ufffdY\ufffd;\ufffdt\ufffd<\ufffd9m\ufffdb\ufffd :mXw\u06b0\ufffd\u0014\ufffdi\ufffd\ufffdkO\"=B\ufffd\u01b3Vz:\ufffd,\ufffd#r\ufffd\ufffd\ufffd\u000e?\u0015\u0014\u0005\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd_\ufffd\ufffd~\ufffd%\ufffd5(\ufffd\ufffd\ufffd\ufffd\u0218\ufffd\ufffd71\u7950\ufffdR\ufffd \u0011 \ufffd+\ufffd\u0793\u0014\ufffd\ufffd'\u0016a\ufffd\ufffdJ\ufffd+\ufffd\ufffd \ufffd)}\ufffd C\ufffd]\u0003\ufffd\u030c\u0013\ufffd\ufffdTae\ufffd\ufffd\ufffd\ufffdP\ufffd\ufffdq\ufffd^\ufffd\ufffd\u06c6\ufffd\ufffd\ufffdo\ufffdh\ufffd\ufffd\ufffd\ufffd\ufffd\\]\ufffd\ufffd\ufffd\ufffd6\u068fz\u0019\ufffd\ufffd;\ufffd\ufffdt \ufffd!\ufffd\ufffd\ufffd\ufffd7\ufffd}\u0434\ufffdL\ufffd\ufffdr\u3693\ufffd\u0001W \ufffd/C&?Jw\u000e~\u0017\ufffd\ufffd6] \ufffd\ufffdq\ufffd9Ez\ufffd \ufffd\u0016\u0014o\ufffd\u0019\ufffd\ufffd\ufffduk\ufffd\ufffd\u059e!\ufffd9\ufffd\ufffdI\ufffd\ufffd \ufffdQ\ufffd\ufffd@n\ufffd\ufffd{\ufffde\ufffd\ufffd\u0015 @\u0004\\\ufffd7\ufffd#\u0007\ufffd\u0406\ufffdb!@Q \ufffd\ufffdS$\ufffd\u07d7\ufffd 0\u007f_\ufffdx F<\ufffdl\ufffd\ufffd\ufffd\ufffd\ufffda\ufffd\ufffdH4\ufffd\ufffdI\ufffd\ufffd\ufffd\u0010q\u0017\ufffd\u0018~\ufffd\u0018~\u01f0\ufffd\ufffd \ufffd>\ufffd\u0001)\ufffd\u0011\ufffd`\ufffd\ufffd\ue662\ufffdC\u0190\u007f\ufffdvj\ufffd \ufffd\ufffd\b\ufffd\ufffdm\ufffd\u007f.\ufffd]=\ufffd\ufffd*\u000e0\u000e_\ufffd\ufffdf\ufffd \ufffdZ\u04f0\ufffda\ufffdR\ufffd\ufffd\u01dd\ufffdn9\ufffd\ufffdr \ufffd\ufffd\u0004\u0011\u001a\ufffdHq\u000eA7L\ufffd\ufffdC2a\u0019 \ufffdj\u0004\u0011\ufffde&\u0439\ufffd\ufffdAO s\ufffd^\ufffd~\ufffd V]T\ufffdL\ufffd\ufffdxQ\ufffd\ufffd\ufffd\u0012T\ufffd\ufffd\u0019\u02bc\ufffd\ufffd\ufffd\ufffdU\ufffd|\ufffd\ufffd\ufffd\u000eq\u0011xS\u000e\ufffd%\u00073\u0016\u0014\u000e\ufffd\u0005\ufffd\u007f\ufffdC\ufffd@D&\ufffdQ)bd 5\"\ufffd\ufffdV\ufffdh\ufffd 2%\ufffd\ufffd]\ufffd\ufffddc\ufffd\u0003R \ufffd\u0014}\ufffd\u0004 \ufffd\ufffd!\ufffd\ufffd\ufffd\ufffd\ufffd;\u0004^\ufffd\ufffd2\ufffd\ufffd\ufffd\ufffd\u038e\ufffd1\ufffd?U\ufffdw\ufffd\ufffd$x\ufffd\ufffd\ufffd&Hz\ufffds\u04f4H\ufffd+\ufffd\ufffdw\ufffd#\ufffd:\ufffd\u07f6\ufffd\ufffd8\ufffd\ufffdv\u000e\ufffd\ufffd\b4\ufffd7 Bn:\u0004\ufffd4\u0005\ufffdC \ufffd\ufffd*\ufffd\ufffdkX\ufffd\ufffd\ufffd\ufffd2@\u0001W \u0001\ufffdrE\ufffd\ufffd\ufffd \ufffd\ufffd\ufffdL\ufffd\u0011&\ufffdq\ufffd \ufffd\"c\ufffd5cK\ufffd\ufffd\u0669\ufffd\ufffd(}\ufffd 9\ufffd L,\u4c3b\ufffdpJMHG\ufffd\ufffd\ufffdd \ufffd \ufffd@\ufffd\u0005\u0004\ufffd)RT\ufffd6:E\ufffd\u0006\ufffd\u0014]L\ufffd\u000e8\ufffd\ufffd\u001b\ufffdS\ufffd \u001ab\ufffd!S\ufffdC&j8\ufffd&;\ufffd \ufffd>A\ufffd\u0006\u001a@\ufffd\ufffd\ufffd\ufffd8E\ufffdu\ufffd\ufffdk\ufffd\ufffd\b\"a\ufffdL\b\u0019\ufffd\ufffd\ufffdh\u0018\ufffd\ufffdBn\u001a\ufffdn\u001a\ufffdo\u0012\ufffd\ufffd\ufffd\ufffd \ufffd\u0006\ufffdc\ufffd\u0007[\u001b\ufffd\ufffd\ufffd/\ufffd l'\ufffd\ufffd\u0019 \ufffd\u0011\u001be\ufffd\ufffda\ufffd\ufffd\ufffd\ufffd\ufffdK\ufffd\u000f( E%KD\ufffd):M\ufffd$\ufffd\u04a5\u0018Eir\ufffd]\ufffd\ufffd\ufffd4F!U \ufffdf\ufffdKeJs\ufffdK\ufffd \ufffdS \ufffd\ufffdS\ufffd\ufffd\ufffd83\ufffd0\ufffdnMq\ufffd{\ufffd._\ufffd\ufffd\u0019 F\ufffd-\ufffd5%\ufffd\ufffd\ufffdw\ufffd\ufffdyA\ufffd\ufffdL \ufffd\ufffdu\ufffd\ufffd=.\ufffd-.\ufffdX\ufffdC\bh\\c \ufffd\ufffd>t\ufffd\ufffdy\ufffd\u0012 \ufffdw\ufffd\"9E\u0743 \ufffd\ufffd\ufffdc\ufffd \ufffd!\ufffd6d \ufffdmB#\ufffd1\ufffd\ufffd\u0190[\ufffd\ufffd[\ufffd\u0010\ufffd\ufffd!7\ufffdY\ufffd\ufffd\ufffd5nICV>\ufffd\ufffdmP\ufffd\ufffd\u0015\u0015\ufffd.\ufffd\ufffd|(cu\ufffdJ\ufffd\u0408\u0006\b\ufffd\"\u0006J\ufffdb\ufffdE\u0005D,y9.]\ufffd\ufffdJ \ufffdF\u0002\ufffd\ufffdL9\u01279n\ufffdR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd0\ufffd&\ufffd\ufffd&\ufffd\ufffd\ufffd%\ufffd\ufffd'\ufffd\ufffd [\";\ufffd\ufffd\ufffdvOH\ufffdHH\ufffdHHa \ufffd\ufffd\ufffd<\ufffdc\ufffdf\ufffdX\ufffd \u0018{\ufffd\ufffd1*\ufffd%\ufffdX|\ufffd[<\ufffd!\ufffd&\ufffd\ufffd\u0011\u0017R\ufffd\u0003\ufffd\ufffd,P\ufffd\ufffd\ufffdC\u0004t\ufffd!\u2b89\ufffd\ufffdd\b\ufffdk\b\ufffdc\b\ufffd\ufffd\u0014\ufffd\u000f\ufffd o\b\ufffd\ufffd\ufffd \u0153\ufffd\u022b\ufffd}X\ufffd,8\ufffdf\ufffd\ufffd\u2a0e\u056b:\ufffd\ufffdBh \u0017\ufffd\ufffd\u0004\u019f\ufffd\u0210b2\ufffd\ufffd )\ufffd\ufffd\b\u0004\ufffdLq$\ufffdM\ufffd\ufffdt\ufffd4#\ufffdHu\u0612\u00069mMsN o\u0003\ufffd\u6698\u6598\u6794\u6798\ufffdFb\ufffd\ufffdu'\u0014\ufffd\ufffdn\ufffd<\u0013Ss\ufffdKQ\u0012y\ufffd\ufffd\ufffd\ufffd \u001a\ufffda\ufffd\"\ufffd,\ufffd\ufffd\\\ufffd\ufffd\u0002\u0011\u0005\ufffd3\ufffd%\ufffdS\ufffd}G(\ufffd\ufffdS4y*!X\ufffdg\ufffd\ufffd\ufffdb\ufffdH\ufffd8S\ufffd=}\ufffd=\ufffd\ufffd\ufffdt\ufffd\ufffdD\u0001I\ufffdI\ufffd\ufffd\ufffd/\ufffd\\\ufffd\ufffdV\u050a?\ufffd\ufffdE`\ufffd@iJFh\u0010\u000eb\ufffdp\ufffdgga\ufffd\ufffd[\ufffd\ufffdO\ufffd\ufffdg\ufffd\u0007\ufffd-\ufffd\ufffdaK:\u0003\ufffd\ufffd5 rJHwN\ufffdRpMLG\ufffdXRZ\ufffd\ufffdt\ufffd$(M\ufffd\ufffd\ufffd^\ufffd\ufffd\ufffd\u0177\ufffd\u0017\u07d6V|;\u04f6T\ufffdm\ufffd\ufffd\ufffd;\ufffd\u001a\ufffdC\ufffd\u0460\ufffdu\ufffdej\ufffd\u0002\b\ufffd\ufffd\u0006Q.\\\ufffdBa\u0449{\ufffd\ufffd",
+      "subject": "Fallback Extraction",
+      "value": ">@3\ufffd\u0004R\u001aD\ufffdp\u007f$@\ufffd\u0006K\ufffd.JM\ufffd,D]\ufffd\ufffd\ufffd)_7\ufffdM\ufffdOe\ufffd\ufffd \ufffdP \udacd\udc07\ufffd\ufffd\ufffd\ufffd\ufffdP\u0016\u0013",
+      "claim_type": "fact",
+      "source_id": "https://www.ijrdet.com/files/Volume15Issue4/IJRDET_0426_87.pdf"
+    },
+    {
+      "id": "6999eaa6-96f1-4fb3-a6c8-9a7cac263241",
+      "claim": "Nokia\u2019s innovative 5G edge slicing solution enables communication service providers (CSPs) to deliver tailored Virtual Private Network services, enhance user experiences and explore new revenue streams.",
+      "subject": "Fallback Extraction",
+      "value": "Nokia\u2019s innovative 5G edge slicing solution enable",
+      "claim_type": "fact",
+      "source_id": "https://www.nokia.com/blog/combining-network-slicing-with-edge-cloud-unlocks-opportunities-for-enterprises-and-csps"
+    },
+    {
+      "id": "19bf8df0-65f9-4af9-b6da-99cafe83d99d",
+      "claim": "In this blog, I will highlight Nokia\u2019s role in advancing 5G edge slicing, showcasing successful deployments and the benefits of integrating network slicing and edge cloud technologies.",
+      "subject": "Fallback Extraction",
+      "value": "In this blog, I will highlight Nokia\u2019s role in adv",
+      "claim_type": "fact",
+      "source_id": "https://www.nokia.com/blog/combining-network-slicing-with-edge-cloud-unlocks-opportunities-for-enterprises-and-csps"
+    },
+    {
+      "id": "ffe6d8d5-a60b-4777-9db9-4a6d8a8a0322",
+      "claim": "## What business opportunities does 5G edge unlock?",
+      "subject": "Fallback Extraction",
+      "value": "## What business opportunities does 5G edge unlock",
+      "claim_type": "fact",
+      "source_id": "https://www.nokia.com/blog/combining-network-slicing-with-edge-cloud-unlocks-opportunities-for-enterprises-and-csps"
+    },
+    {
+      "id": "d2014065-e7a9-4a7c-8c64-3d02152898aa",
+      "claim": "Therefore, it is no surprise that 5G edge is a strategic focus for CSPs.",
+      "subject": "Fallback Extraction",
+      "value": "Therefore, it is no surprise that 5G edge is a str",
+      "claim_type": "fact",
+      "source_id": "https://www.nokia.com/blog/combining-network-slicing-with-edge-cloud-unlocks-opportunities-for-enterprises-and-csps"
+    },
+    {
+      "id": "9c9cd8df-06c8-4b3c-80d7-4f29f69d3fd6",
+      "claim": "Major players such as T-Mobile US, Verizon and AT&T offer 5G Edge/Multi-Access Edge Compute services while Orange Business Services, NTT and KDDI provide business cloud services from their national and international data centers.",
+      "subject": "Fallback Extraction",
+      "value": "Major players such as T-Mobile US, Verizon and AT&",
+      "claim_type": "fact",
+      "source_id": "https://www.nokia.com/blog/combining-network-slicing-with-edge-cloud-unlocks-opportunities-for-enterprises-and-csps"
+    },
+    {
+      "id": "e7964529-689c-4024-975b-17b6104b30d2",
+      "claim": "Extreme Networks provides self\u2011solve options and tools through its Extreme Support Access portal.",
+      "subject": "Extreme Networks support services",
+      "value": "self\u2011solve options and tools available via Extreme Support Access",
+      "claim_type": "Capability",
+      "source_id": "https://www.extremenetworks.com/resources/blogs/6g-wac-part-2"
+    },
+    {
+      "id": "24372fe4-ad0d-4278-b428-6bacc9fba880",
+      "claim": "The article is titled \u201c6G Wide Area Cloud \u2013 The Marriage of Intelligent Compute, Network, and AI Platform for Ubiquitous Global Connectivity Part 2\u201d.",
+      "subject": "Document title",
+      "value": "6G Wide Area Cloud \u2013 The Marriage of Intelligent Compute, Network, and AI Platform for Ubiquitous Global Connectivity Part 2",
+      "claim_type": "Fact",
+      "source_id": "https://www.extremenetworks.com/resources/blogs/6g-wac-part-2"
+    },
+    {
+      "id": "c6844ad2-c259-4abd-bb17-dcc681c9564e",
+      "claim": "The content includes a link to the Extreme Support Home page.",
+      "subject": "Document hyperlinks",
+      "value": "https://extreme-networks.my.site.com/ExtrSupportHome",
+      "claim_type": "Fact",
+      "source_id": "https://www.extremenetworks.com/resources/blogs/6g-wac-part-2"
+    },
+    {
+      "id": "c9e26197-4287-4263-b64d-efa4de867aef",
+      "claim": "An image with the filename \u201cImage 40: extreme-support-1.png\u201d is embedded in the article.",
+      "subject": "Embedded media",
+      "value": "Image 40: extreme-support-1.png",
+      "claim_type": "Fact",
+      "source_id": "https://www.extremenetworks.com/resources/blogs/6g-wac-part-2"
+    },
+    {
+      "id": "6e7a80a9-6d8d-457b-8523-62d911570d70",
+      "claim": "The article is part of a series discussing 6G Wide Area Cloud technology.",
+      "subject": "Article series",
+      "value": "Part 2 of a series on 6G Wide Area Cloud",
+      "claim_type": "Fact",
+      "source_id": "https://www.extremenetworks.com/resources/blogs/6g-wac-part-2"
+    },
+    {
+      "id": "776fec02-a612-43ea-a063-a62a6cddb06c",
+      "claim": "On the basis of diversified massive data, artificial intelligence (AI)-assisted techniques are widely considered more suitable than traditional models and algorithms to deal with challenges faced by complex and dynamic slicing problems in 6G.",
+      "subject": "Fallback Extraction",
+      "value": "On the basis of diversified massive data, artifici",
+      "claim_type": "fact",
+      "source_id": "https://read.nxtbook.com/ieee/vehicular_technology/vehiculartechnology_mar_2023/artificial_intelligence_assis.html"
+    },
+    {
+      "id": "82e66044-b564-4d7a-b1a1-f9f69528b5e0",
+      "claim": "In view of this, we provide a tutorial on AI-assisted 6G network slicing for network assurance and service provisioning, aiming to show the prospect of 6G slicing and the advantages of applying AI technology.",
+      "subject": "Fallback Extraction",
+      "value": "In view of this, we provide a tutorial on AI-assis",
+      "claim_type": "fact",
+      "source_id": "https://read.nxtbook.com/ieee/vehicular_technology/vehiculartechnology_mar_2023/artificial_intelligence_assis.html"
+    },
+    {
+      "id": "66e3b170-bcce-4446-af96-29c1e4e5082e",
+      "claim": "## Introduction With the vigorous promotion and commercialization of 5G networks, the research and development of the next-generation communication system has also started.",
+      "subject": "Fallback Extraction",
+      "value": "## Introduction With the vigorous promotion and co",
+      "claim_type": "fact",
+      "source_id": "https://read.nxtbook.com/ieee/vehicular_technology/vehiculartechnology_mar_2023/artificial_intelligence_assis.html"
+    },
+    {
+      "id": "a64d712f-9aab-4e3d-b65d-b9d535338bd1",
+      "claim": "From the 6Genesis and Hexa-X projects in Europe, to the Next G Alliance in North America, to the first 6G satellite launched by China, 6G has attracted extensive attention worldwide.",
+      "subject": "Fallback Extraction",
+      "value": "From the 6Genesis and Hexa-X projects in Europe, t",
+      "claim_type": "fact",
+      "source_id": "https://read.nxtbook.com/ieee/vehicular_technology/vehiculartechnology_mar_2023/artificial_intelligence_assis.html"
+    },
+    {
+      "id": "5c0ab4c6-fd50-4b40-adb1-fd39639c6638",
+      "claim": "At this point, network slicing is widely regarded as a key enabler for 6G because it can customize and slice physical networks to accommodate various evolving application scenarios.",
+      "subject": "Fallback Extraction",
+      "value": "At this point, network slicing is widely regarded ",
+      "claim_type": "fact",
+      "source_id": "https://read.nxtbook.com/ieee/vehicular_technology/vehiculartechnology_mar_2023/artificial_intelligence_assis.html"
+    },
+    {
+      "id": "5a64f54d-4e7f-4d8c-a5d7-7b5a1ef8a70c",
+      "claim": "Looking at collabo-rative projects funded by EU through SNS JU calls, it provides a compre-hensive overview of 6G security research challenges in scope ranging from distributed cloud systems to physical layer protection.",
+      "subject": "Fallback Extraction",
+      "value": "Looking at collabo-rative projects funded by EU th",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/wp-content/uploads/2025/01/wg_sec_position_paper-23.pdf"
+    },
+    {
+      "id": "2e95ab27-a8ac-4cd9-ba3b-921ca6eaa036",
+      "claim": "This paper is organized around the following key pillars depicting re-search clusters covered by projects: 1.",
+      "subject": "Fallback Extraction",
+      "value": "This paper is organized around the following key p",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/wp-content/uploads/2025/01/wg_sec_position_paper-23.pdf"
+    },
+    {
+      "id": "051458ed-bfdb-4a63-9fab-649e5409e395",
+      "claim": "Innovative Security Frameworks: \u2022 Projects like DESIRE-6G and iTrust6G propose AI-driven architec-tures for dynamic and continuous trust evaluation (zero-trust) and adaptive security orchestration.",
+      "subject": "Fallback Extraction",
+      "value": "Innovative Security Frameworks: \u2022 Projects like DE",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/wp-content/uploads/2025/01/wg_sec_position_paper-23.pdf"
+    },
+    {
+      "id": "d4dbe6a3-9aa4-42da-9d8d-976d87965436",
+      "claim": "\u2022 SAFE-6G introduces a holistic trustworthiness framework address-ing safety, security, privacy, resilience, and reliability as integral elements.",
+      "subject": "Fallback Extraction",
+      "value": "\u2022 SAFE-6G introduces a holistic trustworthiness fr",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/wp-content/uploads/2025/01/wg_sec_position_paper-23.pdf"
+    },
+    {
+      "id": "3294d115-04ab-4706-a147-bcd9815ad317",
+      "claim": "\u2022 Hexa-X-II develops SPR (Security, Privacy, Resilience) controls for 6G, including post-quantum cryptography and federated learning for anomaly detection.",
+      "subject": "Fallback Extraction",
+      "value": "\u2022 Hexa-X-II develops SPR (Security, Privacy, Resil",
+      "claim_type": "fact",
+      "source_id": "https://6g-ia.eu/wp-content/uploads/2025/01/wg_sec_position_paper-23.pdf"
+    },
+    {
+      "id": "24062ace-2815-45ab-90c9-213125a31beb",
+      "claim": "Through sensing the physical world and human-beings, 6G should be capable of programming to offer automation systems that span a rich variety of devices, several types of network and communication technologies and humans.",
+      "subject": "Fallback Extraction",
+      "value": "Through sensing the physical world and human-being",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-network/cfp/trust-security-and-privacy-6g"
+    },
+    {
+      "id": "2b1a0f27-8852-4431-9ffa-d2444402ccbb",
+      "claim": "6G should timely offer user expected and satisfied networking services.",
+      "subject": "Fallback Extraction",
+      "value": "6G should timely offer user expected and satisfied",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-network/cfp/trust-security-and-privacy-6g"
+    },
+    {
+      "id": "ce5f43c4-9dfd-45e1-9326-30b8257bdbf9",
+      "claim": "Another view of 6G is it is a large-scale heterogeneous network (LS-HetNet) by integrating terrestrial networks, space satellite networks, and marine networks.",
+      "subject": "Fallback Extraction",
+      "value": "Another view of 6G is it is a large-scale heteroge",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-network/cfp/trust-security-and-privacy-6g"
+    },
+    {
+      "id": "e88bdba2-00e4-47ba-b23a-bccd783295c6",
+      "claim": "Trustworthy networking in 6G should ensure security and overcome privacy leakage in an integrated way.",
+      "subject": "Fallback Extraction",
+      "value": "Trustworthy networking in 6G should ensure securit",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-network/cfp/trust-security-and-privacy-6g"
+    },
+    {
+      "id": "c136695f-c07c-4716-93d6-ab2eaaa10430",
+      "claim": "In short, 6G is expected to hold such attractive features as _trustworthy and autonomous networking based on effective sensing to automatically satisfy user demands through integration of heterogeneous communication and networking technologies_.",
+      "subject": "Fallback Extraction",
+      "value": "In short, 6G is expected to hold such attractive f",
+      "claim_type": "fact",
+      "source_id": "https://www.comsoc.org/publications/magazines/ieee-network/cfp/trust-security-and-privacy-6g"
+    },
+    {
+      "id": "906dfedd-99a3-45b6-b044-0d9aed1bc4d5",
+      "claim": "The api2.hcaptcha.com cookie has a maximum storage duration of 2 years.",
+      "subject": "api2.hcaptcha.com cookie",
+      "value": "2 years",
+      "claim_type": "Maximum Storage Duration",
+      "source_id": "https://www.weforum.org/stories/2025/01/davos-international-standards-collaboration-sustainable-inclusive"
+    },
+    {
+      "id": "63802e28-2d8c-435c-9330-22b268ad8bb2",
+      "claim": "The api2.hcaptcha.com cookie is an HTTP Cookie.",
+      "subject": "api2.hcaptcha.com cookie",
+      "value": "HTTP Cookie",
+      "claim_type": "Type",
+      "source_id": "https://www.weforum.org/stories/2025/01/davos-international-standards-collaboration-sustainable-inclusive"
+    },
+    {
+      "id": "58c853bd-3be5-42b8-abe5-8021fc59b524",
+      "claim": "The cflb entry stored in HTML Local Storage has a persistent maximum storage duration.",
+      "subject": "cflb (HTML Local Storage)",
+      "value": "Persistent",
+      "claim_type": "Maximum Storage Duration",
+      "source_id": "https://www.weforum.org/stories/2025/01/davos-international-standards-collaboration-sustainable-inclusive"
+    },
+    {
+      "id": "ed64ac69-6870-4333-aa3e-44e6f5ec7527",
+      "claim": "The cflb entry is stored in HTML Local Storage.",
+      "subject": "cflb",
+      "value": "HTML Local Storage",
+      "claim_type": "Type",
+      "source_id": "https://www.weforum.org/stories/2025/01/davos-international-standards-collaboration-sustainable-inclusive"
+    },
+    {
+      "id": "189b5651-ee99-40e6-8fb1-5f7c9d8c4e64",
+      "claim": "The i18nextLng[x2] entry stored in HTML Local Storage has a session maximum storage duration and determines the visitor's preferred language.",
+      "subject": "i18nextLng[x2] (HTML Local Storage)",
+      "value": "Session; determines preferred language",
+      "claim_type": "Maximum Storage Duration and Function",
+      "source_id": "https://www.weforum.org/stories/2025/01/davos-international-standards-collaboration-sustainable-inclusive"
+    },
+    {
+      "id": "f7ea81e7-40a7-4f9f-894d-dbf3adb64992",
+      "claim": "Depending on the function, data is passed on to up to [26 third parties](https://www.bayern-innovativ.de/en/en/page/security-privacy-and-trust-in-6g-networks#) and processed by them.",
+      "subject": "Fallback Extraction",
+      "value": "Depending on the function, data is passed on to up",
+      "claim_type": "fact",
+      "source_id": "https://www.bayern-innovativ.de/en/en/page/security-privacy-and-trust-in-6g-networks"
+    },
+    {
+      "id": "b53e6521-d15a-4a79-8185-aa073bcbcc9d",
+      "claim": "[Bayern Innovativ](https://www.bayern-innovativ.de/en/ \"Bayern Innovativ\") 2.",
+      "subject": "Fallback Extraction",
+      "value": "[Bayern Innovativ](https://www.bayern-innovativ.de",
+      "claim_type": "fact",
+      "source_id": "https://www.bayern-innovativ.de/en/en/page/security-privacy-and-trust-in-6g-networks"
+    },
+    {
+      "id": "1feccaa1-d4f4-4b75-af0b-d6200da4f711",
+      "claim": "[Services](https://www.bayern-innovativ.de/en/#c46845 \"Services\") 3.",
+      "subject": "Fallback Extraction",
+      "value": "[Services](https://www.bayern-innovativ.de/en/#c46",
+      "claim_type": "fact",
+      "source_id": "https://www.bayern-innovativ.de/en/en/page/security-privacy-and-trust-in-6g-networks"
+    },
+    {
+      "id": "4b74648d-27a2-47f1-bb3d-9442cdcbfdb1",
+      "claim": "[Digitalization](https://www.bayern-innovativ.de/en/services/digitalization/ \"Digitalization\") 4.",
+      "subject": "Fallback Extraction",
+      "value": "[Digitalization](https://www.bayern-innovativ.de/e",
+      "claim_type": "fact",
+      "source_id": "https://www.bayern-innovativ.de/en/en/page/security-privacy-and-trust-in-6g-networks"
+    },
+    {
+      "id": "ceeef531-ee6f-4ecf-80af-360e8d817b66",
+      "claim": "[Thinknet 6G](https://www.bayern-innovativ.de/en/services/digitalization/thinknet-6g/ \"Thinknet 6G\") 5.",
+      "subject": "Fallback Extraction",
+      "value": "[Thinknet 6G](https://www.bayern-innovativ.de/en/s",
+      "claim_type": "fact",
+      "source_id": "https://www.bayern-innovativ.de/en/en/page/security-privacy-and-trust-in-6g-networks"
+    },
+    {
+      "id": "7eeccff4-030d-46ee-ba6d-c70e64f0083e",
+      "claim": "This paper surveys pre-2019 literature, categorizing green networking paradigms and methods across wired, data center, and mobile network domains.",
+      "subject": "Fallback Extraction",
+      "value": "This paper surveys pre-2019 literature, categorizi",
+      "claim_type": "fact",
+      "source_id": "https://www.ijarcst.org/index.php/ijarcst/article/view/19"
+    },
+    {
+      "id": "b197653a-afab-427e-872f-cdc4f4a50e5c",
+      "claim": "Findings highlight significant potential: EEE can halve idle energy consumption; GreenDCN delivers up to 50% savings by minimizing active equipment; energy harvesting setups and SDN-based traffic engineering enhance sustainability in 5G contexts.",
+      "subject": "Fallback Extraction",
+      "value": "Findings highlight significant potential: EEE can ",
+      "claim_type": "fact",
+      "source_id": "https://www.ijarcst.org/index.php/ijarcst/article/view/19"
+    },
+    {
+      "id": "33079abd-2237-48b7-9c4c-939b16bbb4d8",
+      "claim": "IEEE 802.3az Energy-Efficient Ethernet standard details Wikipedia+1 5.",
+      "subject": "Fallback Extraction",
+      "value": "IEEE 802.3az Energy-Efficient Ethernet standard de",
+      "claim_type": "fact",
+      "source_id": "https://www.ijarcst.org/index.php/ijarcst/article/view/19"
+    },
+    {
+      "id": "58b2783c-3eea-4fd3-a3f4-756ad664c72e",
+      "claim": "ITU: Green Networking key features (PoE, virtualization, renewable integration) ITU Online IT Training 6.",
+      "subject": "Fallback Extraction",
+      "value": "ITU: Green Networking key features (PoE, virtualiz",
+      "claim_type": "fact",
+      "source_id": "https://www.ijarcst.org/index.php/ijarcst/article/view/19"
+    },
+    {
+      "id": "ecc8d72c-8f0f-48db-b949-3b41d2af8eb2",
+      "claim": "Neterra.cloud: SDN, NFV, fiber optic benefits for green data centers Neterra.cloud Blog 7.",
+      "subject": "Fallback Extraction",
+      "value": "Neterra.cloud: SDN, NFV, fiber optic benefits for ",
+      "claim_type": "fact",
+      "source_id": "https://www.ijarcst.org/index.php/ijarcst/article/view/19"
+    },
+    {
+      "id": "72c14776-a7c5-406f-9b99-f3878914c7ef",
+      "claim": "[Video 3](https://www.youtube.com/watch?v=yGkfBo2iSiI) ## What is the goal of green networks?",
+      "subject": "Fallback Extraction",
+      "value": "[Video 3](https://www.youtube.com/watch?v=yGkfBo2i",
+      "claim_type": "fact",
+      "source_id": "https://www.techtarget.com/searchnetworking/definition/green-networking"
+    },
+    {
+      "id": "b4100a0a-5076-4496-aa11-4beeab00f59b",
+      "claim": "Figure 1 depicts a data center with a green NOC that has energy-efficient systems and technologies to improve the building's environmental footprint.",
+      "subject": "Fallback Extraction",
+      "value": "Figure 1 depicts a data center with a green NOC th",
+      "claim_type": "fact",
+      "source_id": "https://www.techtarget.com/searchnetworking/definition/green-networking"
+    },
+    {
+      "id": "608171d5-2cf4-4c98-befa-d33269a91894",
+      "claim": "![Image 2: diagram of a green NOC](https://www.techtarget.com/rms/onlineimages/green_network_operations_center-f_mobile.png) Figure 1.",
+      "subject": "Fallback Extraction",
+      "value": "![Image 2: diagram of a green NOC](https://www.tec",
+      "claim_type": "fact",
+      "source_id": "https://www.techtarget.com/searchnetworking/definition/green-networking"
+    },
+    {
+      "id": "44452636-8b07-4339-857f-5747fc3a3a88",
+      "claim": "## Green networking certifications In addition to PUE and CUE, two certifications are available to validate that a building or IT device is energy-efficient and environmentally friendly: 1.",
+      "subject": "Fallback Extraction",
+      "value": "## Green networking certifications In addition to ",
+      "claim_type": "fact",
+      "source_id": "https://www.techtarget.com/searchnetworking/definition/green-networking"
+    },
+    {
+      "id": "1a72ae9a-5490-46e4-93b1-983500716dcc",
+      "claim": "Since 1992, Energy Star products have saved residential and business users [5 trillion kilowatt-hours of electricity](https://www.energystar.gov/about?s=mega).",
+      "subject": "Fallback Extraction",
+      "value": "Since 1992, Energy Star products have saved reside",
+      "claim_type": "fact",
+      "source_id": "https://www.techtarget.com/searchnetworking/definition/green-networking"
+    },
+    {
+      "id": "eef31e18-3797-4fad-9824-fa350227e028",
+      "claim": "A new IEA report states that there is a gap between ambition and progress, underscoring the need for stronger, targeted international collaboration.",
+      "subject": "IEA report",
+      "value": "gap between ambition and progress; need for stronger targeted international collaboration",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.iea.org/news/gap-between-ambition-and-progress-underscores-need-for-stronger-targeted-international-collaboration-new-report-shows"
+    },
+    {
+      "id": "9069e6fa-4f8d-40a8-b69c-3713f2f237ff",
+      "claim": "If your country or organisation is interested in joining any of these initiatives, please contact the lead organisation either during or following the end of the Second High Level Meeting in Nairobi (30 November-1 December 2016).",
+      "subject": "Fallback Extraction",
+      "value": "If your country or organisation is interested in j",
+      "claim_type": "fact",
+      "source_id": "https://www.effectivecooperation.org/system/files/2020-06/GPIs-HLM2-Final-list_20161125.pdf"
+    },
+    {
+      "id": "5e748aff-fd01-45be-8c33-9de7ae856451",
+      "claim": "Going forward, it will continue its activities by organising a series of dissemination meetings in 2017 and launching a second wave of the pilots in 2017 and 2018.",
+      "subject": "Fallback Extraction",
+      "value": "Going forward, it will continue its activities by ",
+      "claim_type": "fact",
+      "source_id": "https://www.effectivecooperation.org/system/files/2020-06/GPIs-HLM2-Final-list_20161125.pdf"
+    },
+    {
+      "id": "79b5172f-1485-4d54-85dc-021ac951dcab",
+      "claim": "Going forward, it will increase deployments of experts (target of 100 by 2020), broaden work to support South -South co -operation and increase the pool of experts.",
+      "subject": "Fallback Extraction",
+      "value": "Going forward, it will increase deployments of exp",
+      "claim_type": "fact",
+      "source_id": "https://www.effectivecooperation.org/system/files/2020-06/GPIs-HLM2-Final-list_20161125.pdf"
+    },
+    {
+      "id": "50363be7-6b08-469f-bc1b-0a22817c6c27",
+      "claim": "After HLM2 , this initiative will move into a new phase in which further guidance on best practice in implementing the principles will be developed, and countries encouraged to engage in voluntary reviews of their domestic - resource mobilisation programmes.",
+      "subject": "Fallback Extraction",
+      "value": "After HLM2 , this initiative will move into a new ",
+      "claim_type": "fact",
+      "source_id": "https://www.effectivecooperation.org/system/files/2020-06/GPIs-HLM2-Final-list_20161125.pdf"
+    },
+    {
+      "id": "d9fbd561-96a2-4f1d-9094-5a4324424698",
+      "claim": "The Landscape Investment and Finance Toolkit (LIFT) was created in 2017 by EcoAgriculture Partners.",
+      "subject": "Landscape Investment and Finance Toolkit (LIFT)",
+      "value": "created in 2017 by EcoAgriculture Partners",
+      "claim_type": "Fact",
+      "source_id": "https://landscapes.global/wp-content/uploads/2020/10/Integrated-Landscape-Investment-Models_FINAL-1.pdf"
+    },
+    {
+      "id": "5ec586a9-5e7d-4458-9560-c45f8653ef6c",
+      "claim": "The updated version of LIFT, called LIFT 2.0, will be a digital, more user-friendly version.",
+      "subject": "LIFT 2.0",
+      "value": "digital, more user-friendly version",
+      "claim_type": "Fact",
+      "source_id": "https://landscapes.global/wp-content/uploads/2020/10/Integrated-Landscape-Investment-Models_FINAL-1.pdf"
+    },
+    {
+      "id": "325fda6c-1515-4c52-85f3-d5089a00f86e",
+      "claim": "LIFT 2.0 will draw upon lessons learned from two years of LIFT implementation as well as other related tools in use around the world.",
+      "subject": "LIFT 2.0",
+      "value": "draw upon lessons learned from two years of LIFT implementation and other related tools worldwide",
+      "claim_type": "Fact",
+      "source_id": "https://landscapes.global/wp-content/uploads/2020/10/Integrated-Landscape-Investment-Models_FINAL-1.pdf"
+    },
+    {
+      "id": "8029a0ca-f836-4fa0-a557-3f4c2d02e9a2",
+      "claim": "The 1000 Landscapes initiative aims to benefit 1 billion people by 2030.",
+      "subject": "1000 Landscapes initiative",
+      "value": "benefit 1 billion people by 2030",
+      "claim_type": "Fact",
+      "source_id": "https://landscapes.global/wp-content/uploads/2020/10/Integrated-Landscape-Investment-Models_FINAL-1.pdf"
+    },
+    {
+      "id": "80bd0187-318d-4527-a0cd-9af1546b1545",
+      "claim": "The 1000 Landscapes initiative is a radical collaboration with dozens of organizations designed to catalyze system changes for landscape-scale partnerships.",
+      "subject": "1000 Landscapes initiative",
+      "value": "radical collaboration with dozens of organizations to catalyze system changes for landscape-scale partnerships",
+      "claim_type": "Fact",
+      "source_id": "https://landscapes.global/wp-content/uploads/2020/10/Integrated-Landscape-Investment-Models_FINAL-1.pdf"
+    },
+    {
+      "id": "526fa182-d537-457b-80c2-8b8c0be35ba3",
+      "claim": "6G is the next generation of wireless networks that is expected to proliferate connectivity in our society, thereby handling more data, and triggers the improvement of service quality.",
+      "subject": "6G networks",
+      "value": "expected to proliferate connectivity, handle more data, and improve service quality",
+      "claim_type": "Fact",
+      "source_id": "https://www.ijset.in/wp-content/uploads/IJSET_V13_issue2_310.pdf"
+    },
+    {
+      "id": "d5e25f7c-df6b-42d0-b7a4-7e60ba673b47",
+      "claim": "6G Networks are expected to provide ultra-low latency and high data-rate connectivity to anyone, anywhere, anytime.",
+      "subject": "6G Networks",
+      "value": "ultra-low latency and high data-rate connectivity for all users at all times",
+      "claim_type": "Fact",
+      "source_id": "https://www.ijset.in/wp-content/uploads/IJSET_V13_issue2_310.pdf"
+    },
+    {
+      "id": "9fa01410-8103-419e-9df9-0b7884c30e71",
+      "claim": "The establishment and over establishment of 6G networks would radically affect society both economically and socially.",
+      "subject": "6G network deployment",
+      "value": "radical economic and social impacts",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.ijset.in/wp-content/uploads/IJSET_V13_issue2_310.pdf"
+    },
+    {
+      "id": "da258d12-fef5-4386-b77f-7ee793c4ca97",
+      "claim": "Public enlightenment and education on the benefits of 6G technology will ease fears.",
+      "subject": "Public perception of 6G",
+      "value": "education and enlightenment reduce fears about 6G",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.ijset.in/wp-content/uploads/IJSET_V13_issue2_310.pdf"
+    },
+    {
+      "id": "11d15324-ce8e-4834-8712-ccc3f81044fb",
+      "claim": "Developed economies are expected to leapfrog to 6G technology after its deployment by the year 2030.",
+      "subject": "6G deployment timeline",
+      "value": "deployment by 2030 in developed economies",
+      "claim_type": "Fact",
+      "source_id": "https://www.ijset.in/wp-content/uploads/IJSET_V13_issue2_310.pdf"
+    },
+    {
+      "id": "392ee931-20e5-4b6e-9260-2762485caa32",
+      "claim": "The ZR1\u2019s final speed of 233.29 mph differed from the simulation-derived number by less than half of a percent.",
+      "subject": "ZR1 final speed accuracy",
+      "value": "less than 0.5% difference",
+      "claim_type": "Fact",
+      "source_id": "https://augmentedenterprisesummit.com/digital-twins-in-action-industry-specific-use-cases-to-know"
+    },
+    {
+      "id": "f9e3af8a-c512-473c-afde-09c8f795b1b4",
+      "claim": "The ZR1 team used a virtual vehicle to simulate aerodynamics, engine output, fuel consumption, thrust, and other performance metrics.",
+      "subject": "ZR1 virtual vehicle simulation",
+      "value": "simulation of aerodynamics, engine output, fuel consumption, thrust, etc.",
+      "claim_type": "Fact",
+      "source_id": "https://augmentedenterprisesummit.com/digital-twins-in-action-industry-specific-use-cases-to-know"
+    },
+    {
+      "id": "4d1cbc70-ab05-42db-acf4-f1b9c3ccff59",
+      "claim": "Digital twin technology was instrumental in the development of the ZR1, enabling engineers to iterate quickly and safely test the vehicle when physical space was lacking.",
+      "subject": "Digital twin role in ZR1 development",
+      "value": "enabled rapid, safe iteration and testing without physical space",
+      "claim_type": "Conclusion",
+      "source_id": "https://augmentedenterprisesummit.com/digital-twins-in-action-industry-specific-use-cases-to-know"
+    },
+    {
+      "id": "7efbc802-f667-4184-8131-0159f3bad5ef",
+      "claim": "EchoWater consisted of 22 individual engineering projects occurring simultaneously.",
+      "subject": "EchoWater project count",
+      "value": "22 projects",
+      "claim_type": "Fact",
+      "source_id": "https://augmentedenterprisesummit.com/digital-twins-in-action-industry-specific-use-cases-to-know"
+    },
+    {
+      "id": "bffd0ebc-277b-4ef9-8079-7c644fb9c760",
+      "claim": "EchoWater required meticulous planning and coordination, and Sacramento County Sanitation worked with Bentley Systems to create a lifecycle-spanning digital twin of the plant and hired PC3 to manage complex scheduling and costs.",
+      "subject": "EchoWater digital twin implementation",
+      "value": "lifecycle-spanning digital twin, PC3 for scheduling and cost management",
+      "claim_type": "Fact",
+      "source_id": "https://augmentedenterprisesummit.com/digital-twins-in-action-industry-specific-use-cases-to-know"
+    },
+    {
+      "id": "2752da4d-1b64-435e-9094-0a58e1a5001d",
+      "claim": "micetic@greensummitadvisors.com vtfuturesp roject.org 2 # Table of Contents Executive Summary ................................",
+      "subject": "Fallback Extraction",
+      "value": "micetic@greensummitadvisors.com vtfuturesp roject.",
+      "claim_type": "fact",
+      "source_id": "https://vtfuturesproject.org/wp-content/uploads/Innovation-Center-Feasibility-Study.pdf"
+    },
+    {
+      "id": "1d9b100f-df77-4497-851d-373934956b7e",
+      "claim": "3 Study Background ................................",
+      "subject": "Fallback Extraction",
+      "value": "3 Study Background ...............................",
+      "claim_type": "fact",
+      "source_id": "https://vtfuturesproject.org/wp-content/uploads/Innovation-Center-Feasibility-Study.pdf"
+    },
+    {
+      "id": "406e9852-2b17-49f8-b75c-fe9c8ec44a4c",
+      "claim": "5 Challenges and Opportunity ................................",
+      "subject": "Fallback Extraction",
+      "value": "5 Challenges and Opportunity .....................",
+      "claim_type": "fact",
+      "source_id": "https://vtfuturesproject.org/wp-content/uploads/Innovation-Center-Feasibility-Study.pdf"
+    },
+    {
+      "id": "256a4171-d2e8-499f-ad72-cb687aa2b830",
+      "claim": "7 Challenges ................................",
+      "subject": "Fallback Extraction",
+      "value": "7 Challenges ................................",
+      "claim_type": "fact",
+      "source_id": "https://vtfuturesproject.org/wp-content/uploads/Innovation-Center-Feasibility-Study.pdf"
+    },
+    {
+      "id": "c3b1f468-3bdb-4789-8510-d284ef6348d5",
+      "claim": "7 Opportunity ................................",
+      "subject": "Fallback Extraction",
+      "value": "7 Opportunity ................................",
+      "claim_type": "fact",
+      "source_id": "https://vtfuturesproject.org/wp-content/uploads/Innovation-Center-Feasibility-Study.pdf"
+    },
+    {
+      "id": "0f0f0918-630f-4a61-9bdb-544425cbd416",
+      "claim": "Ac-cording to Cisco Systems, in 2008 about 1.3 exabytes of data were transferred among wireless mobile devices.",
+      "subject": "Fallback Extraction",
+      "value": "Ac-cording to Cisco Systems, in 2008 about 1.3 exa",
+      "claim_type": "fact",
+      "source_id": "https://www.ti.com/lit/wp/spry244/spry244.pdf"
+    },
+    {
+      "id": "72b98b50-1635-4f1d-8898-076ea71fb589",
+      "claim": "Furthermore, Cisco estimates that by the end of 2013 1.6 exa-bytes of mobile data will be transferred per month.",
+      "subject": "Fallback Extraction",
+      "value": "Furthermore, Cisco estimates that by the end of 20",
+      "claim_type": "fact",
+      "source_id": "https://www.ti.com/lit/wp/spry244/spry244.pdf"
+    },
+    {
+      "id": "f829703b-0ef2-4c4a-9611-8b29e7dea90c",
+      "claim": "In fact, 30% of the operating costs for the cellular network go into backhaul costs and backhaul equipment is expected to reach $1B in revenue by 2017.",
+      "subject": "Fallback Extraction",
+      "value": "In fact, 30% of the operating costs for the cellul",
+      "claim_type": "fact",
+      "source_id": "https://www.ti.com/lit/wp/spry244/spry244.pdf"
+    },
+    {
+      "id": "605d418f-6bac-46ef-847f-f095202e6ff5",
+      "claim": "Even more sur-prising is that 70% of the base stations use a wireless link for backhaul to the Internet.",
+      "subject": "Fallback Extraction",
+      "value": "Even more sur-prising is that 70% of the base stat",
+      "claim_type": "fact",
+      "source_id": "https://www.ti.com/lit/wp/spry244/spry244.pdf"
+    },
+    {
+      "id": "a15e49f7-8cdc-447c-91bc-912e9d93c1bb",
+      "claim": "The analogy would be more accurate if it referred to Banyan trees ( see Figure 1 on the following page) with their many slender and intertwined trunks holding up a canopy of intertwined branches and leaves.",
+      "subject": "Fallback Extraction",
+      "value": "The analogy would be more accurate if it referred ",
+      "claim_type": "fact",
+      "source_id": "https://www.ti.com/lit/wp/spry244/spry244.pdf"
+    },
+    {
+      "id": "12d3d799-90d4-43d2-af35-c06fc58a3f31",
+      "claim": "[Video 5](https://www.youtube.com/watch?v=AceTNfEBgN0) ### What is A digital Twin?",
+      "subject": "Fallback Extraction",
+      "value": "[Video 5](https://www.youtube.com/watch?v=AceTNfEB",
+      "claim_type": "fact",
+      "source_id": "https://xmpro.com/how-to-build-a-digital-twin-60-use-cases-by-industry"
+    },
+    {
+      "id": "4bdb7a6c-5bc6-46ba-a48d-da633fa55aba",
+      "claim": "![Image 1: 2022-10-17_12-45-24](https://xmpro.com/wp-content/uploads/2022/12/2022-10-17_12-45-24.png) ### Digital Twin Example : Smart Manufacturing In this example, real-time data is used for anomaly detection in a robotic arm.",
+      "subject": "Fallback Extraction",
+      "value": "![Image 1: 2022-10-17_12-45-24](https://xmpro.com/",
+      "claim_type": "fact",
+      "source_id": "https://xmpro.com/how-to-build-a-digital-twin-60-use-cases-by-industry"
+    },
+    {
+      "id": "e20386b5-df9b-4c8d-bbae-36ed63fb3a45",
+      "claim": "This is a bit like trying to build a house by hand\u2026 In addition to spending over 50% of project budget on integration capability, there are a few critical issues with this approach: * Point solutions are usually designed with only **one use case** in mind.",
+      "subject": "Fallback Extraction",
+      "value": "This is a bit like trying to build a house by hand",
+      "claim_type": "fact",
+      "source_id": "https://xmpro.com/how-to-build-a-digital-twin-60-use-cases-by-industry"
+    },
+    {
+      "id": "a764a76d-56fc-485f-9a7c-8f8abe24d323",
+      "claim": "[Video 6](https://www.youtube.com/watch?v=suIb-wcd06k) Okay, so you are ready to build your first Digital Twin - Why not make sure you have the right tools for success, and give XMPro a go!",
+      "subject": "Fallback Extraction",
+      "value": "[Video 6](https://www.youtube.com/watch?v=suIb-wcd",
+      "claim_type": "fact",
+      "source_id": "https://xmpro.com/how-to-build-a-digital-twin-60-use-cases-by-industry"
+    },
+    {
+      "id": "cb4c880f-45f6-4ce7-96f6-2123e75f71ee",
+      "claim": "We have helped many fortune 500 companies, including a fortune 20 business build real-time, Common Operating Pictures on XMPro\u2019s Composable Digital Twin Platform that**delivers >10x ROI**, without kicking off a complex, long, and expensive IT project.",
+      "subject": "Fallback Extraction",
+      "value": "We have helped many fortune 500 companies, includi",
+      "claim_type": "fact",
+      "source_id": "https://xmpro.com/how-to-build-a-digital-twin-60-use-cases-by-industry"
+    },
+    {
+      "id": "424161ef-5532-4731-a695-b52f0533da9a",
+      "claim": "URL Source: https://www.researchgate.net/publication/391396979_Ethical_and_Social_Dimensions_of_6G_Deployment Warning: Target URL returned error 403: Forbidden Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.",
+      "subject": "Fallback Extraction",
+      "value": "URL Source: https://www.researchgate.net/publicati",
+      "claim_type": "fact",
+      "source_id": "https://www.researchgate.net/publication/391396979_Ethical_and_Social_Dimensions_of_6G_Deployment"
+    },
+    {
+      "id": "496d20f3-b37d-4626-94ab-7df2d83b8b81",
+      "claim": "Ray ID: a0aefe23e9959ce6 Client IP: 2600:1900:0:4006::201 \u00a9 2008-2026 ResearchGate GmbH.",
+      "subject": "Fallback Extraction",
+      "value": "Ray ID: a0aefe23e9959ce6 Client IP: 2600:1900:0:40",
+      "claim_type": "fact",
+      "source_id": "https://www.researchgate.net/publication/391396979_Ethical_and_Social_Dimensions_of_6G_Deployment"
+    },
+    {
+      "id": "778f032f-07b3-45b7-b0c6-6b8243815ead",
+      "claim": "About two\u2011thirds of the worldwide population will have access to the Internet by 2023",
+      "subject": "global Internet penetration",
+      "value": "\u2248\u202f66\u202f% by 2023",
+      "claim_type": "Statistic",
+      "source_id": "https://www.mdpi.com/1999-5903/14/6/189"
+    },
+    {
+      "id": "27f6c3e1-1226-4aeb-874a-50360aa8b96d",
+      "claim": "The average number of devices per capita is projected to be almost four",
+      "subject": "devices per person worldwide",
+      "value": "\u2248\u202f4 devices per capita",
+      "claim_type": "Statistic",
+      "source_id": "https://www.mdpi.com/1999-5903/14/6/189"
+    },
+    {
+      "id": "ca66209b-9ae2-4088-8acb-5647c352bf8f",
+      "claim": "The digital divide is multi\u2011dimensional, with marked disparities in Internet access for households with higher poverty levels and for rural areas worldwide",
+      "subject": "digital divide characteristics",
+      "value": "disparities exist across income and geography globally",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mdpi.com/1999-5903/14/6/189"
+    },
+    {
+      "id": "e400bdd7-8fa1-4902-b61f-aa506e9afabd",
+      "claim": "Similar disparities in Internet access for poor and rural households were reported worldwide even before the COVID\u201119 pandemic",
+      "subject": "pre\u2011pandemic Internet access inequality",
+      "value": "exists globally prior to 2020",
+      "claim_type": "Fact",
+      "source_id": "https://www.mdpi.com/1999-5903/14/6/189"
+    },
+    {
+      "id": "29de8fd9-e61e-4331-920a-dfee112d495d",
+      "claim": "Future sixth\u2011generation (6G) systems could serve as a turning point for bridging the digital divide",
+      "subject": "potential impact of 6G",
+      "value": "could remediate current limitations in achieving a truly digital world",
+      "claim_type": "Conclusion",
+      "source_id": "https://www.mdpi.com/1999-5903/14/6/189"
+    },
+    {
+      "id": "19b3da65-8e4a-44de-a0bd-7a87ebd759e1",
+      "claim": "[Air Academy Associates](https://airacad.com/?utm_source=chatgpt.com) reports training well over 250,000 professionals in systematic improvement methodologies that emphasize pilot testing as a critical success factor.",
+      "subject": "Fallback Extraction",
+      "value": "[Air Academy Associates](https://airacad.com/?utm_",
+      "claim_type": "fact",
+      "source_id": "https://airacad.com/pilot-testing-solutions-avoid-disasters-improve-phase"
+    },
+    {
+      "id": "7311f2f6-226a-4398-b35f-0729a97fc8f4",
+      "claim": "Baseline data provides the foundation for calculating improvement percentages and statistical significance.",
+      "subject": "Fallback Extraction",
+      "value": "Baseline data provides the foundation for calculat",
+      "claim_type": "fact",
+      "source_id": "https://airacad.com/pilot-testing-solutions-avoid-disasters-improve-phase"
+    },
+    {
+      "id": "c2ea5365-03b8-4459-aa89-f6fa3671b561",
+      "claim": "Use [randomized block designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm?utm_source=chatgpt.com) when a nuisance factor (like shift, line, or site) could influence outcomes; blocking helps reduce that unwanted variation while still enabling valid comparisons.",
+      "subject": "Fallback Extraction",
+      "value": "Use [randomized block designs](https://www.itl.nis",
+      "claim_type": "fact",
+      "source_id": "https://airacad.com/pilot-testing-solutions-avoid-disasters-improve-phase"
+    },
+    {
+      "id": "8e031cf9-8e11-4b30-a532-7fef556e4193",
+      "claim": "### **Statistical Analysis Planning** Pre-specify the primary metrics, decision rules, and [analysis approach](https://www.fda.gov/media/157560/download?utm_source=chatgpt.com) before data review (often in a short analysis plan) to reduce bias from post-hoc method switching.",
+      "subject": "Fallback Extraction",
+      "value": "### **Statistical Analysis Planning** Pre-specify ",
+      "claim_type": "fact",
+      "source_id": "https://airacad.com/pilot-testing-solutions-avoid-disasters-improve-phase"
+    },
+    {
+      "id": "903e79d2-474d-48d0-8098-724e9b814e83",
+      "claim": "During 2025, the standardization process will also commence.",
+      "subject": "Fallback Extraction",
+      "value": "During 2025, the standardization process will also",
+      "claim_type": "fact",
+      "source_id": "https://ezywureyi7i.exactdn.com/wp-content/uploads/2024/07/eucnc24_paper_6g-global-landscape_ucs_kpis_enablers_v1.0-2.pdf"
+    },
+    {
+      "id": "32046bd1-a1e4-4fef-86ca-d28417caddea",
+      "claim": "The work presented in this paper provides such a comparative study and analysis, highlighting the 6G vision of key stakeholders around the world and the ultimately adopted roadmap by ITU.",
+      "subject": "Fallback Extraction",
+      "value": "The work presented in this paper provides such a c",
+      "claim_type": "fact",
+      "source_id": "https://ezywureyi7i.exactdn.com/wp-content/uploads/2024/07/eucnc24_paper_6g-global-landscape_ucs_kpis_enablers_v1.0-2.pdf"
+    },
+    {
+      "id": "0e10aa0e-5f29-4bcf-9798-7af077ee32c2",
+      "claim": "Keywords\u20146G landsape, KPIs, Use Cases, Enablers, Future Netorks & Services I.",
+      "subject": "Fallback Extraction",
+      "value": "Keywords\u20146G landsape, KPIs, Use Cases, Enablers, F",
+      "claim_type": "fact",
+      "source_id": "https://ezywureyi7i.exactdn.com/wp-content/uploads/2024/07/eucnc24_paper_6g-global-landscape_ucs_kpis_enablers_v1.0-2.pdf"
+    },
+    {
+      "id": "3f01b33e-1079-4da9-97b1-a5cf7657884e",
+      "claim": "INTRODUCTION Although 5G networks are still under their final standardization process and commercial deployment, the global race for developing 6G networks has commenced for some years.",
+      "subject": "Fallback Extraction",
+      "value": "INTRODUCTION Although 5G networks are still under ",
+      "claim_type": "fact",
+      "source_id": "https://ezywureyi7i.exactdn.com/wp-content/uploads/2024/07/eucnc24_paper_6g-global-landscape_ucs_kpis_enablers_v1.0-2.pdf"
+    },
+    {
+      "id": "1030682f-3195-47f8-a616-885fc9a31d1f",
+      "claim": "In Research and Innovation (R&I) literature, a reader can already find several interesting review papers on key trends for 6G networks by numerous researchers [1][2] or key organizations like NGMN [3].",
+      "subject": "Fallback Extraction",
+      "value": "In Research and Innovation (R&I) literature, a rea",
+      "claim_type": "fact",
+      "source_id": "https://ezywureyi7i.exactdn.com/wp-content/uploads/2024/07/eucnc24_paper_6g-global-landscape_ucs_kpis_enablers_v1.0-2.pdf"
+    },
+    {
+      "id": "aed16075-bb67-4570-8cb0-1857d97b1b08",
+      "claim": "The 5G standardization process began with Release 14 and concluded with the finalization of specifications in Release 15.",
+      "subject": "5G standardization timeline",
+      "value": "Release 14 to Release 15",
+      "claim_type": "Fact",
+      "source_id": "https://www.telecomreviewamericas.com/articles/reports-and-coverage/6g-standardization-roadmap-for-future-connectivity"
+    },
+    {
+      "id": "d340d741-7ffb-4dfd-8ac3-c355546d7328",
+      "claim": "6G work within 3GPP will commence in 2024 during Release 19, focusing on requirements.",
+      "subject": "6G standardization start",
+      "value": "Release 19 in 2024",
+      "claim_type": "Fact",
+      "source_id": "https://www.telecomreviewamericas.com/articles/reports-and-coverage/6g-standardization-roadmap-for-future-connectivity"
+    },
+    {
+      "id": "25c1cf7d-6612-4438-8d82-4e92926b3453",
+      "claim": "Initial 6G specifications are anticipated to be completed by the end of 2028 in Release 21.",
+      "subject": "6G specification completion",
+      "value": "End of 2028, Release 21",
+      "claim_type": "Fact",
+      "source_id": "https://www.telecomreviewamericas.com/articles/reports-and-coverage/6g-standardization-roadmap-for-future-connectivity"
+    },
+    {
+      "id": "de6ed7db-2b0a-4153-924e-1c52c08ceba6",
+      "claim": "The 6G era will officially commence towards the latter part of this decade with the expected launch of the first commercial deployments.",
+      "subject": "6G commercial launch",
+      "value": "Latter part of the decade",
+      "claim_type": "Fact",
+      "source_id": "https://www.telecomreviewamericas.com/articles/reports-and-coverage/6g-standardization-roadmap-for-future-connectivity"
+    },
+    {
+      "id": "472349b6-8cab-48d1-953a-dc3be8a9ebd4",
+      "claim": "According to Ericsson\u2019s analysis, the process of defining 6G service requirements will begin with the commencement of requirements work in 3GPP in May 2024.",
+      "subject": "6G requirements work start",
+      "value": "May 2024",
+      "claim_type": "Fact",
+      "source_id": "https://www.telecomreviewamericas.com/articles/reports-and-coverage/6g-standardization-roadmap-for-future-connectivity"
+    },
+    {
+      "id": "2d6cfdd9-1343-4abe-b92a-dc50746b6dae",
+      "claim": "It is not a finalized commercial mobile system, and it does not yet have the kind of complete protocol-level definition that people associate with a deployed generation such as 5G.",
+      "subject": "Fallback Extraction",
+      "value": "It is not a finalized commercial mobile system, an",
+      "claim_type": "fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "ecb9b554-4c84-4712-8eeb-6c8f7d17bde4",
+      "claim": "In the 6G case, the framework is being led by **ITU-R** through **IMT-2030**, while **3GPP** is using **Release 20** for early 6G studies and is widely expected to start normative 6G work in **Release 21**.",
+      "subject": "Fallback Extraction",
+      "value": "In the 6G case, the framework is being led by **IT",
+      "claim_type": "fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "f2873277-ca97-4d2a-8985-6b57adf30e59",
+      "claim": "That means the global process is moving forward, but it has not reached the stage where anyone can honestly claim that 6G is already a finished standard.",
+      "subject": "Fallback Extraction",
+      "value": "That means the global process is moving forward, b",
+      "claim_type": "fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "1504b79f-5de1-41a8-9244-903588fbec12",
+      "claim": "If you need the broad background first, start with [What is 6G?](https://www.3glteinfo.com/6g/articles/what-is-6g/).",
+      "subject": "Fallback Extraction",
+      "value": "If you need the broad background first, start with",
+      "claim_type": "fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    },
+    {
+      "id": "2d1e6c1b-1b07-450c-8c93-847df317e031",
+      "claim": "If you want the framework context behind this page, use [IMT-2030 Explained](https://www.3glteinfo.com/6g/articles/imt-2030-explained/).",
+      "subject": "Fallback Extraction",
+      "value": "If you want the framework context behind this page",
+      "claim_type": "fact",
+      "source_id": "https://www.3glteinfo.com/6g/articles/6g-standardization-status"
+    }
+  ],
+  "total_extracted": 199,
+  "duration": 98
+}

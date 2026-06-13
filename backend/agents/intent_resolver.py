@@ -3,7 +3,8 @@ from langchain_core.messages import HumanMessage
 from models.schemas import IntentOutput
 from config import settings
 from typing import Callable
-import json
+from utils.parser import safe_parse_json
+from utils.retries import with_retries
 
 llm = get_llm(settings.intent_model, temperature=0.0)
 
@@ -35,9 +36,12 @@ Output valid JSON ONLY matching this schema:
 Query: {query}
 """
     # OpenRouter's structured output compatibility varies, using JSON mode or raw output with parsing
-    response = await llm.ainvoke([HumanMessage(content=prompt)])
-    content = response.content.replace("```json", "").replace("```", "").strip()
-    data = json.loads(content)
+    async def fetch_intent():
+        response = await llm.ainvoke([HumanMessage(content=prompt)])
+        return response.content
+        
+    content = await with_retries(fetch_intent, max_retries=3, base_delay=1)
+    data = safe_parse_json(content)
     
     # Ensure 'user_query' is in the returned model (needs to be added to Schema too)
     data['user_query'] = query

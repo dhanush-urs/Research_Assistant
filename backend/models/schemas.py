@@ -45,6 +45,7 @@ class ExtractedDocument(BaseModel):
     source_type: str
     word_count: int
     extraction_status: Literal["success", "failed", "timeout", "blocked"]
+    domain: str | None = None
     quality_score: int | None = None
     category: str | None = None
     duplicate_of: str | None = None

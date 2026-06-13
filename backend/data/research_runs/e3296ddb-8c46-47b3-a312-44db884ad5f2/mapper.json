@@ -1,0 +1,24 @@
+{
+  "topic": "The technical, infrastructural, and regulatory preparedness for the deployment of sixth-generation wireless communication systems",
+  "subtopics": [
+    "Advanced waveform design and modulation schemes for 6G",
+    "Terahertz and sub\u2011THz spectrum utilization",
+    "Massive MIMO and intelligent reflecting surfaces",
+    "Ultra\u2011high\u2011speed, low\u2011latency networking architectures",
+    "Integrated sensing and communication (ISAC) capabilities",
+    "Artificial intelligence and machine learning for network optimization",
+    "Quantum communication and quantum key distribution in 6G",
+    "Energy harvesting, battery technology, and green network design",
+    "Network slicing, virtualization, and edge computing frameworks",
+    "Security and privacy challenges unique to 6G ecosystems",
+    "Standardization processes and international coordination",
+    "Spectrum policy, licensing, and dynamic spectrum access models",
+    "Regulatory frameworks for health and safety in high\u2011frequency bands",
+    "Infrastructure deployment strategies for dense urban and rural areas",
+    "Backhaul and fronthaul solutions for ultra\u2011dense networks",
+    "Inter\u2011operability between 5G, 6G, and legacy systems",
+    "Socio\u2011economic impact assessment and digital inclusion",
+    "Business models and market readiness for 6G services",
+    "Testing, validation, and certification protocols for 6G equipment"
+  ]
+}

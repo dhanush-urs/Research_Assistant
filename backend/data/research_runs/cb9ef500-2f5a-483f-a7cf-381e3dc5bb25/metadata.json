@@ -1,0 +1,9 @@
+{
+  "session_id": "cb9ef500-2f5a-483f-a7cf-381e3dc5bb25",
+  "query": "6G readiness",
+  "created_at": "2026-06-13T06:24:01.536442",
+  "total_documents": 70,
+  "total_words": 18014,
+  "successful_extractions": 65,
+  "failed_extractions": 5
+}

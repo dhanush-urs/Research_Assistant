@@ -1,0 +1,236 @@
+data: {"type": "state", "status": "INITIALIZING", "timestamp": "2026-06-13T05:49:43.936300"}
+
+data: {"type": "log", "agent": "system", "status": "info", "message": "PIPELINE_CREATED", "timestamp": "2026-06-13T05:49:43.936313"}
+
+data: {"type": "log", "agent": "system", "status": "info", "message": "PIPELINE_PERSISTED", "timestamp": "2026-06-13T05:49:43.936317"}
+
+data: {"type": "log", "agent": "system", "status": "info", "message": "JOB_ENQUEUED", "timestamp": "2026-06-13T05:49:43.936319"}
+
+data: {"type": "log", "agent": "system", "status": "info", "message": "WORKER_PICKED_UP_JOB", "timestamp": "2026-06-13T05:49:43.936321"}
+
+data: {"type": "state", "status": "RUNNING", "timestamp": "2026-06-13T05:49:43.936330"}
+
+data: {"type": "log", "agent": "planner", "status": "log", "message": "PLANNER_STARTED", "timestamp": "2026-06-13T05:49:43.938684"}
+
+data: {"type": "progress", "agent": "planner", "status": "running", "message": "Planning research strategy...", "timestamp": "2026-06-13T05:49:43.938690"}
+
+data: {"type": "log", "agent": "planner", "status": "log", "message": "PLANNER_COMPLETED", "timestamp": "2026-06-13T05:49:58.467781"}
+
+data: {"type": "progress", "agent": "planner", "status": "complete", "message": "Planned 5 tasks", "timestamp": "2026-06-13T05:49:58.467809", "metrics": {"duration": 14}}
+
+data: {"type": "progress", "agent": "intent_resolver", "status": "running", "message": "Resolving topic intent...", "timestamp": "2026-06-13T05:49:58.469005"}
+
+data: {"type": "log", "agent": "intent_resolver", "status": "info", "message": "Resolving intent for query: 6G readiness", "timestamp": "2026-06-13T05:49:58.470814"}
+
+: ping - 2026-06-13 05:49:58.939890+00:00
+
+data: {"type": "log", "agent": "intent_resolver", "status": "info", "message": "Resolved Topic: 6G network readiness (Scale: large)", "timestamp": "2026-06-13T05:50:11.213348"}
+
+data: {"type": "progress", "agent": "intent_resolver", "status": "complete", "message": "Resolved to: 6G network readiness", "timestamp": "2026-06-13T05:50:11.213592", "metrics": {"duration": 12}}
+
+data: {"type": "log", "agent": "mapper", "status": "log", "message": "MAPPER_STARTED", "timestamp": "2026-06-13T05:50:11.214096"}
+
+data: {"type": "progress", "agent": "mapper", "status": "running", "message": "Mapping research subtopics...", "timestamp": "2026-06-13T05:50:11.214101"}
+
+data: {"type": "log", "agent": "mapper", "status": "info", "message": "Mapping research directions for: 6G network readiness", "timestamp": "2026-06-13T05:50:11.214985"}
+
+: ping - 2026-06-13 05:50:13.941613+00:00
+
+: ping - 2026-06-13 05:50:28.943608+00:00
+
+data: {"type": "log", "agent": "mapper", "status": "info", "message": "Decomposed into 20 subtopics", "timestamp": "2026-06-13T05:50:33.450642"}
+
+data: {"type": "progress", "agent": "mapper", "status": "complete", "message": "Generated 20 subtopics", "timestamp": "2026-06-13T05:50:33.451683", "metrics": {"duration": 22}}
+
+data: {"type": "log", "agent": "search", "status": "log", "message": "SEARCH_STARTED", "timestamp": "2026-06-13T05:50:33.453901"}
+
+data: {"type": "progress", "agent": "search", "status": "running", "message": "Gathering sources...", "timestamp": "2026-06-13T05:50:33.453915"}
+
+data: {"type": "log", "agent": "search", "status": "info", "message": "Searching across 15 queries...", "timestamp": "2026-06-13T05:50:33.485002"}
+
+data: {"type": "progress", "agent": "search", "status": "running", "message": "Found 25 sources...", "timestamp": "2026-06-13T05:50:35.983890", "metrics": {"sources_found": 25}}
+
+data: {"type": "progress", "agent": "search", "status": "running", "message": "Found 46 sources...", "timestamp": "2026-06-13T05:50:39.984025", "metrics": {"sources_found": 46}}
+
+data: {"type": "progress", "agent": "search", "status": "running", "message": "Found 70 sources...", "timestamp": "2026-06-13T05:50:43.415156", "metrics": {"sources_found": 70}}
+
+data: {"type": "progress", "agent": "search", "status": "complete", "message": "Found 70 sources", "timestamp": "2026-06-13T05:50:43.417783", "metrics": {"duration": 9, "sources_found": 70, "sources_filtered": 5}}
+
+data: {"type": "log", "agent": "search", "status": "info", "message": "Found 70 sources", "timestamp": "2026-06-13T05:50:43.417804"}
+
+data: {"type": "log", "agent": "extractor", "status": "log", "message": "EXTRACTOR_STARTED", "timestamp": "2026-06-13T05:50:43.419603"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Starting extraction...", "timestamp": "2026-06-13T05:50:43.419615"}
+
+: ping - 2026-06-13 05:50:43.945074+00:00
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Insufficient content (<50 words): https://www.qualcomm.com/research/6g", "timestamp": "2026-06-13T05:50:46.592247"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 7/70 sources processed (Success: 6, Blocked: 0, Timeout: 0, Failed: 1)", "timestamp": "2026-06-13T05:50:52.369556", "current": 7, "total": 70, "metrics": {"words_extracted": 1343}}
+
+: ping - 2026-06-13 05:50:58.945591+00:00
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 14/70 sources processed (Success: 13, Blocked: 0, Timeout: 0, Failed: 1)", "timestamp": "2026-06-13T05:51:09.012792", "current": 14, "total": 70, "metrics": {"words_extracted": 2355}}
+
+: ping - 2026-06-13 05:51:13.947281+00:00
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.ericsson.com/en/6g", "timestamp": "2026-06-13T05:51:14.992046"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.sciencedirect.com/topics/com", "timestamp": "2026-06-13T05:51:16.265973"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://en.wikipedia.org/wiki/Specificat", "timestamp": "2026-06-13T05:51:16.472187"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.afdb.org/en/knowledge/public", "timestamp": "2026-06-13T05:51:16.599501"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.sciencedirect.com/topics/soc", "timestamp": "2026-06-13T05:51:16.692454"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.gartner.com/reviews/market/i", "timestamp": "2026-06-13T05:51:21.191797"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://legal.thomsonreuters.com/blog/re", "timestamp": "2026-06-13T05:51:23.740460"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 21/70 sources processed (Success: 13, Blocked: 0, Timeout: 0, Failed: 8)", "timestamp": "2026-06-13T05:51:23.741477", "current": 21, "total": 70, "metrics": {"words_extracted": 2355}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.netscout.com/blog/what-netwo", "timestamp": "2026-06-13T05:51:23.763426"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.dremio.com/wiki/real-time-pr", "timestamp": "2026-06-13T05:51:23.765333"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.techtarget.com/whatis/defini", "timestamp": "2026-06-13T05:51:23.766472"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.sentinelone.com/blog/real-ti", "timestamp": "2026-06-13T05:51:23.782270"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.instaclustr.com/education/re", "timestamp": "2026-06-13T05:51:23.783865"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://link.springer.com/book/10.1007/9", "timestamp": "2026-06-13T05:51:23.787411"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.timebeat.app/post/understand", "timestamp": "2026-06-13T05:51:23.803534"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 28/70 sources processed (Success: 13, Blocked: 0, Timeout: 0, Failed: 15)", "timestamp": "2026-06-13T05:51:23.804742", "current": 28, "total": 70, "metrics": {"words_extracted": 2355}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://dl.acm.org/doi/10.1145/3696348.3", "timestamp": "2026-06-13T05:51:23.808976"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.3gpp.org/technologies/urlcc-", "timestamp": "2026-06-13T05:51:23.812883"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://en.wikipedia.org/wiki/Real-time_", "timestamp": "2026-06-13T05:51:23.834146"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://getstream.io/glossary/low-latenc", "timestamp": "2026-06-13T05:51:23.852620"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.hpe.com/us/en/what-is/real-t", "timestamp": "2026-06-13T05:51:23.862834"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.splashtop.com/blog/ar-vs-vr", "timestamp": "2026-06-13T05:51:23.877495"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.docsie.io/blog/glossary/ar-v", "timestamp": "2026-06-13T05:51:23.878401"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 35/70 sources processed (Success: 13, Blocked: 0, Timeout: 0, Failed: 22)", "timestamp": "2026-06-13T05:51:23.878766", "current": 35, "total": 70, "metrics": {"words_extracted": 2355}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.splunk.com/en_us/blog/learn/", "timestamp": "2026-06-13T05:51:23.879146"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://cheme.stanford.edu/extending-rea", "timestamp": "2026-06-13T05:51:23.879576"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://oarc.ucla.edu/get-help/areas-exp", "timestamp": "2026-06-13T05:51:23.879955"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://csrc.nist.gov/glossary/term/secu", "timestamp": "2026-06-13T05:51:23.880352"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.sequentialtech.com/blog/6g-t", "timestamp": "2026-06-13T05:51:23.936716"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://monday.com/blog/rnd/technical-sp", "timestamp": "2026-06-13T05:51:23.970476"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.igi-global.com/dictionary/po", "timestamp": "2026-06-13T05:51:24.486695"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 42/70 sources processed (Success: 13, Blocked: 0, Timeout: 0, Failed: 29)", "timestamp": "2026-06-13T05:51:24.489038", "current": 42, "total": 70, "metrics": {"words_extracted": 2355}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://cicconstruction.com/blog/buildin", "timestamp": "2026-06-13T05:51:24.509920"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://safari-solutions.com/ai-driven-n", "timestamp": "2026-06-13T05:51:24.510859"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://burq.io/blog/what-is-iot-integra", "timestamp": "2026-06-13T05:51:24.520404"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://link.springer.com/article/10.100", "timestamp": "2026-06-13T05:51:24.520901"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.workato.com/the-connector/io", "timestamp": "2026-06-13T05:51:24.526146"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://source.android.com/docs/security", "timestamp": "2026-06-13T05:51:24.526672"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.quora.com/What-are-scalabili", "timestamp": "2026-06-13T05:51:25.099898"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 49/70 sources processed (Success: 13, Blocked: 0, Timeout: 0, Failed: 36)", "timestamp": "2026-06-13T05:51:25.100663", "current": 49, "total": 70, "metrics": {"words_extracted": 2355}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.yelp.com/biz/emerging-techno", "timestamp": "2026-06-13T05:51:25.108192"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.sciencedirect.com/topics/com", "timestamp": "2026-06-13T05:51:25.609709"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://cartool-ec.github.io/eGovERA_BA_", "timestamp": "2026-06-13T05:51:26.109772"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://docs.oracle.com/en/industries/co", "timestamp": "2026-06-13T05:51:26.202106"}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.mapquest.com/us/north-caroli", "timestamp": "2026-06-13T05:51:27.158598"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 56/70 sources processed (Success: 15, Blocked: 0, Timeout: 0, Failed: 41)", "timestamp": "2026-06-13T05:51:27.527740", "current": 56, "total": 70, "metrics": {"words_extracted": 2439}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Insufficient content (<50 words): https://link.springer.com/journal/12053", "timestamp": "2026-06-13T05:51:27.587512"}
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 63/70 sources processed (Success: 21, Blocked: 0, Timeout: 0, Failed: 42)", "timestamp": "2026-06-13T05:51:28.195849", "current": 63, "total": 70, "metrics": {"words_extracted": 4177}}
+
+data: {"type": "log", "agent": "extractor", "status": "error", "message": "Error: All extraction strategies failed \u2014 https://www.workiva.com/blog/what-is-reg", "timestamp": "2026-06-13T05:51:28.350711"}
+
+: ping - 2026-06-13 05:51:28.948547+00:00
+
+data: {"type": "progress", "agent": "extractor", "status": "running", "message": "Extractor: 70/70 sources processed (Success: 27, Blocked: 0, Timeout: 0, Failed: 43)", "timestamp": "2026-06-13T05:51:29.406315", "current": 70, "total": 70, "metrics": {"words_extracted": 6202}}
+
+data: {"type": "progress", "agent": "extractor", "status": "complete", "message": "Extraction Diagnostics: 27 succeeded, 0 blocked, 0 timed out, 43 failed. 6202 words total.", "timestamp": "2026-06-13T05:51:29.408222"}
+
+data: {"type": "progress", "agent": "extractor", "status": "complete", "message": "Extracted 6202 words from 27 sources", "timestamp": "2026-06-13T05:51:29.409899", "metrics": {"duration": 45, "words_extracted": 6202}}
+
+data: {"type": "progress", "agent": "fact_checker", "status": "running", "message": "Fact checking sources...", "timestamp": "2026-06-13T05:51:29.410849"}
+
+data: {"type": "log", "agent": "fact_checker", "status": "info", "message": "Fact Checker: 0/27 sources to classify", "timestamp": "2026-06-13T05:51:29.413499"}
+
+data: {"type": "progress", "agent": "fact_checker", "status": "running", "message": "Fact Checker: 10/27 sources classified", "timestamp": "2026-06-13T05:51:29.413570"}
+
+data: {"type": "progress", "agent": "fact_checker", "status": "running", "message": "Fact Checker: 20/27 sources classified", "timestamp": "2026-06-13T05:51:29.413623"}
+
+data: {"type": "progress", "agent": "fact_checker", "status": "running", "message": "Fact Checker: 27/27 sources classified", "timestamp": "2026-06-13T05:51:29.413659"}
+
+data: {"type": "log", "agent": "fact_checker", "status": "info", "message": "Deduplicating sources...", "timestamp": "2026-06-13T05:51:29.413662"}
+
+data: {"type": "log", "agent": "fact_checker", "status": "info", "message": "Checking for contradictions", "timestamp": "2026-06-13T05:51:29.414063"}
+
+data: {"type": "progress", "agent": "fact_checker", "status": "complete", "message": "Average quality: 55, 0 duplicates removed", "timestamp": "2026-06-13T05:51:29.414753", "metrics": {"duration": 0}}
+
+data: {"type": "progress", "agent": "claim_extractor", "status": "running", "message": "Extracting claims...", "timestamp": "2026-06-13T05:51:29.415315"}
+
+data: {"type": "log", "agent": "claim_extractor", "status": "info", "message": "Extracting claims from 27 documents...", "timestamp": "2026-06-13T05:51:29.416752"}
+
+data: {"type": "log", "agent": "claim_extractor", "status": "warning", "message": "Failed to extract claims via LLM: Failed to parse JSON: Expecting value: line 1 column 1 (char 0). Raw content: User Safety: safe.... Using fallback.", "timestamp": "2026-06-13T05:51:31.975097"}
+
+data: {"type": "progress", "agent": "claim_extractor", "status": "running", "message": "Claim Extractor: 1/6 batches processed", "timestamp": "2026-06-13T05:51:31.975427", "metrics": {"claims_extracted": 10}}
+
+: ping - 2026-06-13 05:51:43.949552+00:00
+
+data: {"type": "progress", "agent": "claim_extractor", "status": "running", "message": "Claim Extractor: 2/6 batches processed", "timestamp": "2026-06-13T05:51:48.915435", "metrics": {"claims_extracted": 20}}
+
+data: {"type": "progress", "agent": "claim_extractor", "status": "running", "message": "Claim Extractor: 3/6 batches processed", "timestamp": "2026-06-13T05:51:53.280937", "metrics": {"claims_extracted": 30}}
+
+data: {"type": "progress", "agent": "claim_extractor", "status": "running", "message": "Claim Extractor: 4/6 batches processed", "timestamp": "2026-06-13T05:51:54.806061", "metrics": {"claims_extracted": 40}}
+
+: ping - 2026-06-13 05:51:58.951568+00:00
+
+data: {"type": "progress", "agent": "claim_extractor", "status": "running", "message": "Claim Extractor: 5/6 batches processed", "timestamp": "2026-06-13T05:52:07.680310", "metrics": {"claims_extracted": 50}}
+
+: ping - 2026-06-13 05:52:13.952580+00:00
+
+: ping - 2026-06-13 05:52:28.954118+00:00
+
+: ping - 2026-06-13 05:52:43.955099+00:00
+
+: ping - 2026-06-13 05:52:58.957164+00:00
+
+: ping - 2026-06-13 05:53:13.958132+00:00
+
+: ping - 2026-06-13 05:53:28.959702+00:00
+
+data: {"type": "error", "agent": "claim_extractor", "status": "error", "message": "claim_extractor timed out after maximum allowed duration.\n\nTraceback (most recent call last):\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/claim_extractor.py\", line 105, in run_claim_extractor\n    results = await asyncio.gather(*tasks, return_exceptions=True)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/graph/workflow.py\", line 235, in claim_extractor_node\n    result = await asyncio.wait_for(run_claim_extractor(fc_out, cb), timeout=120.0)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/tasks.py\", line 506, in wait_for\n    async with timeouts.timeout(timeout):\n               ~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/timeouts.py\", line 116, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n", "timestamp": "2026-06-13T05:53:29.432046"}
+
+data: {"type": "state", "status": "FAILED", "timestamp": "2026-06-13T05:53:29.435555"}
+
+data: {"type": "error", "agent": "system", "status": "error", "message": "claim_extractor timed out after maximum allowed duration.\n\nTraceback (most recent call last):\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/claim_extractor.py\", line 105, in run_claim_extractor\n    results = await asyncio.gather(*tasks, return_exceptions=True)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/graph/workflow.py\", line 235, in claim_extractor_node\n    result = await asyncio.wait_for(run_claim_extractor(fc_out, cb), timeout=120.0)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/tasks.py\", line 506, in wait_for\n    async with timeouts.timeout(timeout):\n               ~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/timeouts.py\", line 116, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n", "timestamp": "2026-06-13T05:53:29.435578"}
+

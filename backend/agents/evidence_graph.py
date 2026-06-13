@@ -3,6 +3,7 @@ import numpy as np
 from typing import Callable, Dict, List
 import uuid
 import re
+from urllib.parse import urlparse
 
 from models.schemas import (
     ClaimVerificationOutput,
@@ -46,11 +47,18 @@ async def run_evidence_graph_builder(
     
     # 1. Build Source Nodes
     for doc in fc_out.documents:
-        source_id = f"src_{_slugify(doc.domain)}_{abs(hash(doc.url))}"[:30]
+        domain = getattr(doc, "domain", None)
+        if not domain:
+            try:
+                domain = urlparse(doc.url).netloc
+            except:
+                domain = "unknown"
+                
+        source_id = f"src_{_slugify(domain)}_{abs(hash(doc.url))}"[:30]
         source_nodes[doc.url] = SourceNode(
             id=source_id,
             url=doc.url,
-            domain=doc.domain,
+            domain=domain,
             title=doc.title,
             source_type=getattr(doc, "source_type", "unknown"),
             quality_score=getattr(doc, "quality_score", 50.0)

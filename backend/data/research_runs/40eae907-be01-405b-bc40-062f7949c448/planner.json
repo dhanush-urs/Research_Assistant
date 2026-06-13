@@ -1,0 +1,10 @@
+{
+  "research_goal": "Assess the current state of 6G readiness, including technological developments, standards progress, infrastructure requirements, and potential deployment timelines.",
+  "tasks": [
+    "Conduct a literature review of recent 6G research papers, patents, and white papers to identify key technological pillars (e.g., THz communications, AI-native networking, quantum sensing).",
+    "Analyze the status of international standardization efforts (e.g., ITU, 3GPP, IEEE) and map upcoming milestones to a readiness timeline.",
+    "Evaluate existing and planned infrastructure upgrades (fiber, edge computing, satellite constellations) needed to support 6G use cases and estimate cost and deployment challenges.",
+    "Survey industry roadmaps and government initiatives to gauge investment levels, regulatory frameworks, and pilot projects worldwide.",
+    "Synthesize findings into a readiness assessment matrix that scores each dimension (technology, standards, infrastructure, policy, market) and provides recommendations for stakeholders."
+  ]
+}

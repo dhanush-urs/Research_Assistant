@@ -3,6 +3,7 @@ import time
 from tavily import AsyncTavilyClient
 from config import settings
 from models.schemas import SearchOutput, Source, MapperOutput, PlannerOutput
+from utils.retries import with_retries
 
 BAD_DOMAINS = ["youtube.com", "linkedin.com", "github.com", "aws.amazon.com", "ibm.com", "swagger.io", "vimeo.com", "facebook.com", "twitter.com", "instagram.com"]
 
@@ -24,9 +25,11 @@ async def run_search(mapper_output: MapperOutput, planner_output: PlannerOutput,
         emit_cb("info", f"Searching across {len(queries)} queries...", "log")
         
         async def fetch(q):
-            try:
+            async def _do_fetch():
                 res = await client.search(q, search_depth="basic", max_results=max_results_per_query)
                 return res.get("results", [])
+            try:
+                return await with_retries(_do_fetch, max_retries=3, base_delay=1)
             except Exception:
                 return []
                 
@@ -50,6 +53,7 @@ async def run_search(mapper_output: MapperOutput, planner_output: PlannerOutput,
                             url=url,
                             snippet=r.get("content", "")
                         ))
+            emit_cb("running", f"Found {len(all_sources)} sources...", "progress", metrics={"sources_found": len(all_sources)})
             
             if i + batch_size < len(queries):
                 await asyncio.sleep(1) # Pacing

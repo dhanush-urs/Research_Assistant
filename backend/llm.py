@@ -10,7 +10,7 @@ def get_llm(model_id: str, temperature: float = 0.0):
         api_key=settings.openrouter_api_key,
         model=model_id,
         temperature=temperature,
-        max_retries=1
+        max_retries=5
     )
     
     fallback_models = [
@@ -26,7 +26,7 @@ def get_llm(model_id: str, temperature: float = 0.0):
             api_key=settings.openrouter_api_key,
             model=m,
             temperature=temperature,
-            max_retries=1
+            max_retries=5
         ) for m in fallback_models if m != model_id
     ]
     

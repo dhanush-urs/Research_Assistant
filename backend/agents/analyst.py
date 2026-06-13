@@ -9,7 +9,8 @@ from models.schemas import (
     AnalystLLMOutput
 )
 from config import settings
-import json
+from utils.parser import safe_parse_json
+from utils.retries import with_retries
 
 llm = get_llm(settings.analyst_model, temperature=0.3)
 
@@ -25,7 +26,12 @@ async def run_analyst(
     start = time.time()
     
     total_findings = consensus.total_findings
-    emit_cb("running", f"Analyst: 0/{total_findings} findings being analyzed", "progress")
+    
+    # Average confidence of consensus findings
+    confidences = [f.confidence for f in consensus.consensus_findings]
+    avg_conf = sum(confidences) / len(confidences) if confidences else 0.0
+    
+    emit_cb("running", f"Analyst: 0/{total_findings} findings being analyzed", "progress", metrics={"confidence": avg_conf})
     
     if total_findings == 0:
         emit_cb("error", "No consensus findings to analyze.", "log")
@@ -74,31 +80,20 @@ Findings:
     is_partial = False
     output_data = {}
     
-    max_retries = 3
-    for attempt in range(max_retries):
-        try:
-            response = await asyncio.wait_for(llm.ainvoke([HumanMessage(content=prompt)]), timeout=60.0)
-            content = response.content.replace("```json", "").replace("```", "").strip()
-            output_data = json.loads(content)
-            break
-        except asyncio.TimeoutError:
-            emit_cb("error", f"Analyst timeout (attempt {attempt+1})", "log")
-            if attempt == max_retries - 1:
-                is_partial = True
-        except Exception as e:
-            emit_cb("error", f"Analyst LLM error: {str(e)[:50]}", "log")
-            if "429" in str(e) or "quota" in str(e).lower():
-                await asyncio.sleep(2 ** attempt)
-            elif attempt == max_retries - 1:
-                is_partial = True
+    async def fetch_analysis():
+        response = await asyncio.wait_for(llm.ainvoke([HumanMessage(content=prompt)]), timeout=60.0)
+        return response.content
+
+    try:
+        content = await with_retries(fetch_analysis, max_retries=3, base_delay=1)
+        output_data = safe_parse_json(content)
+    except Exception as e:
+        emit_cb("error", f"Analyst LLM error: {str(e)[:50]}", "log")
+        is_partial = True
 
     if is_partial:
         emit_cb("error", "Analyst failed to complete meta-analysis. Degraded confidence mode active.", "log")
         
-    # Average confidence of consensus findings
-    confidences = [f.confidence for f in consensus.consensus_findings]
-    avg_conf = sum(confidences) / len(confidences) if confidences else 0.0
-    
     # We leave consensus_findings and conflicting_findings empty here 
     # because the Writer will pull them directly from the ConsensusOutput.
     return AnalystOutput(

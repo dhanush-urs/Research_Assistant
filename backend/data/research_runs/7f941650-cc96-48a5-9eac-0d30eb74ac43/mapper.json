@@ -1,0 +1,17 @@
+{
+  "topic": "6G readiness",
+  "subtopics": [
+    "Ultra\u2011high frequency spectrum access and propagation (THz, millimeter\u2011wave)",
+    "Integrated sensing and communications (ISAC) for real\u2011time environment perception",
+    "Artificial intelligence\u2011driven network architecture and self\u2011organizing networks",
+    "Energy\u2011efficient hardware and green 6G design",
+    "Ultra\u2011low latency and ultra\u2011reliable communication (URLLC) for mission\u2011critical services",
+    "Massive machine\u2011type communication (mMTC) and IoT scalability",
+    "Quantum\u2011enhanced security and post\u2011quantum cryptography for 6G",
+    "Network slicing and dynamic resource orchestration",
+    "Edge computing and distributed intelligence for 6G services",
+    "Standardization, regulatory frameworks, and spectrum policy",
+    "Economic and business models for 6G deployment",
+    "Societal impact, ethical considerations, and digital inclusion"
+  ]
+}

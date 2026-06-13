@@ -6,9 +6,9 @@ export interface SessionRecord {
 }
 
 export interface ProgressEvent {
-  type: "progress" | "log" | "report" | "error";
-  agent: string;
-  status: "running" | "complete" | "error" | "success" | "info" | "waiting";
+  type: "progress" | "log" | "report" | "error" | "state";
+  agent?: string;
+  status: "running" | "complete" | "error" | "success" | "info" | "waiting" | "INITIALIZING" | "RUNNING" | "COMPLETED" | "FAILED" | "PARTIAL_SUCCESS";
   message: string;
   timestamp: string;
   current?: number;
@@ -29,6 +29,8 @@ export interface ProgressEvent {
 }
 
 export function streamResearch(query: string, onEvent: (event: ProgressEvent) => void, onComplete: () => void) {
+  console.log(`[${new Date().toISOString()}] system: SEARCH_SUBMITTED for query: ${query}`);
+  onEvent({ type: "log", agent: "system", status: "info", message: "SEARCH_SUBMITTED", timestamp: new Date().toISOString() });
   console.log("Frontend API: Fetching /api/research/stream with query:", query);
   fetch("/api/research/stream", {
     method: "POST",

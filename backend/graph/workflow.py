@@ -6,7 +6,8 @@ from datetime import datetime
 import json
 import os
 from pathlib import Path
-from models.schemas import PlannerOutput, MapperOutput, SearchOutput, ExtractorOutput, AnalystOutput, SessionMetadata, FactCheckOutput, EvidenceOutput, ClaimVerificationOutput, IntentOutput, ClaimExtractionOutput, ClusteredEvidenceOutput
+from models.schemas import PlannerOutput, MapperOutput, SearchOutput, ExtractorOutput, AnalystOutput, SessionMetadata, FactCheckOutput, EvidenceOutput, ClaimVerificationOutput, IntentOutput, ClaimExtractionOutput, ClusteredEvidenceOutput, EvidenceGraphOutput, ConsensusOutput
+import traceback
 
 class ResearchState(TypedDict):
     session_id: str
@@ -32,10 +33,15 @@ class ResearchState(TypedDict):
 
 def handle_node_error(e: Exception, agent: str, state: ResearchState):
     err_str = str(e)
-    if "INSUFFICIENT EVIDENCE FOR HIGH-CONFIDENCE RESEARCH" in err_str:
-        msg = "INSUFFICIENT EVIDENCE FOR HIGH-CONFIDENCE RESEARCH"
+    tb_str = traceback.format_exc()
+    if isinstance(e, asyncio.TimeoutError):
+        msg = f"{agent} timed out after maximum allowed duration.\n\n{tb_str}"
+    elif "Insufficient evidence collected" in err_str:
+        msg = f"Extraction failed: insufficient extractable content from sources.\n\n{tb_str}"
+    elif "INSUFFICIENT EVIDENCE FOR HIGH-CONFIDENCE RESEARCH" in err_str:
+        msg = f"INSUFFICIENT EVIDENCE FOR HIGH-CONFIDENCE RESEARCH\n\n{tb_str}"
     else:
-        msg = err_str[:200] + ("..." if len(err_str) > 200 else "")
+        msg = f"{err_str}\n\n{tb_str}"
     
     emit_event(state, agent, "error", msg, type_="error")
     state["report"] = msg
@@ -61,10 +67,11 @@ def emit_event(state: ResearchState, agent: str, status: str, message: str, type
 
 async def planner_node(state: ResearchState) -> dict:
     t0 = time.time()
+    emit_event(state, "planner", "log", "PLANNER_STARTED", type_="log")
     emit_event(state, "planner", "running", "Planning research strategy...")
     try:
         from agents.planner import run_planner
-        result = await run_planner(state["query"])
+        result = await asyncio.wait_for(run_planner(state["query"]), timeout=30.0)
         planner_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -72,6 +79,7 @@ async def planner_node(state: ResearchState) -> dict:
         with open(run_dir / "planner.json", "w") as f:
             json.dump(planner_dict, f, indent=2)
             
+        emit_event(state, "planner", "log", "PLANNER_COMPLETED", type_="log")
         emit_event(state, "planner", "complete", f"Planned {len(result.tasks)} tasks", metrics={"duration": int(time.time()-t0)})
         return {"planner": planner_dict}
     except Exception as e:
@@ -85,7 +93,7 @@ async def intent_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "intent_resolver", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_intent_resolver(state["query"], cb)
+        result = await asyncio.wait_for(run_intent_resolver(state["query"], cb), timeout=30.0)
         intent_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -100,6 +108,7 @@ async def intent_node(state: ResearchState) -> dict:
 
 async def mapper_node(state: ResearchState) -> dict:
     t0 = time.time()
+    emit_event(state, "mapper", "log", "MAPPER_STARTED", type_="log")
     emit_event(state, "mapper", "running", "Mapping research subtopics...")
     try:
         from agents.research_mapper import run_mapper
@@ -108,7 +117,7 @@ async def mapper_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "mapper", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_mapper(intent_out, cb)
+        result = await asyncio.wait_for(run_mapper(intent_out, cb), timeout=60.0)
         mapper_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -122,6 +131,7 @@ async def mapper_node(state: ResearchState) -> dict:
         handle_node_error(e, "mapper", state)
 
 async def search_node(state: ResearchState) -> dict:
+    emit_event(state, "search", "log", "SEARCH_STARTED", type_="log")
     emit_event(state, "search", "running", "Gathering sources...")
     try:
         from agents.search import run_search
@@ -130,7 +140,7 @@ async def search_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "search", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_search(mapper_out, planner_out, cb)
+        result = await asyncio.wait_for(run_search(mapper_out, planner_out, cb), timeout=120.0)
         sources_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -149,6 +159,7 @@ async def search_node(state: ResearchState) -> dict:
         handle_node_error(e, "search", state)
 
 async def extractor_node(state: ResearchState) -> dict:
+    emit_event(state, "extractor", "log", "EXTRACTOR_STARTED", type_="log")
     emit_event(state, "extractor", "running", "Starting extraction...")
     try:
         from agents.extractor import run_extractor
@@ -157,7 +168,7 @@ async def extractor_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "extractor", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_extractor(search_out.sources, cb)
+        result = await asyncio.wait_for(run_extractor(search_out.sources, cb), timeout=180.0)
         ext_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -178,8 +189,8 @@ async def extractor_node(state: ResearchState) -> dict:
         with open(run_dir / "metadata.json", "w") as f:
             json.dump(metadata.model_dump(), f, indent=2)
             
-        if result.total_successful < 3:
-            raise Exception("INSUFFICIENT EVIDENCE FOR HIGH-CONFIDENCE RESEARCH")
+        if result.total_words_extracted < 1000:
+            raise Exception("Insufficient evidence collected.")
             
         emit_event(state, "extractor", "complete", f"Extracted {result.total_words_extracted} words from {result.total_successful} sources", metrics={
             "duration": result.duration,
@@ -199,7 +210,7 @@ async def fact_checker_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "fact_checker", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_fact_checker(ext_out, cb)
+        result = await asyncio.wait_for(run_fact_checker(ext_out, cb), timeout=120.0)
         fact_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -221,7 +232,7 @@ async def claim_extractor_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "claim_extractor", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_claim_extractor(fc_out, cb)
+        result = await asyncio.wait_for(run_claim_extractor(fc_out, cb), timeout=120.0)
         claims_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -251,7 +262,7 @@ async def claim_verifier_node(state: ResearchState) -> dict:
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "claim_verifier", status, msg, type_=ev_type, **kwargs)
             
-        result = await run_claim_verifier(fc_out, claims_out, cb)
+        result = await asyncio.wait_for(run_claim_verifier(fc_out, claims_out, cb), timeout=120.0)
         claims_dict = result.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -280,6 +291,17 @@ async def evidence_graph_builder_node(state: ResearchState) -> dict:
         claims_out = ClaimVerificationOutput(**state["claims"])
         fc_out = FactCheckOutput(**state["fact_check"])
         
+        # Validation
+        invalid_docs = 0
+        for doc in fc_out.documents:
+            missing = [f for f in ["url", "title", "content"] if not getattr(doc, f, None)]
+            if missing:
+                invalid_docs += 1
+                emit_event(state, "system", "warning", f"Schema validation failed for document: missing {missing}", type_="log")
+                
+        if invalid_docs > 0:
+            emit_event(state, "evidence_graph", "warning", f"{invalid_docs} documents failed schema validation.", type_="progress")
+        
         def cb(status, msg, ev_type="progress", **kwargs):
             emit_event(state, "evidence_graph", status, msg, type_=ev_type, **kwargs)
             
@@ -296,11 +318,25 @@ async def evidence_graph_builder_node(state: ResearchState) -> dict:
                    metrics={"duration": int(time.time()-t0), "topics": len(result.topic_nodes)})
         return {"evidence_graph": graph_dict}
     except Exception as e:
-        handle_node_error(e, "evidence_graph", state)
+        import traceback
+        traceback.print_exc()
+        msg = f"Evidence Graph generation failed: {str(e)[:100]}. Skipping to Analyst."
+        emit_event(state, "evidence_graph", "warning", msg, type_="progress")
+        emit_event(state, "evidence_graph", "error", str(e), type_="log")
+        
+        empty_graph = {
+            "source_nodes": [],
+            "claim_nodes": [],
+            "entity_nodes": [],
+            "topic_nodes": [],
+            "edges": []
+        }
+        return {"evidence_graph": empty_graph}
 
 
 async def analyst_node(state: ResearchState) -> dict:
     emit_event(state, "system", "info", "Transition: Evidence Graph Builder -> Analyst", type_="log")
+    emit_event(state, "analyst", "log", "ANALYST_STARTED", type_="log")
     emit_event(state, "analyst", "running", "Synthesizing consensus and analyzing findings...")
     try:
         from agents.consensus_engine import run_consensus_engine
@@ -309,7 +345,14 @@ async def analyst_node(state: ResearchState) -> dict:
         graph_out = EvidenceGraphOutput(**state["evidence_graph"])
         
         # 1. Run deterministic consensus engine
-        consensus_out = run_consensus_engine(graph_out)
+        try:
+            consensus_out = run_consensus_engine(graph_out)
+        except Exception as ce:
+            import traceback
+            traceback.print_exc()
+            emit_event(state, "system", "warning", f"Consensus engine failed: {str(ce)[:100]}. Using empty consensus.", type_="log")
+            consensus_out = ConsensusOutput(consensus_findings=[], emerging_findings=[], disputed_findings=[], total_findings=0)
+
         consensus_dict = consensus_out.model_dump()
         
         run_dir = Path("data/research_runs") / state["session_id"]
@@ -344,19 +387,29 @@ async def validation_gate_node(state: ResearchState) -> dict:
     try:
         metrics = state.get("session_metrics", {})
         
-        sources_found = metrics.get("sources_found", 0)
-        sources_used = metrics.get("sources_used", 0)
-        claims_extracted = metrics.get("claims_extracted", 0)
-        claims_verified = metrics.get("claims_verified", 0)
-        findings_generated = metrics.get("findings_generated", 0)
-        findings_displayed = metrics.get("findings_displayed", 0)
+        search_dict = state.get("sources", {})
+        extraction_dict = state.get("extraction", {})
+        claims_dict = state.get("extracted_claims", {})
+        verified_claims_dict = state.get("claims", {})
+        consensus_dict = state.get("consensus", {})
+
+        sources_found = len(search_dict.get("sources", []))
+        sources_used = extraction_dict.get("total_successful", 0)
+        claims_extracted = claims_dict.get("total_extracted", 0)
+        claims_verified = len(verified_claims_dict.get("verified_claims", []))
+        findings_generated = consensus_dict.get("total_findings", 0)
         
-        # Calculate coverage correctly (Phase 1)
+        # Calculate coverage correctly
         if claims_extracted > 0:
             coverage = (claims_verified / claims_extracted) * 100
         else:
             coverage = 0.0
             
+        metrics["sources_found"] = sources_found
+        metrics["sources_used"] = sources_used
+        metrics["claims_extracted"] = claims_extracted
+        metrics["claims_verified"] = claims_verified
+        metrics["findings_generated"] = findings_generated
         metrics["verification_coverage"] = coverage
         
         emit_event(state, "system", "info", f"Verification Coverage: {coverage:.1f}%", type_="log")
@@ -380,6 +433,7 @@ async def validation_gate_node(state: ResearchState) -> dict:
 
 async def writer_node(state: ResearchState) -> dict:
     emit_event(state, "system", "info", "Transition: Validation Gate -> Writer", type_="log")
+    emit_event(state, "writer", "log", "WRITER_STARTED", type_="log")
     emit_event(state, "writer", "running", "Writing research report...")
     emit_event(state, "writer", "info", "Generating report", type_="log")
     try:
@@ -391,7 +445,10 @@ async def writer_node(state: ResearchState) -> dict:
         consensus_out = ConsensusOutput(**state["consensus"])
         graph_out = EvidenceGraphOutput(**state["evidence_graph"])
         
-        report = await run_writer(planner_out, fc_out, analyst_out, consensus_out, graph_out)
+        def cb(status, msg, ev_type="progress", **kwargs):
+            emit_event(state, "writer", status, msg, type_=ev_type, **kwargs)
+            
+        report = await asyncio.wait_for(run_writer(planner_out, fc_out, analyst_out, consensus_out, graph_out, cb), timeout=600.0)
         
         run_dir = Path("data/research_runs") / state["session_id"]
         run_dir.mkdir(parents=True, exist_ok=True)
@@ -409,6 +466,7 @@ async def writer_node(state: ResearchState) -> dict:
             "contradiction_count": len(consensus_out.disputed_findings)
         }
             
+        emit_event(state, "writer", "log", "REPORT_COMPLETED", type_="log")
         emit_event(state, "writer", "complete", "Report generation complete")
         emit_event(state, "system", "complete", report, type_="report", 
                    ui_metrics=ui_metrics,

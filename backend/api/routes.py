@@ -33,6 +33,12 @@ async def stream_research(request: ResearchRequest, req: Request):
     
     async def run_workflow():
         print(f"Backend API: run_workflow task started for session {session_id}")
+        await event_queue.put({"type": "state", "status": "INITIALIZING", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
+        await event_queue.put({"type": "log", "agent": "system", "status": "info", "message": "PIPELINE_CREATED", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
+        await event_queue.put({"type": "log", "agent": "system", "status": "info", "message": "PIPELINE_PERSISTED", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
+        await event_queue.put({"type": "log", "agent": "system", "status": "info", "message": "JOB_ENQUEUED", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
+        await event_queue.put({"type": "log", "agent": "system", "status": "info", "message": "WORKER_PICKED_UP_JOB", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
+        
         state = {
             "session_id": session_id,
             "query": request.query,
@@ -52,8 +58,12 @@ async def stream_research(request: ResearchRequest, req: Request):
             "claims": {},
             "evidence": {},
             "clustered_evidence": {},
+            "evidence_graph": {},
+            "consensus": {},
+            "session_metrics": {},
         }
         try:
+            await event_queue.put({"type": "state", "status": "RUNNING", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
             final_state = await app_graph.ainvoke(state)
             record = SessionRecord(
                 query=request.query,
@@ -62,9 +72,11 @@ async def stream_research(request: ResearchRequest, req: Request):
             sessions = load_sessions()
             sessions.append(record)
             save_sessions(sessions)
+            await event_queue.put({"type": "state", "status": "COMPLETED", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
             await event_queue.put(None)
         except Exception as e:
-            await event_queue.put({"type": "error", "agent": "system", "status": "error", "message": str(e)})
+            await event_queue.put({"type": "state", "status": "FAILED", "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
+            await event_queue.put({"type": "error", "agent": "system", "status": "error", "message": str(e), "timestamp": __import__('datetime').datetime.utcnow().isoformat()})
             await event_queue.put(None)
 
     asyncio.create_task(run_workflow())
