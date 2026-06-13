@@ -47,6 +47,7 @@ class ExtractedDocument(BaseModel):
     extraction_status: Literal["success", "failed", "timeout", "blocked"]
     domain: str | None = None
     quality_score: int | None = None
+    quality_tier: str | None = None
     category: str | None = None
     duplicate_of: str | None = None
 
@@ -153,6 +154,7 @@ class CitedSource(BaseModel):
     domain: str
     source_type: str
     quality_score: int
+    quality_tier: str = "Tier 4"
     publication_date: str = "unknown"
     category: str = "Unknown"
 
@@ -237,6 +239,7 @@ class SourceNode(BaseModel):
     title: str
     source_type: str
     quality_score: float
+    quality_tier: str = "Tier 4"
 
 class ClaimNode(BaseModel):
     id: str
@@ -251,6 +254,7 @@ class EntityNode(BaseModel):
 class TopicNode(BaseModel):
     id: str
     name: str
+    semantic_name: str | None = None
 
 class Edge(BaseModel):
     source_id: str

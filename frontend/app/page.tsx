@@ -98,6 +98,7 @@ export default function Home() {
             factCheck: event.fact_check_stats,
             analysis: event.analysis_stats,
             evidence: event.evidence_stats,
+            consensus: event.consensus_stats,
             claims: event.claim_stats,
             duration: Math.floor((Date.now() - start) / 1000)
           });
@@ -314,16 +315,16 @@ export default function Home() {
                     </TabsList>
                   </div>
                   
-                  <div className="flex-1 overflow-hidden relative z-10">
-                    <TabsContent value="report" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col">
-                      <ReportViewer report={report} isGenerating={pipelineState === "RUNNING" || pipelineState === "INITIALIZING"} statusMessage={statusMessage} hasError={hasError} />
+                  <div className="flex-1 min-h-0 overflow-hidden relative z-10">
+                    <TabsContent value="report" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col flex-1 min-h-0">
+                      <ReportViewer report={report} isGenerating={pipelineState === "RUNNING" || pipelineState === "INITIALIZING"} statusMessage={statusMessage} hasError={hasError} reportData={reportData} />
                     </TabsContent>
                     
-                    <TabsContent value="sources" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col">
+                    <TabsContent value="sources" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col flex-1 min-h-0">
                       <SourceExplorer reportData={reportData} extractionStats={extractionStats} />
                     </TabsContent>
 
-                    <TabsContent value="findings" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col">
+                    <TabsContent value="findings" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col flex-1 min-h-0">
                       <FindingsView reportData={reportData} />
                     </TabsContent>
                   </div>

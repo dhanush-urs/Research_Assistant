@@ -61,7 +61,8 @@ async def run_evidence_graph_builder(
             domain=domain,
             title=doc.title,
             source_type=getattr(doc, "source_type", "unknown"),
-            quality_score=getattr(doc, "quality_score", 50.0)
+            quality_score=getattr(doc, "quality_score", 50.0),
+            quality_tier=getattr(doc, "quality_tier", "Tier 4")
         )
         
     # 2. Build Claim Nodes & Source-Claim Edges
@@ -146,17 +147,42 @@ async def run_evidence_graph_builder(
             )
             
         c_id = claim_ids[i]
+        topic_mapping[t_id]["claims"].append(claim_texts[i])
         edges.append(Edge(source_id=c_id, target_id=t_id, relationship="BELONGS_TO", weight=1.0))
         
         if (i + 1) % 20 == 0 or (i + 1) == n_claims:
             emit_cb("running", f"Evidence Graph: {i + 1}/{n_claims} claims clustered", "progress")
         
-    emit_cb("success", f"Graph built: {len(source_nodes)} sources, {len(claim_nodes)} claims, {len(topic_nodes)} topics, {len(edges)} edges.", "log")
+    from llm import get_llm
+    from langchain_core.messages import HumanMessage
+    from config import settings
+    llm = get_llm(settings.planner_model, temperature=0.1)
+
+    emit_cb("info", "Generating semantic topic labels...", "log")
     
+    async def name_topic(t_id, t_claims):
+        if not t_claims: return t_id, f"Topic {t_id}"
+        sample = "\n".join([f"- {c}" for c in t_claims[:5]])
+        prompt = f"Given these research claims:\n{sample}\n\nGenerate a short, semantic 2-5 word label for this topic cluster (e.g. 'Terahertz Spectrum Readiness'). Do NOT use quotes, markdown, or prefixes. Just the label."
+        try:
+            res = await llm.ainvoke([HumanMessage(content=prompt)])
+            return t_id, res.content.strip()
+        except:
+            return t_id, f"Topic {t_id}"
+            
+    tasks = [name_topic(t_id, t_dict["claims"]) for t_id, t_dict in topic_mapping.items()]
+    if tasks:
+        results = await asyncio.gather(*tasks, return_exceptions=True)
+        for res in results:
+            if isinstance(res, Exception): continue
+            tid, name = res
+            topic_nodes[tid].name = name
+    
+    emit_cb("info", f"Graph completed with {len(topic_nodes)} clusters", "log")
     return EvidenceGraphOutput(
         source_nodes=list(source_nodes.values()),
         claim_nodes=list(claim_nodes.values()),
-        entity_nodes=[],  # Entity extraction can be added later
+        entity_nodes=list(entity_nodes.values()),
         topic_nodes=list(topic_nodes.values()),
         edges=edges
     )

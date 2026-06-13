@@ -1,3 +1,4 @@
+import json
 from llm import get_llm
 from langchain_core.messages import HumanMessage
 from models.schemas import PlannerOutput
@@ -8,19 +9,74 @@ from utils.retries import with_retries
 llm = get_llm(settings.planner_model, temperature=0.3)
 
 async def run_planner(query: str) -> PlannerOutput:
-    prompt = f"""You are a senior research planner. Given a user query, break it down into a concrete research goal and exactly 5 actionable research tasks.
+    # Attempt 1: Normal generation (try structured output first if supported)
+    prompt_normal = f"""You are a senior research planner. Given a user query, break it down into a concrete research goal and exactly 5 actionable research tasks.
 User Query: {query}
 
 Output valid JSON ONLY matching this schema:
 {{
   "research_goal": "string",
-  "tasks": ["string", "string"]
-}}
-"""
-    async def fetch_plan():
-        response = await llm.ainvoke([HumanMessage(content=prompt)])
-        return response.content
+  "tasks": ["string", "string", "string", "string", "string"]
+}}"""
 
-    content = await with_retries(fetch_plan, max_retries=3, base_delay=1)
-    data = safe_parse_json(content)
-    return PlannerOutput(**data)
+    # Attempt 2: Strict JSON instruction
+    prompt_strict = f"""You are a senior research planner. Given a user query, break it down into a concrete research goal and exactly 5 actionable research tasks.
+User Query: {query}
+
+CRITICAL: Return ONLY raw, valid JSON. No markdown, no explanations, no trailing commas.
+{{
+  "research_goal": "string",
+  "tasks": ["string", "string", "string", "string", "string"]
+}}"""
+
+    # Attempt 3: Compact schema
+    prompt_compact = f"""Plan research for: {query}
+Return ONLY valid JSON:
+{{"research_goal":"...","tasks":["...","...","...","...","..."]}}"""
+
+    prompts = [prompt_normal, prompt_strict, prompt_compact]
+    
+    # Try structured output first if the provider supports it
+    structured_llm = None
+    try:
+        if hasattr(llm, "with_structured_output"):
+            structured_llm = llm.with_structured_output(PlannerOutput)
+    except Exception:
+        pass
+
+    for attempt, prompt_text in enumerate(prompts, 1):
+        try:
+            if structured_llm and attempt == 1:
+                # Try structured output on first attempt
+                res = await structured_llm.ainvoke([HumanMessage(content=prompt_text)])
+                if isinstance(res, PlannerOutput):
+                    return res
+                # if it returned a dict instead
+                if isinstance(res, dict):
+                    return PlannerOutput(**res)
+        except Exception:
+            pass # Fall back to string parsing
+            
+        try:
+            async def fetch_plan():
+                response = await llm.ainvoke([HumanMessage(content=prompt_text)])
+                return response.content
+
+            content = await with_retries(fetch_plan, max_retries=1, base_delay=1)
+            data = safe_parse_json(content)
+            return PlannerOutput(**data)
+        except Exception as e:
+            if attempt == 3:
+                print(f"Planner failed after 3 attempts: {e}")
+            continue
+
+    # Fallback if all attempts fail
+    return PlannerOutput(
+        research_goal=query,
+        tasks=[
+            "Research topic",
+            "Collect sources",
+            "Extract evidence",
+            "Generate report"
+        ]
+    )

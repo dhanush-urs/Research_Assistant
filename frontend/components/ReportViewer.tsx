@@ -9,19 +9,33 @@ interface ReportViewerProps {
   isGenerating: boolean;
   statusMessage?: string;
   hasError?: boolean;
+  reportData?: any;
 }
 
-export default function ReportViewer({ report, isGenerating, statusMessage, hasError }: ReportViewerProps) {
+export default function ReportViewer({ report, isGenerating, statusMessage, hasError, reportData }: ReportViewerProps) {
   const handleCopy = () => {
     navigator.clipboard.writeText(report);
   };
 
-  const handleDownload = () => {
+  const handleDownloadMD = () => {
     const blob = new Blob([report], { type: "text/markdown" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
     a.download = "research-report.md";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  };
+
+  const handleDownloadJSON = () => {
+    const data = JSON.stringify(reportData || { report }, null, 2);
+    const blob = new Blob([data], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "research-package.json";
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -85,14 +99,18 @@ export default function ReportViewer({ report, isGenerating, statusMessage, hasE
             <Copy className="w-3.5 h-3.5 mr-1.5" />
             Copy
           </button>
-          <button onClick={handleDownload} className="flex items-center px-3 py-1.5 rounded-md hover:bg-white/5 text-white/60 hover:text-white transition-colors text-xs font-medium border border-transparent hover:border-white/10">
+          <button onClick={handleDownloadJSON} className="flex items-center px-3 py-1.5 rounded-md hover:bg-white/5 text-white/60 hover:text-white transition-colors text-xs font-medium border border-transparent hover:border-white/10">
             <Download className="w-3.5 h-3.5 mr-1.5" />
-            Export
+            Export JSON
+          </button>
+          <button onClick={handleDownloadMD} className="flex items-center px-3 py-1.5 rounded-md hover:bg-white/5 text-white/60 hover:text-white transition-colors text-xs font-medium border border-transparent hover:border-white/10">
+            <Download className="w-3.5 h-3.5 mr-1.5" />
+            Export MD
           </button>
         </div>
       </div>
       
-      <ScrollArea className="flex-1 mt-14 custom-scrollbar">
+      <div className="flex-1 mt-14 overflow-y-auto custom-scrollbar">
         <motion.div 
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
@@ -102,7 +120,7 @@ export default function ReportViewer({ report, isGenerating, statusMessage, hasE
             {report}
           </ReactMarkdown>
         </motion.div>
-      </ScrollArea>
+      </div>
     </div>
   );
 }

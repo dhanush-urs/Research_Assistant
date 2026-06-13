@@ -12,35 +12,27 @@ llm = get_llm(settings.planner_model, temperature=0.0)
 class ContradictionsOutput(BaseModel):
     conflicts: List[Conflict]
 
-def score_source(doc) -> Tuple[int, str]:
+def score_source(doc) -> Tuple[int, str, str]:
     url_lower = doc.url.lower()
     source_type = doc.source_type.lower()
     
-    # Domain Registry exact mapping
-    if "github.com" in url_lower: return 90, "GitHub Official Repo"
-    if "arxiv.org" in url_lower: return 95, "Research Paper"
-    if "ieee.org" in url_lower: return 95, "Research Paper"
-    if "acm.org" in url_lower: return 95, "Research Paper"
-    if "mit.edu" in url_lower: return 95, "University"
-    if "stanford.edu" in url_lower: return 95, "University"
-    if "google.com" in url_lower: return 90, "Major Tech Company"
-    if "openai.com" in url_lower: return 90, "Major Tech Company"
-    if "anthropic.com" in url_lower: return 90, "Major Tech Company"
-    if "langchain.com" in url_lower: return 100, "Official Documentation"
-    if "docs.langchain.com" in url_lower: return 100, "Official Documentation"
-    if "docs.langgraph.dev" in url_lower: return 100, "Official Documentation"
-    if "roboflow.com" in url_lower: return 70, "Technical Blog"
-    if "huggingface.co" in url_lower: return 90, "Major Tech Company"
-    
-    if "docs" in url_lower or "documentation" in source_type: return 100, "Official Documentation"
-    if ".gov" in url_lower: return 100, "Government"
-    if ".edu" in url_lower or "university" in url_lower: return 95, "University"
-    if "news" in source_type or "nytimes" in url_lower or "reuters" in url_lower or "techcrunch" in url_lower or "wired" in url_lower: return 85, "Major News"
-    if "technical" in source_type or "dev" in source_type or "cloudflare" in url_lower or "akamai" in url_lower: return 75, "Technical Resource"
-    if "forum" in source_type or "reddit" in url_lower or "stackoverflow" in url_lower: return 50, "Community Forum"
-    if "blog" in source_type or "medium.com" in url_lower or "personal" in source_type: return 40, "Personal Blog"
-    
-    return 50, "General Web"
+    # Tier 1: Peer-reviewed, Official Orgs (Score 100)
+    tier1_domains = ["ieee.org", "acm.org", "springer.com", "nature.com", "sciencedirect.com", "arxiv.org"]
+    if any(d in url_lower for d in tier1_domains) or "journal" in source_type:
+        return 100, "Research Paper", "Tier 1"
+        
+    # Tier 2: Gov/Standards (Score 80)
+    tier2_domains = ["itu.int", "3gpp.org", "etsi.org", "fcc.gov", "ntia.gov", ".gov"]
+    if any(d in url_lower for d in tier2_domains) or "standard" in source_type:
+        return 80, "Standards Body / Gov", "Tier 2"
+        
+    # Tier 3: Industry Reports (Score 60)
+    tier3_domains = ["nokia.com", "ericsson.com", "qualcomm.com", "gartner.com", "mckinsey.com", "langchain.com", "docs.langchain.com", "docs.langgraph.dev", "mit.edu", "stanford.edu", "google.com", "openai.com", "anthropic.com", "huggingface.co", ".edu"]
+    if any(d in url_lower for d in tier3_domains) or "industry" in source_type or "report" in source_type or "documentation" in source_type:
+        return 60, "Industry Report / Technical", "Tier 3"
+        
+    # Tier 4: News, Blogs (Score 40)
+    return 40, "General Web / News", "Tier 4"
 
 async def detect_contradictions(documents: List[ExtractedDocument]) -> List[Conflict]:
     if not documents:
@@ -53,9 +45,10 @@ async def run_fact_checker(extractor_out: ExtractorOutput, emit_cb: Callable) ->
     valid_docs = [d for d in extractor_out.documents if d.extraction_status == "success"]
     emit_cb("info", f"Fact Checker: 0/{len(valid_docs)} sources to classify", "log")
     for idx, doc in enumerate(valid_docs, 1):
-        score, category = score_source(doc)
+        score, category, tier = score_source(doc)
         doc.quality_score = score
         doc.category = category
+        doc.quality_tier = tier
         if idx % 10 == 0 or idx == len(valid_docs):
             emit_cb("running", f"Fact Checker: {idx}/{len(valid_docs)} sources classified", "progress")
         
