@@ -11,14 +11,14 @@ import { Badge } from "@/components/ui/badge";
 import PipelineTimeline from "@/components/PipelineTimeline";
 import AgentLogs from "@/components/AgentLogs";
 import ReportViewer from "@/components/ReportViewer";
-import ResearchMetrics from "@/components/ResearchMetrics";
+
 import FindingsView from "@/components/FindingsView";
 import SourceExplorer from "@/components/SourceExplorer";
 import ETAEstimator from "@/components/ETAEstimator";
 
 export default function Home() {
   const [query, setQuery] = useState("");
-  const [pipelineState, setPipelineState] = useState<"IDLE" | "INITIALIZING" | "RUNNING" | "COMPLETED" | "FAILED" | "PARTIAL_SUCCESS">("IDLE");
+  const [pipelineState, setPipelineState] = useState<"IDLE" | "INITIALIZING" | "RUNNING" | "COMPLETED" | "FAILED" | "PARTIAL_SUCCESS" | "CANCELLED">("IDLE");
   const [hasError, setHasError] = useState(false);
   const [startTime, setStartTime] = useState<number | null>(null);
   const [liveMetrics, setLiveMetrics] = useState({ sources: 0, words: 0, claims: 0, confidence: 0 });
@@ -27,15 +27,38 @@ export default function Home() {
   const [logs, setLogs] = useState<ProgressEvent[]>([]);
   const [report, setReport] = useState("");
   const [extractionStats, setExtractionStats] = useState<{ sources: number; words: number; time: number } | null>(null);
-  const [reportData, setReportData] = useState<{ factCheck?: any; analysis?: any; evidence?: any; claims?: any; duration?: number } | null>(null);
+  const [reportData, setReportData] = useState<{ factCheck?: any; analysis?: any; evidence?: any; claims?: any; consensus?: any; sources?: any; extraction?: any; duration?: number } | null>(null);
   const [statusMessage, setStatusMessage] = useState("");
+
+  // Helper to enforce terminal state monotonicity
+  const setPipelineStateMonotonic = (newState: typeof pipelineState) => {
+    setPipelineState(prev => {
+      // Terminal states are final - cannot transition out of them
+      if (prev === "COMPLETED" || prev === "FAILED" || prev === "CANCELLED") {
+        return prev;
+      }
+      // Only allow COMPLETED from RUNNING or INITIALIZING
+      if (newState === "COMPLETED" && prev !== "RUNNING" && prev !== "INITIALIZING") {
+        return prev;
+      }
+      // Only allow FAILED from RUNNING or INITIALIZING
+      if (newState === "FAILED" && prev !== "RUNNING" && prev !== "INITIALIZING") {
+        return prev;
+      }
+      // Only allow CANCELLED from RUNNING or INITIALIZING
+      if (newState === "CANCELLED" && prev !== "RUNNING" && prev !== "INITIALIZING") {
+        return prev;
+      }
+      return newState;
+    });
+  };
 
   const handleResearch = (overrideQuery?: string) => {
     const q = overrideQuery || query;
     if (!q.trim() || q.length < 3) return;
     
     if (!overrideQuery) setQuery(q);
-    setPipelineState("INITIALIZING");
+    setPipelineStateMonotonic("INITIALIZING");
     setEvents([]);
     setLogs([]);
     setReport("");
@@ -52,15 +75,23 @@ export default function Home() {
       q,
       (event) => {
         if (event.type === "state") {
-          setPipelineState(event.status as any);
+          // Only transition if not already terminal
+          setPipelineState(prev => {
+            if (prev === "FAILED" || prev === "COMPLETED" || prev === "CANCELLED") return prev;
+            return event.status as any;
+          });
           if (event.status === "FAILED") {
             setHasError(true);
           }
+          // Add state events to events array for ETAEstimator to track run_started_at
+          setEvents(prev => [...prev, event]);
         }
         else if (event.type === "progress" || event.type === "error") {
           setEvents(prev => [...prev, event]);
-          if (event.status === "error") {
+          if (event.status === "error" || event.type === "error") {
             setReport(event.message); // Temporarily store error message in report for ReportViewer to pick up if it halts.
+            setHasError(true);
+            setPipelineStateMonotonic("FAILED");
           }
           setStatusMessage(event.message || "Processing...");
           
@@ -71,7 +102,7 @@ export default function Home() {
               sources: event.metrics?.sources_found ?? prev.sources,
               words: event.metrics?.words_extracted ?? prev.words,
               claims: event.metrics?.claims_extracted ?? prev.claims,
-              confidence: event.metrics?.confidence ?? prev.confidence,
+              confidence: (event.metrics as any)?.confidence ?? prev.confidence,
             }));
           }
           
@@ -86,6 +117,21 @@ export default function Home() {
             }
           }
         }
+        // Handle heartbeat events to keep connection alive
+        else if (event.type === "heartbeat") {
+          // Silently ignore heartbeats, they just keep the connection alive
+          console.log(`[${new Date().toISOString()}] Heartbeat received`);
+        }
+        // Handle stream end event
+        else if (event.type === "stream_end") {
+          console.log(`[${new Date().toISOString()}] Stream ended normally`);
+        }
+        // Handle stream cancellation with terminal reason
+        else if (event.type === "stream_cancelled") {
+          console.warn(`[${new Date().toISOString()}] Stream was cancelled:`, event.terminal_reason);
+          setPipelineStateMonotonic("CANCELLED");
+          setHasError(true);
+        }
         if (event.type === "log" || event.type === "progress" || event.type === "error") {
           setLogs(prev => {
             const next = [...prev, event];
@@ -94,20 +140,24 @@ export default function Home() {
         }
         if (event.type === "report") {
           setReport(event.message);
+          const e = event as any;
           setReportData({
-            factCheck: event.fact_check_stats,
-            analysis: event.analysis_stats,
-            evidence: event.evidence_stats,
-            consensus: event.consensus_stats,
-            claims: event.claim_stats,
+            factCheck: e.fact_check_stats,
+            analysis: e.analysis_stats,
+            evidence: e.evidence_stats,
+            consensus: e.consensus_stats,
+            claims: e.claim_stats,
+            sources: e.sources_stats,
+            extraction: e.extraction_stats,
             duration: Math.floor((Date.now() - start) / 1000)
           });
         }
       },
       () => {
+        // onComplete callback - only set COMPLETED if not already terminal
         setPipelineState(prev => {
-          if (prev !== "FAILED") return "COMPLETED";
-          return prev;
+          if (prev === "FAILED" || prev === "CANCELLED") return prev;
+          return "COMPLETED";
         });
         setHasError(prevError => {
           if (!prevError) {
@@ -147,7 +197,7 @@ export default function Home() {
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 mr-2 animate-pulse shadow-[0_0_8px_rgba(220,38,38,0.8)]" />
                     {pipelineState === "INITIALIZING" ? "Initializing" : "Running"}
                   </div>
-                ) : pipelineState === "FAILED" ? (
+                ) : pipelineState === "FAILED" || pipelineState === "CANCELLED" ? (
                   <div className="flex items-center px-2 py-1 rounded-md bg-red-950/30 text-red-600 border border-red-900/50">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600 mr-2" />
                     Failed
@@ -237,16 +287,14 @@ export default function Home() {
             {/* 320px Fixed Sidebar */}
             <div className="w-[320px] flex-none border-r border-white/5 bg-[#111113] flex flex-col overflow-hidden relative z-10">
               <div className="flex-1 overflow-y-auto p-4 space-y-6 custom-scrollbar">
-                {/* ETA */}
                 <div className="space-y-3">
                   <h3 className="text-[11px] font-semibold uppercase tracking-widest text-white/30 px-1">Execution Status</h3>
-                  <ETAEstimator events={events} isGenerating={pipelineState === "RUNNING" || pipelineState === "INITIALIZING"} hasStarted={pipelineState !== "IDLE"} startTime={startTime} />
+                  <ETAEstimator events={events} _isGenerating={pipelineState === "RUNNING"} hasStarted={pipelineState !== ("IDLE" as any)} startTime={startTime} pipelineState={pipelineState} />
                 </div>
 
                 {/* Metrics */}
                 <div className="space-y-3">
                   <h3 className="text-[11px] font-semibold uppercase tracking-widest text-white/30 px-1">Live Metrics</h3>
-                  <ResearchMetrics extractionStats={extractionStats} reportData={reportData} events={events} liveMetrics={liveMetrics} hasStarted={pipelineState !== "IDLE"} />
                 </div>
                 
                 {/* Pipeline */}
@@ -317,7 +365,7 @@ export default function Home() {
                   
                   <div className="flex-1 min-h-0 overflow-hidden relative z-10">
                     <TabsContent value="report" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col flex-1 min-h-0">
-                      <ReportViewer report={report} isGenerating={pipelineState === "RUNNING" || pipelineState === "INITIALIZING"} statusMessage={statusMessage} hasError={hasError} reportData={reportData} />
+                      <ReportViewer report={report} isGenerating={pipelineState === "RUNNING"} statusMessage={statusMessage} hasError={hasError} reportData={reportData} />
                     </TabsContent>
                     
                     <TabsContent value="sources" className="h-full m-0 border-0 p-0 outline-none data-[state=active]:flex flex-col flex-1 min-h-0">

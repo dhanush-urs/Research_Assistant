@@ -1,3 +1,4 @@
+import asyncio
 import numpy as np
 from typing import List, Dict, Set
 from models.schemas import (
@@ -7,11 +8,17 @@ from models.schemas import (
     DisputedFinding,
     ConsensusOutput
 )
+from llm import get_llm
+from langchain_core.messages import HumanMessage
+from config import settings
+from utils.parser import safe_parse_json
 
-def run_consensus_engine(graph: EvidenceGraphOutput) -> ConsensusOutput:
+llm = get_llm("RESEARCH_SYNTHESIS", temperature=0.1)
+
+async def run_consensus_engine(graph: EvidenceGraphOutput) -> ConsensusOutput:
     """
     Phase 5, 6, 8: Consensus Engine, Confidence Calibration, Contradiction Detection.
-    Algorithmically processes the Evidence Graph to produce robust findings.
+    Algorithmically processes the Evidence Graph and uses an LLM to synthesize robust findings.
     """
     
     # Fast lookup dictionaries
@@ -33,9 +40,7 @@ def run_consensus_engine(graph: EvidenceGraphOutput) -> ConsensusOutput:
             if edge.target_id in claim_to_sources:
                 claim_to_sources[edge.target_id][edge.relationship].add(edge.source_id)
                 
-    consensus = []
-    emerging = []
-    disputed = []
+    clusters_to_synthesize = []
     
     for topic_id, claim_ids in topic_to_claims.items():
         if not claim_ids or topic_map[topic_id].name == "Uncategorized Claims":
@@ -53,7 +58,6 @@ def run_consensus_engine(graph: EvidenceGraphOutput) -> ConsensusOutput:
             all_supporting_srcs.update(claim_to_sources[c_id]["SUPPORTS"])
             all_contradicting_srcs.update(claim_to_sources[c_id]["CONTRADICTS"])
             
-        # Determine actual sources
         supporting_urls = [source_map[sid].url for sid in all_supporting_srcs if sid in source_map]
         contradicting_urls = [source_map[sid].url for sid in all_contradicting_srcs if sid in source_map]
         
@@ -61,76 +65,196 @@ def run_consensus_engine(graph: EvidenceGraphOutput) -> ConsensusOutput:
         if total_sources == 0:
             continue
             
-        # Phase 6: Confidence Calibration
-        # Formula: 0.20*SQ + 0.20*SD + 0.20*CS + 0.15*EV - Contradictions
-        # SQ: Average Source Quality
+        # Confidence Calibration
         sq_scores = [source_map[sid].quality_score for sid in all_supporting_srcs if sid in source_map]
         avg_sq = sum(sq_scores) / len(sq_scores) if sq_scores else 0.0
         
-        # SD: Source Diversity (count of distinct domains)
         domains = {source_map[sid].domain for sid in all_supporting_srcs if sid in source_map}
-        diversity_score = min(100.0, len(domains) * 20.0) # 5 domains = 100%
+        domain_count = len(domains)
+        supporting_count = len(all_supporting_srcs)
         
-        # CS: Consensus Strength (% of supporting vs total)
-        consensus_strength = (len(all_supporting_srcs) / total_sources) * 100.0 if total_sources > 0 else 0.0
+        # 1. Evidence Strength
+        evidence_strength = min(100.0, supporting_count * 25.0)
         
-        # EV: Evidence Volume
-        evidence_volume = min(100.0, len(all_supporting_srcs) * 10.0) # 10 sources = 100%
+        # 2. Source Diversity
+        diversity_score = min(100.0, domain_count * 33.3)
         
-        # Contradiction Penalty
-        contradiction_penalty = min(50.0, len(all_contradicting_srcs) * 15.0)
+        # 3. Source Quality
+        # avg_sq is already 0-100
         
-        # We assume Verification Rate is handled upstream (only verified claims enter the graph).
-        # We assign the remaining 25% to the base verification state.
-        raw_confidence = (
-            25.0 + # Verification Rate baseline
+        # 4. Reproducibility
+        academic_types = {"academic", "journal", "pdf", "book"}
+        academic_count = 0
+        other_count = 0
+        for sid in all_supporting_srcs:
+            if sid in source_map:
+                s = source_map[sid]
+                if s.is_peer_reviewed or s.source_type.lower() in academic_types or s.domain.endswith(".edu"):
+                    academic_count += 1
+                else:
+                    other_count += 1
+        reproducibility = min(100.0, (academic_count * 50.0) + (other_count * 10.0))
+        
+        # 5. Freshness
+        import re
+        import datetime
+        current_year = datetime.datetime.now().year
+        freshness_scores = []
+        for sid in all_supporting_srcs:
+            if sid in source_map:
+                s = source_map[sid]
+                # Extract 4 digit year starting with 20 from publication_date or url
+                match = re.search(r'\b(20[0-2][0-9])\b', str(getattr(s, "publication_date", "unknown")) + " " + s.url)
+                if match:
+                    year = int(match.group(1))
+                    age = max(0, current_year - year)
+                    freshness_scores.append(max(0, 100 - (age * 10)))
+                else:
+                    freshness_scores.append(50.0)
+        freshness = sum(freshness_scores) / len(freshness_scores) if freshness_scores else 50.0
+        
+        # 6. Agreement Rate
+        agreement_rate = (supporting_count / total_sources) * 100.0 if total_sources > 0 else 0.0
+        
+        # Multiplicative Model
+        base_score = (
+            0.30 * evidence_strength +
             0.20 * avg_sq +
             0.20 * diversity_score +
-            0.20 * consensus_strength +
-            0.15 * evidence_volume -
-            contradiction_penalty
+            0.10 * reproducibility +
+            0.10 * freshness +
+            0.10 * agreement_rate
         )
-        final_confidence = max(0.0, min(100.0, raw_confidence))
+        
+        # Gating Rules
+        if supporting_count < 1:
+            base_score = min(base_score, 30.0)
+        elif supporting_count < 2 or domain_count < 2:
+            base_score = min(base_score, 50.0)
+            
+        final_confidence = min(base_score, agreement_rate + 10.0)
+        final_confidence = max(0.0, min(100.0, final_confidence))
         
         explanation = (
-            f"Calculated from: Avg Source Quality ({avg_sq:.1f}) | "
-            f"Diversity ({len(domains)} domains) | "
-            f"Consensus ({consensus_strength:.1f}%) | "
-            f"Volume ({len(all_supporting_srcs)} sources) | "
-            f"Penalty (-{contradiction_penalty:.1f} for {len(all_contradicting_srcs)} contradictions)."
+            f"Strength: {evidence_strength:.1f} | "
+            f"Quality: {avg_sq:.1f} | "
+            f"Diversity: {diversity_score:.1f} | "
+            f"Reproducibility: {reproducibility:.1f} | "
+            f"Freshness: {freshness:.1f} | "
+            f"Agreement: {agreement_rate:.1f}%"
         )
         
-        # Phase 8: Contradiction Detection & Categorization
-        # Finding text represents the cluster
-        finding_text = all_claims[0] if all_claims else topic.name
-        if len(all_claims) > 1:
-            finding_text = f"Consensus finding derived from '{topic.name}': {finding_text} (and {len(all_claims)-1} related claims)."
+        clusters_to_synthesize.append({
+            "topic": topic.name,
+            "claims": all_claims,
+            "confidence": round(final_confidence, 1),
+            "explanation": explanation,
+            "supporting_urls": supporting_urls,
+            "contradicting_urls": contradicting_urls,
+            "supporting_count": supporting_count,
+            "contradicting_count": len(all_contradicting_srcs),
+            "consensus_strength": agreement_rate
+        })
+
+    async def synthesize_cluster(cluster):
+        topic_name = cluster["topic"]
+        claims_text = "\n".join([f"- {c}" for c in cluster["claims"]])
+        
+        prompt = f"""You are an elite research synthesizer analyzing verified claims about '{topic_name}'.
+        
+Claims:
+{claims_text}
+
+Task 1: Synthesize these claims into a single, cohesive, highly factual finding paragraph (2-4 sentences). Do NOT hallucinate.
+Task 2: Determine the overarching relationship of these claims based on the following taxonomy:
+- "Contradiction": Claims share the SAME subject, SAME metric, and SAME context, but reach OPPOSITE conclusions.
+- "Trade-off": Claims describe a balance, compromise, or conditional state (e.g., higher accuracy but lower speed).
+- "Mixed Evidence": Claims reach different results due to different contexts, methodologies, or conditions.
+- "Consensus": Claims generally agree or are complementary.
+
+Output valid JSON ONLY matching this schema:
+{{
+  "finding": "synthesized text",
+  "relationship": "Contradiction|Trade-off|Mixed Evidence|Consensus",
+  "explanation": "Brief 1 sentence explanation of why this relationship applies."
+}}"""
+        
+        try:
+            res = await llm.ainvoke([HumanMessage(content=prompt)])
+            data = safe_parse_json(res.content)
+            finding_text = data.get("finding", cluster["claims"][0] if cluster["claims"] else topic_name).strip()
+            relationship = data.get("relationship", "Consensus")
+            explanation = data.get("explanation", "Algorithmically synthesized.")
+        except Exception:
+            finding_text = cluster["claims"][0] if cluster["claims"] else topic_name
+            if len(cluster["claims"]) > 1:
+                finding_text = f"Consensus finding derived from '{topic_name}': {finding_text} (and {len(cluster['claims'])-1} related claims)."
+            relationship = "Consensus"
+            explanation = "Fallback synthesis"
+        
+        return cluster, finding_text, relationship, explanation
+        
+    tasks = [synthesize_cluster(c) for c in clusters_to_synthesize]
+    synthesis_results = await asyncio.gather(*tasks) if tasks else []
+    
+    consensus = []
+    emerging = []
+    disputed = []
+    
+    for cluster, finding_text, relationship, explanation in synthesis_results:
+        # VALIDATION GATE
+        total_sources = cluster["supporting_count"] + cluster["contradicting_count"]
+        confidence = cluster["confidence"]
+        
+        if total_sources < 2 or confidence < 40.0:
+            continue
+            
+        # Determine Severity
+        if confidence >= 80.0:
+            severity = "Critical"
+        elif confidence >= 60.0:
+            severity = "High"
+        elif confidence >= 40.0:
+            severity = "Medium"
+        else:
+            severity = "Low"
             
         base_finding_dict = {
             "finding": finding_text,
-            "confidence": round(final_confidence, 1),
-            "confidence_explanation": explanation,
-            "supporting_sources": supporting_urls,
-            "contradicting_sources": contradicting_urls,
-            "supporting_claims": all_claims
+            "confidence": confidence,
+            "confidence_explanation": cluster["explanation"],
+            "supporting_sources": cluster["supporting_urls"],
+            "contradicting_sources": cluster["contradicting_urls"],
+            "supporting_claims": cluster["claims"],
+            "severity": severity
         }
         
-        if len(all_contradicting_srcs) > 0 and len(all_supporting_srcs) > 0:
-            if consensus_strength > 65.0:
-                base_finding_dict["resolution_status"] = "Partial Contradiction"
-                base_finding_dict["opposing_evidence"] = f"{len(all_contradicting_srcs)} sources challenge this claim."
+        if cluster["contradicting_count"] > 0 and cluster["supporting_count"] > 0:
+            if relationship == "Contradiction":
+                base_finding_dict["resolution_status"] = "Contradiction"
+                base_finding_dict["opposing_evidence"] = explanation
+                disputed.append(DisputedFinding(**base_finding_dict))
+            elif relationship == "Trade-off":
+                base_finding_dict["resolution_status"] = "Trade-off"
+                base_finding_dict["opposing_evidence"] = explanation
+                disputed.append(DisputedFinding(**base_finding_dict))
+            elif relationship == "Mixed Evidence":
+                base_finding_dict["resolution_status"] = "Mixed Evidence"
+                base_finding_dict["opposing_evidence"] = explanation
                 disputed.append(DisputedFinding(**base_finding_dict))
             else:
-                base_finding_dict["resolution_status"] = "Direct Contradiction"
-                base_finding_dict["opposing_evidence"] = f"Strongly disputed by {len(all_contradicting_srcs)} sources."
-                disputed.append(DisputedFinding(**base_finding_dict))
+                # LLM overruled the heuristic and decided it's Consensus
+                base_finding_dict["resolution_status"] = "Consensus"
+                if cluster["supporting_count"] >= 3:
+                    consensus.append(ConsensusFinding(**base_finding_dict))
+                else:
+                    emerging.append(EmergingFinding(**base_finding_dict))
                 
-        elif len(all_supporting_srcs) >= 3:
+        elif cluster["supporting_count"] >= 3:
             consensus.append(ConsensusFinding(**base_finding_dict))
         else:
             emerging.append(EmergingFinding(**base_finding_dict))
             
-    # Sort findings by confidence
     consensus.sort(key=lambda x: x.confidence, reverse=True)
     emerging.sort(key=lambda x: x.confidence, reverse=True)
     disputed.sort(key=lambda x: x.confidence, reverse=True)

@@ -1,0 +1,11 @@
+{
+  "topic": "Impact of Artificial Intelligence on Software Engineering",
+  "subtopics": [
+    "AI-assisted code generation and completion tools (e.g., GitHub Copilot, CodeWhisperer)",
+    "Automated software testing and quality assurance using AI/ML",
+    "AI-driven software maintenance, refactoring, and technical debt management",
+    "Machine learning for software defect prediction and vulnerability detection",
+    "AI in software project management, effort estimation, and team productivity analytics",
+    "Ethical, legal, and security implications of AI-generated code (licensing, bias, accountability)"
+  ]
+}

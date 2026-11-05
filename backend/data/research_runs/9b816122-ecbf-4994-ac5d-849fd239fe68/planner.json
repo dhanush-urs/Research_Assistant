@@ -1,0 +1,11 @@
+{
+  "research_goal": "To comprehensively assess the multidimensional impact of AI coding agents on software engineering practices, evaluating empirical evidence across productivity gains, code reliability, security posture, and long-term implications for the software development workforce.",
+  "tasks": [
+    "Conduct a systematic literature review of controlled experiments and field studies measuring developer productivity metrics (e.g., task completion time, code churn, cognitive load) when using AI coding agents such as GitHub Copilot, Amazon CodeWhisperer, and Cursor.",
+    "Analyze code reliability outcomes by synthesizing data on defect density, hallucination rates, technical debt accumulation, and maintainability scores in AI-assisted versus traditional development workflows.",
+    "Investigate security implications through vulnerability pattern analysis in AI-generated code, adherence to secure coding standards (e.g., OWASP Top 10), and documented security incidents attributable to AI coding assistants.",
+    "Examine labor market dynamics by reviewing longitudinal employment data, role evolution trends (e.g., emergence of prompt engineering), reskilling requirements, and organizational restructuring case studies in firms adopting AI coding tools at scale.",
+    "Develop a evidence-based adoption framework that integrates risk mitigation strategies (human-in-the-loop validation, automated testing gates, policy guardrails) with ROI models for enterprise deployment across different development contexts."
+  ],
+  "is_comparison_query": false
+}

@@ -6,20 +6,21 @@ interface ProgressTrackerProps {
   events: ProgressEvent[];
 }
 
+const agents = [
+  { id: "planner", label: "Planner" },
+  { id: "intent_resolver", label: "Intent" },
+  { id: "mapper", label: "Mapper" },
+  { id: "search", label: "Search" },
+  { id: "extractor", label: "Extractor" },
+  { id: "fact_checker", label: "Fact Checker" },
+  { id: "claim_extractor", label: "Claim Extractor" },
+  { id: "claim_verifier", label: "Claim Verifier" },
+  { id: "evidence_graph", label: "Evidence Graph" },
+  { id: "analyst", label: "Analyst" },
+  { id: "writer", label: "Writer" }
+];
+
 export default function ProgressTracker({ events }: ProgressTrackerProps) {
-  const agents = [
-    { id: "planner", label: "Planner" },
-    { id: "intent_resolver", label: "Intent" },
-    { id: "mapper", label: "Mapper" },
-    { id: "search", label: "Search" },
-    { id: "extractor", label: "Extractor" },
-    { id: "fact_checker", label: "Fact Checker" },
-    { id: "claim_extractor", label: "Claim Extractor" },
-    { id: "claim_verifier", label: "Claim Verifier" },
-    { id: "evidence_graph", label: "Evidence Graph" },
-    { id: "analyst", label: "Analyst" },
-    { id: "writer", label: "Writer" }
-  ];
   
   const getAgentStatus = (agent: string) => {
     const agentEvents = events.filter(e => e.agent === agent && (e.type === "progress" || e.type === "error"));
@@ -43,13 +44,20 @@ export default function ProgressTracker({ events }: ProgressTrackerProps) {
         return { ...acc, ...curr.metrics };
       }
       return acc;
-    }, {} as any);
+    }, {} as Record<string, number>);
   }, [events]);
 
   const eta = useMemo(() => {
     if (events.length === 0) return 0;
     const isFinished = events.some(e => e.agent === "system" && e.status === "complete");
     if (isFinished) return 0;
+
+    const getAgentStatusLocal = (agent: string) => {
+      const agentEvents = events.filter(e => e.agent === agent && (e.type === "progress" || e.type === "error"));
+      if (agentEvents.length === 0) return { status: "waiting", message: "Waiting" };
+      const latestEvent = agentEvents[agentEvents.length - 1];
+      return { status: latestEvent.status, message: latestEvent.message };
+    };
 
     const expectedDurations: Record<string, number> = {
       planner: 2, intent_resolver: 2, mapper: 2, search: 10,
@@ -61,7 +69,7 @@ export default function ProgressTracker({ events }: ProgressTrackerProps) {
     let foundRunning = false;
     
     for (const agent of agents) {
-      const { status } = getAgentStatus(agent.id);
+      const { status } = getAgentStatusLocal(agent.id);
       if (status === "waiting") {
         totalRemaining += expectedDurations[agent.id] || 0;
       } else if (status === "running") {
@@ -75,14 +83,14 @@ export default function ProgressTracker({ events }: ProgressTrackerProps) {
   return (
     <div className="flex flex-col space-y-4">
       {/* Live Metrics Dashboard */}
-      {events.length > 0 && (
+{events.length > 0 && (
         <div className="grid grid-cols-2 gap-3 p-4 border rounded-xl bg-slate-50 shadow-sm text-sm">
           <div className="flex flex-col"><span className="text-gray-500">Sources Found</span><span className="font-semibold text-lg">{metrics.sources_found || 0}</span></div>
+          <div className="flex flex-col"><span className="text-gray-500">Sources Extracted</span><span className="font-semibold text-lg">{metrics.sources_extracted || 0}</span></div>
           <div className="flex flex-col"><span className="text-gray-500">Filtered (Irrelevant)</span><span className="font-semibold text-lg text-amber-600">{metrics.sources_filtered || 0}</span></div>
           <div className="flex flex-col"><span className="text-gray-500">Words Extracted</span><span className="font-semibold text-lg">{metrics.words_extracted ? metrics.words_extracted.toLocaleString() : 0}</span></div>
           <div className="flex flex-col"><span className="text-gray-500">Claims Extracted</span><span className="font-semibold text-lg">{metrics.claims_extracted || 0}</span></div>
           <div className="flex flex-col"><span className="text-gray-500">Verified Claims</span><span className="font-semibold text-lg text-blue-600">{metrics.claims_verified || 0}</span></div>
-          <div className="flex flex-col"><span className="text-gray-500">Est. Time Left</span><span className="font-semibold text-lg flex items-center"><Clock className="w-4 h-4 mr-1 text-gray-400" /> ~{eta}s</span></div>
         </div>
       )}
 

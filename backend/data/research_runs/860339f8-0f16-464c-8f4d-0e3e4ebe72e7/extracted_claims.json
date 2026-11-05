@@ -1,0 +1,427 @@
+{
+  "claims": [
+    {
+      "id": "5e6f07c9-2ddb-4fcd-b1a0-9e834911c3f9",
+      "atomic_statement": "AI security vulnerabilities are increasing faster than most security teams can keep track of.",
+      "exact_quote": "AI security vulnerabilities are increasing faster than most security teams can keep track of.",
+      "subject": "AI security vulnerabilities",
+      "predicate": "are increasing faster than",
+      "object_value": "most security teams can keep track of",
+      "claim_type": "fact",
+      "source_id": "https://cycode.com/blog/ai-security-vulnerabilities"
+    },
+    {
+      "id": "b41d0b61-f018-449f-8395-4813f2c0b951",
+      "atomic_statement": "Almost every organization confirms the presence of AI-generated code in their codebases.",
+      "exact_quote": "With almost every organization now confirming the presence of AI-generated code in their codebases",
+      "subject": "Almost every organization",
+      "predicate": "confirms the presence of",
+      "object_value": "AI-generated code in their codebases",
+      "claim_type": "fact",
+      "source_id": "https://cycode.com/blog/ai-security-vulnerabilities"
+    },
+    {
+      "id": "84e94d98-e9a4-4dc6-9fed-f636d0f9116e",
+      "atomic_statement": "81% of security teams lack visibility into how AI is actually used.",
+      "exact_quote": "[81%] lacking visibility into how AI is actually used",
+      "subject": "81% of security teams",
+      "predicate": "lack visibility into",
+      "object_value": "how AI is actually used",
+      "claim_type": "fact",
+      "source_id": "https://cycode.com/blog/ai-security-vulnerabilities"
+    },
+    {
+      "id": "4ba9bdad-c553-4ac3-b9a9-88c8708d90a7",
+      "atomic_statement": "Prompt injection can lead to unauthorized data access and hijacked AI workflows.",
+      "exact_quote": "Prompt injection Unauthorized data access, hijacked AI workflows",
+      "subject": "Prompt injection",
+      "predicate": "can lead to",
+      "object_value": "unauthorized data access, hijacked AI workflows",
+      "claim_type": "fact",
+      "source_id": "https://cycode.com/blog/ai-security-vulnerabilities"
+    },
+    {
+      "id": "8add9802-f4f9-458e-9d87-e3148c5aab5d",
+      "atomic_statement": "84% of developers now use or plan to use AI coding assistants.",
+      "exact_quote": "According to Stack Overflow's 2025 Developer Survey of more than 49,000 respondents, 84% of developers now use or plan to use these tools, and 51% of professional developers rely on them daily.",
+      "subject": "84% of developers",
+      "predicate": "use or plan to use",
+      "object_value": "AI coding assistants",
+      "claim_type": "fact",
+      "source_id": "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+    },
+    {
+      "id": "64c77c66-d027-4a46-9737-8287e440d36c",
+      "atomic_statement": "AI-generated code is consistently less secure, featuring higher rates of XSS, SQL injection, and architectural flaws.",
+      "exact_quote": "AI-generated code is consistently less secure, featuring higher rates of XSS, SQL injection, and architectural flaws.",
+      "subject": "AI-generated code",
+      "predicate": "is consistently less secure",
+      "object_value": "higher rates of XSS, SQL injection, and architectural flaws",
+      "claim_type": "fact",
+      "source_id": "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+    },
+    {
+      "id": "e2e090b2-7d72-4486-8a1f-524e58303038",
+      "atomic_statement": "The key security vulnerabilities concentrate in three areas: Insecure Patterns, Slopsquatting, and Missing Controls.",
+      "exact_quote": "The key security vulnerabilities concentrate in three areas: - Insecure Patterns: Models reproduce vulnerable code from their training data (CWEs). - Slopsquatting: Package hallucinations create a new supply chain attack vector where threat actors register malicious packages under invented names. - Missing Controls: AI omits essential defensive programming like input validation if not explicitly prompted.",
+      "subject": "The key security vulnerabilities",
+      "predicate": "concentrate in",
+      "object_value": "three areas: Insecure Patterns, Slopsquatting, and Missing Controls",
+      "claim_type": "fact",
+      "source_id": "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+    },
+    {
+      "id": "ba0c0511-3a89-4589-adff-7d61e92c4661",
+      "atomic_statement": "An AI coding assistant is a developer tool that uses large language models (LLMs) to generate, autocomplete, refactor, or explain code inside an IDE or code editor.",
+      "exact_quote": "An AI coding assistant is a developer tool that uses large language models (LLMs) to generate, autocomplete, refactor, or explain code inside an IDE or code editor.",
+      "subject": "An AI coding assistant",
+      "predicate": "is",
+      "object_value": "a developer tool that uses large language models (LLMs) to generate, autocomplete, refactor, or explain code inside an IDE or code editor",
+      "claim_type": "fact",
+      "source_id": "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+    },
+    {
+      "id": "26ab3919-4e98-4651-acbd-ff0715083c0b",
+      "atomic_statement": "The systematic review includes 39 peer-reviewed studies published between January 2014 and December 2024.",
+      "exact_quote": "In this paper, we present a systematic review and mapping of 39 peer-reviewed studies published between January 2014 and December 2024 that examine this impact.",
+      "subject": "systematic review",
+      "predicate": "includes",
+      "object_value": "39 peer-reviewed studies published between January 2014 and December 2024",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2507.03156v2"
+    },
+    {
+      "id": "7e3b25c8-788d-4224-a0b2-ace3924b0c6d",
+      "atomic_statement": "The majority of studies report considerable benefits from LLM-assistants, though a notable subset identifies critical risks.",
+      "exact_quote": "Our analysis reveals that the majority of studies report considerable benefits from LLM-assistants, though a notable subset identifies critical risks.",
+      "subject": "majority of studies",
+      "predicate": "report",
+      "object_value": "considerable benefits from LLM-assistants",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2507.03156v2"
+    },
+    {
+      "id": "b255ec8a-40d5-45ca-8776-987387ac72c3",
+      "atomic_statement": "90% of studies adopt a multi-dimensional perspective by examining at least two SPACE dimensions, but only 15% extend beyond three dimensions.",
+      "exact_quote": "While the majority of studies (90%) adopt a multi-dimensional perspective by examining at least two SPACE dimensions, reflecting increased awareness of the complexity of developer productivity, only 15% extend beyond three dimensions, indicating substantial room for more integrated evaluations.",
+      "subject": "studies",
+      "predicate": "adopt a multi-dimensional perspective",
+      "object_value": "examining at least two SPACE dimensions",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2507.03156v2"
+    },
+    {
+      "id": "c55876d6-236c-4723-be81-ff11afdd61f0",
+      "atomic_statement": "Satisfaction, Performance, and Efficiency are the most frequently investigated SPACE dimensions, whereas Communication and Activity remain underexplored.",
+      "exact_quote": "Satisfaction, Performance, and Efficiency are the most frequently investigated dimensions, whereas Communication and Activity remain underexplored.",
+      "subject": "Satisfaction, Performance, and Efficiency",
+      "predicate": "are the most frequently investigated dimensions",
+      "object_value": "SPACE dimensions",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2507.03156v2"
+    },
+    {
+      "id": "3ed145e9-75cb-4e56-9ae7-6cd676251444",
+      "atomic_statement": "Most studies are exploratory (59%) and methodologically diverse, but lack longitudinal and team-based evaluations.",
+      "exact_quote": "Most studies are exploratory (59%) and methodologically diverse, but lack longitudinal and team-based evaluations.",
+      "subject": "Most studies",
+      "predicate": "are exploratory",
+      "object_value": "59%",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2507.03156v2"
+    },
+    {
+      "id": "9afc9651-fc93-40b0-bfe8-dc78ba38a9d4",
+      "atomic_statement": "An AI agent can write implementation, generate tests, and open a pull request in approximately twelve minutes based on a two-sentence feature description",
+      "exact_quote": "A developer opens a terminal, describes a feature in two sentences, and watches as an AI agent writes the implementation, generates tests, and opens a pull request. Twelve minutes and it is done.",
+      "subject": "AI agent",
+      "predicate": "completes implementation, tests, and pull request in",
+      "object_value": "twelve minutes",
+      "claim_type": "fact",
+      "source_id": "https://www.ltm.com/insights/reports/sdlc-ai-radar-2026"
+    },
+    {
+      "id": "cbc9d4ed-cad3-42b2-a355-766b631a103a",
+      "atomic_statement": "The tension between what AI makes possible and what it makes invisible is the defining condition of software engineering in 2026",
+      "exact_quote": "That tension between what AI makes possible and what it makes invisible is the defining condition of software engineering in 2026.",
+      "subject": "tension between AI possibilities and invisibilities",
+      "predicate": "is the defining condition of",
+      "object_value": "software engineering in 2026",
+      "claim_type": "fact",
+      "source_id": "https://www.ltm.com/insights/reports/sdlc-ai-radar-2026"
+    },
+    {
+      "id": "f1950433-52e0-4d92-9431-d774af4042b4",
+      "atomic_statement": "AI represents the next major shift in software development by participating in interpretation rather than merely following instructions",
+      "exact_quote": "AI is the next such shift. Possibly the deepest. Not because it writes code, but considering it participates in interpretation.",
+      "subject": "AI",
+      "predicate": "participates in",
+      "object_value": "interpretation",
+      "claim_type": "fact",
+      "source_id": "https://www.ltm.com/insights/reports/sdlc-ai-radar-2026"
+    },
+    {
+      "id": "f23634f0-2eb4-4c48-aa58-702d5dbef2eb",
+      "atomic_statement": "The SDLC is reorganizing from a sequence of phases governed by human handoffs into a living system where generation, governance, speed, and judgment happen simultaneously",
+      "exact_quote": "It is no longer a sequence of phases governed by human handoffs, and is becoming something more fluid: A living system of decisions, context flows, verification points, and feedback signals where generation and governance and speed and judgment happen simultaneously rather than in sequence.",
+      "subject": "SDLC",
+      "predicate": "is reorganizing from sequential phases into",
+      "object_value": "a living system of simultaneous generation, governance, speed, and judgment",
+      "claim_type": "fact",
+      "source_id": "https://www.ltm.com/insights/reports/sdlc-ai-radar-2026"
+    },
+    {
+      "id": "d0fec1ef-e784-4db5-a672-6d6a727d7204",
+      "atomic_statement": "The SDLC is not speeding up but reorganizing",
+      "exact_quote": "The SDLC is not speeding up. It is reorganizing.",
+      "subject": "SDLC",
+      "predicate": "is not speeding up but",
+      "object_value": "reorganizing",
+      "claim_type": "fact",
+      "source_id": "https://www.ltm.com/insights/reports/sdlc-ai-radar-2026"
+    },
+    {
+      "id": "0bd39fc6-01c3-4e19-ad46-d5b03db0cc79",
+      "atomic_statement": "The author used LLMs Opus 4.5 and GPT 5.2 to build features for self-service group subscriptions and a custom admin panel for The Pragmatic Engineer",
+      "exact_quote": "Unexpectedly, LLMs like Opus 4.5 and GPT 5.2 did amazing jobs on the mid-sized tasks I assigned them: I ended up pushing a few hundred lines of code to production simply by prompting the LLM",
+      "subject": "The author",
+      "predicate": "used LLMs Opus 4.5 and GPT 5.2 to build",
+      "object_value": "features for self-service group subscriptions and a custom admin panel for The Pragmatic Engineer",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what"
+    },
+    {
+      "id": "da2df1c9-ed0c-42a0-86e9-b6f082218303",
+      "atomic_statement": "The author pushed a few hundred lines of code to production by prompting the LLM, reviewing output, and ensuring tests passed",
+      "exact_quote": "I ended up pushing a few hundred lines of code to production simply by prompting the LLM, reviewing the output, making sure the tests passed (and new tests I prompted also passed!), then prompting it a bit more for some final tweaking",
+      "subject": "The author",
+      "predicate": "pushed to production",
+      "object_value": "a few hundred lines of code",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what"
+    },
+    {
+      "id": "d0b8edaa-17c8-4e81-9d5e-75b22825a481",
+      "atomic_statement": "The author built production software on a phone using Claude Code for Web connected to GitHub",
+      "exact_quote": "I then managed to build production software on my phone: I set up Claude Code for Web by connecting it to my GitHub, which let me instruct the Claude mobile app to make changes to my code and to add/run tests",
+      "subject": "The author",
+      "predicate": "built production software on",
+      "object_value": "a phone using Claude Code for Web connected to GitHub",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what"
+    },
+    {
+      "id": "5b2c772e-bf3f-4945-bf92-ee16f8579a1b",
+      "atomic_statement": "Model releases in November and December (Opus 4.5, GPT-5.2) seem to have been a tipping point for AI capabilities",
+      "exact_quote": "Why now? Model releases in November and December seem to have been the tipping point: Opus 4.5, GPT-5.2",
+      "subject": "Model releases in November and December (Opus 4.5, GPT-5.2)",
+      "predicate": "seem to have been",
+      "object_value": "the tipping point for AI capabilities",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what"
+    },
+    {
+      "id": "5ab27930-384c-4499-83d8-e115e6cc6037",
+      "atomic_statement": "Independent software engineers (not just those at AI vendors) noticed much more capable models",
+      "exact_quote": "It's not just devs working at AI vendors who noticed much more capable models, but also independent software engineers",
+      "subject": "Independent software engineers",
+      "predicate": "noticed",
+      "object_value": "much more capable models",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what"
+    },
+    {
+      "id": "08864126-888e-473a-ac22-7e91366f05bf",
+      "atomic_statement": "Generative AI has emerged as a transformative force in software engineering, particularly in code generation and refactoring.",
+      "exact_quote": "Generative AI has emerged as a transformative force in software engineering, particularly in code generation and refactoring, yet a comprehensive synthesis of its applications, challenges, and future directions remains lacking.",
+      "subject": "Generative AI",
+      "predicate": "has emerged as",
+      "object_value": "a transformative force in software engineering, particularly in code generation and refactoring",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "4e3633fc-f651-43ac-b69a-f0f4a02bef97",
+      "atomic_statement": "This systematic literature review aims to consolidate existing research on generative AI in software engineering, focusing on automating code generation, optimizing refactoring processes, and addressing ethics, security, and human-AI collaboration.",
+      "exact_quote": "This systematic literature review aims to consolidate existing research on generative AI in software engineering, focusing on its role in automating code generation, optimizing refactoring processes, and addressing broader implications such as ethics, security, and human-AI collaboration.",
+      "subject": "This systematic literature review",
+      "predicate": "aims to consolidate",
+      "object_value": "existing research on generative AI in software engineering, focusing on its role in automating code generation, optimizing refactoring processes, and addressing broader implications such as ethics, security, and human-AI collaboration",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "10f9d837-33a5-4fc8-a08f-1b67c741e694",
+      "atomic_statement": "Generative AI significantly accelerates code production.",
+      "exact_quote": "The review reveals that generative AI significantly accelerates code production and improves refactoring efficiency, but its adoption is constrained by issues such as code quality assurance, ethical concerns, and the need for effective human oversight.",
+      "subject": "Generative AI",
+      "predicate": "significantly accelerates",
+      "object_value": "code production",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "dd25844d-5b9f-40bf-96c4-fee3a2e768ad",
+      "atomic_statement": "Generative AI improves refactoring efficiency.",
+      "exact_quote": "The review reveals that generative AI significantly accelerates code production and improves refactoring efficiency, but its adoption is constrained by issues such as code quality assurance, ethical concerns, and the need for effective human oversight.",
+      "subject": "Generative AI",
+      "predicate": "improves",
+      "object_value": "refactoring efficiency",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "59c67cb8-920d-4999-a9b8-bce7f5128436",
+      "atomic_statement": "The adoption of generative AI in software engineering is constrained by code quality assurance, ethical concerns, and the need for effective human oversight.",
+      "exact_quote": "The review reveals that generative AI significantly accelerates code production and improves refactoring efficiency, but its adoption is constrained by issues such as code quality assurance, ethical concerns, and the need for effective human oversight.",
+      "subject": "The adoption of generative AI in software engineering",
+      "predicate": "is constrained by",
+      "object_value": "code quality assurance, ethical concerns, and the need for effective human oversight",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "7dca7143-5a79-4cab-9daf-6bd670fd9ccd",
+      "atomic_statement": "OX Security analyzed over 300 open-source repositories",
+      "exact_quote": "The study, which analyzed over 300 open-source repositories",
+      "subject": "OX Security",
+      "predicate": "analyzed",
+      "object_value": "over 300 open-source repositories",
+      "claim_type": "fact",
+      "source_id": "https://finance.yahoo.com/news/ox-report-ai-generated-code-100000584.html"
+    },
+    {
+      "id": "83a919a8-d499-46c8-93e2-e52ca2a142ef",
+      "atomic_statement": "The study identified 10 critical anti-patterns in AI-generated code",
+      "exact_quote": "The study identified 10 Critical Anti-Patterns, systematic behaviors that directly contradict decades of software engineering best practices",
+      "subject": "The study",
+      "predicate": "identified",
+      "object_value": "10 critical anti-patterns in AI-generated code",
+      "claim_type": "fact",
+      "source_id": "https://finance.yahoo.com/news/ox-report-ai-generated-code-100000584.html"
+    },
+    {
+      "id": "b16f5775-0a7c-450b-9041-0e1cfe06fcc2",
+      "atomic_statement": "Comments Everywhere anti-pattern found in 90-100% of AI-generated code",
+      "exact_quote": "Comments Everywhere (found in 90-100% of AI-generated code): Excessive inline commenting dramatically increases computational burden and makes code harder to check",
+      "subject": "Comments Everywhere anti-pattern",
+      "predicate": "found in",
+      "object_value": "90-100% of AI-generated code",
+      "claim_type": "fact",
+      "source_id": "https://finance.yahoo.com/news/ox-report-ai-generated-code-100000584.html"
+    },
+    {
+      "id": "ebe6c38e-5fd9-4615-9bfc-78cc30a552f5",
+      "atomic_statement": "AI-generated code does not contain more vulnerabilities per line than human code",
+      "exact_quote": "Researchers found that while AI-generated code doesn't contain more vulnerabilities per line than human code",
+      "subject": "AI-generated code",
+      "predicate": "does not contain more vulnerabilities per line than",
+      "object_value": "human code",
+      "claim_type": "fact",
+      "source_id": "https://finance.yahoo.com/news/ox-report-ai-generated-code-100000584.html"
+    },
+    {
+      "id": "e322e97c-27bd-4bfd-b941-17bbafb19d30",
+      "atomic_statement": "Functional applications can now be built faster than humans can properly evaluate them",
+      "exact_quote": "Functional applications can now be built faster than humans can properly evaluate them",
+      "subject": "Functional applications",
+      "predicate": "can now be built faster than",
+      "object_value": "humans can properly evaluate them",
+      "claim_type": "fact",
+      "source_id": "https://finance.yahoo.com/news/ox-report-ai-generated-code-100000584.html"
+    },
+    {
+      "id": "4517aa54-6bc2-420e-be50-6d489b14c9cf",
+      "atomic_statement": "AI-assisted pull requests on GitHub grew by 40% year-over-year according to GitHub's 2025 Octoverse report",
+      "exact_quote": "GitHub's 2025 Octoverse report found that AI-assisted pull requests on GitHub grew by 40% year-over-year.",
+      "subject": "AI-assisted pull requests on GitHub",
+      "predicate": "grew by",
+      "object_value": "40% year-over-year",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "81b030b4-d143-4e90-aa6c-a5a8dd021627",
+      "atomic_statement": "82% of developers are already using or planning to use AI coding tools according to Stack Overflow's 2025 Developer Survey",
+      "exact_quote": "Stack Overflow's 2025 Developer Survey found that 82% of developers are already using or planning to use AI coding tools.",
+      "subject": "developers",
+      "predicate": "are using or planning to use",
+      "object_value": "AI coding tools (82%)",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "a58fac16-f2b8-4c51-8986-2480483006b9",
+      "atomic_statement": "AI-assisted developers introduced far more security vulnerabilities than those coding without AI assistance according to a 2025 study",
+      "exact_quote": "A 2025 study found that AI-assisted developers introduced far more security vulnerabilities than those coding without AI assistance, and were less likely to suspect their own code contained flaws.",
+      "subject": "AI-assisted developers",
+      "predicate": "introduced more security vulnerabilities than",
+      "object_value": "developers coding without AI assistance",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "68b304e7-506e-4390-b365-927f9aeecca5",
+      "atomic_statement": "LLMs trained on public repositories inherit vulnerability patterns from that training data",
+      "exact_quote": "LLMs trained on public repositories inherit the vulnerability patterns baked into that training data.",
+      "subject": "LLMs trained on public repositories",
+      "predicate": "inherit",
+      "object_value": "vulnerability patterns from training data",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "2d831d16-4ca9-4902-aab7-88205e2bc666",
+      "atomic_statement": "88.3% of surveyed organizations use AI-assisted tools daily or weekly, up from 71.6% in early 2024",
+      "exact_quote": "88.3% of surveyed organizations use AI-assisted tools daily or weekly, up from 71.6% in early 2024, per LinearB's 2026 Benchmarks Report.",
+      "subject": "surveyed organizations",
+      "predicate": "use AI-assisted tools daily or weekly",
+      "object_value": "88.3% (up from 71.6% in early 2024)",
+      "claim_type": "fact",
+      "source_id": "https://linearb.io/library/ai-in-software-development"
+    },
+    {
+      "id": "957dad41-de89-40a3-a664-0b9e42fed802",
+      "atomic_statement": "AI agent pull requests wait 17.6 hours before review versus 3.4 hours for unassisted work, a 5.25x gap",
+      "exact_quote": "AI agent pull requests wait 17.6 hours before review versus 3.4 hours for unassisted work, a 5.25x gap, then review faster once picked up.",
+      "subject": "AI agent pull requests",
+      "predicate": "wait before review",
+      "object_value": "17.6 hours (versus 3.4 hours for unassisted work)",
+      "claim_type": "fact",
+      "source_id": "https://linearb.io/library/ai-in-software-development"
+    },
+    {
+      "id": "4ec6657a-89ef-4909-bba5-ba6b60809b91",
+      "atomic_statement": "AI pull requests merge within 30 days 32.7% of the time versus 84.4% for unassisted work",
+      "exact_quote": "AI pull requests merge within 30 days 32.7% of the time versus 84.4% for unassisted work; elite acceptance tops 95% for manual PRs, 71% for AI PRs.",
+      "subject": "AI pull requests",
+      "predicate": "merge within 30 days",
+      "object_value": "32.7% of the time (versus 84.4% for unassisted work)",
+      "claim_type": "fact",
+      "source_id": "https://linearb.io/library/ai-in-software-development"
+    },
+    {
+      "id": "ba35c20a-f986-41a8-9b68-269b7ac22fa7",
+      "atomic_statement": "44.7% of organizations don't formally measure AI's impact, yet 76.1% of leaders report productivity gains based on adoption signals",
+      "exact_quote": "44.7% of organizations don't formally measure AI's impact, yet 76.1% of leaders report productivity gains based on adoption signals, not delivery data.",
+      "subject": "organizations",
+      "predicate": "don't formally measure AI's impact",
+      "object_value": "44.7% (and 76.1% of leaders report productivity gains)",
+      "claim_type": "fact",
+      "source_id": "https://linearb.io/library/ai-in-software-development"
+    },
+    {
+      "id": "92b8f36a-bb58-4c46-8067-ea212738ecfc",
+      "atomic_statement": "LinearB's 2026 Software Engineering Benchmarks Report was built from more than 8.1 million pull requests from 4,800 teams and 163,820 contributors across 42 countries",
+      "exact_quote": "LinearB's 2026 Software Engineering Benchmarks Report, built from more than 8.1 million pull requests from 4,800 teams and 163,820 contributors across 42 countries",
+      "subject": "LinearB's 2026 Software Engineering Benchmarks Report",
+      "predicate": "was built from",
+      "object_value": "more than 8.1 million pull requests from 4,800 teams and 163,820 contributors across 42 countries",
+      "claim_type": "fact",
+      "source_id": "https://linearb.io/library/ai-in-software-development"
+    }
+  ],
+  "total_extracted": 42,
+  "duration": 217,
+  "debugger_logs": []
+}

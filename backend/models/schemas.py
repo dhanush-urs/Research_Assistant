@@ -10,7 +10,7 @@ def make_claim_slug(claim: str) -> str:
     return slug or "claim"
 
 class ResearchRequest(BaseModel):
-    query: str = Field(..., min_length=3, max_length=200)
+    query: str = Field(..., min_length=3, max_length=10000)
 
 class IntentOutput(BaseModel):
     user_query: str
@@ -22,6 +22,7 @@ class IntentOutput(BaseModel):
 class PlannerOutput(BaseModel):
     research_goal: str
     tasks: List[str]
+    is_comparison_query: bool = False
 
 class MapperOutput(BaseModel):
     topic: str
@@ -31,6 +32,8 @@ class Source(BaseModel):
     title: str
     url: str
     snippet: str
+    credibility_score: float = 0.0
+    domain: str = ""
 
 class SearchOutput(BaseModel):
     sources: List[Source]
@@ -42,6 +45,7 @@ class ExtractedDocument(BaseModel):
     url: str
     content: str
     publication_date: str
+    freshness_label: str = "Unknown"
     source_type: str
     word_count: int
     extraction_status: Literal["success", "failed", "timeout", "blocked"]
@@ -50,6 +54,8 @@ class ExtractedDocument(BaseModel):
     quality_tier: str | None = None
     category: str | None = None
     duplicate_of: str | None = None
+    status: str = Field("pending", description="pending, extracted, passed, rejected")
+    reject_reason: Optional[str] = None
 
 class ExtractorOutput(BaseModel):
     documents: List[ExtractedDocument]
@@ -65,6 +71,7 @@ class Conflict(BaseModel):
 
 class FactCheckOutput(BaseModel):
     documents: List[ExtractedDocument]
+    rejected_documents: List[ExtractedDocument] = []
     conflicts: List[Conflict]
     duplicates_removed: int
     average_quality_score: float
@@ -72,36 +79,60 @@ class FactCheckOutput(BaseModel):
 
 class StructuredClaim(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
-    claim: str
-    subject: str
-    value: str
-    claim_type: str
-    source_id: str
+    atomic_statement: str = Field(description="The factual, atomic claim extracted from the text.", default="")
+    exact_quote: str = Field(description="The exact word-for-word quote from the source supporting this claim.", default="")
+    subject: str = Field(default="")
+    predicate: str = Field(default="")
+    object_value: str = Field(default="")
+    claim_type: str = Field(default="")
+    source_id: str = Field(default="")
 
 class ClaimExtractionOutput(BaseModel):
     claims: List[StructuredClaim]
     total_extracted: int
     duration: int = 0
+    debugger_logs: list = []
+
+from pydantic import BaseModel, Field, model_validator
+from typing import List, Optional, Any
+import json
 
 class EvidenceMatch(BaseModel):
     # Deterministic slug-based ID, never a UUID shown to users
     claim_id: str = Field(default="")
-    claim: str
-    supporting_sources: List[str]
-    contradicting_sources: List[str]
-    support_count: int
-    contradiction_count: int
-    confidence: int
+    claim: str = Field(default="")
+    supporting_sources: List[str] = Field(default_factory=list)
+    contradicting_sources: List[str] = Field(default_factory=list)
+    support_count: int = Field(default=0)
+    contradiction_count: int = Field(default=0)
+    confidence: float = Field(default=0.0)
 
     def model_post_init(self, __context):
-        if not self.claim_id:
+        if not self.claim_id and self.claim:
             self.claim_id = make_claim_slug(self.claim)
+        elif not self.claim_id:
+            self.claim_id = "unknown-claim"
 
 class ClaimVerificationOutput(BaseModel):
     verified_claims: List[EvidenceMatch]
     conflicts: List[EvidenceMatch]
     total_rejected: int
     duration: int = 0
+    
+    @model_validator(mode='before')
+    @classmethod
+    def check_verified_claims(cls, data: Any) -> Any:
+        if isinstance(data, dict):
+            v_claims = data.get("verified_claims", [])
+            if isinstance(v_claims, list):
+                for i, vc in enumerate(v_claims):
+                    if isinstance(vc, dict):
+                        required = ['claim', 'supporting_sources', 'contradicting_sources', 'support_count', 'contradiction_count', 'confidence']
+                        missing = [f for f in required if f not in vc]
+                        if missing:
+                            import json
+                            print(json.dumps({"claimIndex": i, "verifiedClaim": vc}))
+        return data
 
 class CompressedDocument(BaseModel):
     title: str
@@ -239,7 +270,16 @@ class SourceNode(BaseModel):
     title: str
     source_type: str
     quality_score: float
+    status: str = Field("pending", description="pending, extracted, passed, rejected")
+    reject_reason: Optional[str] = None
+    extraction_status: Optional[str] = None
     quality_tier: str = "Tier 4"
+    credibility_score: float = 0.0
+    domain_weight: float = 0.5
+    author_idx: float = 0.2
+    is_peer_reviewed: bool = False
+    publication_date: str = "unknown"
+    freshness_label: str = "Unknown"
 
 class ClaimNode(BaseModel):
     id: str
@@ -281,6 +321,7 @@ class ConsensusFinding(BaseModel):
     contradicting_sources: List[str]
     supporting_claims: List[str]
     resolution_status: str = "Consensus"
+    severity: str = "Low"
 
 class EmergingFinding(ConsensusFinding):
     resolution_status: str = "Emerging"

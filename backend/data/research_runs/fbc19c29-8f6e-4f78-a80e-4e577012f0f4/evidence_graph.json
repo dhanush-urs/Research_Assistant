@@ -1,0 +1,1217 @@
+{
+  "source_nodes": [
+    {
+      "id": "src_brainhubeu_304436681589615",
+      "url": "brainhub.eu",
+      "domain": "brainhub.eu",
+      "title": "Is There a Future for Software Engineers? The Impact of AI [2025]",
+      "source_type": "Other",
+      "quality_score": 15.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_jisem-journalcom_298284248",
+      "url": "jisem-journal.com",
+      "domain": "jisem-journal.com",
+      "title": "Impact of Artificial Intelligence on Software Development ...",
+      "source_type": "Other",
+      "quality_score": 15.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-12-16",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_wwwibmcom_2095000667998139",
+      "url": "www.ibm.com",
+      "domain": "www.ibm.com",
+      "title": "AI in Software Development - IBM",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-10-07",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_wwwfuture-processingcom_33",
+      "url": "www.future-processing.com",
+      "domain": "www.future-processing.com",
+      "title": "The impact of AI on software development: opportunities ...",
+      "source_type": "Other",
+      "quality_score": 10.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-02-06T08:44:54+01:00",
+      "freshness_label": "2-5 Years"
+    },
+    {
+      "id": "src_micropyramidcom_8174677579",
+      "url": "micropyramid.com",
+      "domain": "micropyramid.com",
+      "title": "AI in Software Development: The 2026 Role, Gains & Risks",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-04-05T15:22:21.000Z",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_ipwitheasecom_916749305394",
+      "url": "ipwithease.com",
+      "domain": "ipwithease.com",
+      "title": "How AI is Reshaping Software Development in 2026 - IP With Ease",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-05-28T16:20:28+05:30",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwevozoncom_7496924581729",
+      "url": "www.evozon.com",
+      "domain": "www.evozon.com",
+      "title": "AI Software Testing in 2026",
+      "source_type": "Other",
+      "quality_score": 30.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-02-10T13:58:17+00:00",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_clubministryoftestingcom_6",
+      "url": "club.ministryoftesting.com",
+      "domain": "club.ministryoftesting.com",
+      "title": "How will Software QA change in 2026 with AI/Agents \u2014 and which QA roles will be most valuable? - Discussions - The Club: Software Testing & Quality Engineering Community Forum | Ministry of Testing",
+      "source_type": "Other",
+      "quality_score": 30.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-12-30T08:26:19+00:00",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_nichethyselfcom_5412984682",
+      "url": "nichethyself.com",
+      "domain": "nichethyself.com",
+      "title": "Will AI Replace Software Testers? The Truth in 2026 - Niche Thyself",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-03-27T16:15:06+00:00",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwesparkinfocom_838477119",
+      "url": "www.esparkinfo.com",
+      "domain": "www.esparkinfo.com",
+      "title": "How AI drives Legacy System Modernization - 2026 Guide",
+      "source_type": "Other",
+      "quality_score": 30.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-03-18T12:10:23+05:30",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_wwwjamasoftwarecom_5970218",
+      "url": "www.jamasoftware.com",
+      "domain": "www.jamasoftware.com",
+      "title": "AI in Requirements Management: What Works in 2026",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-04-07",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwsundeeptekiorg_69123995",
+      "url": "www.sundeepteki.org",
+      "domain": "www.sundeepteki.org",
+      "title": "Impact of AI on the 2025 Software Engineering Job Market",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-08-29",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_visuresolutionscom_3420432",
+      "url": "visuresolutions.com",
+      "domain": "visuresolutions.com",
+      "title": "Using AI to Write Software Requirements: A Practical Guide - Visure Solutions",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-07-09",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_newsletterpragmaticenginee",
+      "url": "newsletter.pragmaticengineer.com",
+      "domain": "newsletter.pragmaticengineer.com",
+      "title": "When AI writes almost all code, what happens to software ...",
+      "source_type": "Other",
+      "quality_score": 30.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-01-06",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_xcubelabscom_6224528270934",
+      "url": "xcubelabs.com",
+      "domain": "xcubelabs.com",
+      "title": "The Impact of AI in Software Development on DevOps and ...",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-03-24",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_ieeechicagoorg_48711920418",
+      "url": "ieeechicago.org",
+      "domain": "ieeechicago.org",
+      "title": "The Impact of AI and Automation on Software Development",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-11-15",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_aboutgitlabcom_37289364333",
+      "url": "about.gitlab.com",
+      "domain": "about.gitlab.com",
+      "title": "The Role of AI in DevOps",
+      "source_type": "Other",
+      "quality_score": 15.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_openssforg_395610083705376",
+      "url": "openssf.org",
+      "domain": "openssf.org",
+      "title": "AI, Software Development, Security, Tips, and the Future ...",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwskaddencom_375818907784",
+      "url": "www.skadden.com",
+      "domain": "www.skadden.com",
+      "title": "AI-Enabled Vulnerability Discovery: What Next-Gen Tools Mean for the Management of Cybersecurity Risk | Insights | Skadden, Arps, Slate, Meagher & Flom LLP",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_csetgeorgetownedu_41830977",
+      "url": "cset.georgetown.edu",
+      "domain": "cset.georgetown.edu",
+      "title": "AI and the Software Vulnerability Lifecycle | Center for Security and Emerging Technology",
+      "source_type": "Academic",
+      "quality_score": 50.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 2",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-08-04",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_arxivorg_64316171738657224",
+      "url": "arxiv.org",
+      "domain": "arxiv.org",
+      "title": "The Rise of AI-Native Software Engineering: Implications for ...",
+      "source_type": "Academic",
+      "quality_score": 80.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 2",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "June 12, 2026",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwpaceedu_544173844767235",
+      "url": "www.pace.edu",
+      "domain": "www.pace.edu",
+      "title": "AI in Software Development: Tools, Risks, & Careers - Pace University",
+      "source_type": "Academic",
+      "quality_score": 50.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 2",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_wwwlogilicacom_28913230949",
+      "url": "www.logilica.com",
+      "domain": "www.logilica.com",
+      "title": "Logilica | Blogs - The Impact of AI on Software Engineering Productivity",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_cacmacmorg_376608412776408",
+      "url": "cacm.acm.org",
+      "domain": "cacm.acm.org",
+      "title": "Measuring GitHub Copilot's Impact on Productivity",
+      "source_type": "Academic",
+      "quality_score": 85.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 1",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-02-15",
+      "freshness_label": "2-5 Years"
+    },
+    {
+      "id": "src_techaidco_6649643269814557",
+      "url": "techaid.co",
+      "domain": "techaid.co",
+      "title": "AI for Software Development Teams: 12 Strategies for 2026",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-09-02",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwmygreatlearningcom_7667",
+      "url": "www.mygreatlearning.com",
+      "domain": "www.mygreatlearning.com",
+      "title": "Why AI Agents Will Replace Traditional Software Jobs in 2026",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-06-30",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_zsemhr_6864553723048136638",
+      "url": "zsem.hr",
+      "domain": "zsem.hr",
+      "title": "[PDF] THE IMPACT OF ARTIFICIAL INTELLIGENCE ON SOFTWARE ...",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_jellyfishco_24908880634646",
+      "url": "jellyfish.co",
+      "domain": "jellyfish.co",
+      "title": "The Risks of Using AI in Software Development - Jellyfish",
+      "source_type": "Other",
+      "quality_score": 30.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "Sep 30, 2025",
+      "freshness_label": "6-12 Months"
+    }
+  ],
+  "claim_nodes": [
+    {
+      "id": "claim_generative-artificial-intelligence",
+      "text": "Generative Artificial Intelligence (GenAI), Large Language Models (LLMs), and emerging Agentic AI constitute the most disruptive transformation in the history of software engineering.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-systematic-review-examined-48-",
+      "text": "The systematic review examined 48 verified, influential peer\u2011reviewed publications from 2016 to 2026.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_annual-llmforse-output-grew-roughl",
+      "text": "Annual LLM\u2011for\u2011SE output grew roughly five\u2011fold after late 2022.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-authors-propose-a-ninedimensio",
+      "text": "The authors propose a nine\u2011dimension competency model that spans specification, critical evaluation, agent orchestration, and metacognition.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_cset-is-a-policy-research-organiza",
+      "text": "CSET is a policy research organization within Georgetown University\u2019s Walsh School of Foreign Service.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_cset-provides-decision-makers-with",
+      "text": "CSET provides decision-makers with data-driven analysis on the security implications of emerging technologies.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_cset-conducts-in-depth-research-on",
+      "text": "CSET conducts in-depth research on the world\u2019s most critical technological developments.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_code-completion-systems-offering-s",
+      "text": "Code-completion systems offering suggestions to a developer in their IDE have become the most frequently used kind of programmer assistance.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-pair-programming-tools-such-as-",
+      "text": "AI pair-programming tools such as GitHub Copilot have a big impact on developer productivity.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_perceived-productivity-gains-are-r",
+      "text": "Perceived productivity gains are reflected in objective measurements of developer activity.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_while-suggestion-correctness-is-im",
+      "text": "While suggestion correctness is important, the driving factor for improvements is whether suggestions are useful as a starting point for further development.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-drafts-requirements-and-user-st",
+      "text": "AI drafts requirements and user stories in 2026.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-proposes-architectures-in-2026",
+      "text": "AI proposes architectures in 2026.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-coding-assistants-such-as-claud",
+      "text": "AI coding assistants such as Claude Code, GitHub Copilot, Cursor, and Windsurf are now standard tooling.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-can-hallucinate",
+      "text": "AI can hallucinate.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-can-generate-insecure-code",
+      "text": "AI can generate insecure code.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-will-transform-software-testing",
+      "text": "AI will transform software testing, not completely replace testers.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-tools-can-analyze-code-and-auto",
+      "text": "AI tools can analyze code and automatically generate test cases, saving time and reducing manual effort.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_machine-learning-models-can-identi",
+      "text": "Machine learning models can identify patterns in previous defects and predict where bugs are likely to occur.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-can-update-test-scripts-automat",
+      "text": "AI can update test scripts automatically when UI changes, reducing maintenance work for QA teams.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_around-70-of-organizations-expect-",
+      "text": "Around 70% of organizations expect QA professionals to learn AI skills, showing role evolution rather than elimination.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_tools-built-on-natural-language-pr",
+      "text": "Tools built on natural language processing (NLP), machine learning (ML), and large language models (LLMs) give engineers immediate feedback on quality, traceability, and risk inside their authoring workflow.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-payoff-of-ai-in-requirements-m",
+      "text": "The payoff of AI in requirements management is biggest in regulated industries, where a single vague requirement can cause months of rework.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-can-flag-a-requirement-as-unver",
+      "text": "AI can flag a requirement as unverifiable when it lacks a measurable threshold, avoiding a three\u2011month delay for a test engineer to discover the ambiguity.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_natural-language-processing-nlp-is",
+      "text": "Natural language processing (NLP) is the most mature technology among those powering AI requirements tools.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_software-requirements-are-the-foun",
+      "text": "Software requirements are the foundation of every successful software project",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_poorly-written-requirements-lead-t",
+      "text": "Poorly written requirements lead to rework, project delays, increased costs, and defects",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-is-becoming-a-powerful-engineer",
+      "text": "AI is becoming a powerful engineering assistant capable of accelerating documentation, improving requirement quality, detecting inconsistencies, and supporting end-to-end traceability",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_modern-llms-nlp-and-ai-powered-req",
+      "text": "Modern LLMs, NLP, and AI-powered Requirements Management platforms can analyze stakeholder conversations, extract requirements from unstructured documents, recommend missing functionality, generate acceptance criteria, and continuously assess requirement quality",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-software-development-industry-",
+      "text": "The software development industry is at an inflection point due to convergence of large language models, autonomous agents, and intelligent tooling.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-in-software-development-has-bec",
+      "text": "AI in software development has become a daily operational reality for engineering teams.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_devops-philosophy-championed-autom",
+      "text": "DevOps philosophy championed automation, continuous feedback, and rapid iteration.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-most-significant-change-in-ai-",
+      "text": "The most significant change in AI is the ease of access to Gen AI tools to regular users.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_everyone-with-internet-access-can-",
+      "text": "Everyone with internet access can use AI tools to some extent.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-is-impacting-every-aspect-of-ou",
+      "text": "AI is impacting every aspect of our lives.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-has-changed-how-work-is-distrib",
+      "text": "AI has changed how work is distributed across projects.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-assisted-systems-often-support-",
+      "text": "AI-assisted systems often support routine development work by generating first drafts of code that can be reviewed and refined.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-use-is-now-the-norm-in-software",
+      "text": "AI use is now the norm in software development",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-generated-results-have-frequent",
+      "text": "AI-generated results have frequent errors",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_productivity-is-the-primary-reason",
+      "text": "Productivity is the primary reason for AI adoption despite errors",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-is-not-human-or-sentient",
+      "text": "AI is not human or sentient",
+      "subject": "Extracted Claim"
+    }
+  ],
+  "entity_nodes": [],
+  "topic_nodes": [
+    {
+      "id": "topic_0",
+      "name": "Generative AI Software Engineering",
+      "semantic_name": null
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "src_arxivorg_64316171738657224",
+      "target_id": "claim_generative-artificial-intelligence",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_64316171738657224",
+      "target_id": "claim_the-systematic-review-examined-48-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_64316171738657224",
+      "target_id": "claim_annual-llmforse-output-grew-roughl",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_64316171738657224",
+      "target_id": "claim_the-authors-propose-a-ninedimensio",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_csetgeorgetownedu_41830977",
+      "target_id": "claim_cset-is-a-policy-research-organiza",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_csetgeorgetownedu_41830977",
+      "target_id": "claim_cset-provides-decision-makers-with",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_csetgeorgetownedu_41830977",
+      "target_id": "claim_cset-conducts-in-depth-research-on",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_cacmacmorg_376608412776408",
+      "target_id": "claim_code-completion-systems-offering-s",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_cacmacmorg_376608412776408",
+      "target_id": "claim_ai-pair-programming-tools-such-as-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_cacmacmorg_376608412776408",
+      "target_id": "claim_perceived-productivity-gains-are-r",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_cacmacmorg_376608412776408",
+      "target_id": "claim_while-suggestion-correctness-is-im",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_micropyramidcom_8174677579",
+      "target_id": "claim_ai-drafts-requirements-and-user-st",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_micropyramidcom_8174677579",
+      "target_id": "claim_ai-proposes-architectures-in-2026",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_micropyramidcom_8174677579",
+      "target_id": "claim_ai-coding-assistants-such-as-claud",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_micropyramidcom_8174677579",
+      "target_id": "claim_ai-can-hallucinate",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_micropyramidcom_8174677579",
+      "target_id": "claim_ai-can-generate-insecure-code",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_nichethyselfcom_5412984682",
+      "target_id": "claim_ai-will-transform-software-testing",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_nichethyselfcom_5412984682",
+      "target_id": "claim_ai-tools-can-analyze-code-and-auto",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_nichethyselfcom_5412984682",
+      "target_id": "claim_machine-learning-models-can-identi",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_nichethyselfcom_5412984682",
+      "target_id": "claim_ai-can-update-test-scripts-automat",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_nichethyselfcom_5412984682",
+      "target_id": "claim_around-70-of-organizations-expect-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwjamasoftwarecom_5970218",
+      "target_id": "claim_tools-built-on-natural-language-pr",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwjamasoftwarecom_5970218",
+      "target_id": "claim_the-payoff-of-ai-in-requirements-m",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwjamasoftwarecom_5970218",
+      "target_id": "claim_ai-can-flag-a-requirement-as-unver",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwjamasoftwarecom_5970218",
+      "target_id": "claim_natural-language-processing-nlp-is",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_visuresolutionscom_3420432",
+      "target_id": "claim_software-requirements-are-the-foun",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_visuresolutionscom_3420432",
+      "target_id": "claim_poorly-written-requirements-lead-t",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_visuresolutionscom_3420432",
+      "target_id": "claim_ai-is-becoming-a-powerful-engineer",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_visuresolutionscom_3420432",
+      "target_id": "claim_modern-llms-nlp-and-ai-powered-req",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_xcubelabscom_6224528270934",
+      "target_id": "claim_the-software-development-industry-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_xcubelabscom_6224528270934",
+      "target_id": "claim_ai-in-software-development-has-bec",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_xcubelabscom_6224528270934",
+      "target_id": "claim_devops-philosophy-championed-autom",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwpaceedu_544173844767235",
+      "target_id": "claim_the-most-significant-change-in-ai-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwpaceedu_544173844767235",
+      "target_id": "claim_everyone-with-internet-access-can-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwpaceedu_544173844767235",
+      "target_id": "claim_ai-is-impacting-every-aspect-of-ou",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwpaceedu_544173844767235",
+      "target_id": "claim_ai-has-changed-how-work-is-distrib",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwpaceedu_544173844767235",
+      "target_id": "claim_ai-assisted-systems-often-support-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_openssforg_395610083705376",
+      "target_id": "claim_ai-use-is-now-the-norm-in-software",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_openssforg_395610083705376",
+      "target_id": "claim_ai-generated-results-have-frequent",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_openssforg_395610083705376",
+      "target_id": "claim_productivity-is-the-primary-reason",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_openssforg_395610083705376",
+      "target_id": "claim_ai-is-not-human-or-sentient",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_generative-artificial-intelligence",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-systematic-review-examined-48-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_annual-llmforse-output-grew-roughl",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-authors-propose-a-ninedimensio",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_cset-is-a-policy-research-organiza",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_cset-provides-decision-makers-with",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_cset-conducts-in-depth-research-on",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_code-completion-systems-offering-s",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-pair-programming-tools-such-as-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_perceived-productivity-gains-are-r",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_while-suggestion-correctness-is-im",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-drafts-requirements-and-user-st",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-proposes-architectures-in-2026",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-coding-assistants-such-as-claud",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-can-hallucinate",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-can-generate-insecure-code",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-will-transform-software-testing",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-tools-can-analyze-code-and-auto",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_machine-learning-models-can-identi",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-can-update-test-scripts-automat",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_around-70-of-organizations-expect-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_tools-built-on-natural-language-pr",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-payoff-of-ai-in-requirements-m",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-can-flag-a-requirement-as-unver",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_natural-language-processing-nlp-is",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_software-requirements-are-the-foun",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_poorly-written-requirements-lead-t",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-is-becoming-a-powerful-engineer",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_modern-llms-nlp-and-ai-powered-req",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-software-development-industry-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-in-software-development-has-bec",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_devops-philosophy-championed-autom",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-most-significant-change-in-ai-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_everyone-with-internet-access-can-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-is-impacting-every-aspect-of-ou",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-has-changed-how-work-is-distrib",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-assisted-systems-often-support-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-use-is-now-the-norm-in-software",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-generated-results-have-frequent",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_productivity-is-the-primary-reason",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-is-not-human-or-sentient",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    }
+  ]
+}

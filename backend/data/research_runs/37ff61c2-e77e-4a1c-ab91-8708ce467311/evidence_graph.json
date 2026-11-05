@@ -1,0 +1,958 @@
+{
+  "source_nodes": [
+    {
+      "id": "src_financeyahoocom_1795343464",
+      "url": "finance.yahoo.com",
+      "domain": "finance.yahoo.com",
+      "title": "Progress Software Expands AI Coding Assistants Across Telerik and Kendo UI Libraries\u2014Helping Developers Extend Productivity Up to 30%",
+      "source_type": "Other",
+      "quality_score": 15.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-09-18T13:00:00+00:00",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_custommappostercom_4498053",
+      "url": "custommapposter.com",
+      "domain": "custommapposter.com",
+      "title": "The Productivity Paradox: How AI Coding Tools Impact Developer Efficiency (2026)",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-09-20",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwsoftwaresenicom_2274293",
+      "url": "www.softwareseni.com",
+      "domain": "www.softwareseni.com",
+      "title": "What the Research Actually Shows About AI Coding Assistant ...",
+      "source_type": "Other",
+      "quality_score": 40.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-12-30T09:01:56+00:00",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_waydevco_21293991178012213",
+      "url": "waydev.co",
+      "domain": "waydev.co",
+      "title": "How AI Coding Tools Are Impacting Productivity",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-02-07T09:05:00+00:00",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_shiftmagdev_52280297718608",
+      "url": "shiftmag.dev",
+      "domain": "shiftmag.dev",
+      "title": "93% of Developers Use AI. Why Is Productivity Only 10%?",
+      "source_type": "Other",
+      "quality_score": 20.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-02-18T15:13:58+00:00",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_ideasrepecorg_275829196099",
+      "url": "ideas.repec.org",
+      "domain": "ideas.repec.org",
+      "title": "AI-Assisted Programming Decreases the Productivity of Experienced Developers by Increasing the Technical Debt and Maintenance Burden",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_techeslamgamingcom_4564961",
+      "url": "tech.eslamgaming.com",
+      "domain": "tech.eslamgaming.com",
+      "title": "Review: The Impact of AI Coding Assistants on Developer Productivity",
+      "source_type": "Corporate Blog",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-06-03T00:15:43+00:00",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_ai-plazaio_456702382255651",
+      "url": "ai-plaza.io",
+      "domain": "ai-plaza.io",
+      "title": "2026 Top 5 AI Coding Assistants \u2014 Ranked for Developer Productivity and Real-World Impact | AI Plaza",
+      "source_type": "Other",
+      "quality_score": 45.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwcerbosdev_1397992778416",
+      "url": "www.cerbos.dev",
+      "domain": "www.cerbos.dev",
+      "title": "The Productivity Paradox of AI Coding Assistants",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_wwwkusaridev_2884089935500",
+      "url": "www.kusari.dev",
+      "domain": "www.kusari.dev",
+      "title": "AI Coding Assistants in 2026: 4\u00d7 Faster, 10\u00d7 Riskier and ...",
+      "source_type": "Other",
+      "quality_score": 40.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-03-18",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_trigidigitalcom_3201372120",
+      "url": "trigidigital.com",
+      "domain": "trigidigital.com",
+      "title": "The Impact of AI Coding in 2026: Developer Productivity ...",
+      "source_type": "Other",
+      "quality_score": 20.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-01-28T00:00:00.000Z",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_wwwalphaxivorg_29414645422",
+      "url": "www.alphaxiv.org",
+      "domain": "www.alphaxiv.org",
+      "title": "How AI Impacts Skill Formation",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_blogexceedsai_686723419782",
+      "url": "blog.exceeds.ai",
+      "domain": "blog.exceeds.ai",
+      "title": "How to Benchmark AI Coding Assistants and Measure ROI",
+      "source_type": "Corporate Blog",
+      "quality_score": 45.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-03-31",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_reinventlycouk_93281970306",
+      "url": "reinvently.co.uk",
+      "domain": "reinvently.co.uk",
+      "title": "How Much Does AI Improve Software Development Productivity?",
+      "source_type": "Other",
+      "quality_score": 45.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2026-07-28",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwaviatorco_6609331143590",
+      "url": "www.aviator.co",
+      "domain": "www.aviator.co",
+      "title": "How to Measure the Productivity Impact of Using Coding Assistants - Aviator Blog",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-07-10",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_personaluses_4238739967336",
+      "url": "personal.us.es",
+      "domain": "personal.us.es",
+      "title": "Code, Less Understanding? On the Impact of AI Assistants ...",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_wwwanthropiccom_8080703346",
+      "url": "www.anthropic.com",
+      "domain": "www.anthropic.com",
+      "title": "How AI assistance impacts the formation of coding skills",
+      "source_type": "Industry Research",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 4",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    }
+  ],
+  "claim_nodes": [
+    {
+      "id": "claim_ai-generates-41-of-code-in-2026",
+      "text": "AI generates 41% of code in 2026.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_84-of-developers-use-ai-tools",
+      "text": "84% of developers use AI tools.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-boosts-productivity-by-1855",
+      "text": "AI boosts productivity by 18\u201155%.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_most-teams-spend-about-3000-per-de",
+      "text": "Most teams spend about $3,000 per developer per year including licenses, training, and setup.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_saving-3-hours-per-week-for-a-deve",
+      "text": "Saving 3 hours per week for a developer earning $100K annually yields roughly $7,500 in time saved per year.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-review-performed-a-prisma-scre",
+      "text": "The review performed a PRISMA screening.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-review-included-a-risk-of-bias",
+      "text": "The review included a risk-of-bias appraisal.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-review-synthesized-evidence-fr",
+      "text": "The review synthesized evidence from the selected studies.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-review-examined-how-productivi",
+      "text": "The review examined how productivity gains vary by automation.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-review-evaluated-three-ai-assi",
+      "text": "The review evaluated three AI-assisted development approaches: assisted development, spec\u2011driven execution, and agent\u2011native delivery.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_github-copilot-remains-the-gold-st",
+      "text": "GitHub Copilot remains the gold standard for developers who live in their IDE and want intelligent autocomplete that feels like pair programming with someone who\u2019s read your entire codebase.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_cursor-has-emerged-as-the-stronges",
+      "text": "Cursor has emerged as the strongest choice for developers who want an AI-native IDE experience where the assistant understands your project architecture, not just individual files.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_tabnine-delivers-the-best-privacy-",
+      "text": "Tabnine delivers the best privacy-first option for enterprise teams who cannot send code to cloud models but still want meaningful productivity gains.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-ai-coding-assistant-market-has",
+      "text": "The AI coding assistant market has exploded from a handful of experimental tools in 2023 to over forty commercial products in 2026.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-generated-code-is-consistently-",
+      "text": "AI-generated code is consistently less secure, showing higher rates of XSS, SQL injection, and architectural flaws.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_slopsquatting-creates-a-new-supply",
+      "text": "Slopsquatting creates a new supply chain attack vector where threat actors register malicious packages under invented names.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-coding-assistants-dramatically-",
+      "text": "AI coding assistants dramatically increase developer velocity.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_github-copilot-was-developed-in-co",
+      "text": "GitHub Copilot was developed in collaboration with OpenAI.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_copilot-can-generate-entire-functi",
+      "text": "Copilot can generate entire functions, write unit tests, and refactor code with minimal input from the developer.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_cursor-offers-a-more-interactive-a",
+      "text": "Cursor offers a more interactive and customizable experience compared to Copilot.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-integration-of-artificial-inte",
+      "text": "The integration of artificial intelligence into software development has revolutionized how developers approach coding, debugging, and project management.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_metr-randomised-controlled-trial-f",
+      "text": "METR randomised controlled trial found developers were actually 19% slower when using AI tools.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_this-39-point-perception-gap-sits-",
+      "text": "This 39-point perception gap sits at the heart of what researchers now call the AI coding productivity paradox.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_individual-output-metrics-like-lin",
+      "text": "Individual output metrics like lines of code or commits increase 20-40%.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-assistance-produces-significant",
+      "text": "AI assistance produces significant productivity gains across professional domains, particularly for novice workers.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-use-impairs-conceptual-understa",
+      "text": "AI use impairs conceptual understanding, code reading, and debugging abilities, without delivering significant efficiency gains on average.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_participants-who-fully-delegated-c",
+      "text": "Participants who fully delegated coding tasks showed some productivity improvements, but at the cost of learning the library.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_three-of-the-six-distinct-ai-inter",
+      "text": "Three of the six distinct AI interaction patterns involve cognitive engagement and preserve learning outcomes even when participants receive AI assistance.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-coding-tools-like-github-copilo",
+      "text": "AI coding tools like GitHub Copilot, Cursor, and ChatGPT are reshaping software development.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-coding-tools-can-significantly-",
+      "text": "AI coding tools can significantly improve coding efficiency.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-assisted-programming-decreases-",
+      "text": "AI-Assisted Programming decreases the productivity of experienced developers by increasing technical debt and maintenance burden.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_generative-ai-at-work-by-brynjolfs",
+      "text": "Generative AI at Work by Brynjolfsson, Danielle Li, and Lindsey Raymond was published in The Quarterly Journal of Economics in 2025, volume 140(2), pages 889-942.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_large-language-model-in-creative-w",
+      "text": "Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise by Chen & Chan (2024) appeared in Management Science, vol. 70(12), pages 9101-9117.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_ai-generates-covertly-racist-decis",
+      "text": "AI generates covertly racist decisions about people based on their dialect (Hofmann et al., 2024) was published in Nature, vol. 633(8028), pages 147-154.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_tokenmaxxing-is-a-trend-where-deve",
+      "text": "Tokenmaxxing is a trend where developers are measured by the amount of AI processing power they consume.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-article-was-published-on-2026-",
+      "text": "The article was published on 2026-09-20T11:23:02+07:00.",
+      "subject": "Extracted Claim"
+    }
+  ],
+  "entity_nodes": [],
+  "topic_nodes": [
+    {
+      "id": "topic_0",
+      "name": "AI Developer Productivity",
+      "semantic_name": null
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "src_blogexceedsai_686723419782",
+      "target_id": "claim_ai-generates-41-of-code-in-2026",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsoftwaresenicom_2274293",
+      "target_id": "claim_84-of-developers-use-ai-tools",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwkusaridev_2884089935500",
+      "target_id": "claim_84-of-developers-use-ai-tools",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_blogexceedsai_686723419782",
+      "target_id": "claim_84-of-developers-use-ai-tools",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_blogexceedsai_686723419782",
+      "target_id": "claim_ai-boosts-productivity-by-1855",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_blogexceedsai_686723419782",
+      "target_id": "claim_most-teams-spend-about-3000-per-de",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_blogexceedsai_686723419782",
+      "target_id": "claim_saving-3-hours-per-week-for-a-deve",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_reinventlycouk_93281970306",
+      "target_id": "claim_the-review-performed-a-prisma-scre",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_reinventlycouk_93281970306",
+      "target_id": "claim_the-review-included-a-risk-of-bias",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_reinventlycouk_93281970306",
+      "target_id": "claim_the-review-synthesized-evidence-fr",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_reinventlycouk_93281970306",
+      "target_id": "claim_the-review-examined-how-productivi",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_reinventlycouk_93281970306",
+      "target_id": "claim_the-review-evaluated-three-ai-assi",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ai-plazaio_456702382255651",
+      "target_id": "claim_github-copilot-remains-the-gold-st",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ai-plazaio_456702382255651",
+      "target_id": "claim_cursor-has-emerged-as-the-stronges",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ai-plazaio_456702382255651",
+      "target_id": "claim_tabnine-delivers-the-best-privacy-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ai-plazaio_456702382255651",
+      "target_id": "claim_the-ai-coding-assistant-market-has",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwkusaridev_2884089935500",
+      "target_id": "claim_ai-generated-code-is-consistently-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwkusaridev_2884089935500",
+      "target_id": "claim_slopsquatting-creates-a-new-supply",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwkusaridev_2884089935500",
+      "target_id": "claim_ai-coding-assistants-dramatically-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_techeslamgamingcom_4564961",
+      "target_id": "claim_github-copilot-was-developed-in-co",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_techeslamgamingcom_4564961",
+      "target_id": "claim_copilot-can-generate-entire-functi",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_techeslamgamingcom_4564961",
+      "target_id": "claim_cursor-offers-a-more-interactive-a",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_waydevco_21293991178012213",
+      "target_id": "claim_cursor-offers-a-more-interactive-a",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_techeslamgamingcom_4564961",
+      "target_id": "claim_the-integration-of-artificial-inte",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsoftwaresenicom_2274293",
+      "target_id": "claim_metr-randomised-controlled-trial-f",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsoftwaresenicom_2274293",
+      "target_id": "claim_this-39-point-perception-gap-sits-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsoftwaresenicom_2274293",
+      "target_id": "claim_individual-output-metrics-like-lin",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwalphaxivorg_29414645422",
+      "target_id": "claim_ai-assistance-produces-significant",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwalphaxivorg_29414645422",
+      "target_id": "claim_ai-use-impairs-conceptual-understa",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwalphaxivorg_29414645422",
+      "target_id": "claim_participants-who-fully-delegated-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwalphaxivorg_29414645422",
+      "target_id": "claim_three-of-the-six-distinct-ai-inter",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_waydevco_21293991178012213",
+      "target_id": "claim_ai-coding-tools-like-github-copilo",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_custommappostercom_4498053",
+      "target_id": "claim_ai-coding-tools-can-significantly-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_waydevco_21293991178012213",
+      "target_id": "claim_ai-coding-tools-can-significantly-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ideasrepecorg_275829196099",
+      "target_id": "claim_ai-assisted-programming-decreases-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ideasrepecorg_275829196099",
+      "target_id": "claim_generative-ai-at-work-by-brynjolfs",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ideasrepecorg_275829196099",
+      "target_id": "claim_large-language-model-in-creative-w",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_ideasrepecorg_275829196099",
+      "target_id": "claim_ai-generates-covertly-racist-decis",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_custommappostercom_4498053",
+      "target_id": "claim_tokenmaxxing-is-a-trend-where-deve",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_custommappostercom_4498053",
+      "target_id": "claim_the-article-was-published-on-2026-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-generates-41-of-code-in-2026",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_84-of-developers-use-ai-tools",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-boosts-productivity-by-1855",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_most-teams-spend-about-3000-per-de",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_saving-3-hours-per-week-for-a-deve",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-review-performed-a-prisma-scre",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-review-included-a-risk-of-bias",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-review-synthesized-evidence-fr",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-review-examined-how-productivi",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-review-evaluated-three-ai-assi",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_github-copilot-remains-the-gold-st",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_cursor-has-emerged-as-the-stronges",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_tabnine-delivers-the-best-privacy-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-ai-coding-assistant-market-has",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-generated-code-is-consistently-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_slopsquatting-creates-a-new-supply",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-coding-assistants-dramatically-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_github-copilot-was-developed-in-co",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_copilot-can-generate-entire-functi",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_cursor-offers-a-more-interactive-a",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-integration-of-artificial-inte",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_metr-randomised-controlled-trial-f",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_this-39-point-perception-gap-sits-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_individual-output-metrics-like-lin",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-assistance-produces-significant",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-use-impairs-conceptual-understa",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_participants-who-fully-delegated-c",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_three-of-the-six-distinct-ai-inter",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-coding-tools-like-github-copilo",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-coding-tools-can-significantly-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-assisted-programming-decreases-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_generative-ai-at-work-by-brynjolfs",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_large-language-model-in-creative-w",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_ai-generates-covertly-racist-decis",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_tokenmaxxing-is-a-trend-where-deve",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-article-was-published-on-2026-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    }
+  ]
+}

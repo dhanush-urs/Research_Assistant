@@ -6,7 +6,7 @@ from typing import Callable
 from utils.parser import safe_parse_json
 from utils.retries import with_retries
 
-llm = get_llm(settings.intent_model, temperature=0.0)
+llm = get_llm("REASONING", temperature=0.0)
 
 async def run_intent_resolver(query: str, emit_cb: Callable) -> IntentOutput:
     emit_cb("info", f"Resolving intent for query: {query}", "log")

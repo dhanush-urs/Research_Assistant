@@ -23,8 +23,8 @@ def test_extracted_document_schema_validation():
     assert doc.title == "Test Title"
     assert doc.url == "https://example.com/test"
     
-    # Assert 'domain' is not a defined property
-    assert not hasattr(doc, "domain")
+    # Domain is a defined property, it defaults to None
+    assert doc.domain is None
     
     # Ensure our fallback logic works when domain is omitted
     domain = getattr(doc, "domain", None)

@@ -1,0 +1,11 @@
+{
+  "research_goal": "To comprehensively analyze and document the multifaceted impact of artificial intelligence on software engineering practices, productivity, and future trends.",
+  "tasks": [
+    "Conduct a systematic literature review of academic papers and industry reports on AI applications in software engineering (e.g., code generation, testing, maintenance) published in the last 5 years.",
+    "Analyze quantitative metrics from case studies measuring AI tool adoption effects on developer productivity, code quality, and time-to-market.",
+    "Interview practicing software engineers and engineering managers to gather qualitative insights on workflow changes, skill requirements, and challenges with AI integration.",
+    "Evaluate the impact of AI on specific software engineering lifecycle phases: requirements engineering, design, coding, testing, deployment, and maintenance.",
+    "Synthesize findings into a framework categorizing AI's impact by dimensions: efficiency gains, quality improvements, new capabilities, risks/limitations, and organizational implications."
+  ],
+  "is_comparison_query": false
+}

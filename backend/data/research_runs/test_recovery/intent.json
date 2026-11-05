@@ -1,0 +1,11 @@
+{
+  "user_query": "test query",
+  "resolved_topic": "SQL query testing",
+  "domain": "Computer Science",
+  "aliases": [
+    "query testing",
+    "SQL test queries",
+    "database query validation"
+  ],
+  "scale": "medium"
+}

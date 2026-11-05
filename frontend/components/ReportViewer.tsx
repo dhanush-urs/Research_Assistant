@@ -72,8 +72,30 @@ export default function ReportViewer({ report, isGenerating, statusMessage, hasE
         <div className="w-16 h-16 rounded-full bg-red-500/10 flex items-center justify-center mb-6">
           <BookOpen className="w-8 h-8 opacity-50" />
         </div>
-        <h3 className="text-xl font-medium mb-2">Pipeline Execution Halted</h3>
-        <p className="text-sm text-red-400/70 max-w-md text-center">{report || statusMessage || "An unknown error occurred during generation."}</p>
+        <h3 className="text-xl font-medium mb-2">Research Failed</h3>
+        <div className="text-sm text-red-400/70 max-w-md text-center mb-6">
+          <p className="font-semibold mb-1">Failure Reason:</p>
+          <p>{report || statusMessage || "Insufficient evidence to generate report."}</p>
+          <p className="mt-4 font-semibold mb-1">Recommended Actions:</p>
+          <p>Broaden your search query or provide more context to find relevant sources.</p>
+        </div>
+        
+        {reportData && (
+          <div className="flex gap-4 mt-2">
+            <div className="bg-red-950/30 px-6 py-3 rounded-lg border border-red-900/50 text-center">
+               <div className="text-[10px] uppercase opacity-70 tracking-wider mb-1">Sources Found</div>
+               <div className="text-xl font-semibold text-white/90">{reportData.sources?.filtered_count || reportData.extraction?.total_attempted || 0}</div>
+            </div>
+            <div className="bg-red-950/30 px-6 py-3 rounded-lg border border-red-900/50 text-center">
+               <div className="text-[10px] uppercase opacity-70 tracking-wider mb-1">Extracted Sources</div>
+               <div className="text-xl font-semibold text-white/90">{reportData.extraction?.total_successful || 0}</div>
+            </div>
+            <div className="bg-red-950/30 px-6 py-3 rounded-lg border border-red-900/50 text-center">
+               <div className="text-[10px] uppercase opacity-70 tracking-wider mb-1">Verified Claims</div>
+               <div className="text-xl font-semibold text-white/90">{reportData.claims?.verified_claims?.length || 0}</div>
+            </div>
+          </div>
+        )}
       </div>
     );
   }
@@ -114,7 +136,7 @@ export default function ReportViewer({ report, isGenerating, statusMessage, hasE
         <motion.div 
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="p-8 md:p-12 lg:px-24 pb-32 prose prose-invert prose-slate prose-headings:font-semibold prose-a:text-red-600 hover:prose-a:text-red-500 max-w-4xl mx-auto"
+          className="p-8 md:p-12 lg:px-24 pb-32 prose prose-invert prose-slate prose-headings:font-semibold prose-a:text-red-600 hover:prose-a:text-red-500 prose-th:bg-white/5 prose-th:px-4 prose-th:py-2 prose-td:px-4 prose-td:py-2 prose-td:border-b prose-td:border-white/5 max-w-4xl mx-auto"
         >
           <ReactMarkdown remarkPlugins={[remarkGfm]}>
             {report}

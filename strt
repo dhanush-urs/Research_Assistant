@@ -2,6 +2,48 @@
 
 # Change to the directory where this script is located
 cd "$(dirname "$0")" || exit 1
+PROJECT_DIR=$(pwd)
+
+# Function to check if a process belongs to our project
+is_project_process() {
+    local pid=$1
+    if [ -z "$pid" ]; then return 1; fi
+    # Check command line for project path, uvicorn, or next
+    local cmd=$(ps -p "$pid" -o command=)
+    if echo "$cmd" | grep -qE "multi-agent-research|uvicorn|next"; then
+        return 0
+    fi
+    # Check cwd using lsof
+    if lsof -p "$pid" 2>/dev/null | grep -q "$PROJECT_DIR"; then
+        return 0
+    fi
+    return 1
+}
+
+# Function to handle existing process on a port
+handle_port() {
+    local port=$1
+    local name=$2
+    local pids=$(lsof -ti:$port 2>/dev/null)
+    
+    if [ -n "$pids" ]; then
+        for pid in $pids; do
+            if is_project_process "$pid"; then
+                echo "Found existing $name process (PID: $pid) on port $port. Stopping it cleanly..."
+                kill -TERM "$pid" 2>/dev/null
+                sleep 2
+                if kill -0 "$pid" 2>/dev/null; then
+                    echo "Force killing $name process (PID: $pid)..."
+                    kill -9 "$pid" 2>/dev/null
+                fi
+            else
+                echo "ERROR: Port $port is in use by an unrelated process (PID: $pid)."
+                echo "Please free port $port and try again."
+                exit 1
+            fi
+        done
+    fi
+}
 
 # Function to handle script termination
 cleanup() {
@@ -11,23 +53,44 @@ cleanup() {
     echo ""
     echo "Stopping servers gracefully..."
     
-    # Kill the entire process group (all background jobs spawned by this script)
-    # This guarantees that nested processes like npm -> node or uvicorn workers are also killed.
-    kill -TERM 0 2>/dev/null
+    # Kill the processes we started
+    if [ -n "$BACKEND_PID" ]; then
+        # On macOS, pkill -P kills children
+        pkill -P "$BACKEND_PID" 2>/dev/null
+        kill -TERM "$BACKEND_PID" 2>/dev/null
+    fi
+    if [ -n "$FRONTEND_PID" ]; then
+        pkill -P "$FRONTEND_PID" 2>/dev/null
+        kill -TERM "$FRONTEND_PID" 2>/dev/null
+    fi
 
     # Give processes a moment to shut down gracefully
-    sleep 1
+    sleep 2
 
-    # Aggressively find and kill any processes still holding the ports as a fallback
-    PIDS=$(lsof -ti:3000,8000 2>/dev/null)
-    if [ ! -z "$PIDS" ]; then
-        echo "Force killing orphaned processes on ports 3000 and 8000..."
-        echo "$PIDS" | xargs kill -9 2>/dev/null
+    if [ -n "$BACKEND_PID" ] && kill -0 "$BACKEND_PID" 2>/dev/null; then
+        kill -9 "$BACKEND_PID" 2>/dev/null
+    fi
+    if [ -n "$FRONTEND_PID" ] && kill -0 "$FRONTEND_PID" 2>/dev/null; then
+        kill -9 "$FRONTEND_PID" 2>/dev/null
+    fi
+    
+    # Final sweep of the ports just in case
+    local pids=$(lsof -ti:3000,8000 2>/dev/null)
+    if [ -n "$pids" ]; then
+        for pid in $pids; do
+            if is_project_process "$pid"; then
+                kill -9 "$pid" 2>/dev/null
+            fi
+        done
     fi
 
     echo "All servers stopped successfully."
     exit 0
 }
+
+# Ensure ports are free or handled before starting
+handle_port 3000 "Frontend"
+handle_port 8000 "Backend"
 
 # Trap SIGINT (Ctrl+C) and SIGTERM
 trap cleanup SIGINT SIGTERM EXIT
@@ -40,7 +103,6 @@ if [ ! -d "venv" ]; then
     python3 -m venv venv
 fi
 source venv/bin/activate
-# Install requirements if not present
 pip install -q -r requirements.txt
 uvicorn main:app --reload --port 8000 &
 BACKEND_PID=$!
@@ -55,7 +117,7 @@ if [ ! -d "node_modules" ]; then
     echo "Installing frontend dependencies..."
     npm install
 fi
-npm run dev &
+PORT=3000 npm run dev -- -p 3000 &
 FRONTEND_PID=$!
 
 echo "======================================================="
@@ -65,4 +127,4 @@ echo "⚙️  Backend:  http://localhost:8000"
 echo "======================================================="
 
 # Wait for background processes to keep script running
-wait
+wait $BACKEND_PID $FRONTEND_PID

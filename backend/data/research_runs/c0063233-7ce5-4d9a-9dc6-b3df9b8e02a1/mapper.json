@@ -1,0 +1,12 @@
+{
+  "topic": "Future of Retrieval-Augmented Generation (RAG) versus Long Context Language Models",
+  "subtopics": [
+    "Architectural trade-offs: retrieval latency and indexing overhead vs. quadratic attention scaling and KV cache memory pressure",
+    "Empirical performance comparison on knowledge-intensive tasks: multi-hop QA, long-document summarization, and cross-document reasoning",
+    "Cost-efficiency analysis: compute, storage, and energy per query across context window sizes (32K\u20131M+ tokens) and retrieval top-k configurations",
+    "Knowledge freshness and update dynamics: incremental index refresh vs. full context re-encoding for evolving corpora",
+    "Hybrid retrieval-augmented long-context paradigms: retrieval-then-read, iterative retrieval, and in-context retrieval via attention steering",
+    "Evaluation frameworks: standardized benchmarks (LoCo, \u221eBench, RAGBench), metrics for attribution faithfulness, and robustness to distractor passages",
+    "Production deployment patterns: latency SLAs, caching strategies, multi-tenancy isolation, and failure modes in enterprise RAG vs. long-context serving"
+  ]
+}

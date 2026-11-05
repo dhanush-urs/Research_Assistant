@@ -1,0 +1,477 @@
+{
+  "claims": [
+    {
+      "id": "4b6938ad-d48e-4425-adc7-cc97ad6842c8",
+      "atomic_statement": "The EU AI Act began enforcing its first provisions on February 2, 2025, banning AI systems deemed to pose unacceptable risks including social scoring, real-time biometric surveillance, and manipulative subliminal techniques.",
+      "exact_quote": "On February 2, 2025, the most sweeping artificial intelligence regulation in history took effect when the European Union's AI Act began enforcing its first provisions \u2014 banning AI systems deemed to pose unacceptable risks, including social scoring, real-time biometric surveillance in public spaces, and manipulative subliminal techniques.",
+      "subject": "EU AI Act",
+      "predicate": "began enforcing first provisions",
+      "object_value": "February 2, 2025",
+      "claim_type": "fact",
+      "source_id": "https://internet-pros.com/blog/ai-governance-regulation-eu-ai-act-2026"
+    },
+    {
+      "id": "e4eb7a1c-8017-4527-b905-8e12f8471477",
+      "atomic_statement": "Transparency obligations for general-purpose AI models took effect in August 2025, requiring companies like OpenAI, Google, Anthropic, and Meta to disclose training data summaries, energy consumption metrics, and downstream risk assessments.",
+      "exact_quote": "By August 2025, transparency obligations for general-purpose AI models kicked in, requiring companies like OpenAI, Google, Anthropic, and Meta to disclose training data summaries, energy consumption metrics, and downstream risk assessments.",
+      "subject": "Transparency obligations for general-purpose AI models",
+      "predicate": "took effect",
+      "object_value": "August 2025",
+      "claim_type": "fact",
+      "source_id": "https://internet-pros.com/blog/ai-governance-regulation-eu-ai-act-2026"
+    },
+    {
+      "id": "cab42907-776b-4bc7-8e9e-a9b2cf106660",
+      "atomic_statement": "The full enforcement of high-risk AI system requirements under the EU AI Act has an August 2026 deadline.",
+      "exact_quote": "Now, in March 2026, the full enforcement of high-risk AI system requirements is approaching its August 2026 deadline, and businesses worldwide are scrambling to understand what compliance means for their AI deployments.",
+      "subject": "Full enforcement of high-risk AI system requirements",
+      "predicate": "has deadline",
+      "object_value": "August 2026",
+      "claim_type": "fact",
+      "source_id": "https://internet-pros.com/blog/ai-governance-regulation-eu-ai-act-2026"
+    },
+    {
+      "id": "9b3f1322-9896-4b63-bede-c761baff14de",
+      "atomic_statement": "The EU AI Act was formally adopted in March 2024.",
+      "exact_quote": "The EU AI Act, formally adopted in March 2024 and progressively enforced starting February 2025, represents the world's first comprehensive legal framework specifically designed to regulate artificial intelligence.",
+      "subject": "EU AI Act",
+      "predicate": "was formally adopted",
+      "object_value": "March 2024",
+      "claim_type": "fact",
+      "source_id": "https://internet-pros.com/blog/ai-governance-regulation-eu-ai-act-2026"
+    },
+    {
+      "id": "35792ae0-a6ff-4bc7-bb43-0fd8120a4d19",
+      "atomic_statement": "The EU AI Act is the world's first comprehensive legal framework specifically designed to regulate artificial intelligence.",
+      "exact_quote": "The EU AI Act, formally adopted in March 2024 and progressively enforced starting February 2025, represents the world's first comprehensive legal framework specifically designed to regulate artificial intelligence.",
+      "subject": "EU AI Act",
+      "predicate": "is",
+      "object_value": "world's first comprehensive legal framework specifically designed to regulate artificial intelligence",
+      "claim_type": "fact",
+      "source_id": "https://internet-pros.com/blog/ai-governance-regulation-eu-ai-act-2026"
+    },
+    {
+      "id": "aa6d2b1e-ba90-490f-a464-3fbc0de526d1",
+      "atomic_statement": "Thomas H. Davenport and Randy Bean authored the article 'Five Trends in AI and Data Science for 2026'",
+      "exact_quote": "Thomas H. Davenport and Randy Bean",
+      "subject": "Thomas H. Davenport and Randy Bean",
+      "predicate": "authored",
+      "object_value": "Five Trends in AI and Data Science for 2026",
+      "claim_type": "fact",
+      "source_id": "https://sloanreview.mit.edu/article/five-trends-in-ai-and-data-science-for-2026"
+    },
+    {
+      "id": "04f4e37e-7754-4b46-bf2a-ac9950852132",
+      "atomic_statement": "The article was published on January 06, 2026",
+      "exact_quote": "January 06, 2026",
+      "subject": "Five Trends in AI and Data Science for 2026",
+      "predicate": "published on",
+      "object_value": "January 06, 2026",
+      "claim_type": "fact",
+      "source_id": "https://sloanreview.mit.edu/article/five-trends-in-ai-and-data-science-for-2026"
+    },
+    {
+      "id": "14a85a77-f57f-4a3a-a41e-29ab608e2d09",
+      "atomic_statement": "The article is part of the AI in Action column series",
+      "exact_quote": "This column series looks at the biggest data and analytics challenges facing modern companies",
+      "subject": "Five Trends in AI and Data Science for 2026",
+      "predicate": "is part of",
+      "object_value": "AI in Action column series",
+      "claim_type": "fact",
+      "source_id": "https://sloanreview.mit.edu/article/five-trends-in-ai-and-data-science-for-2026"
+    },
+    {
+      "id": "360a77a8-6889-4a29-a7e1-744846cee5d7",
+      "atomic_statement": "The authors identify five AI trends for 2026",
+      "exact_quote": "MIT SMR columnists Thomas H. Davenport and Randy Bean see five AI trends to pay attention to in 2026",
+      "subject": "Thomas H. Davenport and Randy Bean",
+      "predicate": "identify",
+      "object_value": "five AI trends for 2026",
+      "claim_type": "fact",
+      "source_id": "https://sloanreview.mit.edu/article/five-trends-in-ai-and-data-science-for-2026"
+    },
+    {
+      "id": "6b412950-3fc6-409e-a594-cba193e412b3",
+      "atomic_statement": "This is the third year the authors have made AI predictions",
+      "exact_quote": "this, our third year of making AI predictions",
+      "subject": "Thomas H. Davenport and Randy Bean",
+      "predicate": "have made AI predictions for",
+      "object_value": "third year",
+      "claim_type": "fact",
+      "source_id": "https://sloanreview.mit.edu/article/five-trends-in-ai-and-data-science-for-2026"
+    },
+    {
+      "id": "3183d677-5ced-427b-bc82-38869ab5f0d1",
+      "atomic_statement": "IBM's 2026 AI outlook signals a global shift from simple AI tools to autonomous enterprise ecosystems.",
+      "exact_quote": "IBM's 2026 AI outlook signals a global shift from simple AI tools to autonomous enterprise ecosystems.",
+      "subject": "IBM's 2026 AI outlook",
+      "predicate": "signals",
+      "object_value": "a global shift from simple AI tools to autonomous enterprise ecosystems",
+      "claim_type": "fact",
+      "source_id": "https://www.sphericalinsights.com/blogs/the-trends-that-will-shape-ai-and-tech-in-2026"
+    },
+    {
+      "id": "e326722f-83d6-4b45-9290-81c298242e91",
+      "atomic_statement": "2026 is expected to mark a major transition toward AI agents, open-source reasoning models, multimodal systems, and sovereign AI infrastructure.",
+      "exact_quote": "2026 is expected to mark a major transition toward AI agents, open-source reasoning models, multimodal systems, and sovereign AI infrastructure.",
+      "subject": "2026",
+      "predicate": "is expected to mark",
+      "object_value": "a major transition toward AI agents, open-source reasoning models, multimodal systems, and sovereign AI infrastructure",
+      "claim_type": "fact",
+      "source_id": "https://www.sphericalinsights.com/blogs/the-trends-that-will-shape-ai-and-tech-in-2026"
+    },
+    {
+      "id": "dd55bbc6-f02f-4b06-b475-ff68bcaa7971",
+      "atomic_statement": "AI orchestration, efficient domain-specific models, and next-generation accelerators such as ASICs and chiplet-based architectures will become critical for enterprises seeking scalable and cost-efficient deployment strategies.",
+      "exact_quote": "AI orchestration, efficient domain-specific models, and next-generation accelerators such as ASICs and chiplet-based architectures will become critical as enterprises seek scalable and cost-efficient deployment strategies.",
+      "subject": "AI orchestration, efficient domain-specific models, and next-generation accelerators such as ASICs and chiplet-based architectures",
+      "predicate": "will become",
+      "object_value": "critical as enterprises seek scalable and cost-efficient deployment strategies",
+      "claim_type": "fact",
+      "source_id": "https://www.sphericalinsights.com/blogs/the-trends-that-will-shape-ai-and-tech-in-2026"
+    },
+    {
+      "id": "5bbb2d61-b35c-4086-8ca0-d55da94c2074",
+      "atomic_statement": "The next phase of AI growth will be driven by operational efficiency, governance, and real-world deployment rather than pure model scaling.",
+      "exact_quote": "Industry leaders also believe the next phase of AI growth will be driven by operational efficiency, governance, and real-world deployment rather than pure model scaling.",
+      "subject": "the next phase of AI growth",
+      "predicate": "will be driven by",
+      "object_value": "operational efficiency, governance, and real-world deployment rather than pure model scaling",
+      "claim_type": "fact",
+      "source_id": "https://www.sphericalinsights.com/blogs/the-trends-that-will-shape-ai-and-tech-in-2026"
+    },
+    {
+      "id": "59375ed4-f6ed-4702-96a8-8a8e747dbdb7",
+      "atomic_statement": "Businesses are increasingly prioritizing AI sovereignty, cybersecurity, and trusted governance frameworks.",
+      "exact_quote": "IBM researchers highlighted that businesses are increasingly prioritizing AI sovereignty, cybersecurity, and trusted governance frameworks amid rising concerns around data ownership and regulatory control.",
+      "subject": "businesses",
+      "predicate": "are increasingly prioritizing",
+      "object_value": "AI sovereignty, cybersecurity, and trusted governance frameworks",
+      "claim_type": "fact",
+      "source_id": "https://www.sphericalinsights.com/blogs/the-trends-that-will-shape-ai-and-tech-in-2026"
+    },
+    {
+      "id": "f5cd3578-115c-4eb4-8f83-9cefb1c2fec2",
+      "atomic_statement": "48% of surveyed professionals report their organization introduced AI without redesigning workflows or roles.",
+      "exact_quote": "Nearly half of respondents (48%) say their organization has introduced AI without redesigning the workflows or roles it sits within.",
+      "subject": "respondents",
+      "predicate": "report introducing AI without workflow redesign",
+      "object_value": "48%",
+      "claim_type": "fact",
+      "source_id": "https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/blogs/pulse-check-series-latest-ai-developments/ai-transformation-predictions-2026.html"
+    },
+    {
+      "id": "006176f0-16bf-423a-9ed5-c8acec0e919f",
+      "atomic_statement": "12% of surveyed professionals report AI redesign at scale with a new operating model.",
+      "exact_quote": "Twelve percent report redesign at scale, with a new operating model behind it.",
+      "subject": "respondents",
+      "predicate": "report redesign at scale with new operating model",
+      "object_value": "12%",
+      "claim_type": "fact",
+      "source_id": "https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/blogs/pulse-check-series-latest-ai-developments/ai-transformation-predictions-2026.html"
+    },
+    {
+      "id": "95ca9f6f-be3e-42ad-a439-a5718266ba2f",
+      "atomic_statement": "The Deloitte AI Institute surveyed nearly 3,700 professionals across various fields for the 2026 AI Pulse Check.",
+      "exact_quote": "Polling nearly 3,700 professionals across various fields, enterprise AI trends in 2026 reveal most organizations have moved beyond questioning AI use, but few have fully transformed their operations.",
+      "subject": "Deloitte AI Institute",
+      "predicate": "polled",
+      "object_value": "nearly 3,700 professionals",
+      "claim_type": "fact",
+      "source_id": "https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/blogs/pulse-check-series-latest-ai-developments/ai-transformation-predictions-2026.html"
+    },
+    {
+      "id": "08f5b7e6-ded9-4647-8490-c908b89a1d66",
+      "atomic_statement": "37% of organizations making AI changes begin by fully owning one workflow, testing it, then scaling up.",
+      "exact_quote": "Of those making changes, 37% begin by fully owning one workflow, testing it, then scaling u",
+      "subject": "organizations making changes",
+      "predicate": "begin by fully owning one workflow then scaling",
+      "object_value": "37%",
+      "claim_type": "fact",
+      "source_id": "https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/blogs/pulse-check-series-latest-ai-developments/ai-transformation-predictions-2026.html"
+    },
+    {
+      "id": "7c6038df-9f4f-4914-9c59-67c014175a83",
+      "atomic_statement": "The EU AI Act goes into full effect in August 2026.",
+      "exact_quote": "With the EU AI Act going into full effect in August",
+      "subject": "EU AI Act",
+      "predicate": "goes into full effect",
+      "object_value": "August 2026",
+      "claim_type": "fact",
+      "source_id": "https://www.rmmagazine.com/articles/article/2026/03/31/4-trends-in-ai-governance-for-2026"
+    },
+    {
+      "id": "5b94f57e-0b88-4105-9b7d-10ff8f66bd8c",
+      "atomic_statement": "Colorado has passed a state-level AI bill.",
+      "exact_quote": "Colorado\u2019s already passed",
+      "subject": "Colorado",
+      "predicate": "has passed",
+      "object_value": "state-level AI bill",
+      "claim_type": "fact",
+      "source_id": "https://www.rmmagazine.com/articles/article/2026/03/31/4-trends-in-ai-governance-for-2026"
+    },
+    {
+      "id": "695d8576-6bf8-4be3-91ee-4f7d9448e2f3",
+      "atomic_statement": "California and New York are advancing similar AI governance frameworks.",
+      "exact_quote": "California and New York are advancing similar frameworks",
+      "subject": "California and New York",
+      "predicate": "are advancing",
+      "object_value": "similar AI governance frameworks",
+      "claim_type": "fact",
+      "source_id": "https://www.rmmagazine.com/articles/article/2026/03/31/4-trends-in-ai-governance-for-2026"
+    },
+    {
+      "id": "400578d0-1afe-4dc3-a3ac-50767abcbaf5",
+      "atomic_statement": "The EU AI Act introduces the first unified, comprehensive AI regulatory framework.",
+      "exact_quote": "it will introduce the first unified, comprehensive AI regulatory framework to date",
+      "subject": "EU AI Act",
+      "predicate": "introduces",
+      "object_value": "first unified, comprehensive AI regulatory framework",
+      "claim_type": "fact",
+      "source_id": "https://www.rmmagazine.com/articles/article/2026/03/31/4-trends-in-ai-governance-for-2026"
+    },
+    {
+      "id": "a0af58b1-f9c8-4eab-883e-c0bb60d0d255",
+      "atomic_statement": "The EU AI Act requires documenting AI system inventories, which will become a core compliance function for EU-based companies.",
+      "exact_quote": "the EU AI Act is based on documenting AI system inventories, this will become a core compliance function for many EU-based companies",
+      "subject": "EU AI Act",
+      "predicate": "requires documenting",
+      "object_value": "AI system inventories",
+      "claim_type": "fact",
+      "source_id": "https://www.rmmagazine.com/articles/article/2026/03/31/4-trends-in-ai-governance-for-2026"
+    },
+    {
+      "id": "bde497d1-f8ad-4c14-92d7-92650d2470c9",
+      "atomic_statement": "In 2026, organizations will prioritize small-to-medium AI deployments that deliver tangible business outcomes over grand big-bet initiatives.",
+      "exact_quote": "In 2026, organisations\u2019 focus on measurable, incremental AI impact will sharpen. They will pull back from grand \u201cbig bet\u201d initiatives and prioritise small-to-medium deployments that deliver tangible business outcomes.",
+      "subject": "organisations",
+      "predicate": "will prioritise",
+      "object_value": "small-to-medium deployments that deliver tangible business outcomes",
+      "claim_type": "fact",
+      "source_id": "https://ecosystm.io/insights/intelligence-top-5-enterprise-ai-trends-for-2026"
+    },
+    {
+      "id": "d4b6eb5c-1480-431a-92e6-2f56208ffcff",
+      "atomic_statement": "Executives will require AI projects to demonstrate results by the end of the quarter.",
+      "exact_quote": "Executives will ask: \u201cWhat can this achieve by the end of the quarter?\u201d",
+      "subject": "Executives",
+      "predicate": "will ask",
+      "object_value": "What can this achieve by the end of the quarter?",
+      "claim_type": "fact",
+      "source_id": "https://ecosystm.io/insights/intelligence-top-5-enterprise-ai-trends-for-2026"
+    },
+    {
+      "id": "60fd5060-9391-48c9-ae78-15cdcd175644",
+      "atomic_statement": "Pilots that linger without clear results will be cut.",
+      "exact_quote": "Pilots that linger without clear results will be cut, while practical use-cases \u2013 automating compliance reporting, improving customer or supply-chain processes, or enhancing cyber threat intelligence \u2013 will take centre stage.",
+      "subject": "Pilots that linger without clear results",
+      "predicate": "will be cut",
+      "object_value": "",
+      "claim_type": "fact",
+      "source_id": "https://ecosystm.io/insights/intelligence-top-5-enterprise-ai-trends-for-2026"
+    },
+    {
+      "id": "f70e098d-9fff-477e-a3c8-b5e250760525",
+      "atomic_statement": "Practical use-cases such as automating compliance reporting, improving customer or supply-chain processes, or enhancing cyber threat intelligence will take center stage.",
+      "exact_quote": "Pilots that linger without clear results will be cut, while practical use-cases \u2013 automating compliance reporting, improving customer or supply-chain processes, or enhancing cyber threat intelligence \u2013 will take centre stage.",
+      "subject": "practical use-cases",
+      "predicate": "will take",
+      "object_value": "centre stage",
+      "claim_type": "fact",
+      "source_id": "https://ecosystm.io/insights/intelligence-top-5-enterprise-ai-trends-for-2026"
+    },
+    {
+      "id": "8c54baf9-6e97-4429-b72c-8370c1fa8ede",
+      "atomic_statement": "Technology providers focusing on proof-of-value, first 90-day outcomes, and risk-reduction metrics will gain trust and adoption.",
+      "exact_quote": "Technology providers who align with this mindset \u2013 focusing on proof-of-value, first 90-day outcomes, and risk-reduction metrics \u2013 will gain trust and adoption, rather than those promising sweeping transformations.",
+      "subject": "Technology providers who align with this mindset",
+      "predicate": "will gain",
+      "object_value": "trust and adoption",
+      "claim_type": "fact",
+      "source_id": "https://ecosystm.io/insights/intelligence-top-5-enterprise-ai-trends-for-2026"
+    },
+    {
+      "id": "6091500f-7704-4f1e-a2ac-82c810d9df8d",
+      "atomic_statement": "By 2026, successful monitoring and evaluation will require AI governance frameworks, autonomous agentic systems, and ethical safeguards that enhance human judgment rather than replace it.",
+      "exact_quote": "By 2026, successful M&E will require AI governance frameworks, autonomous agentic systems, and ethical safeguards that enhance\u2014not replace\u2014human judgment in evaluation processes.",
+      "subject": "successful M&E",
+      "predicate": "will require",
+      "object_value": "AI governance frameworks, autonomous agentic systems, and ethical safeguards that enhance human judgment",
+      "claim_type": "fact",
+      "source_id": "https://academy.evalcommunity.com/ai-trends-2026-me"
+    },
+    {
+      "id": "746cced6-67bc-4d47-add5-5087702afd61",
+      "atomic_statement": "By 2026, organizations will establish comprehensive AI governance frameworks integrated into their core operations.",
+      "exact_quote": "By 2026, organizations will establish comprehensive AI governance frameworks integrated into their core operations.",
+      "subject": "organizations",
+      "predicate": "will establish",
+      "object_value": "comprehensive AI governance frameworks integrated into their core operations",
+      "claim_type": "fact",
+      "source_id": "https://academy.evalcommunity.com/ai-trends-2026-me"
+    },
+    {
+      "id": "8f9a4204-1a9e-4667-a65d-4a85f763ecad",
+      "atomic_statement": "Key components of AI governance frameworks include AI ethics boards with cross-functional representation, transparency requirements for AI-assisted decisions, equity assessments for all AI tools, and accountability mechanisms for AI-generated insights.",
+      "exact_quote": "Key components include: * AI ethics boards with cross-functional representation * Transparency requirements for AI-assisted decisions * Equity assessments for all AI tools * Accountability mechanisms for AI-generated insights",
+      "subject": "AI governance frameworks",
+      "predicate": "include",
+      "object_value": "AI ethics boards, transparency requirements, equity assessments, and accountability mechanisms",
+      "claim_type": "fact",
+      "source_id": "https://academy.evalcommunity.com/ai-trends-2026-me"
+    },
+    {
+      "id": "3a72659a-1d39-4e7f-9eb0-d0c146e69766",
+      "atomic_statement": "AI is evolving from assistants to creators, generating complete workflows and analytical code through natural language.",
+      "exact_quote": "AI is evolving from assistants to creators, generating complete workflows and analytical code through natural language.",
+      "subject": "AI",
+      "predicate": "is evolving from assistants to creators",
+      "object_value": "generating complete workflows and analytical code through natural language",
+      "claim_type": "fact",
+      "source_id": "https://academy.evalcommunity.com/ai-trends-2026-me"
+    },
+    {
+      "id": "8f93a3d6-aa7b-40aa-bd96-afe64f8814e5",
+      "atomic_statement": "The challenge for 2026 is no longer whether to adopt AI but how to implement it responsibly while maintaining evidence quality, ethical standards, data protection, and accountability.",
+      "exact_quote": "The challenge for 2026 is no longer whether to adopt AI but how to implement it responsibly while maintaining evidence quality, ethical standards, data protection, and accountability.",
+      "subject": "The challenge for 2026",
+      "predicate": "is",
+      "object_value": "how to implement AI responsibly while maintaining evidence quality, ethical standards, data protection, and accountability",
+      "claim_type": "fact",
+      "source_id": "https://academy.evalcommunity.com/ai-trends-2026-me"
+    },
+    {
+      "id": "fcdd2c1a-a296-428a-8d3f-aac8ed0d558f",
+      "atomic_statement": "AI adoption among CIOs has increased by 282% according to a Salesforce study",
+      "exact_quote": "A new Salesforce study of CIOs finds AI adoption has skyrocketed 282%, a sign of the technology's pull.",
+      "subject": "AI adoption among CIOs",
+      "predicate": "has increased by",
+      "object_value": "282%",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/uk/news/stories/the-future-of-ai-agents-top-predictions-trends-to-watch-in-2026"
+    },
+    {
+      "id": "c2cfe67c-face-43c6-817a-7135aab3d1b9",
+      "atomic_statement": "Trust in data is the number one bottleneck for autonomous agent-first strategy adoption",
+      "exact_quote": "Trust in data has become the number one bottleneck, as leaders weigh the risks of autonomous action against the undeniable rewards of scale.",
+      "subject": "Trust in data",
+      "predicate": "is",
+      "object_value": "the number one bottleneck for autonomous agent-first strategy adoption",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/uk/news/stories/the-future-of-ai-agents-top-predictions-trends-to-watch-in-2026"
+    },
+    {
+      "id": "5f8e8730-ca70-4430-af12-8db3f315274c",
+      "atomic_statement": "Vibe coding is a fast-growing trend of using generative AI to spin up code from plain-language prompts",
+      "exact_quote": "The emergence of \"vibe coding,\" the fast-growing trend of using generative AI to spin up code from plain-language prompts \u2014 quickly democratized development but introduced security and reliability concerns.",
+      "subject": "Vibe coding",
+      "predicate": "is",
+      "object_value": "a fast-growing trend of using generative AI to spin up code from plain-language prompts",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/uk/news/stories/the-future-of-ai-agents-top-predictions-trends-to-watch-in-2026"
+    },
+    {
+      "id": "45e33c20-c7c1-42e8-9ca9-76e307c6d717",
+      "atomic_statement": "Workslop refers to low-quality, hallucinated AI noise that forces employees to spend hours auditing AI agents",
+      "exact_quote": "Businesses had to confront the reality of \"workslop\" \u2014 the tide of low-quality, hallucinated AI noise that forced employees to spend hours auditing the very agents meant to save them time.",
+      "subject": "Workslop",
+      "predicate": "refers to",
+      "object_value": "low-quality, hallucinated AI noise that forces employees to spend hours auditing AI agents",
+      "claim_type": "fact",
+      "source_id": "https://www.salesforce.com/uk/news/stories/the-future-of-ai-agents-top-predictions-trends-to-watch-in-2026"
+    },
+    {
+      "id": "d90e99f6-565f-4d35-b80e-605a0a010291",
+      "atomic_statement": "Agentic AI represents one of the most significant 2026 AI trends transforming enterprise operations",
+      "exact_quote": "Autonomous AI agents represent one of the most significant 2026 AI trends transforming how organizations operate.",
+      "subject": "Agentic AI",
+      "predicate": "is",
+      "object_value": "one of the most significant 2026 AI trends transforming enterprise operations",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/2026-ai-trends"
+    },
+    {
+      "id": "38930a07-668e-498e-8c79-f6f3bcc45067",
+      "atomic_statement": "Agentic AI systems take initiative, make decisions, and execute complex workflows with minimal human intervention",
+      "exact_quote": "Unlike traditional AI tools that respond to prompts, agentic AI systems take initiative, make decisions, and execute complex workflows with minimal human intervention.",
+      "subject": "Agentic AI systems",
+      "predicate": "take initiative, make decisions, and execute complex workflows with",
+      "object_value": "minimal human intervention",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/2026-ai-trends"
+    },
+    {
+      "id": "7764362c-3ca7-407e-b3e3-8b7a0bc1f48c",
+      "atomic_statement": "Agentic AI functions as digital employees capable of managing multi-step processes across different systems",
+      "exact_quote": "These intelligent agents function as digital employees capable of managing multi-step processes across different systems.",
+      "subject": "Agentic AI",
+      "predicate": "functions as",
+      "object_value": "digital employees capable of managing multi-step processes across different systems",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/2026-ai-trends"
+    },
+    {
+      "id": "949555d2-26e7-4dcf-a4ae-274451b6f803",
+      "atomic_statement": "Agentic AI excels at removing bottlenecks in business processes and works alongside employees rather than replacing them",
+      "exact_quote": "Organizations implementing AI-powered solutions for enhanced employee productivity discover that agentic AI excels at removing bottlenecks in business processes. These systems work alongside employees rather than replacing them, handling repetitive tasks whilst humans focus on strategic thinking and creative problem-solving.",
+      "subject": "Agentic AI",
+      "predicate": "excels at removing bottlenecks in business processes and works alongside employees rather than",
+      "object_value": "replacing them",
+      "claim_type": "fact",
+      "source_id": "https://stellium.consulting/articles/news/2026-ai-trends"
+    },
+    {
+      "id": "5f8adf9c-3196-4903-afe6-5cc946765300",
+      "atomic_statement": "OneTrust released its fifth annual predictions report on January 24, 2026, examining how AI will reshape accountability mechanisms across global enterprises.",
+      "exact_quote": "The privacy technology company published its fifth annual predictions report on January 24, 2026, examining how artificial intelligence will reshape accountability mechanisms across global enterprises.",
+      "subject": "OneTrust",
+      "predicate": "published",
+      "object_value": "fifth annual predictions report on January 24, 2026",
+      "claim_type": "fact",
+      "source_id": "https://ppc.land/onetrust-forecasts-5-governance-shifts-for-ai-accountability-in-2026"
+    },
+    {
+      "id": "fa72a488-182b-4460-926e-8f0caad7c6fe",
+      "atomic_statement": "90% of advanced AI adopters report that AI implementation exposed fundamental limitations in siloed governance processes, compared to 63% of organizations in experimental phases.",
+      "exact_quote": "According to the document, 90% of advanced AI adopters report that AI implementation exposed fundamental limitations in siloed governance processes, compared to 63% of organizations in experimental phases.",
+      "subject": "advanced AI adopters",
+      "predicate": "report",
+      "object_value": "90% exposed fundamental limitations in siloed governance processes",
+      "claim_type": "fact",
+      "source_id": "https://ppc.land/onetrust-forecasts-5-governance-shifts-for-ai-accountability-in-2026"
+    },
+    {
+      "id": "7c7d8cd4-118c-4354-afd6-550936d1c8cb",
+      "atomic_statement": "The EU AI Act enters graduated enforcement with general-purpose AI model obligations taking effect in August 2025 and full enforcement powers activating in August 2026.",
+      "exact_quote": "The predictions arrive as the EU AI Act enters graduated enforcement, with general-purpose AI model obligations taking effect in August 2025 and full enforcement powers activating in August 2026.",
+      "subject": "EU AI Act",
+      "predicate": "enters graduated enforcement with",
+      "object_value": "general-purpose AI model obligations taking effect in August 2025 and full enforcement powers activating in August 2026",
+      "claim_type": "fact",
+      "source_id": "https://ppc.land/onetrust-forecasts-5-governance-shifts-for-ai-accountability-in-2026"
+    },
+    {
+      "id": "c5056f74-c974-424b-80dc-dde32134044d",
+      "atomic_statement": "OneTrust's first prediction states AI governance will develop through adaptation of existing legal frameworks rather than wholesale replacement.",
+      "exact_quote": "OneTrust's first prediction examines how AI governance will develop through adaptation of existing legal frameworks rather than wholesale replacement.",
+      "subject": "OneTrust's first prediction",
+      "predicate": "examines",
+      "object_value": "AI governance will develop through adaptation of existing legal frameworks rather than wholesale replacement",
+      "claim_type": "fact",
+      "source_id": "https://ppc.land/onetrust-forecasts-5-governance-shifts-for-ai-accountability-in-2026"
+    },
+    {
+      "id": "074eb611-9b53-4baa-8551-d165906bc568",
+      "atomic_statement": "The EU AI Act becomes enforceable beginning February 2025 for prohibited practices and August 2025 for general-purpose AI systems.",
+      "exact_quote": "The regulatory landscape demonstrates this adaptive approach through enforcement of the EU AI Act, which becomes enforceable beginning February 2025 for prohibited practices and August 2025 for general-purpose AI systems.",
+      "subject": "EU AI Act",
+      "predicate": "becomes enforceable",
+      "object_value": "beginning February 2025 for prohibited practices and August 2025 for general-purpose AI systems",
+      "claim_type": "fact",
+      "source_id": "https://ppc.land/onetrust-forecasts-5-governance-shifts-for-ai-accountability-in-2026"
+    }
+  ],
+  "total_extracted": 47,
+  "duration": 266,
+  "debugger_logs": []
+}

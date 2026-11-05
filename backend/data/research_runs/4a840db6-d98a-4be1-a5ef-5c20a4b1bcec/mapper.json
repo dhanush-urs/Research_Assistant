@@ -1,0 +1,11 @@
+{
+  "topic": "Impact of Artificial Intelligence on Software Engineering practices and lifecycle",
+  "subtopics": [
+    "AI-driven requirements engineering and automated specification generation",
+    "Intelligent code generation, refactoring, and bug detection tools",
+    "AI-enhanced testing strategies: test case generation, prioritization, and flaky test prediction",
+    "DevOps automation with AI for continuous integration, deployment, and monitoring",
+    "Project management and effort estimation using machine learning models",
+    "Ethical, security, and governance considerations of AI-integrated software development"
+  ]
+}

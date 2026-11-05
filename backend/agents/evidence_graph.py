@@ -61,8 +61,13 @@ async def run_evidence_graph_builder(
             domain=domain,
             title=doc.title,
             source_type=getattr(doc, "source_type", "unknown"),
-            quality_score=getattr(doc, "quality_score", 50.0),
-            quality_tier=getattr(doc, "quality_tier", "Tier 4")
+            quality_score=getattr(doc, "quality_score", None) or 50.0,
+            quality_tier=getattr(doc, "quality_tier", None) or "Tier 4",
+            publication_date=getattr(doc, "publication_date", "unknown"),
+            freshness_label=getattr(doc, "freshness_label", "Unknown"),
+            status=getattr(doc, "status", "pending"),
+            reject_reason=getattr(doc, "reject_reason", None),
+            extraction_status=getattr(doc, "extraction_status", "pending")
         )
         
     # 2. Build Claim Nodes & Source-Claim Edges
@@ -83,13 +88,13 @@ async def run_evidence_graph_builder(
             
         # Support edges
         for source_url in match.supporting_sources:
-            if source_url in source_nodes:
+            if source_url in source_nodes and source_nodes[source_url].status == "passed":
                 s_id = source_nodes[source_url].id
                 edges.append(Edge(source_id=s_id, target_id=c_id, relationship="SUPPORTS", weight=1.0))
                 
         # Contradict edges
         for source_url in match.contradicting_sources:
-            if source_url in source_nodes:
+            if source_url in source_nodes and source_nodes[source_url].status == "passed":
                 s_id = source_nodes[source_url].id
                 edges.append(Edge(source_id=s_id, target_id=c_id, relationship="CONTRADICTS", weight=1.0))
             
@@ -138,6 +143,9 @@ async def run_evidence_graph_builder(
         
     # Group into Topics
     unique_labels = set(labels)
+    topic_mapping = {f"topic_{l}": {"claims": []} for l in unique_labels}
+    entity_nodes: Dict[str, EntityNode] = {}
+    
     for i, label in enumerate(labels):
         t_id = f"topic_{label}"
         if t_id not in topic_nodes:
@@ -156,7 +164,7 @@ async def run_evidence_graph_builder(
     from llm import get_llm
     from langchain_core.messages import HumanMessage
     from config import settings
-    llm = get_llm(settings.planner_model, temperature=0.1)
+    llm = get_llm("PLANNER", temperature=0.1)
 
     emit_cb("info", "Generating semantic topic labels...", "log")
     

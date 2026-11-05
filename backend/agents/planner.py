@@ -6,33 +6,37 @@ from config import settings
 from utils.parser import safe_parse_json
 from utils.retries import with_retries
 
-llm = get_llm(settings.planner_model, temperature=0.3)
+llm = get_llm("PLANNER", temperature=0.3)
 
 async def run_planner(query: str) -> PlannerOutput:
     # Attempt 1: Normal generation (try structured output first if supported)
     prompt_normal = f"""You are a senior research planner. Given a user query, break it down into a concrete research goal and exactly 5 actionable research tasks.
+Determine if the user query asks to compare two or more technologies, concepts, or entities (e.g., 'RAG vs Long Context', 'React vs Vue'). If so, set is_comparison_query to true.
 User Query: {query}
 
 Output valid JSON ONLY matching this schema:
 {{
   "research_goal": "string",
-  "tasks": ["string", "string", "string", "string", "string"]
+  "tasks": ["string", "string", "string", "string", "string"],
+  "is_comparison_query": boolean
 }}"""
 
     # Attempt 2: Strict JSON instruction
     prompt_strict = f"""You are a senior research planner. Given a user query, break it down into a concrete research goal and exactly 5 actionable research tasks.
+Determine if the user query asks to compare two or more technologies, concepts, or entities. If so, set is_comparison_query to true.
 User Query: {query}
 
 CRITICAL: Return ONLY raw, valid JSON. No markdown, no explanations, no trailing commas.
 {{
   "research_goal": "string",
-  "tasks": ["string", "string", "string", "string", "string"]
+  "tasks": ["string", "string", "string", "string", "string"],
+  "is_comparison_query": boolean
 }}"""
 
     # Attempt 3: Compact schema
     prompt_compact = f"""Plan research for: {query}
-Return ONLY valid JSON:
-{{"research_goal":"...","tasks":["...","...","...","...","..."]}}"""
+Determine if it is a comparison query. Return ONLY valid JSON:
+{{"research_goal":"...","tasks":["...","...","...","...","..."],"is_comparison_query":true}}"""
 
     prompts = [prompt_normal, prompt_strict, prompt_compact]
     

@@ -1,0 +1,12 @@
+{
+  "user_query": "\u201cWhat are the current limitations of Retrieval-Augmented Generation (RAG) compared with long-context language models, and in which situations should RAG or long-context models be preferred?\u201d",
+  "resolved_topic": "Comparison of Retrieval-Augmented Generation (RAG) and Long-Context Language Models: Limitations, Trade-offs, and Use Case Suitability",
+  "domain": "Computer Science (Natural Language Processing / Large Language Models)",
+  "aliases": [
+    "RAG vs Long-Context LLMs",
+    "Retrieval-Augmented Generation vs Long-Context Modeling",
+    "RAG vs LCM (Long-Context Models)",
+    "Context Window vs Retrieval Trade-offs"
+  ],
+  "scale": "medium"
+}

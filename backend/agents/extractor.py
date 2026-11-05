@@ -13,16 +13,54 @@ REMOVE_TAGS = ["nav", "header", "footer", "aside", "script", "style", "noscript"
 CONTENT_TAGS = ["article", "main", "section", "div[class*=content]", "div[class*=article]", "div[class*=post]", "div[class*=body]"]
 
 def classify_source_type(url: str) -> str:
-    domain = urlparse(url).netloc.lower()
-    if any(d in domain for d in ["reuters", "bloomberg", "techcrunch", "wired", "forbes", "bbc", "cnn", "nytimes", "wsj", "theverge", "arstechnica"]):
-        return "news"
-    if any(d in domain for d in ["arxiv", "scholar", "researchgate", "academia", "ncbi", "ieee", "acm", "springer"]):
-        return "research"
-    if any(d in domain for d in [".io", "blog.", "about.", "newsroom."]):
-        return "company"
-    if domain.endswith(".gov") or domain.endswith(".edu"):
-        return "government"
-    return "other"
+    parsed = urlparse(url)
+    domain = parsed.netloc.lower()
+    path = parsed.path.lower()
+    
+    # Pre-process domain to remove www.
+    if domain.startswith("www."):
+        domain = domain[4:]
+        
+    # 1. Standards Body (Check this first to override .gov for nist.gov)
+    standards_domains = ["ietf.org", "w3.org", "iso.org", "ansi.org", "nist.gov", "3gpp.org", "itu.int", "etsi.org"]
+    if any(d == domain or domain.endswith("." + d) for d in standards_domains):
+        return "Standards Body"
+        
+    # 2. Think Tank (Check before .edu to catch brookings.edu)
+    think_tank_domains = ["oecd.org", "brookings.edu", "rand.org", "pewresearch.org", "csis.org", "chathamhouse.org", "cfr.org"]
+    if any(d == domain or domain.endswith("." + d) for d in think_tank_domains):
+        return "Think Tank"
+        
+    # 3. Academic
+    academic_domains = ["arxiv.org", "sciencedirect.com", "nature.com", "springer.com", "acm.org", "ncbi.nlm.nih.gov", "researchgate.net", "cell.com", "wiley.com", "scholar.google.com", "ieeexplore.ieee.org"]
+    if any(d == domain or domain.endswith("." + d) for d in academic_domains) or domain.endswith(".edu"):
+        return "Academic"
+        
+    # 4. Government
+    if domain.endswith(".gov") or domain.endswith(".mil") or domain.endswith(".europa.eu"):
+        return "Government"
+        
+    # 5. Industry Research
+    industry_research_domains = ["research.google", "openai.com", "anthropic.com", "deepmind.com", "ibm.com/research"]
+    if any(d in domain for d in industry_research_domains) or ("microsoft.com" in domain and "research" in path) or ("meta.com" in domain and "research" in path) or ("huggingface.co" in domain and "papers" in path):
+        return "Industry Research"
+        
+    # 6. Corporate Blog
+    corporate_prefixes = ["blog.", "blogs.", "engineering.", "developer.", "tech."]
+    if any(domain.startswith(prefix) for prefix in corporate_prefixes) or domain == "netflixtechblog.com":
+        return "Corporate Blog"
+        
+    # 7. News
+    news_domains = ["reuters.com", "bloomberg.com", "techcrunch.com", "wired.com", "forbes.com", "bbc.com", "bbc.co.uk", "cnn.com", "nytimes.com", "wsj.com", "theverge.com", "arstechnica.com"]
+    if any(d == domain or domain.endswith("." + d) for d in news_domains):
+        return "News"
+        
+    # 8. Community
+    community_domains = ["reddit.com", "stackoverflow.com", "github.com", "news.ycombinator.com", "medium.com", "dev.to", "quora.com", "huggingface.co", "discord.com"]
+    if any(d == domain or domain.endswith("." + d) for d in community_domains):
+        return "Community"
+        
+    return "Other"
 
 def score_source_quality(url: str) -> float:
     """Phase 7: Source Quality Model - Score sources based on domain heuristics."""
@@ -58,32 +96,23 @@ def extract_date(soup: BeautifulSoup, content_text: str) -> str:
         
     return "unknown"
 
-def _compress_text(text: str, max_words: int = 500) -> str:
-    """Incremental Compression: Shrink text to dense factual sentences instantly."""
-    sentences = re.split(r'(?<=[.!?])\s+', text)
-    extracted = []
-    word_count = 0
+def semantic_chunk_text(text: str, chunk_words: int = 400) -> list[str]:
+    """Phase 3: Semantic Chunker - Breaks documents into context-aware passages."""
+    from langchain_text_splitters import RecursiveCharacterTextSplitter
     
-    # Priority heuristics: numbers, capitalized entities, definition markers
-    for s in sentences:
-        if len(s) < 20 or len(s) > 300:
-            continue
-            
-        has_number = any(char.isdigit() for char in s)
-        has_def = any(k in s.lower() for k in ["is defined", "means", "refers to", "shows", "found that", "percent", "%", "increased", "decreased"])
-        
-        if has_number or has_def:
-            extracted.append(s.strip())
-            word_count += len(s.split())
-            
-        if word_count >= max_words:
-            break
-            
-    # If heuristics found nothing, just take the first N words (usually intro/abstract)
-    if not extracted:
-        return " ".join(text.split()[:max_words])
-        
-    return " ".join(extracted)
+    # 400 words is roughly 2000 characters
+    chunk_size = chunk_words * 5 
+    chunk_overlap = 200
+    
+    text_splitter = RecursiveCharacterTextSplitter(
+        chunk_size=chunk_size,
+        chunk_overlap=chunk_overlap,
+        length_function=len,
+        is_separator_regex=False,
+    )
+    
+    chunks = text_splitter.split_text(text)
+    return chunks
 
 def clean_content(html: str) -> Tuple[str, int, BeautifulSoup]:
     if not html:
@@ -136,38 +165,58 @@ def clean_content(html: str) -> Tuple[str, int, BeautifulSoup]:
 
 async def fetch_with_strategy(client: httpx.AsyncClient, url: str) -> str:
     """Waterfall extraction strategy handling 403, 429, and timeouts."""
-    # Strategy 1: Direct HTTP GET
+    # Rotate common user agents to avoid default block
+    custom_headers = {
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.5",
+    }
+    
+    # Strategy 1: Direct HTTP GET (Highest Fidelity)
     try:
-        resp = await client.get(url, follow_redirects=True, timeout=10.0)
+        resp = await client.get(url, headers=custom_headers, follow_redirects=True, timeout=10.0)
         if resp.status_code == 200:
             return resp.text
         elif resp.status_code == 429:
             await asyncio.sleep(2)
-            resp = await client.get(url, follow_redirects=True, timeout=10.0)
+            resp = await client.get(url, headers=custom_headers, follow_redirects=True, timeout=10.0)
             if resp.status_code == 200:
                 return resp.text
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"Direct GET failed for {url[:50]}: {str(e)}")
 
-    # Strategy 2: Jina Reader API (Great for bypassing some bot protections and extracting clean text)
+    # Strategy 2: Jina Reader API with specific headers (Bypasses JS protections)
     try:
         jina_url = f"https://r.jina.ai/{url}"
-        resp = await client.get(jina_url, follow_redirects=True, timeout=15.0)
+        # Setting X-No-Cache to prevent stale bad reads, and User-Agent to avoid Jina blocking HTTPX
+        jina_headers = {"User-Agent": "AgentOS/1.0", "X-No-Cache": "true"}
+        
+        # If API key is available in env, use it. Jina public API blocks high-concurrency requests.
+        from config import settings
+        if getattr(settings, "jina_api_key", None):
+            jina_headers["Authorization"] = f"Bearer {settings.jina_api_key}"
+            
+        resp = await client.get(jina_url, headers=jina_headers, follow_redirects=True, timeout=15.0)
         if resp.status_code == 200:
             return resp.text
-    except Exception:
-        pass
+        elif resp.status_code == 402 or resp.status_code == 429: # Payment Required or Rate Limited on Jina
+            await asyncio.sleep(3)
+            resp = await client.get(jina_url, headers=jina_headers, follow_redirects=True, timeout=15.0)
+            if resp.status_code == 200:
+                return resp.text
+    except Exception as e:
+        print(f"Jina API failed for {url[:50]}: {str(e)}")
 
-    # Strategy 3: Web Archive Fallback
+    # Strategy 3: Web Archive Fallback (Slow but reliable)
     try:
         archive_url = f"http://web.archive.org/web/2/{url}"
-        resp = await client.get(archive_url, follow_redirects=True, timeout=15.0)
+        resp = await client.get(archive_url, headers=custom_headers, follow_redirects=True, timeout=15.0)
         if resp.status_code == 200:
             return resp.text
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"Archive fallback failed for {url[:50]}: {str(e)}")
 
-    raise Exception("All extraction strategies failed")
+    raise Exception("All extraction strategies failed: bot protection, 404, or complete timeout.")
 
 async def process_source(client: httpx.AsyncClient, source: Source, emit_cb: Callable) -> ExtractedDocument:
     doc = ExtractedDocument(
@@ -191,11 +240,9 @@ async def process_source(client: httpx.AsyncClient, source: Source, emit_cb: Cal
             emit_cb("error", f"Insufficient content (<50 words): {source.url[:60]}", "log")
             return doc
             
-        # Incremental Compression (Phase 4)
-        compressed_text = _compress_text(content_text)
-        
-        doc.content = compressed_text
-        doc.word_count = len(compressed_text.split())
+        # Return the full content up to 30000 chars to the chunker instead of compressing it
+        doc.content = content_text[:30000]
+        doc.word_count = len(doc.content.split())
         doc.publication_date = extract_date(soup, content_text)
         doc.extraction_status = "success"
         

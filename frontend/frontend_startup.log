@@ -1,0 +1,18 @@
+
+> frontend@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.7 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.146.95.18:3000
+✓ Ready in 236ms
+
+ GET / 200 in 248ms (next.js: 104ms, application-code: 144ms)
+ GET / 200 in 50ms (next.js: 8ms, application-code: 42ms)
+ POST /api/research/stream 200 in 810ms (next.js: 43ms, application-code: 767ms)
+ GET / 200 in 29ms (next.js: 3ms, application-code: 26ms)
+ POST /api/research/stream 200 in 66s (next.js: 1456µs, application-code: 66s)
+ GET / 200 in 52ms (next.js: 7ms, application-code: 45ms)
+ POST /api/research/stream 200 in 808ms (next.js: 1386µs, application-code: 806ms)
+ GET / 200 in 26ms (next.js: 1344µs, application-code: 25ms)
+ POST /api/research/stream 200 in 78s (next.js: 1215µs, application-code: 78s)

@@ -1,0 +1,11 @@
+{
+  "research_goal": "Assess the impact of AI technologies on software engineering practices and outcomes.",
+  "tasks": [
+    "Conduct a literature review of recent academic and industry publications on AI applications in software engineering.",
+    "Identify and categorize AI-driven tools and techniques used across development, testing, and maintenance phases.",
+    "Analyze case studies of organizations that have adopted AI in their software engineering workflows.",
+    "Evaluate measurable effects of AI adoption on productivity, code quality, and project timelines.",
+    "Synthesize findings into a comprehensive report highlighting benefits, challenges, and future research directions."
+  ],
+  "is_comparison_query": false
+}

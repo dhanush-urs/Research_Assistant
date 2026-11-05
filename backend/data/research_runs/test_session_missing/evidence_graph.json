@@ -1,0 +1,12 @@
+{
+  "source_nodes": [],
+  "claim_nodes": [],
+  "entity_nodes": [],
+  "topic_nodes": [
+    {
+      "id": "topic_0",
+      "name": "Uncategorized Claims"
+    }
+  ],
+  "edges": []
+}

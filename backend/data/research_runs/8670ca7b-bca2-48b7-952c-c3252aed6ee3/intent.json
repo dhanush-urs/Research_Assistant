@@ -1,0 +1,14 @@
+{
+  "user_query": "How will AI coding agents change software engineering over the next 5 years? Compare autonomous coding agents, AI-assisted IDEs, and traditional software development. Analyze their impact on developer productivity, code quality, security, software architecture, testing, junior vs senior developers, and the skills software engineers will need. Use empirical studies, industry reports, and real-world engineering evidence, and identify where current evidence is still inconclusive",
+  "resolved_topic": "Impact of AI coding agents on software engineering practices and outcomes (2024-2029)",
+  "domain": "Computer Science (Software Engineering / Artificial Intelligence)",
+  "aliases": [
+    "AI-assisted software development",
+    "Generative AI in software engineering",
+    "LLM-based code generation",
+    "Autonomous coding agents",
+    "AI pair programming",
+    "AI-augmented software development lifecycle"
+  ],
+  "scale": "large"
+}

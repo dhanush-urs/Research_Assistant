@@ -1,0 +1,11 @@
+{
+  "research_goal": "To comprehensively analyze and quantify the impact of AI technologies on software engineering practices, productivity, and outcomes across the software development lifecycle.",
+  "tasks": [
+    "Conduct a systematic literature review of academic papers and industry reports (2020-2024) on AI applications in software engineering",
+    "Analyze empirical studies measuring AI coding assistants' impact on developer productivity metrics (code velocity, defect rates, cognitive load)",
+    "Examine AI-driven automation in testing, debugging, code review, and CI/CD pipeline optimization",
+    "Investigate how AI influences software architecture decisions, technical debt management, and system design patterns",
+    "Assess organizational adoption barriers, workforce reskilling requirements, and ethical/governance considerations for AI-augmented development"
+  ],
+  "is_comparison_query": false
+}

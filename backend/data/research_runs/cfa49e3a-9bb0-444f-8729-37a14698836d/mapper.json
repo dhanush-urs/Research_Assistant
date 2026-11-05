@@ -1,0 +1,11 @@
+{
+  "topic": "Impact of AI on Software Engineering",
+  "subtopics": [
+    "AI-powered code generation and intelligent autocomplete",
+    "Automated testing, bug detection, and fault localization using machine learning",
+    "AI-driven software design, architecture optimization, and refactoring recommendations",
+    "Impact of AI on software maintenance, technical debt reduction, and legacy system evolution",
+    "AI applications in project planning, effort estimation, and risk management",
+    "Ethical, security, and governance challenges of AI-generated code and model accountability"
+  ]
+}

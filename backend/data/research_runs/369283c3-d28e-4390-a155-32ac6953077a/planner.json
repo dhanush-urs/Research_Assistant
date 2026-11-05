@@ -1,0 +1,11 @@
+{
+  "research_goal": "Assess the impact of artificial intelligence on software engineering practices, productivity, and quality outcomes.",
+  "tasks": [
+    "Conduct a systematic literature review of recent studies on AI applications in software engineering (e.g., code generation, testing, debugging, DevOps).",
+    "Identify and categorize key AI\u2011driven tools and frameworks currently adopted by industry and open\u2011source projects.",
+    "Design and administer a survey to software engineers and engineering managers to gather quantitative data on perceived benefits, challenges, and adoption rates.",
+    "Analyze selected case studies or benchmark experiments that measure concrete metrics such as development time, defect density, and maintenance effort before and after AI integration.",
+    "Synthesize findings into a report that highlights trends, gaps in evidence, and recommendations for future research and practice."
+  ],
+  "is_comparison_query": false
+}

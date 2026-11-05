@@ -1,0 +1,11 @@
+{
+  "research_goal": "Comprehensively analyze the multifaceted impact of artificial intelligence on software engineering practices, productivity, quality, workforce dynamics, and future trajectories",
+  "tasks": [
+    "Survey and categorize current AI-powered software engineering tools (code generation, testing, debugging, documentation, code review) and their adoption rates across industry segments",
+    "Quantify productivity impacts through empirical studies measuring development velocity, defect rates, code quality metrics, and time-to-market changes with AI assistance",
+    "Analyze workforce implications including skill shifts, role evolution (e.g., prompt engineering, AI oversight), hiring trends, and displacement/augmentation dynamics",
+    "Evaluate quality and security implications: AI-generated code reliability, technical debt accumulation, vulnerability introduction rates, and maintainability concerns",
+    "Synthesize future trajectories: emerging AI capabilities (agents, autonomous coding), integration patterns in SDLC, regulatory/ethical considerations, and long-term transformation scenarios"
+  ],
+  "is_comparison_query": false
+}

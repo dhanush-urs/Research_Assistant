@@ -1,0 +1,44 @@
+{
+  "source_nodes": [
+    {
+      "id": "src_examplecom_804452326108451",
+      "url": "example.com",
+      "domain": "example.com",
+      "title": "Doc 0",
+      "source_type": "academic",
+      "quality_score": 50.0,
+      "status": "pending",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 4",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2023",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_examplecom_561645351475576",
+      "url": "example.com",
+      "domain": "example.com",
+      "title": "Doc 1",
+      "source_type": "academic",
+      "quality_score": 50.0,
+      "status": "pending",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 4",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2023",
+      "freshness_label": "Unknown"
+    }
+  ],
+  "claim_nodes": [],
+  "entity_nodes": [],
+  "topic_nodes": [],
+  "edges": []
+}

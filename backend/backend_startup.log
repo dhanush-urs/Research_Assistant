@@ -1,0 +1,3524 @@
+INFO:     Started server process [27780]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53052 - "GET /openapi.json HTTP/1.1" 200 OK
+Backend API: Received /api/research/stream request for query: What is the impact of AI on software engineering?
+Backend API: run_workflow task started for session 2b3b92fe-78e6-4ec6-8621-6a17c31f5869
+INFO:     127.0.0.1:53239 - "POST /api/research/stream HTTP/1.1" 200 OK
+Plugin planner already registered, skipping
+Plugin intent_resolver already registered, skipping
+Plugin mapper already registered, skipping
+Plugin search already registered, skipping
+Plugin extractor already registered, skipping
+Plugin fact_checker already registered, skipping
+Plugin claim_extractor already registered, skipping
+Plugin claim_verifier already registered, skipping
+Plugin evidence_graph already registered, skipping
+Plugin analyst already registered, skipping
+Plugin writer already registered, skipping
+
+[TRACE] BEFORE planner
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:25:31.833643",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+Backend API: Received /api/research/stream request for query: What is the impact of AI on software engineering?
+Backend API: run_workflow task started for session 14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8
+INFO:     127.0.0.1:53249 - "POST /api/research/stream HTTP/1.1" 200 OK
+PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 405, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790007957.252387}
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 402, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790007965.958666}
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+
+[TRACE] BEFORE planner
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:25:32.110263",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 11779, 'timestamp': 1790007943.890142}
+
+[TRACE] AFTER planner
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:25:43.892002",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:25:43.894196",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 12950, 'timestamp': 1790007956.8449988}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:25:56.845653",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:25:56.846434",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 405, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790007957.252387}
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia_super', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 3589, 'timestamp': 1790007960.842367}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:00.843210",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:00.844082",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 33719, 'timestamp': 1790007965.553756}
+
+[TRACE] AFTER planner
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:05.554505",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:05.555580",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 402, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790007965.958666}
+
+[TRACE] AFTER search
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:06.507656",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:06.508411",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:06.508901",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE fact_checker
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "fact_checker",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:06.509826",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[FACT_CHECKER] output: 0/0 docs passed, avg_quality=0.0
+
+[TRACE] AFTER fact_checker
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "fact_checker",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:06.510198",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE writer
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "writer",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:06.511069",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[writer_plugin] execute() exception: _format_findings() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 349, in execute
+    result = await run_writer(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 459, in run_writer
+    consensus_text = _format_findings(all_findings, url_to_id, graph)
+TypeError: _format_findings() takes 2 positional arguments but 3 were given
+
+
+[TRACE] AFTER writer
+{
+  "session_id": "14c3ebf4-ddf9-4476-91d4-4ed4e3adeec8",
+  "stage": "writer",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:06.513359",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker",
+      "writer"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia_super', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 5431, 'timestamp': 1790007971.390132}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:11.390735",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:11.391509",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 48050, 'timestamp': 1790008019.442162}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:26:59.442760",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:26:59.443534",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+Plugin planner already registered, skipping
+Plugin intent_resolver already registered, skipping
+Plugin mapper already registered, skipping
+Plugin search already registered, skipping
+Plugin extractor already registered, skipping
+Plugin fact_checker already registered, skipping
+Plugin claim_extractor already registered, skipping
+Plugin claim_verifier already registered, skipping
+Plugin evidence_graph already registered, skipping
+Plugin analyst already registered, skipping
+Plugin writer already registered, skipping
+
+================================================================================
+
+
+[TRACE] AFTER search
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:27:12.492581",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:27:12.493726",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:27:12.494151",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE fact_checker
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "fact_checker",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:27:12.494694",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[FACT_CHECKER] output: 0/0 docs passed, avg_quality=0.0
+
+[TRACE] AFTER fact_checker
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "fact_checker",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:27:12.495035",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE writer
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "writer",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:27:12.495763",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[writer_plugin] execute() exception: _format_findings() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 349, in execute
+    result = await run_writer(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 459, in run_writer
+    consensus_text = _format_findings(all_findings, url_to_id, graph)
+TypeError: _format_findings() takes 2 positional arguments but 3 were given
+
+
+[TRACE] AFTER writer
+{
+  "session_id": "2b3b92fe-78e6-4ec6-8621-6a17c31f5869",
+  "stage": "writer",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:27:12.496553",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker",
+      "writer"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+Backend API: Received /api/research/stream request for query: What is the impact of AI on software engineering?
+Backend API: run_workflow task started for session 74cd093d-3352-4861-a7b2-999339271142
+INFO:     127.0.0.1:53699 - "POST /api/research/stream HTTP/1.1" 200 OK
+Plugin planner already registered, skipping
+Plugin intent_resolver already registered, skipping
+Plugin mapper already registered, skipping
+Plugin search already registered, skipping
+Plugin extractor already registered, skipping
+Plugin fact_checker already registered, skipping
+Plugin claim_extractor already registered, skipping
+Plugin claim_verifier already registered, skipping
+Plugin evidence_graph already registered, skipping
+Plugin analyst already registered, skipping
+Plugin writer already registered, skipping
+
+[TRACE] BEFORE planner
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:47:02.604219",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+Backend API: Received /api/research/stream request for query: What is the impact of AI on software engineering?
+Backend API: run_workflow task started for session 059656d8-2833-4955-811e-5450bbd1907f
+INFO:     127.0.0.1:53712 - "POST /api/research/stream HTTP/1.1" 200 OK
+PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 359, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009243.3555388}
+PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia_super', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 308, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009243.664326}
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+
+[TRACE] BEFORE planner
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:47:03.708752",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 19283, 'timestamp': 1790009242.992857}
+
+[TRACE] AFTER planner
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:47:22.995030",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:47:22.995791",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 359, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009243.3555388}
+[TELEMETRY] PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia_super', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 308, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009243.664326}
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'groq', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 1448, 'timestamp': 1790009245.113439}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:47:25.114046",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:47:25.114749",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 51904, 'timestamp': 1790009297.019316}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:17.020158",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:17.020845",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 75101, 'timestamp': 1790009298.57533}
+
+[TRACE] AFTER planner
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:18.576444",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:18.577073",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[TRACE] AFTER search
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:21.824358",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:21.825226",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:21.826273",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE fact_checker
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "fact_checker",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:21.827460",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[FACT_CHECKER] output: 0/0 docs passed, avg_quality=0.0
+
+[TRACE] AFTER fact_checker
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "fact_checker",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:21.828083",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE writer
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "writer",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:21.829011",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[writer_plugin] execute() exception: _format_findings() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 349, in execute
+    result = await run_writer(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 459, in run_writer
+    consensus_text = _format_findings(all_findings, url_to_id, graph)
+TypeError: _format_findings() takes 2 positional arguments but 3 were given
+
+
+[TRACE] AFTER writer
+{
+  "session_id": "059656d8-2833-4955-811e-5450bbd1907f",
+  "stage": "writer",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:21.831730",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker",
+      "writer"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 15899, 'timestamp': 1790009314.476917}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:34.478224",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:34.478879",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 24969, 'timestamp': 1790009339.4489868}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:48:59.449615",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:48:59.450163",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+Plugin planner already registered, skipping
+Plugin intent_resolver already registered, skipping
+Plugin mapper already registered, skipping
+Plugin search already registered, skipping
+Plugin extractor already registered, skipping
+Plugin fact_checker already registered, skipping
+Plugin claim_extractor already registered, skipping
+Plugin claim_verifier already registered, skipping
+Plugin evidence_graph already registered, skipping
+Plugin analyst already registered, skipping
+Plugin writer already registered, skipping
+
+================================================================================
+
+
+[TRACE] AFTER search
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:49:04.218285",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:49:04.218757",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:49:04.219014",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE fact_checker
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "fact_checker",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:49:04.219294",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[FACT_CHECKER] output: 0/0 docs passed, avg_quality=0.0
+
+[TRACE] AFTER fact_checker
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "fact_checker",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:49:04.219530",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE writer
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "writer",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:49:04.219985",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[writer_plugin] execute() exception: _format_findings() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 349, in execute
+    result = await run_writer(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 459, in run_writer
+    consensus_text = _format_findings(all_findings, url_to_id, graph)
+TypeError: _format_findings() takes 2 positional arguments but 3 were given
+
+
+[TRACE] AFTER writer
+{
+  "session_id": "74cd093d-3352-4861-a7b2-999339271142",
+  "stage": "writer",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:49:04.220615",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker",
+      "writer"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+Backend API: Received /api/research/stream request for query: What is the impact of AI on software engineering?
+Backend API: run_workflow task started for session 76e31bcb-91ae-417e-9efd-d0215f282d45
+INFO:     127.0.0.1:53778 - "POST /api/research/stream HTTP/1.1" 200 OK
+PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 512, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009364.873584}
+PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia_super', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 229, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009365.1035058}
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=PlannerOutput(research_go..._comparison_query=False), input_type=PlannerOutput])
+  return self.__pydantic_serializer__.to_python(
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+
+[TRACE] BEFORE planner
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:49:24.360666",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 512, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009364.873584}
+[TELEMETRY] PROVIDER_FAILURE: {'type': 'provider_failure', 'provider': 'nvidia_super', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 229, 'error_type': 'ProviderError', 'error_message': "NVIDIA service unavailable (503): Error code: 503 - {'error': {'message': 'Service temporarily overloaded', 'type': 'Service Unavailable', 'code': 503}}", 'is_rate_limit': False, 'is_unavailable': True, 'is_timeout': False, 'timestamp': 1790009365.1035058}
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'groq', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 2354, 'timestamp': 1790009367.458546}
+
+[TRACE] AFTER planner
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:49:27.459596",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:49:27.460742",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 31886, 'timestamp': 1790009399.347074}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:49:59.348078",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:49:59.349311",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 5077, 'timestamp': 1790009404.4273689}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:50:04.428300",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:50:04.429318",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[TRACE] AFTER search
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:50:09.051505",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:50:09.052764",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "76e31bcb-91ae-417e-9efd-d0215f282d45",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:50:09.053208",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}Plugin planner already registered, skipping
+Plugin intent_resolver already registered, skipping
+Plugin mapper already registered, skipping
+Plugin search already registered, skipping
+Plugin extractor already registered, skipping
+Plugin fact_checker already registered, skipping
+Plugin claim_extractor already registered, skipping
+Plugin claim_verifier already registered, skipping
+Plugin evidence_graph already registered, skipping
+Plugin analyst already registered, skipping
+Plugin writer already registered, skipping
+
+================================================================================
+
+Backend API: Received /api/research/stream request for query: What is the impact of AI on software engineering?
+Backend API: run_workflow task started for session 8c3f76fd-b231-48cf-a7e6-26848341dcaa
+INFO:     127.0.0.1:53809 - "POST /api/research/stream HTTP/1.1" 200 OK
+Plugin planner already registered, skipping
+Plugin intent_resolver already registered, skipping
+Plugin mapper already registered, skipping
+Plugin search already registered, skipping
+Plugin extractor already registered, skipping
+Plugin fact_checker already registered, skipping
+Plugin claim_extractor already registered, skipping
+Plugin claim_verifier already registered, skipping
+Plugin evidence_graph already registered, skipping
+Plugin analyst already registered, skipping
+Plugin writer already registered, skipping
+
+[TRACE] BEFORE planner
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:50:53.906531",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 13167, 'timestamp': 1790009587.1594439}
+
+[TRACE] AFTER planner
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:53:07.165298",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:53:07.168967",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 19827, 'timestamp': 1790009606.9974232}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:53:26.998446",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:53:26.999548",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+Backend API: Received /api/research/stream request for query: What is the capital of France?
+Backend API: run_workflow task started for session 6c33328c-db17-4ce9-9d57-d093de3ead8e
+INFO:     127.0.0.1:53840 - "POST /api/research/stream HTTP/1.1" 200 OK
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+
+[TRACE] BEFORE planner
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "planner",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:53:46.310951",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'PLANNER', 'attempt': 0, 'latency_ms': 35312, 'timestamp': 1790009661.623656}
+
+[TRACE] AFTER planner
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "planner",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:21.627552",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE intent_resolver
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "intent_resolver",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:54:21.628662",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 59078, 'timestamp': 1790009666.078004}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:26.078981",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:54:26.079987",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[TRACE] AFTER search
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:31.033652",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:54:31.034265",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:31.034725",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE fact_checker
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "fact_checker",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:54:31.035094",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[FACT_CHECKER] output: 0/0 docs passed, avg_quality=0.0
+
+[TRACE] AFTER fact_checker
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "fact_checker",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:31.035458",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE writer
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "writer",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:54:31.036080",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 1 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 1s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+Attempt 2 failed for _do_fetch: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. Retrying in 2s...
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+All 3 attempts failed for _do_fetch.
+
+================================================================================
+
+[writer_plugin] execute() exception: _format_findings() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 349, in execute
+    result = await run_writer(
+             ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/dhanushursmk/Documents/Research/multi-agent-research/backend/agents/writer_plugin.py", line 459, in run_writer
+    consensus_text = _format_findings(all_findings, url_to_id, graph)
+TypeError: _format_findings() takes 2 positional arguments but 3 were given
+
+
+[TRACE] AFTER writer
+{
+  "session_id": "8c3f76fd-b231-48cf-a7e6-26848341dcaa",
+  "stage": "writer",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:31.037084",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker",
+      "writer"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 12624, 'timestamp': 1790009674.2528682}
+
+[TRACE] AFTER intent_resolver
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "intent_resolver",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:54:34.253832",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE mapper
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "mapper",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:54:34.254658",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[TELEMETRY] PROVIDER_SUCCESS: {'type': 'provider_success', 'provider': 'nvidia', 'task': 'REASONING', 'attempt': 0, 'latency_ms': 48521, 'timestamp': 1790009722.8808162}
+
+[TRACE] AFTER mapper
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "mapper",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:55:22.881503",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE search
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "search",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:55:22.882120",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[TRACE] AFTER search
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "search",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:55:28.193056",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE extractor
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "extractor",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:55:28.193747",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+
+[EXTRACTOR_DEBUG] Passing 0 sources to extractor
+[EXTRACTOR] execute() failed with exception: ValueError: No sources provided in context
+
+[TRACE] AFTER extractor
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "extractor",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:55:28.194302",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}
+================================================================================
+
+
+[TRACE] BEFORE fact_checker
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "fact_checker",
+  "phase": "before",
+  "timestamp": "2026-09-21T16:55:28.195003",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "pending"
+}
+================================================================================
+
+[FACT_CHECKER] output: 0/0 docs passed, avg_quality=0.0
+
+[TRACE] AFTER fact_checker
+{
+  "session_id": "6c33328c-db17-4ce9-9d57-d093de3ead8e",
+  "stage": "fact_checker",
+  "phase": "after",
+  "timestamp": "2026-09-21T16:55:28.195719",
+  "metrics": {
+    "sources_found": 0,
+    "extracted_sources": 0,
+    "filtered_sources": 0,
+    "valid_sources_fc": 0,
+    "valid_sources_graph": 0,
+    "claims_extracted": 0,
+    "verified_claims": 0,
+    "evidence_nodes": 0,
+    "evidence_edges": 0,
+    "findings": 0
+  },
+  "health": {
+    "completed": [
+      "planner",
+      "intent_resolver",
+      "mapper",
+      "search",
+      "extractor",
+      "fact_checker"
+    ],
+    "failed": [],
+    "warnings": [],
+    "errors_count": 0
+  },
+  "workflow_status": "running"
+}

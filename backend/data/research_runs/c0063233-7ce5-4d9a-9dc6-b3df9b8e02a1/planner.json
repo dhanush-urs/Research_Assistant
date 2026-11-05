@@ -1,0 +1,11 @@
+{
+  "research_goal": "Analyze and compare the future trajectories, trade-offs, and potential convergence of Retrieval-Augmented Generation (RAG) and Long Context Models for knowledge-intensive NLP applications.",
+  "tasks": [
+    "Survey recent advances in long-context LLMs (e.g., 1M+ token windows, attention mechanism optimizations like Ring Attention, Mamba/SSM architectures) and their effective context utilization rates.",
+    "Survey recent advances in RAG architectures (e.g., agentic RAG, GraphRAD, adaptive retrieval, reranking techniques, and long-context rerankers) and their integration patterns.",
+    "Compare empirical performance on standardized long-context and knowledge-intensive benchmarks (e.g., LooGLE, LONG-Bench, \u221e-Bench, RAG-specific benchmarks like CRUD-RAG) across metrics: accuracy, hallucination rate, citation quality.",
+    "Analyze system-level trade-offs at production scale: compute cost (FLOPs), memory footprint (KV cache vs. vector index), latency (prefill vs. retrieval), and indexing/maintenance overhead for dynamic corpora.",
+    "Synthesize emerging hybrid paradigms and convergence trends (e.g., RAG over long-context windows, long-context rerankers, adaptive retrieval-augmented generation, and memory-augmented transformers) to forecast architectural evolution."
+  ],
+  "is_comparison_query": true
+}

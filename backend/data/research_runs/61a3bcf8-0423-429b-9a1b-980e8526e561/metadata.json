@@ -1,9 +1,0 @@
-{
-  "session_id": "61a3bcf8-0423-429b-9a1b-980e8526e561",
-  "query": "django",
-  "created_at": "2026-06-12T16:57:09.853456",
-  "total_documents": 203,
-  "total_words": 130235,
-  "successful_extractions": 100,
-  "failed_extractions": 103
-}

@@ -1,0 +1,11 @@
+{
+  "research_goal": "Assess the impact of AI coding assistants on developer productivity",
+  "tasks": [
+    "Conduct a systematic literature review of academic and industry studies on AI coding assistants and their reported effects on productivity",
+    "Design and distribute a developer survey to collect quantitative data on usage patterns, perceived efficiency gains, and time savings",
+    "Select a few software development teams that use AI coding assistants and perform in\u2011depth case studies to observe workflow changes",
+    "Analyze productivity metrics such as code churn, task completion time, and defect rates before and after AI assistant adoption",
+    "Synthesize the collected evidence into a comprehensive report outlining benefits, limitations, and recommendations for future research"
+  ],
+  "is_comparison_query": false
+}

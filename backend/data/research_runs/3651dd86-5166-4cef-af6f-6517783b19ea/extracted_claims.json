@@ -1,0 +1,447 @@
+{
+  "claims": [
+    {
+      "id": "ce5d66f4-b606-4717-bd15-1c035ab3f769",
+      "atomic_statement": "The reference number is a3d9ae58f8f6d301.",
+      "exact_quote": "**Reference number:**a3d9ae58f8f6d301",
+      "subject": "reference number",
+      "predicate": "is",
+      "object_value": "a3d9ae58f8f6d301",
+      "claim_type": "fact",
+      "source_id": "https://www.sciencedirect.com/science/article/abs/pii/S0167642326000110"
+    },
+    {
+      "id": "822b8823-6408-4c2d-9fdb-bb4aa3b50214",
+      "atomic_statement": "The IP address is 34.96.52.8.",
+      "exact_quote": "**IP Address:**34.96.52.8",
+      "subject": "IP address",
+      "predicate": "is",
+      "object_value": "34.96.52.8",
+      "claim_type": "fact",
+      "source_id": "https://www.sciencedirect.com/science/article/abs/pii/S0167642326000110"
+    },
+    {
+      "id": "8861ef83-d3f3-4eb1-be38-0480eca56b63",
+      "atomic_statement": "The user agent is Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36.",
+      "exact_quote": "**User Agent:**Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "subject": "user agent",
+      "predicate": "is",
+      "object_value": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "claim_type": "fact",
+      "source_id": "https://www.sciencedirect.com/science/article/abs/pii/S0167642326000110"
+    },
+    {
+      "id": "e8a7e759-a8a8-4600-8f2d-ab33dd5f0aad",
+      "atomic_statement": "The timestamp is 2026-09-19 15:39:04 UTC.",
+      "exact_quote": "**Timestamp:**2026-09-19 15:39:04 UTC",
+      "subject": "timestamp",
+      "predicate": "is",
+      "object_value": "2026-09-19 15:39:04 UTC",
+      "claim_type": "fact",
+      "source_id": "https://www.sciencedirect.com/science/article/abs/pii/S0167642326000110"
+    },
+    {
+      "id": "93d3b7eb-f23e-47a8-978f-ee48d4c16f1d",
+      "atomic_statement": "Repositories where agents are the first observable AI tool experience large, front-loaded velocity gains.",
+      "exact_quote": "Results show large, front-loaded velocity gains only when agents are the first observable AI tool in a project",
+      "subject": "Repositories where agents are the first observable AI tool",
+      "predicate": "experience",
+      "object_value": "large, front-loaded velocity gains",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2601.13597v1"
+    },
+    {
+      "id": "065042c7-7864-4677-911f-1a11b855d32c",
+      "atomic_statement": "Static-analysis warnings rise roughly 18% due to agent adoption.",
+      "exact_quote": "static-analysis warnings and cognitive complexity rising roughly 18% and 35%",
+      "subject": "Static-analysis warnings",
+      "predicate": "rise",
+      "object_value": "roughly 18%",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2601.13597v1"
+    },
+    {
+      "id": "7ab097aa-1965-4d1f-a3a8-1f829ba316c5",
+      "atomic_statement": "Cognitive complexity rises roughly 35% due to agent adoption.",
+      "exact_quote": "static-analysis warnings and cognitive complexity rising roughly 18% and 35%",
+      "subject": "Cognitive complexity",
+      "predicate": "rise",
+      "object_value": "roughly 35%",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2601.13597v1"
+    },
+    {
+      "id": "de6f2bba-3548-444a-b3a3-3952673d1864",
+      "atomic_statement": "Repositories with prior AI IDE usage experience minimal or short-lived throughput benefits after agent adoption.",
+      "exact_quote": "repositories with prior AI IDE usage experience minimal or short-lived throughput benefits",
+      "subject": "Repositories with prior AI IDE usage",
+      "predicate": "experience",
+      "object_value": "minimal or short-lived throughput benefits",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2601.13597v1"
+    },
+    {
+      "id": "aa3a91f3-1182-4ebd-b0db-c2ec354c639c",
+      "atomic_statement": "90% of professional developers were using AI coding agents at work at least weekly according to JetBrains\u2019 2026 Developer Ecosystem Survey.",
+      "exact_quote": "According to JetBrains\u2019 2026 Developer Ecosystem Survey, based on more than 15,000 professional developers, 90% of professional developers were using AI coding agents at work at least weekly, while 68% were using them daily between May and July 2026.",
+      "subject": "professional developers",
+      "predicate": "were using",
+      "object_value": "AI coding agents at work at least weekly",
+      "claim_type": "fact",
+      "source_id": "https://ai.plainenglish.io/ai-coding-agents-in-2026-how-developers-are-changing-the-way-they-code-88c2dbd237ab"
+    },
+    {
+      "id": "0f89c51e-930c-4d44-b4b4-6edafdca2aad",
+      "atomic_statement": "68% of professional developers were using AI coding agents daily between May and July 2026 according to JetBrains\u2019 2026 Developer Ecosystem Survey.",
+      "exact_quote": "According to JetBrains\u2019 2026 Developer Ecosystem Survey, based on more than 15,000 professional developers, 90% of professional developers were using AI coding agents at work at least weekly, while 68% were using them daily between May and July 2026.",
+      "subject": "professional developers",
+      "predicate": "were using",
+      "object_value": "AI coding agents daily between May and July 2026",
+      "claim_type": "fact",
+      "source_id": "https://ai.plainenglish.io/ai-coding-agents-in-2026-how-developers-are-changing-the-way-they-code-88c2dbd237ab"
+    },
+    {
+      "id": "72a72578-4f46-4f12-b563-bc7359624279",
+      "atomic_statement": "AI coding agents are changing software development from writing code line by line to delegating software engineering tasks to autonomous systems.",
+      "exact_quote": "AI coding agents are changing software development from **writing code line by line** to **delegating software engineering tasks to autonomous systems**.",
+      "subject": "AI coding agents",
+      "predicate": "are changing",
+      "object_value": "software development from writing code line by line to delegating software engineering tasks to autonomous systems",
+      "claim_type": "fact",
+      "source_id": "https://ai.plainenglish.io/ai-coding-agents-in-2026-how-developers-are-changing-the-way-they-code-88c2dbd237ab"
+    },
+    {
+      "id": "ed61e6f0-fefe-41a8-8ff5-e7994701fb15",
+      "atomic_statement": "The first generation of AI coding tools was mostly about autocomplete.",
+      "exact_quote": "The first generation of AI coding tools was mostly about autocomplete.",
+      "subject": "The first generation of AI coding tools",
+      "predicate": "was",
+      "object_value": "mostly about autocomplete",
+      "claim_type": "fact",
+      "source_id": "https://ai.plainenglish.io/ai-coding-agents-in-2026-how-developers-are-changing-the-way-they-code-88c2dbd237ab"
+    },
+    {
+      "id": "0a2de5be-4f2e-409e-9cbc-1f3161cb792c",
+      "atomic_statement": "The Pragmatic Engineer survey received more than 900 responses.",
+      "exact_quote": "We received more than 900 responses",
+      "subject": "The Pragmatic Engineer survey",
+      "predicate": "received",
+      "object_value": "more than 900 responses",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/ai-impact-on-software-engineers-part-2"
+    },
+    {
+      "id": "d76b95c7-0a33-4a1c-b2d3-4b7bef3d9463",
+      "atomic_statement": "Codebase quality is decreasing over time.",
+      "exact_quote": "Codebase quality seems to be decreasing, but management at most places does not care.",
+      "subject": "Codebase quality",
+      "predicate": "is decreasing",
+      "object_value": "over time",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/ai-impact-on-software-engineers-part-2"
+    },
+    {
+      "id": "e1356169-b907-4de7-a1e0-ca184c124b0a",
+      "atomic_statement": "Less experienced engineers rack up higher AI token bills.",
+      "exact_quote": "For these folks, AI seems to be less helpful and they rack up higher AI token bills.",
+      "subject": "Less experienced engineers",
+      "predicate": "rack up",
+      "object_value": "higher AI token bills",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/ai-impact-on-software-engineers-part-2"
+    },
+    {
+      "id": "f21dcf99-c6de-4c6e-8793-6bba1fb41efa",
+      "atomic_statement": "Companies are struggling to achieve adoption that feels productive at the team and org levels.",
+      "exact_quote": "Companies are struggling to achieve adoption that feels productive at the team and org levels.",
+      "subject": "Companies",
+      "predicate": "are struggling to achieve adoption that feels productive",
+      "object_value": "at the team and org levels",
+      "claim_type": "fact",
+      "source_id": "https://newsletter.pragmaticengineer.com/p/ai-impact-on-software-engineers-part-2"
+    },
+    {
+      "id": "7f58ea71-2b85-48e1-81bc-850a353de995",
+      "atomic_statement": "Generative AI has emerged as a transformative force in software engineering, particularly in code generation and refactoring.",
+      "exact_quote": "Generative AI has emerged as a transformative force in software engineering, particularly in code generation and refactoring, yet a comprehensive synthesis of its applications, challenges, and future directions remains lacking.",
+      "subject": "Generative AI",
+      "predicate": "has emerged as",
+      "object_value": "a transformative force in software engineering, particularly in code generation and refactoring",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "3db421a5-69c8-4154-8915-8ed7ef8e96df",
+      "atomic_statement": "Generative AI significantly accelerates code production.",
+      "exact_quote": "The review reveals that generative AI significantly accelerates code production and improves refactoring efficiency, but its adoption is constrained by issues such as code quality assurance, ethical concerns, and the need for effective human oversight.",
+      "subject": "generative AI",
+      "predicate": "significantly accelerates",
+      "object_value": "code production",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "95681790-3f18-4704-9239-507b02e3864e",
+      "atomic_statement": "Generative AI improves refactoring efficiency.",
+      "exact_quote": "The review reveals that generative AI significantly accelerates code production and improves refactoring efficiency, but its adoption is constrained by issues such as code quality assurance, ethical concerns, and the need for effective human oversight.",
+      "subject": "generative AI",
+      "predicate": "improves",
+      "object_value": "refactoring efficiency",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "0de1ddf8-55e9-4421-9950-ff994bfd72bf",
+      "atomic_statement": "Advancements in large language models have expanded capabilities.",
+      "exact_quote": "While advancements in large language models have expanded capabilities, their integration into real-world software engineering workflows requires further empirical validation.",
+      "subject": "advancements in large language models",
+      "predicate": "have expanded",
+      "object_value": "capabilities",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "596b2335-1826-4a16-a4f7-b36acc77546d",
+      "atomic_statement": "The study highlights the growing importance of AI-assisted education and collaborative tools.",
+      "exact_quote": "The study also highlights the growing importance of AI-assisted education and collaborative tools, suggesting that future research should prioritize transparency, robustness, and domain-specific adaptations.",
+      "subject": "The study",
+      "predicate": "highlights",
+      "object_value": "the growing importance of AI-assisted education and collaborative tools",
+      "claim_type": "fact",
+      "source_id": "https://www.preprints.org/manuscript/202605.1638"
+    },
+    {
+      "id": "63711829-135e-4ef8-80ce-07ea1dc84e28",
+      "atomic_statement": "Teams that master context engineering for AI agents complete tasks 55% faster.",
+      "exact_quote": "teams that master context engineering for AI agents complete tasks 55% faster and produce 40% fewer errors.",
+      "subject": "teams that master context engineering for AI agents",
+      "predicate": "complete tasks",
+      "object_value": "55% faster",
+      "claim_type": "fact",
+      "source_id": "https://www.claudeainews.com/news/anthropic-2026-agentic-coding-report.html"
+    },
+    {
+      "id": "a9270f9b-d9a7-4dd3-bc5d-dd203f77191d",
+      "atomic_statement": "Teams that master context engineering for AI agents produce 40% fewer errors.",
+      "exact_quote": "teams that master context engineering for AI agents complete tasks 55% faster and produce 40% fewer errors.",
+      "subject": "teams that master context engineering for AI agents",
+      "predicate": "produce errors",
+      "object_value": "40% fewer",
+      "claim_type": "fact",
+      "source_id": "https://www.claudeainews.com/news/anthropic-2026-agentic-coding-report.html"
+    },
+    {
+      "id": "a67abc32-355f-4fa2-bff3-20ffbea37b98",
+      "atomic_statement": "Context engineering is the load-bearing skill of software development.",
+      "exact_quote": "The report frames context engineering, the discipline of structuring information that agents work with, as now the load-bearing skill of software development.",
+      "subject": "context engineering",
+      "predicate": "is",
+      "object_value": "the load-bearing skill of software development",
+      "claim_type": "fact",
+      "source_id": "https://www.claudeainews.com/news/anthropic-2026-agentic-coding-report.html"
+    },
+    {
+      "id": "de0cddbc-78df-4dbe-ab5e-8fda62addaa8",
+      "atomic_statement": "The report documents eight shifts reshaping software development this year.",
+      "exact_quote": "Anthropic's 2026 Agentic Coding Trends Report documents eight shifts reshaping software development this year, with one finding standing above the rest: teams that master context engineering for AI agents complete tasks 55% faster and produce 40% fewer errors.",
+      "subject": "the report",
+      "predicate": "documents",
+      "object_value": "eight shifts reshaping software development this year",
+      "claim_type": "fact",
+      "source_id": "https://www.claudeainews.com/news/anthropic-2026-agentic-coding-report.html"
+    },
+    {
+      "id": "bc545a62-3259-439e-81ee-deaaed5ca9e2",
+      "atomic_statement": "AI code generation tools like GitHub Copilot, Cursor, and Claude are fundamentally changing how enterprise development teams work",
+      "exact_quote": "AI code generation tools like GitHub Copilot, Cursor, and Claude are fundamentally changing how enterprise development teams work",
+      "subject": "AI code generation tools",
+      "predicate": "are fundamentally changing",
+      "object_value": "how enterprise development teams work",
+      "claim_type": "fact",
+      "source_id": "https://getdx.com/blog/ai-code-enterprise-adoption"
+    },
+    {
+      "id": "5a57608f-000a-4298-ba7a-275cb9c7904d",
+      "atomic_statement": "The central challenge of AI code generation adoption is organizational rather than technical",
+      "exact_quote": "The central challenge isn't technical\u2014it's organizational",
+      "subject": "central challenge of AI code generation adoption",
+      "predicate": "is",
+      "object_value": "organizational rather than technical",
+      "claim_type": "fact",
+      "source_id": "https://getdx.com/blog/ai-code-enterprise-adoption"
+    },
+    {
+      "id": "f5874511-fa13-4a41-8160-c6ce3e2e882b",
+      "atomic_statement": "Organizations treating AI code generation as a process challenge achieve measurably better outcomes",
+      "exact_quote": "organizations treating AI code generation as a process challenge rather than a technology challenge achieve measurably better outcomes",
+      "subject": "organizations treating AI code generation as a process challenge",
+      "predicate": "achieve",
+      "object_value": "measurably better outcomes",
+      "claim_type": "fact",
+      "source_id": "https://getdx.com/blog/ai-code-enterprise-adoption"
+    },
+    {
+      "id": "a4317d34-1521-4054-908e-de77b8806c1c",
+      "atomic_statement": "AI code generation uses machine learning models to produce code from natural language descriptions or existing codebases",
+      "exact_quote": "AI code generation uses machine learning models to produce code from natural language descriptions or existing codebases",
+      "subject": "AI code generation",
+      "predicate": "uses machine learning models to produce",
+      "object_value": "code from natural language descriptions or existing codebases",
+      "claim_type": "fact",
+      "source_id": "https://getdx.com/blog/ai-code-enterprise-adoption"
+    },
+    {
+      "id": "fc296146-5ce7-45ad-b77b-9d65d38d3283",
+      "atomic_statement": "Popular enterprise AI code generation tools include GitHub Copilot, Cursor, Amazon Q, and Claude",
+      "exact_quote": "Popular enterprise tools include GitHub Copilot, Cursor, Amazon Q, and Claude, all designed for coding tasks",
+      "subject": "Popular enterprise AI code generation tools",
+      "predicate": "include",
+      "object_value": "GitHub Copilot, Cursor, Amazon Q, and Claude",
+      "claim_type": "fact",
+      "source_id": "https://getdx.com/blog/ai-code-enterprise-adoption"
+    },
+    {
+      "id": "d45e6e65-cac5-41b2-ace9-2003d3fa3db2",
+      "atomic_statement": "AI-assisted pull requests on GitHub grew by 40% year-over-year according to GitHub's 2025 Octoverse report",
+      "exact_quote": "GitHub's 2025 Octoverse report found that AI-assisted pull requests on GitHub grew by 40% year-over-year.",
+      "subject": "AI-assisted pull requests on GitHub",
+      "predicate": "grew by",
+      "object_value": "40% year-over-year",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "08e4168f-6e1d-41bb-bddb-e3bec474c5f4",
+      "atomic_statement": "82% of developers are already using or planning to use AI coding tools according to Stack Overflow's 2025 Developer Survey",
+      "exact_quote": "Stack Overflow's 2025 Developer Survey found that 82% of developers are already using or planning to use AI coding tools.",
+      "subject": "developers",
+      "predicate": "are using or planning to use",
+      "object_value": "AI coding tools (82%)",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "8b66df5e-8072-4cf4-86c5-024bc17a4c3d",
+      "atomic_statement": "AI-assisted developers introduced far more security vulnerabilities than those coding without AI assistance according to a 2025 study",
+      "exact_quote": "A 2025 study found that AI-assisted developers introduced far more security vulnerabilities than those coding without AI assistance, and were less likely to suspect their own code contained flaws.",
+      "subject": "AI-assisted developers",
+      "predicate": "introduced",
+      "object_value": "far more security vulnerabilities than those coding without AI assistance",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "34eb0be9-9663-473c-a285-97a400d3c561",
+      "atomic_statement": "LLMs trained on public repositories inherit vulnerability patterns from that training data",
+      "exact_quote": "LLMs trained on public repositories inherit the vulnerability patterns baked into that training data.",
+      "subject": "LLMs trained on public repositories",
+      "predicate": "inherit",
+      "object_value": "vulnerability patterns baked into that training data",
+      "claim_type": "fact",
+      "source_id": "https://www.arnica.io/blog/ai-code-security-complete-guide"
+    },
+    {
+      "id": "5ea5130c-3462-4c5e-a98f-99ea48e38efb",
+      "atomic_statement": "AI-assisted code introduces more than twice the number of critical vulnerabilities and logic errors compared to human-written code",
+      "exact_quote": "AI-assisted code scales output velocity but introduces more than twice the number of critical vulnerabilities and logic errors compared to human-written code.",
+      "subject": "AI-assisted code",
+      "predicate": "introduces more than twice the number of",
+      "object_value": "critical vulnerabilities and logic errors compared to human-written code",
+      "claim_type": "fact",
+      "source_id": "https://www.ox.security/academy/ai-security/ai-code-security-common-threats-and-best-practices-for-securing-ai-generated-code"
+    },
+    {
+      "id": "195c2f38-d1a6-4735-a286-b2cff894cfd6",
+      "atomic_statement": "Generative coding assistants replicate training data flaws, exposing hardcoded secrets and hallucinating packages that trigger supply chain attacks",
+      "exact_quote": "Generative coding assistants replicate training data flaws, exposing hardcoded secrets and hallucinating packages that trigger supply chain attacks.",
+      "subject": "Generative coding assistants",
+      "predicate": "replicate training data flaws, exposing hardcoded secrets and hallucinating packages that trigger",
+      "object_value": "supply chain attacks",
+      "claim_type": "fact",
+      "source_id": "https://www.ox.security/academy/ai-security/ai-code-security-common-threats-and-best-practices-for-securing-ai-generated-code"
+    },
+    {
+      "id": "934ba19f-d614-4f13-8e07-ef228c2471e1",
+      "atomic_statement": "Traditional SAST/DAST tools rely on isolated pattern matching that lacks semantic intent, burying developers under high rates of false positives",
+      "exact_quote": "Traditional SAST/DAST tools rely on isolated pattern matching that lacks semantic intent, burying developers under high rates of false positives.",
+      "subject": "Traditional SAST/DAST tools",
+      "predicate": "rely on isolated pattern matching that lacks semantic intent, burying developers under high rates of",
+      "object_value": "false positives",
+      "claim_type": "fact",
+      "source_id": "https://www.ox.security/academy/ai-security/ai-code-security-common-threats-and-best-practices-for-securing-ai-generated-code"
+    },
+    {
+      "id": "c47bbf78-98f3-4fd1-b243-b16700532139",
+      "atomic_statement": "Blanket corporate bans on AI tools fail, driving the majority of developers to use unsanctioned assistants underground with zero security visibility or managerial oversight",
+      "exact_quote": "Blanket corporate bans on AI tools fail, driving the majority of developers to use unsanctioned assistants underground with zero security visibility or managerial oversight.",
+      "subject": "Blanket corporate bans on AI tools",
+      "predicate": "fail, driving the majority of developers to use unsanctioned assistants underground with zero security visibility or",
+      "object_value": "managerial oversight",
+      "claim_type": "fact",
+      "source_id": "https://www.ox.security/academy/ai-security/ai-code-security-common-threats-and-best-practices-for-securing-ai-generated-code"
+    },
+    {
+      "id": "6404c059-df90-4c26-857e-17673a2abe7d",
+      "atomic_statement": "Mitigating AI-native risk requires real-time, in-workflow prevention that maps code repository lineage directly to live cloud runtime reachability",
+      "exact_quote": "Mitigating AI-native risk requires real-time, in-workflow prevention that maps code repository lineage directly to live cloud runtime reachability.",
+      "subject": "Mitigating AI-native risk",
+      "predicate": "requires real-time, in-workflow prevention that maps code repository lineage directly to live cloud runtime",
+      "object_value": "reachability",
+      "claim_type": "fact",
+      "source_id": "https://www.ox.security/academy/ai-security/ai-code-security-common-threats-and-best-practices-for-securing-ai-generated-code"
+    },
+    {
+      "id": "3e13a475-72fb-4279-adfe-d00d257b4637",
+      "atomic_statement": "Developers using GitHub Copilot completed an HTTP server task 55.8% faster than those without it in a controlled experiment.",
+      "exact_quote": "In a controlled experiment, developers using GitHub Copilot completed an HTTP server task 55.8% faster than those without it [8].",
+      "subject": "developers using GitHub Copilot",
+      "predicate": "completed an HTTP server task faster than",
+      "object_value": "developers without GitHub Copilot by 55.8%",
+      "claim_type": "fact",
+      "source_id": "https://www.wispaper.ai/en/research/ai-coding-agents-productivity-measurement"
+    },
+    {
+      "id": "ec03ee3c-dd4f-438c-ab32-85e1e963a0c5",
+      "atomic_statement": "A survey of 127 computing students found AI assistants improved task efficiency and debugging speed but raised concerns about over-reliance and reliability of AI-generated code.",
+      "exact_quote": "A separate survey of 127 computing students found that AI assistants improved task efficiency and debugging speed, but also raised concerns about over-reliance and the reliability of AI-generated code [7].",
+      "subject": "AI assistants",
+      "predicate": "improved task efficiency and debugging speed but raised concerns about over-reliance and reliability",
+      "object_value": "for 127 computing students",
+      "claim_type": "fact",
+      "source_id": "https://www.wispaper.ai/en/research/ai-coding-agents-productivity-measurement"
+    },
+    {
+      "id": "a4462be8-309d-4aac-bcd4-2f1e9fc7131b",
+      "atomic_statement": "AI coding agents introduced regressions in 6.08% of patches, but TDAD reduced that to 1.82%, a 70% improvement.",
+      "exact_quote": "One study found that AI coding agents introduced regressions in 6.08% of patches, but a tool called TDAD (Test-Driven Agentic Development) that provides pre-change impact analysis reduced that to 1.82%, a 70% improvement [2].",
+      "subject": "TDAD (Test-Driven Agentic Development)",
+      "predicate": "reduced regression rate from 6.08% to 1.82%",
+      "object_value": "a 70% improvement",
+      "claim_type": "fact",
+      "source_id": "https://www.wispaper.ai/en/research/ai-coding-agents-productivity-measurement"
+    },
+    {
+      "id": "24fa57d3-bb5c-407a-af12-774bd14c4577",
+      "atomic_statement": "Telling AI agents to follow test-driven development without targeted test context increased regression rate to 9.94%.",
+      "exact_quote": "Notably, simply telling the agent to follow test-driven development without giving it targeted test context made regressions worse (9.94%), showing that context matters more than procedure [2].",
+      "subject": "AI agents following test-driven development without targeted test context",
+      "predicate": "increased regression rate to",
+      "object_value": "9.94%",
+      "claim_type": "fact",
+      "source_id": "https://www.wispaper.ai/en/research/ai-coding-agents-productivity-measurement"
+    },
+    {
+      "id": "d3c52b18-c335-4f94-897c-7c7fa1ba4ed7",
+      "atomic_statement": "Analysis of 15,451 AI-generated refactorings across 12,256 pull requests found agents focus on low-level edits like renaming variables (8.5%) and changing variable types (11.8%) rather than high-level design changes.",
+      "exact_quote": "An analysis of 15,451 AI-generated refactorings across 12,256 pull requests found that agents focus heavily on low-level, consistency-oriented edits like renaming variables (8.5% of refactorings) and changing variable types (11.8%), rather than high-level design changes [4].",
+      "subject": "AI-generated refactorings",
+      "predicate": "focus heavily on low-level edits such as renaming variables and changing variable types",
+      "object_value": "8.5% and 11.8% of refactorings respectively",
+      "claim_type": "fact",
+      "source_id": "https://www.wispaper.ai/en/research/ai-coding-agents-productivity-measurement"
+    }
+  ],
+  "total_extracted": 44,
+  "duration": 251,
+  "debugger_logs": []
+}

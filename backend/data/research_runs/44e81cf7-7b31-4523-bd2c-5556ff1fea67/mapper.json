@@ -1,0 +1,12 @@
+{
+  "topic": "Impact of Large Language Model (LLM)-based AI coding agents (e.g., GitHub Copilot, Devin, Cursor, Amazon CodeWhisperer) on software development productivity, code quality, developer experience, security, and education",
+  "subtopics": [
+    "Quantitative measurement of productivity gains: coding speed, task completion time, and output volume across development phases",
+    "Code quality assessment: correctness, maintainability, technical debt accumulation, and defect density in AI-assisted code",
+    "Developer experience and cognitive load: satisfaction, trust calibration, learning curves, and workflow integration challenges",
+    "Security implications: vulnerability introduction rates, secure coding practice adherence, and adversarial prompt injection risks",
+    "Impact on software engineering education: curriculum adaptation, novice vs. expert skill development, and assessment integrity",
+    "Organizational adoption economics: ROI analysis, team dynamics shifts, tool selection criteria, and licensing models",
+    "Long-term architectural consequences: system design decision influence, technical debt trajectories, and emergent anti-patterns"
+  ]
+}

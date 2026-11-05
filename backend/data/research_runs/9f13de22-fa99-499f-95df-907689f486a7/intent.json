@@ -1,0 +1,11 @@
+{
+  "user_query": "Future of RAG vs Long Context Models",
+  "resolved_topic": "Comparison of Retrieval-Augmented Generation (RAG) and Long-Context Large Language Models for knowledge-intensive tasks",
+  "domain": "Computer Science (Natural Language Processing / Large Language Models)",
+  "aliases": [
+    "RAG vs Long Context Window",
+    "Retrieval-Augmented Generation vs Extended Context Models",
+    "External Knowledge Retrieval vs In-Context Learning Scaling"
+  ],
+  "scale": "medium"
+}

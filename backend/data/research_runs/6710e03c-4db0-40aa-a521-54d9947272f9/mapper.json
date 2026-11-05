@@ -1,0 +1,12 @@
+{
+  "topic": "Impact of Artificial Intelligence (specifically Machine Learning and Large Language Models) on Software Engineering practices and lifecycle",
+  "subtopics": [
+    "AI-assisted code generation and completion using Large Language Models (e.g., GitHub Copilot, CodeLlama) and their effect on developer productivity and code quality",
+    "Automated software testing, bug detection, and vulnerability analysis via Machine Learning techniques (e.g., fuzzing, test case generation, static analysis enhancement)",
+    "AI-driven requirements engineering, specification mining, and natural language processing for transforming user stories into formal specifications",
+    "Machine Learning for software maintenance, refactoring recommendation, technical debt identification, and legacy code modernization",
+    "LLM-powered software documentation generation, knowledge base construction, and developer onboarding support",
+    "AI-enabled DevOps practices: CI/CD pipeline optimization, release prediction, anomaly detection in production, and infrastructure-as-code generation",
+    "Ethical, legal, and security implications of AI-generated code: licensing compliance, bias in training data, supply chain risks, and trustworthiness of ML-generated artifacts"
+  ]
+}

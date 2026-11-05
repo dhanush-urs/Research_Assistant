@@ -1,0 +1,848 @@
+{
+  "source_nodes": [
+    {
+      "id": "src_wwwmeilisearchcom_76879607",
+      "url": "www.meilisearch.com",
+      "domain": "www.meilisearch.com",
+      "title": "RAG vs. long-context LLMs: A side-by-side comparison",
+      "source_type": "Other",
+      "quality_score": 30.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-11-25T00:00:00.000Z",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_redisio_268337181210305067",
+      "url": "redis.io",
+      "domain": "redis.io",
+      "title": "RAG vs Large Context Window: Real Trade-offs for AI Apps",
+      "source_type": "Other",
+      "quality_score": 15.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_aclanthologyorg_5689684329",
+      "url": "aclanthology.org",
+      "domain": "aclanthology.org",
+      "title": "Retrieval Augmented Generation or Long-Context LLMs? A ...",
+      "source_type": "Other",
+      "quality_score": 20.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "2-5 Years"
+    },
+    {
+      "id": "src_wwwlouisbouchardai_3098465",
+      "url": "www.louisbouchard.ai",
+      "domain": "www.louisbouchard.ai",
+      "title": "Long Context Models Explained: Do We Still Need RAG? | What's AI",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-11-26T14:27:04.000Z",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_arxivorg_77209515654963789",
+      "url": "arxiv.org",
+      "domain": "arxiv.org",
+      "title": "Long Context vs. RAG for LLMs: An Evaluation and Revisits",
+      "source_type": "Academic",
+      "quality_score": 50.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 2",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_arxivorg_32958777709105943",
+      "url": "arxiv.org",
+      "domain": "arxiv.org",
+      "title": "Retrieval Augmented Generation or Long-Context LLMs?A Comprehensive Study and Hybrid Approach",
+      "source_type": "Academic",
+      "quality_score": 50.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 2",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "Unknown"
+    },
+    {
+      "id": "src_wwwsuperannotatecom_772645",
+      "url": "www.superannotate.com",
+      "domain": "www.superannotate.com",
+      "title": "RAG vs. Long-context LLMs",
+      "source_type": "Other",
+      "quality_score": 25.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2024-10-10",
+      "freshness_label": "1-2 Years"
+    },
+    {
+      "id": "src_intuitionlabsai_2547930552",
+      "url": "intuitionlabs.ai",
+      "domain": "intuitionlabs.ai",
+      "title": "Long-Context AI vs. RAG for Document Analysis Compared | IntuitionLabs",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "September 5, 2026",
+      "freshness_label": "0-6 Months"
+    },
+    {
+      "id": "src_proceedingsmlrpress_847774",
+      "url": "proceedings.mlr.press",
+      "domain": "proceedings.mlr.press",
+      "title": "No Silver Bullet for LC or RAG Routing",
+      "source_type": "Other",
+      "quality_score": 40.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "2025-10-06T00:00:00+00:00",
+      "freshness_label": "6-12 Months"
+    },
+    {
+      "id": "src_icmlcc_5997084256617790470",
+      "url": "icml.cc",
+      "domain": "icml.cc",
+      "title": "LaRA: Benchmarking Retrieval-Augmented Generation ...",
+      "source_type": "Other",
+      "quality_score": 35.0,
+      "status": "passed",
+      "reject_reason": null,
+      "extraction_status": "success",
+      "quality_tier": "Tier 5",
+      "credibility_score": 0.0,
+      "domain_weight": 0.5,
+      "author_idx": 0.2,
+      "is_peer_reviewed": false,
+      "publication_date": "unknown",
+      "freshness_label": "1-2 Years"
+    }
+  ],
+  "claim_nodes": [
+    {
+      "id": "claim_retrieval-augmented-generation-rag",
+      "text": "Retrieval Augmented Generation (RAG) has been a powerful tool for Large Language Models (LLMs) to efficiently process overly lengthy contexts.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_recent-llms-like-gemini-15-and-gpt",
+      "text": "Recent LLMs like Gemini-1.5 and GPT-4 show exceptional capabilities to understand long contexts directly.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_when-sufficiently-resourced-long-c",
+      "text": "When sufficiently resourced, long-context LLMs consistently outperform RAG in terms of average performance.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_self-route-significantly-reduces-c",
+      "text": "Self-Route significantly reduces computation cost while maintaining comparable performance to long-context LLMs.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_lc-generally-outperforms-rag-in-qu",
+      "text": "LC generally outperforms RAG in question-answering benchmarks, especially for Wikipedia-based questions.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_summarization-based-retrieval-perf",
+      "text": "Summarization-based retrieval performs comparably to LC, while chunk-based retrieval lags behind.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-has-advantages-in-dialogue-bas",
+      "text": "RAG has advantages in dialogue-based and general question queries.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-paper-highlights-the-overlooke",
+      "text": "The paper highlights the overlooked importance of context relevance in existing studies.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_lara-is-a-novel-benchmark-with-232",
+      "text": "LaRA is a novel benchmark with 2326 test cases across four QA tasks and three long context types.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-analysis-evaluates-eleven-llms",
+      "text": "The analysis evaluates eleven LLMs.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-lara-code-and-dataset-are-avai",
+      "text": "The LaRA code and dataset are available at https://github.com/Alibaba-NLP/LaRA.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_the-paper-is-published-in-proceedi",
+      "text": "The paper is published in Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:36846-36867, 2025.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-remains-a-cost-efficient-choic",
+      "text": "RAG remains a cost-efficient choice for document analysis, though traceability depends on designed provenance and citation controls",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_genuinely-long-context-models-reta",
+      "text": "Genuinely long-context models retain an independently measured accuracy advantage for tasks requiring synthesis across entire documents, but at a cost premium",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_hybrid-adaptive-routing-between-lo",
+      "text": "Hybrid adaptive routing between long-context AI and RAG is currently the most evidence-backed middle path",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_long-context-llms-advertise-contex",
+      "text": "Long-context LLMs advertise context windows up to 1,048,576 tokens for Google Gemini 2.5 Pro and 100 million tokens for Magic.dev's experimental model",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_independent-benchmarking-shows-adv",
+      "text": "Independent benchmarking shows advertised and effective context lengths rarely match, with NVIDIA's RULER benchmark demonstrating this and Anthropic documenting the decline as 'context rot'",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-connects-information-retrieval",
+      "text": "RAG connects information retrieval with LLMs to generate accurate responses by searching external knowledge bases for relevant documents",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-reduces-the-likelihood-of-ai-h",
+      "text": "RAG reduces the likelihood of AI hallucinations",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_long-context-llms-can-process-mill",
+      "text": "Long-context LLMs can process millions of tokens without relying on retrieval",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-was-developed-to-process-more-",
+      "text": "RAG was developed to process more information than initial context windows could handle",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_long-context-llms-may-struggle-to-",
+      "text": "Long-context LLMs may struggle to focus on relevant information, leading to poor response qualities",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_gpt-4o-mini-can-process-up-to-1280",
+      "text": "GPT-4o Mini can process up to 128,000 input tokens",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_long-context-models-suit-bounded-o",
+      "text": "Long context models suit bounded, one-off analysis when the full material is affordable",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-suits-large-or-changing-collec",
+      "text": "RAG suits large or changing collections where retrieval reduces noise, tokens, latency, and cost",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-enables-ai-to-answer-questions",
+      "text": "RAG enables AI to answer questions about recent events by pulling from live data rather than frozen training sets",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rag-makes-general-purpose-models-u",
+      "text": "RAG makes general-purpose models useful for specialized fields without the prohibitive costs of fine-tuning",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_frameworks-like-langchain-llamaind",
+      "text": "Frameworks like LangChain, LlamaIndex, and Hugging Face provide production-ready tools for RAG",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_when-resourced-sufficiently-lc-con",
+      "text": "When resourced sufficiently, LC consistently outperforms RAG in terms of average performance.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_rags-significantly-lower-cost-rema",
+      "text": "RAG's significantly lower cost remains a distinct advantage.",
+      "subject": "Extracted Claim"
+    },
+    {
+      "id": "claim_gemini-15-can-process-up-to-1-mill",
+      "text": "Gemini 1.5 can process up to 1 million tokens.",
+      "subject": "Extracted Claim"
+    }
+  ],
+  "entity_nodes": [],
+  "topic_nodes": [
+    {
+      "id": "topic_0",
+      "name": "RAG vs Long Context LLMs",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_5",
+      "name": "Long Context RAG Frameworks",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_4",
+      "name": "Long-Context LLMs Outperform RAG",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_6",
+      "name": "RAG vs Long-Context Efficiency",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_2",
+      "name": "Long Context vs RAG",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_7",
+      "name": "Overlooked Context Relevance",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_1",
+      "name": "Long-Context Model Benchmarking",
+      "semantic_name": null
+    },
+    {
+      "id": "topic_3",
+      "name": "Hybrid RAG Routing",
+      "semantic_name": null
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "src_arxivorg_32958777709105943",
+      "target_id": "claim_retrieval-augmented-generation-rag",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_32958777709105943",
+      "target_id": "claim_recent-llms-like-gemini-15-and-gpt",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwmeilisearchcom_76879607",
+      "target_id": "claim_recent-llms-like-gemini-15-and-gpt",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_aclanthologyorg_5689684329",
+      "target_id": "claim_recent-llms-like-gemini-15-and-gpt",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_77209515654963789",
+      "target_id": "claim_when-sufficiently-resourced-long-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_aclanthologyorg_5689684329",
+      "target_id": "claim_when-sufficiently-resourced-long-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_32958777709105943",
+      "target_id": "claim_when-sufficiently-resourced-long-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_icmlcc_5997084256617790470",
+      "target_id": "claim_when-sufficiently-resourced-long-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_proceedingsmlrpress_847774",
+      "target_id": "claim_when-sufficiently-resourced-long-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_32958777709105943",
+      "target_id": "claim_self-route-significantly-reduces-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_aclanthologyorg_5689684329",
+      "target_id": "claim_self-route-significantly-reduces-c",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_77209515654963789",
+      "target_id": "claim_lc-generally-outperforms-rag-in-qu",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_77209515654963789",
+      "target_id": "claim_summarization-based-retrieval-perf",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_77209515654963789",
+      "target_id": "claim_rag-has-advantages-in-dialogue-bas",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_77209515654963789",
+      "target_id": "claim_the-paper-highlights-the-overlooke",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_icmlcc_5997084256617790470",
+      "target_id": "claim_lara-is-a-novel-benchmark-with-232",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_proceedingsmlrpress_847774",
+      "target_id": "claim_lara-is-a-novel-benchmark-with-232",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_proceedingsmlrpress_847774",
+      "target_id": "claim_the-analysis-evaluates-eleven-llms",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_icmlcc_5997084256617790470",
+      "target_id": "claim_the-lara-code-and-dataset-are-avai",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_proceedingsmlrpress_847774",
+      "target_id": "claim_the-lara-code-and-dataset-are-avai",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_proceedingsmlrpress_847774",
+      "target_id": "claim_the-paper-is-published-in-proceedi",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_intuitionlabsai_2547930552",
+      "target_id": "claim_rag-remains-a-cost-efficient-choic",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_intuitionlabsai_2547930552",
+      "target_id": "claim_genuinely-long-context-models-reta",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_intuitionlabsai_2547930552",
+      "target_id": "claim_hybrid-adaptive-routing-between-lo",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_intuitionlabsai_2547930552",
+      "target_id": "claim_long-context-llms-advertise-contex",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_intuitionlabsai_2547930552",
+      "target_id": "claim_independent-benchmarking-shows-adv",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_redisio_268337181210305067",
+      "target_id": "claim_rag-connects-information-retrieval",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwmeilisearchcom_76879607",
+      "target_id": "claim_rag-connects-information-retrieval",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_redisio_268337181210305067",
+      "target_id": "claim_rag-reduces-the-likelihood-of-ai-h",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwmeilisearchcom_76879607",
+      "target_id": "claim_rag-reduces-the-likelihood-of-ai-h",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsuperannotatecom_772645",
+      "target_id": "claim_long-context-llms-can-process-mill",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwmeilisearchcom_76879607",
+      "target_id": "claim_long-context-llms-can-process-mill",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwlouisbouchardai_3098465",
+      "target_id": "claim_rag-was-developed-to-process-more-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsuperannotatecom_772645",
+      "target_id": "claim_rag-was-developed-to-process-more-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsuperannotatecom_772645",
+      "target_id": "claim_long-context-llms-may-struggle-to-",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwlouisbouchardai_3098465",
+      "target_id": "claim_gpt-4o-mini-can-process-up-to-1280",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwlouisbouchardai_3098465",
+      "target_id": "claim_long-context-models-suit-bounded-o",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwlouisbouchardai_3098465",
+      "target_id": "claim_rag-suits-large-or-changing-collec",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_redisio_268337181210305067",
+      "target_id": "claim_rag-enables-ai-to-answer-questions",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_redisio_268337181210305067",
+      "target_id": "claim_rag-makes-general-purpose-models-u",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_redisio_268337181210305067",
+      "target_id": "claim_frameworks-like-langchain-llamaind",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_aclanthologyorg_5689684329",
+      "target_id": "claim_when-resourced-sufficiently-lc-con",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_aclanthologyorg_5689684329",
+      "target_id": "claim_rags-significantly-lower-cost-rema",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_arxivorg_32958777709105943",
+      "target_id": "claim_gemini-15-can-process-up-to-1-mill",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwsuperannotatecom_772645",
+      "target_id": "claim_gemini-15-can-process-up-to-1-mill",
+      "relationship": "SUPPORTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "src_wwwlouisbouchardai_3098465",
+      "target_id": "claim_gemini-15-can-process-up-to-1-mill",
+      "relationship": "CONTRADICTS",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_retrieval-augmented-generation-rag",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_recent-llms-like-gemini-15-and-gpt",
+      "target_id": "topic_5",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_when-sufficiently-resourced-long-c",
+      "target_id": "topic_4",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_self-route-significantly-reduces-c",
+      "target_id": "topic_6",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_lc-generally-outperforms-rag-in-qu",
+      "target_id": "topic_2",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_summarization-based-retrieval-perf",
+      "target_id": "topic_2",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-has-advantages-in-dialogue-bas",
+      "target_id": "topic_2",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-paper-highlights-the-overlooke",
+      "target_id": "topic_7",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_lara-is-a-novel-benchmark-with-232",
+      "target_id": "topic_1",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-analysis-evaluates-eleven-llms",
+      "target_id": "topic_6",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-lara-code-and-dataset-are-avai",
+      "target_id": "topic_1",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_the-paper-is-published-in-proceedi",
+      "target_id": "topic_7",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-remains-a-cost-efficient-choic",
+      "target_id": "topic_6",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_genuinely-long-context-models-reta",
+      "target_id": "topic_1",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_hybrid-adaptive-routing-between-lo",
+      "target_id": "topic_3",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_long-context-llms-advertise-contex",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_independent-benchmarking-shows-adv",
+      "target_id": "topic_1",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-connects-information-retrieval",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-reduces-the-likelihood-of-ai-h",
+      "target_id": "topic_3",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_long-context-llms-can-process-mill",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-was-developed-to-process-more-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_long-context-llms-may-struggle-to-",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_gpt-4o-mini-can-process-up-to-1280",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_long-context-models-suit-bounded-o",
+      "target_id": "topic_6",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-suits-large-or-changing-collec",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-enables-ai-to-answer-questions",
+      "target_id": "topic_3",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rag-makes-general-purpose-models-u",
+      "target_id": "topic_2",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_frameworks-like-langchain-llamaind",
+      "target_id": "topic_5",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_when-resourced-sufficiently-lc-con",
+      "target_id": "topic_4",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_rags-significantly-lower-cost-rema",
+      "target_id": "topic_6",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    },
+    {
+      "source_id": "claim_gemini-15-can-process-up-to-1-mill",
+      "target_id": "topic_0",
+      "relationship": "BELONGS_TO",
+      "weight": 1.0
+    }
+  ]
+}

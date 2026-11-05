@@ -1,0 +1,487 @@
+{
+  "claims": [
+    {
+      "id": "7caa75ff-e0bc-4c2d-9860-01c1e5341c48",
+      "atomic_statement": "Retrieval Augmented Generation (RAG) has been a powerful tool for Large Language Models (LLMs) to efficiently process overly lengthy contexts.",
+      "exact_quote": "Retrieval Augmented Generation (RAG) has been a powerful tool for Large Language Models (LLMs) to efficiently process overly lengthy contexts.",
+      "subject": "Retrieval Augmented Generation (RAG)",
+      "predicate": "is a powerful tool for",
+      "object_value": "Large Language Models (LLMs) to efficiently process overly lengthy contexts",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2407.16833v1"
+    },
+    {
+      "id": "bd8dc050-676e-4086-8bcd-50b6d0210a31",
+      "atomic_statement": "Recent LLMs like Gemini-1.5 and GPT-4 show exceptional capabilities to understand long contexts directly.",
+      "exact_quote": "recent LLMs like Gemini-1.5 and GPT-4 show exceptional capabilities to understand long contexts directly",
+      "subject": "Recent LLMs like Gemini-1.5 and GPT-4",
+      "predicate": "show exceptional capabilities to",
+      "object_value": "understand long contexts directly",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2407.16833v1"
+    },
+    {
+      "id": "a326309a-e02a-4dbc-8418-59f1e4d9eb45",
+      "atomic_statement": "Gemini 1.5 can process up to 1 million tokens.",
+      "exact_quote": "Gemini 1.5 can process up to 1 million tokens",
+      "subject": "Gemini 1.5",
+      "predicate": "can process up to",
+      "object_value": "1 million tokens",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2407.16833v1"
+    },
+    {
+      "id": "19ef09ba-1855-4ca6-b65d-5a6197ace87d",
+      "atomic_statement": "When sufficiently resourced, long-context LLMs consistently outperform RAG in terms of average performance.",
+      "exact_quote": "when resourced sufficiently, LC consistently outperforms RAG in terms of average performance",
+      "subject": "Long-context (LC) LLMs",
+      "predicate": "consistently outperform",
+      "object_value": "RAG in terms of average performance when sufficiently resourced",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2407.16833v1"
+    },
+    {
+      "id": "d32a907e-6c0f-4e9f-91b1-820495822003",
+      "atomic_statement": "Self-Route significantly reduces computation cost while maintaining comparable performance to long-context LLMs.",
+      "exact_quote": "Self-Route significantly reduces the computation cost while maintaining a comparable performance to LC",
+      "subject": "Self-Route",
+      "predicate": "significantly reduces computation cost while maintaining comparable performance to",
+      "object_value": "long-context LLMs",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2407.16833v1"
+    },
+    {
+      "id": "2fe0ad3f-77cd-4c2a-8b52-894da6655153",
+      "atomic_statement": "Long Context (LC) and Retrieval-Augmented Generation (RAG) are the two main strategies to enable LLMs to incorporate extremely long external contexts.",
+      "exact_quote": "Extending context windows (i.e., Long Context, LC) and using retrievers to selectively access relevant information (i.e., Retrieval-Augmented Generation, RAG) are the two main strategies to enable LLMs to incorporate extremely long external contexts.",
+      "subject": "Long Context (LC) and Retrieval-Augmented Generation (RAG)",
+      "predicate": "are the two main strategies to enable",
+      "object_value": "LLMs to incorporate extremely long external contexts",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2501.01880v1"
+    },
+    {
+      "id": "46d34aa9-ed47-4ab2-b3fd-c694e289c014",
+      "atomic_statement": "LC generally outperforms RAG in question-answering benchmarks, especially for Wikipedia-based questions.",
+      "exact_quote": "We show that LC generally outperforms RAG in question-answering benchmarks, especially for Wikipedia-based questions.",
+      "subject": "LC",
+      "predicate": "generally outperforms",
+      "object_value": "RAG in question-answering benchmarks, especially for Wikipedia-based questions",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2501.01880v1"
+    },
+    {
+      "id": "ec48d203-a821-4bcb-8c94-4b63899120a9",
+      "atomic_statement": "Summarization-based retrieval performs comparably to LC, while chunk-based retrieval lags behind.",
+      "exact_quote": "Summarization-based retrieval performs comparably to LC, while chunk-based retrieval lags behind.",
+      "subject": "Summarization-based retrieval",
+      "predicate": "performs comparably to",
+      "object_value": "LC, while chunk-based retrieval lags behind",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2501.01880v1"
+    },
+    {
+      "id": "176ed91e-5a7a-4163-94e8-209e6943e0d6",
+      "atomic_statement": "RAG has advantages in dialogue-based and general question queries.",
+      "exact_quote": "However, RAG has advantages in dialogue-based and general question queries.",
+      "subject": "RAG",
+      "predicate": "has advantages in",
+      "object_value": "dialogue-based and general question queries",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2501.01880v1"
+    },
+    {
+      "id": "823352b5-4fca-4ede-9331-58978e7b21d4",
+      "atomic_statement": "The paper highlights the overlooked importance of context relevance in existing studies.",
+      "exact_quote": "highlighting the overlooked importance of context relevance in existing studies.",
+      "subject": "The paper",
+      "predicate": "highlights the overlooked importance of",
+      "object_value": "context relevance in existing studies",
+      "claim_type": "fact",
+      "source_id": "https://arxiv.org/html/2501.01880v1"
+    },
+    {
+      "id": "e4a90e52-2a04-4c93-9cd9-eb0cac28ca01",
+      "atomic_statement": "LaRA is a novel benchmark with 2326 test cases across four QA tasks and three long context types.",
+      "exact_quote": "We introduce LaRA, a novel benchmark with 2326 test cases across four QA tasks and three long context types, for rigorous evaluation.",
+      "subject": "LaRA",
+      "predicate": "is a novel benchmark with",
+      "object_value": "2326 test cases across four QA tasks and three long context types",
+      "claim_type": "fact",
+      "source_id": "https://proceedings.mlr.press/v267/li25dv.html"
+    },
+    {
+      "id": "9dca3e23-80fb-47cd-974d-f8faaced643b",
+      "atomic_statement": "The analysis evaluates eleven LLMs.",
+      "exact_quote": "Our analysis of eleven LLMs reveals the optimal choice between RAG and LC depends on a complex interplay of model capabilities, context length, task type, and retrieval characteristics, offering actionable guidelines for practitioners.",
+      "subject": "analysis",
+      "predicate": "evaluates",
+      "object_value": "eleven LLMs",
+      "claim_type": "fact",
+      "source_id": "https://proceedings.mlr.press/v267/li25dv.html"
+    },
+    {
+      "id": "ee46052a-7ede-4476-9515-f04c3c424c4c",
+      "atomic_statement": "The optimal choice between RAG and long-context LLMs depends on model capabilities, context length, task type, and retrieval characteristics.",
+      "exact_quote": "Our analysis of eleven LLMs reveals the optimal choice between RAG and LC depends on a complex interplay of model capabilities, context length, task type, and retrieval characteristics, offering actionable guidelines for practitioners.",
+      "subject": "optimal choice between RAG and LC",
+      "predicate": "depends on",
+      "object_value": "model capabilities, context length, task type, and retrieval characteristics",
+      "claim_type": "fact",
+      "source_id": "https://proceedings.mlr.press/v267/li25dv.html"
+    },
+    {
+      "id": "531a4cb5-29d4-4d95-ab64-245650b2e5ef",
+      "atomic_statement": "The LaRA code and dataset are available at https://github.com/Alibaba-NLP/LaRA.",
+      "exact_quote": "Our code and dataset is provided at:https://github.com/Alibaba-NLP/LaRA",
+      "subject": "LaRA code and dataset",
+      "predicate": "are provided at",
+      "object_value": "https://github.com/Alibaba-NLP/LaRA",
+      "claim_type": "fact",
+      "source_id": "https://proceedings.mlr.press/v267/li25dv.html"
+    },
+    {
+      "id": "86acc3dd-2366-4ce7-a0a4-fa6c884a1799",
+      "atomic_statement": "The paper is published in Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:36846-36867, 2025.",
+      "exact_quote": "Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:36846-36867, 2025.",
+      "subject": "paper",
+      "predicate": "is published in",
+      "object_value": "Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:36846-36867, 2025",
+      "claim_type": "fact",
+      "source_id": "https://proceedings.mlr.press/v267/li25dv.html"
+    },
+    {
+      "id": "000f69b4-74cb-417b-9795-cb7e67c64694",
+      "atomic_statement": "RAG remains a cost-efficient choice for document analysis, though traceability depends on designed provenance and citation controls",
+      "exact_quote": "RAG remains a cost-efficient choice, though traceability depends on designed provenance and citation controls for large, growing corpora and narrow queries.",
+      "subject": "RAG",
+      "predicate": "is",
+      "object_value": "a cost-efficient choice for document analysis with traceability dependent on designed provenance and citation controls",
+      "claim_type": "fact",
+      "source_id": "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+    },
+    {
+      "id": "201c33f9-df08-4186-b48e-47278e2e9524",
+      "atomic_statement": "Genuinely long-context models retain an independently measured accuracy advantage for tasks requiring synthesis across entire documents, but at a cost premium",
+      "exact_quote": "A genuinely long-context model retains a real, independently measured accuracy edge for tasks requiring synthesis across an entire document, at a real cost premium.",
+      "subject": "long-context models",
+      "predicate": "retain",
+      "object_value": "an independently measured accuracy edge for cross-document synthesis tasks at a cost premium",
+      "claim_type": "fact",
+      "source_id": "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+    },
+    {
+      "id": "3c2f7450-85fd-4483-be07-40bb661c9d2d",
+      "atomic_statement": "Hybrid adaptive routing between long-context AI and RAG is currently the most evidence-backed middle path",
+      "exact_quote": "Hybrid, adaptive routing between the two is currently the most evidence-backed middle path.",
+      "subject": "Hybrid adaptive routing",
+      "predicate": "is",
+      "object_value": "the most evidence-backed middle path between long-context AI and RAG",
+      "claim_type": "fact",
+      "source_id": "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+    },
+    {
+      "id": "33efec6f-82b5-4558-bc88-782f1f1552e7",
+      "atomic_statement": "Long-context LLMs advertise context windows up to 1,048,576 tokens for Google Gemini 2.5 Pro and 100 million tokens for Magic.dev's experimental model",
+      "exact_quote": "Long-context large language models (LLMs) now advertise context windows from Google Gemini 2.5 Pro's 1,048,576 tokens ([1]) to Magic.dev's experimental 100-million-token research model ([2])",
+      "subject": "Long-context LLMs",
+      "predicate": "advertise",
+      "object_value": "context windows from 1,048,576 tokens (Gemini 2.5 Pro) to 100 million tokens (Magic.dev)",
+      "claim_type": "fact",
+      "source_id": "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+    },
+    {
+      "id": "99885961-2b5c-407a-a4e7-ddf31deb4a59",
+      "atomic_statement": "Independent benchmarking shows advertised and effective context lengths rarely match, with NVIDIA's RULER benchmark demonstrating this and Anthropic documenting the decline as 'context rot'",
+      "exact_quote": "independent benchmarking shows advertised and effective context rarely match, as NVIDIA's RULER benchmark demonstrates in detail below, and Anthropic's own documentation names the resulting decline \"context rot\" ([3])",
+      "subject": "advertised vs effective context lengths",
+      "predicate": "rarely match",
+      "object_value": "as demonstrated by NVIDIA's RULER benchmark and termed 'context rot' by Anthropic",
+      "claim_type": "fact",
+      "source_id": "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+    },
+    {
+      "id": "cff234a5-c6c7-49c3-8ca6-ba3d9e2cd857",
+      "atomic_statement": "LaRA is a novel benchmark with 2326 test cases across four QA tasks and three long context types for evaluating RAG and long-context LLMs.",
+      "exact_quote": "We introduce LaRA, a novel benchmark with 2326 test cases across four QA tasks and three long context types, for rigorous evaluation.",
+      "subject": "LaRA",
+      "predicate": "is a novel benchmark with",
+      "object_value": "2326 test cases across four QA tasks and three long context types",
+      "claim_type": "fact",
+      "source_id": "https://icml.cc/virtual/2025/poster/46069"
+    },
+    {
+      "id": "e9d76269-db0b-43fd-bb25-77190b29af99",
+      "atomic_statement": "Analysis of eleven LLMs shows the optimal choice between RAG and long-context LLMs depends on model capabilities, context length, task type, and retrieval characteristics.",
+      "exact_quote": "Our analysis of eleven LLMs reveals the optimal choice between RAG and LC depends on a complex interplay of model capabilities, context length, task type, and retrieval characteristics, offering actionable guidelines for practitioners.",
+      "subject": "Analysis of eleven LLMs",
+      "predicate": "reveals the optimal choice between RAG and LC depends on",
+      "object_value": "a complex interplay of model capabilities, context length, task type, and retrieval characteristics",
+      "claim_type": "fact",
+      "source_id": "https://icml.cc/virtual/2025/poster/46069"
+    },
+    {
+      "id": "658d3205-5a3b-4e56-83b0-ce8a13aeb4b7",
+      "atomic_statement": "Neither RAG nor long-context LLMs are a silver bullet; their relative strengths and weaknesses depend on a wide range of factors.",
+      "exact_quote": "We find that neither RAG nor long-context LLMs are a silver bullet; their relative strengths and weaknesses depend on a wide range of factors.",
+      "subject": "RAG and long-context LLMs",
+      "predicate": "are not a silver bullet; their relative strengths and weaknesses depend on",
+      "object_value": "a wide range of factors",
+      "claim_type": "fact",
+      "source_id": "https://icml.cc/virtual/2025/poster/46069"
+    },
+    {
+      "id": "82502f3e-ebf7-438f-b425-f4971738d064",
+      "atomic_statement": "The LaRA code and dataset are provided at https://github.com/Alibaba-NLP/LaRA.",
+      "exact_quote": "Our code and dataset is provided at:https://github.com/Alibaba-NLP/LaRA",
+      "subject": "LaRA code and dataset",
+      "predicate": "are provided at",
+      "object_value": "https://github.com/Alibaba-NLP/LaRA",
+      "claim_type": "fact",
+      "source_id": "https://icml.cc/virtual/2025/poster/46069"
+    },
+    {
+      "id": "683a1d74-0fc4-45b4-9852-4739e8718541",
+      "atomic_statement": "RAG connects information retrieval with LLMs to generate accurate responses by searching external knowledge bases for relevant documents",
+      "exact_quote": "Retrieval-augmented generation connects information retrieval with LLMs to generate accurate responses. How? By searching external knowledge bases or vector bases for relevant documents.",
+      "subject": "RAG",
+      "predicate": "connects information retrieval with LLMs to generate accurate responses by searching external knowledge bases",
+      "object_value": "external knowledge bases or vector bases",
+      "claim_type": "fact",
+      "source_id": "https://www.meilisearch.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "a89ddd02-f56d-4468-ad93-3faf13f30353",
+      "atomic_statement": "RAG reduces the likelihood of AI hallucinations",
+      "exact_quote": "As a result, RAG reduces the likelihood of AI hallucinations.",
+      "subject": "RAG",
+      "predicate": "reduces the likelihood of",
+      "object_value": "AI hallucinations",
+      "claim_type": "fact",
+      "source_id": "https://www.meilisearch.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "e441035d-8e1d-43e1-a754-4f84643cfc30",
+      "atomic_statement": "Long-context LLMs can process millions of tokens without relying on retrieval",
+      "exact_quote": "A long-context LLM, as the name suggests, is a large language model specifically designed to handle a much larger context window size than the standard models. The difference is quite staggering, as it can sometimes process even millions of tokens without relying on retrieval.",
+      "subject": "Long-context LLMs",
+      "predicate": "can process",
+      "object_value": "millions of tokens without relying on retrieval",
+      "claim_type": "fact",
+      "source_id": "https://www.meilisearch.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "73f9ac3d-beee-4bcc-a27a-c474da6202ad",
+      "atomic_statement": "Modern examples of long-context LLMs include GPT-4.1, Gemini 2.5 Pro, Claude Opus 4, and Llama 4 Maverick",
+      "exact_quote": "Modern examples include GPT-4.1, Gemini 2.5 Pro, Claude Opus 4, and Llama 4 Maverick.",
+      "subject": "Modern examples of long-context LLMs",
+      "predicate": "include",
+      "object_value": "GPT-4.1, Gemini 2.5 Pro, Claude Opus 4, and Llama 4 Maverick",
+      "claim_type": "fact",
+      "source_id": "https://www.meilisearch.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "28892d72-03a4-4f9a-8f7f-1dcf13d8c0c6",
+      "atomic_statement": "Gemini 1.5 Pro can handle up to a million tokens",
+      "exact_quote": "Gemini 1.5 Pro handling up to a million tokens at once",
+      "subject": "Gemini 1.5 Pro",
+      "predicate": "can handle",
+      "object_value": "up to a million tokens",
+      "claim_type": "fact",
+      "source_id": "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "e44570b5-47ca-4d9c-ad8a-2953773bd968",
+      "atomic_statement": "RAG was developed to process more information than initial context windows could handle",
+      "exact_quote": "scientists developed retrieval augmented generation (RAG) \u2013 which would be tied up to their language models and help retrieve real-time and accurate answers from external documents",
+      "subject": "RAG",
+      "predicate": "was developed to",
+      "object_value": "process more information than initial context windows could handle",
+      "claim_type": "fact",
+      "source_id": "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "68cfb606-27ff-496a-8aa2-d604cbb2af98",
+      "atomic_statement": "RAG is still needed despite larger context windows because it provides the right information for smarter decisions",
+      "exact_quote": "The short answer is yes. The long answer is \u2013 it's not only about having more information, but the right information, to make smarter decisions",
+      "subject": "RAG",
+      "predicate": "is still needed because",
+      "object_value": "it provides the right information for smarter decisions",
+      "claim_type": "fact",
+      "source_id": "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "67e971eb-9ab2-448d-aac2-91ceb01e5e45",
+      "atomic_statement": "Long-context LLMs may struggle to focus on relevant information, leading to poor response qualities",
+      "exact_quote": "extremely long contexts in LLMs may struggle to focus on relevant information, leading to poor response qualities",
+      "subject": "Long-context LLMs",
+      "predicate": "may struggle to",
+      "object_value": "focus on relevant information, leading to poor response qualities",
+      "claim_type": "fact",
+      "source_id": "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "3ce25170-e60e-4b57-97a3-a56a6e8af4ec",
+      "atomic_statement": "Long-context LLMs offer quick retrieval by continuously taking inputs, reasoning, and retrieving information on the fly",
+      "exact_quote": "Long-context models like Claude 2 can continuously take in inputs, reason, and retrieve information on the fly",
+      "subject": "Long-context LLMs",
+      "predicate": "offer",
+      "object_value": "quick retrieval by continuously taking inputs, reasoning, and retrieving information on the fly",
+      "claim_type": "fact",
+      "source_id": "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+    },
+    {
+      "id": "33ca5504-9062-44d7-9258-051c8b2d6510",
+      "atomic_statement": "GPT-4o Mini can process up to 128,000 input tokens",
+      "exact_quote": "GPT-4o Mini, which can process up to 128,000 input tokens",
+      "subject": "GPT-4o Mini",
+      "predicate": "can process up to",
+      "object_value": "128,000 input tokens",
+      "claim_type": "fact",
+      "source_id": "https://www.louisbouchard.ai/long-context-vs-rag"
+    },
+    {
+      "id": "fb4fe554-b6cb-47dd-a2c6-f82f5d34737d",
+      "atomic_statement": "Gemini 1.5 Pro can process 2 million tokens, equivalent to 3,000 pages",
+      "exact_quote": "Gemini 1.5 Pro, which can process 2 million tokens. For context, 2 million tokens are is equivalent to 3,000 pages.",
+      "subject": "Gemini 1.5 Pro",
+      "predicate": "can process",
+      "object_value": "2 million tokens (equivalent to 3,000 pages)",
+      "claim_type": "fact",
+      "source_id": "https://www.louisbouchard.ai/long-context-vs-rag"
+    },
+    {
+      "id": "0da2da95-ae0a-481b-87bd-dadb8ff5fefc",
+      "atomic_statement": "RAG is not made obsolete by long context models; each approach fits different constraints",
+      "exact_quote": "RAG is not made obsolete by long context; each fits different constraints.",
+      "subject": "RAG",
+      "predicate": "is not made obsolete by",
+      "object_value": "long context models",
+      "claim_type": "fact",
+      "source_id": "https://www.louisbouchard.ai/long-context-vs-rag"
+    },
+    {
+      "id": "c04602b7-f479-4d21-94e0-0e9d834af3e4",
+      "atomic_statement": "Long context models suit bounded, one-off analysis when the full material is affordable",
+      "exact_quote": "long context suits bounded, one-off analysis when the full material is affordable",
+      "subject": "Long context models",
+      "predicate": "suit",
+      "object_value": "bounded, one-off analysis when the full material is affordable",
+      "claim_type": "fact",
+      "source_id": "https://www.louisbouchard.ai/long-context-vs-rag"
+    },
+    {
+      "id": "aefc8f08-495a-48cc-a2fd-7098fb270e64",
+      "atomic_statement": "RAG suits large or changing collections where retrieval reduces noise, tokens, latency, and cost",
+      "exact_quote": "RAG suits large or changing collections where retrieval reduces noise, tokens, latency, and cost",
+      "subject": "RAG",
+      "predicate": "suits",
+      "object_value": "large or changing collections where retrieval reduces noise, tokens, latency, and cost",
+      "claim_type": "fact",
+      "source_id": "https://www.louisbouchard.ai/long-context-vs-rag"
+    },
+    {
+      "id": "53be0525-f52f-4c7b-ab77-126e40e52d4e",
+      "atomic_statement": "RAG connects large language models with external databases and knowledge bases using vector search",
+      "exact_quote": "Retrieval-Augmented Generation (RAG) connects large language models with external databases and knowledge bases using vector search.",
+      "subject": "RAG",
+      "predicate": "connects",
+      "object_value": "large language models with external databases and knowledge bases using vector search",
+      "claim_type": "fact",
+      "source_id": "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+    },
+    {
+      "id": "34b51424-08f9-440b-84e7-b5e559664399",
+      "atomic_statement": "RAG reduces hallucinations by grounding responses in verifiable sources",
+      "exact_quote": "by retrieving external information and providing it directly to the model, RAG can reduce hallucinations by grounding responses in verifiable sources, though it doesn't eliminate them entirely",
+      "subject": "RAG",
+      "predicate": "reduces",
+      "object_value": "hallucinations by grounding responses in verifiable sources",
+      "claim_type": "fact",
+      "source_id": "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+    },
+    {
+      "id": "e407bcbe-bbd2-4962-9a00-9d09d47b9581",
+      "atomic_statement": "RAG enables AI to answer questions about recent events by pulling from live data rather than frozen training sets",
+      "exact_quote": "your AI can answer questions about recent events if your indexed data is current, because it pulls from live data rather than frozen training sets",
+      "subject": "RAG",
+      "predicate": "enables",
+      "object_value": "AI to answer questions about recent events by pulling from live data rather than frozen training sets",
+      "claim_type": "fact",
+      "source_id": "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+    },
+    {
+      "id": "dc0302c6-1603-43f8-b78b-4b03ee77e3b5",
+      "atomic_statement": "RAG makes general-purpose models useful for specialized fields without the prohibitive costs of fine-tuning",
+      "exact_quote": "you can make a general-purpose model useful for specialized fields without the prohibitive costs of fine-tuning",
+      "subject": "RAG",
+      "predicate": "makes useful",
+      "object_value": "general-purpose models for specialized fields without fine-tuning costs",
+      "claim_type": "fact",
+      "source_id": "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+    },
+    {
+      "id": "d3941ce8-892f-4e21-aeab-156b8a126e7d",
+      "atomic_statement": "Frameworks like LangChain, LlamaIndex, and Hugging Face provide production-ready tools for RAG",
+      "exact_quote": "Frameworks like LangChain, LlamaIndex, and Hugging Face provide production-ready tools",
+      "subject": "LangChain, LlamaIndex, and Hugging Face",
+      "predicate": "provide",
+      "object_value": "production-ready tools for RAG",
+      "claim_type": "fact",
+      "source_id": "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+    },
+    {
+      "id": "c2c5cbae-54aa-426c-883b-5cf648ec84b5",
+      "atomic_statement": "RAG has been a powerful tool for LLMs to efficiently process overly lengthy contexts.",
+      "exact_quote": "Retrieval Augmented Generation (RAG) has been a powerful tool for Large Language Models (LLMs) to efficiently process overly lengthy contexts.",
+      "subject": "Retrieval Augmented Generation (RAG)",
+      "predicate": "has been a powerful tool for",
+      "object_value": "Large Language Models (LLMs) to efficiently process overly lengthy contexts",
+      "claim_type": "fact",
+      "source_id": "https://aclanthology.org/2024.emnlp-industry.66"
+    },
+    {
+      "id": "8209a3a5-7fe1-479d-9392-73587e3940cc",
+      "atomic_statement": "Recent LLMs like Gemini-1.5 and GPT-4 show exceptional capabilities to understand long contexts directly.",
+      "exact_quote": "However, recent LLMs like Gemini-1.5 and GPT-4 show exceptional capabilities to understand long contexts directly.",
+      "subject": "Recent LLMs like Gemini-1.5 and GPT-4",
+      "predicate": "show exceptional capabilities to",
+      "object_value": "understand long contexts directly",
+      "claim_type": "fact",
+      "source_id": "https://aclanthology.org/2024.emnlp-industry.66"
+    },
+    {
+      "id": "ea3d6556-36b6-4b57-8854-c41ed71d8fbf",
+      "atomic_statement": "When resourced sufficiently, LC consistently outperforms RAG in terms of average performance.",
+      "exact_quote": "Results reveal that when resourced sufficiently, LC consistently outperforms RAG in terms of average performance.",
+      "subject": "LC (long-context LLMs)",
+      "predicate": "consistently outperforms",
+      "object_value": "RAG in terms of average performance",
+      "claim_type": "fact",
+      "source_id": "https://aclanthology.org/2024.emnlp-industry.66"
+    },
+    {
+      "id": "f20dd60e-6737-4c5f-9382-d934c0383edc",
+      "atomic_statement": "RAG's significantly lower cost remains a distinct advantage.",
+      "exact_quote": "However, RAG's significantly lower cost remains a distinct advantage.",
+      "subject": "RAG's significantly lower cost",
+      "predicate": "remains",
+      "object_value": "a distinct advantage",
+      "claim_type": "fact",
+      "source_id": "https://aclanthology.org/2024.emnlp-industry.66"
+    },
+    {
+      "id": "82adeb52-bc63-4aed-b4b2-8910a1bf137a",
+      "atomic_statement": "Self-Route significantly reduces the computation cost while maintaining a comparable performance to LC.",
+      "exact_quote": "Self-Route significantly reduces the computation cost while maintaining a comparable performance to LC.",
+      "subject": "Self-Route",
+      "predicate": "significantly reduces the computation cost while maintaining",
+      "object_value": "a comparable performance to LC",
+      "claim_type": "fact",
+      "source_id": "https://aclanthology.org/2024.emnlp-industry.66"
+    }
+  ],
+  "total_extracted": 48,
+  "duration": 172,
+  "debugger_logs": []
+}

@@ -1,0 +1,11 @@
+{
+  "research_goal": "Assess the impact of AI on software engineering practices, productivity, and outcomes to inform adoption strategies and future research directions.",
+  "tasks": [
+    "Conduct a systematic literature review of AI applications in software engineering (code generation, testing, debugging, DevOps) from 2019 to 2024.",
+    "Survey software engineering practitioners to measure perceived effects of AI tools on productivity, code quality, and job satisfaction.",
+    "Analyze quantitative metrics from open-source projects using AI-assisted tools (e.g., GitHub Copilot) to evaluate changes in commit frequency, bug rates, and review time.",
+    "Interview industry experts and AI tool developers to identify challenges, limitations, and emerging trends in AI\u2011augmented software engineering.",
+    "Synthesize findings into an impact assessment framework and develop actionable recommendations for organizations considering AI adoption in software engineering."
+  ],
+  "is_comparison_query": false
+}

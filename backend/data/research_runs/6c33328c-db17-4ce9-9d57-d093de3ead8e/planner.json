@@ -1,0 +1,11 @@
+{
+  "research_goal": "Identify and verify the capital city of France through authoritative sources.",
+  "tasks": [
+    "Consult official French government publications or websites for the designated capital.",
+    "Review reputable geographical encyclopedias (e.g., Britannica, CIA World Factbook) for confirmation.",
+    "Check historical records to understand if the capital has changed over time.",
+    "Verify with international organizations (e.g., UN, EU) that list member state capitals.",
+    "Cross-reference multiple authoritative sources to ensure accuracy and consensus."
+  ],
+  "is_comparison_query": false
+}

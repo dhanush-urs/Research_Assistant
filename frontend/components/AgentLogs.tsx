@@ -29,7 +29,7 @@ export default function AgentLogs({ logs }: AgentLogsProps) {
 
   const formatEvent = (log: ProgressEvent) => {
     const time = log.timestamp ? log.timestamp.split("T")[1]?.split(".")[0] || log.timestamp : "";
-    let label = log.status;
+    let label: string = log.status;
     let msg = log.message;
 
     // Map internal macro states

@@ -1,0 +1,11 @@
+{
+  "research_goal": "Analyze the multifaceted impact of artificial intelligence on software engineering practices, productivity, workforce dynamics, and quality outcomes.",
+  "tasks": [
+    "Conduct a systematic literature review of peer-reviewed studies on AI-assisted coding tools (e.g., GitHub Copilot, CodeWhisperer) and their measured effects on developer productivity and code quality.",
+    "Analyze recent industry surveys and reports (e.g., Stack Overflow Developer Survey, JetBrains State of Developer Ecosystem) to quantify adoption rates, usage patterns, and perceived benefits of AI in professional software development workflows.",
+    "Investigate evolving skill requirements for software engineers by analyzing job postings, curriculum updates in CS programs, and expert commentary on competencies needed in AI-augmented development environments.",
+    "Examine documented case studies of AI integration in software testing, debugging, and quality assurance processes, focusing on defect detection rates, test coverage improvements, and maintenance overhead.",
+    "Assess ethical, legal, and security implications of AI-generated code in production systems, including licensing compliance, vulnerability introduction, accountability frameworks, and regulatory responses."
+  ],
+  "is_comparison_query": false
+}

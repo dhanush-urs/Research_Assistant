@@ -1,0 +1,11 @@
+{
+  "research_goal": "Comprehensively analyze the multifaceted impact of AI coding agents on software engineering practices, evaluating empirical evidence on productivity gains, code reliability and quality implications, security vulnerabilities introduced or mitigated, and long-term transformations to developer roles and labor markets.",
+  "tasks": [
+    "Conduct a systematic literature review of peer-reviewed studies and industry reports (2022-2024) measuring quantitative productivity metrics (e.g., task completion time, lines of code, PR cycle time) for developers using AI coding agents versus control groups",
+    "Analyze empirical data on code reliability outcomes including defect rates, technical debt accumulation, test coverage changes, and maintainability indices in codebases with significant AI-generated contributions",
+    "Investigate security implications by cataloging vulnerability patterns unique to AI-generated code (e.g., hallucinated APIs, outdated library usage, insecure defaults) and evaluating the effectiveness of current mitigation strategies (SAST integration, human-in-the-loop review)",
+    "Model labor market impacts by synthesizing Bureau of Labor Statistics data, developer surveys, and hiring trend analyses to project shifts in role definitions, skill requirements, compensation structures, and entry-level opportunities over 5-10 year horizons",
+    "Develop a framework for responsible AI agent adoption that integrates governance policies, developer upskilling pathways, risk-based deployment guidelines, and metrics for continuous impact monitoring across the four dimensions"
+  ],
+  "is_comparison_query": false
+}

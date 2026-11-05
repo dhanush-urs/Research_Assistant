@@ -1,0 +1,360 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "the-study-evaluated-an-in-house-ai-platform-called-deputydev",
+      "claim": "The study evaluated an in-house AI platform called DeputyDev with 300 engineers over one year.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19708v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 61.0
+    },
+    {
+      "claim_id": "the-study-found-a-31-8-reduction-in-pr-review-cycle-time",
+      "claim": "The study found a 31.8% reduction in PR review cycle time.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19708v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 61.0
+    },
+    {
+      "claim_id": "developer-satisfaction-for-code-review-features-was-85-and-9",
+      "claim": "Developer satisfaction for code review features was 85% and 93% expressed desire to continue using the platform.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19708v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 61.0
+    },
+    {
+      "claim_id": "adoption-scaled-from-4-engagement-in-month-1-to-83-peak-usag",
+      "claim": "Adoption scaled from 4% engagement in month 1 to 83% peak usage by month 6, stabilizing at 60% active engagement.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19708v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 61.0
+    },
+    {
+      "claim_id": "top-adopters-achieved-a-61-increase-in-code-volume-pushed-to",
+      "claim": "Top adopters achieved a 61% increase in code volume pushed to production, contributing to an overall 28% increase in code shipment volume.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2509.19708v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 61.0
+    },
+    {
+      "claim_id": "ai-generated-code-is-consistently-less-secure-with-higher-ra",
+      "claim": "AI-generated code is consistently less secure with higher rates of XSS, SQL injection, and architectural flaws",
+      "supporting_sources": [
+        "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "key-security-vulnerabilities-in-ai-generated-code-concentrat",
+      "claim": "Key security vulnerabilities in AI-generated code concentrate in three areas: Insecure Patterns, Slopsquatting, and Missing Controls",
+      "supporting_sources": [
+        "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "engineering-leaders-must-treat-all-ai-generated-code-as-untr",
+      "claim": "Engineering leaders must treat all AI-generated code as untrusted input and integrate SAST and SCA into PR workflow for continuous security validation",
+      "supporting_sources": [
+        "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "the-study-examined-the-watsonx-code-assistant-wca-an-llm-pow",
+      "claim": "The study examined the watsonx Code Assistant (WCA), an LLM-powered coding assistant deployed internally within IBM.",
+      "supporting_sources": [
+        "https://dl.acm.org/doi/10.1145/3706599.3706670"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 73.0
+    },
+    {
+      "claim_id": "the-research-used-surveys-of-two-user-cohorts-with-669-parti",
+      "claim": "The research used surveys of two user cohorts with 669 participants and unmoderated usability testing with 15 participants.",
+      "supporting_sources": [
+        "https://dl.acm.org/doi/10.1145/3706599.3706670"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 73.0
+    },
+    {
+      "claim_id": "the-case-study-found-that-llm-powered-assistants-often-provi",
+      "claim": "The case study found that LLM-powered assistants often provide net productivity increases but benefits may not be experienced by all users.",
+      "supporting_sources": [
+        "https://dl.acm.org/doi/10.1145/3706599.3706670"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 73.0
+    },
+    {
+      "claim_id": "the-paper-identifies-several-commercial-ai-code-assistants-i",
+      "claim": "The paper identifies several commercial AI code assistants including GitHub Copilot, Amazon Q Developer, Gemini Code Assist, and IBM's watsonx Code Assistant.",
+      "supporting_sources": [
+        "https://dl.acm.org/doi/10.1145/3706599.3706670"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 73.0
+    },
+    {
+      "claim_id": "ai-developer-tools-use-large-language-models-embeddings-and",
+      "claim": "AI developer tools use large language models, embeddings, and automation agents to accelerate coding, testing, security, DevOps, and documentation workflows.",
+      "supporting_sources": [
+        "https://checkmarx.com/learn/ai-security/top-12-ai-developer-tools-in-2026-for-security-coding-and-quality"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 64.0
+    },
+    {
+      "claim_id": "teams-that-adopt-these-tools-typically-see-a-reduction-in-ma",
+      "claim": "Teams that adopt these tools typically see a reduction in manual effort and improved consistency, reliability, and maintainability of their codebases.",
+      "supporting_sources": [
+        "https://checkmarx.com/learn/ai-security/top-12-ai-developer-tools-in-2026-for-security-coding-and-quality"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "ai-coding-assistants-have-shifted-from-optional-tools-to-rou",
+      "claim": "AI coding assistants have shifted from optional tools to routine infrastructure for a large share of developers.",
+      "supporting_sources": [
+        "https://uvik.net/blog/ai-coding-assistant-statistics",
+        "https://ai.blocksize.hr/blog/en/ai-coding-assistants-developer-productivity-2026.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "fewer-developers-say-they-trust-the-output-of-ai-coding-tool",
+      "claim": "Fewer developers say they trust the output of AI coding tools to be accurate.",
+      "supporting_sources": [
+        "https://uvik.net/blog/ai-coding-assistant-statistics"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "enterprise-adoption-of-ai-coding-assistants-has-accelerated",
+      "claim": "Enterprise adoption of AI coding assistants has accelerated quickly, with strong uptake in large organizations and broad platform rollout.",
+      "supporting_sources": [
+        "https://uvik.net/blog/ai-coding-assistant-statistics"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "the-treatment-group-completed-the-task-55-8-faster-than-the",
+      "claim": "The treatment group completed the task 55.8% faster than the control group.",
+      "supporting_sources": [
+        "https://www.alphaxiv.org/abs/2302.06590"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "recruited-software-developers-were-asked-to-implement-an-htt",
+      "claim": "Recruited software developers were asked to implement an HTTP server in JavaScript as quickly as possible.",
+      "supporting_sources": [
+        "https://www.alphaxiv.org/abs/2302.06590"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "the-research-was-conducted-by-a-collaborative-team-from-micr",
+      "claim": "The research was conducted by a collaborative team from Microsoft Research, GitHub Inc., and MIT Sloan School of Management.",
+      "supporting_sources": [
+        "https://www.alphaxiv.org/abs/2302.06590"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "observed-heterogenous-effects-show-promise-for-ai-pair-progr",
+      "claim": "Observed heterogenous effects show promise for AI pair programmers to help people transition into software development careers.",
+      "supporting_sources": [
+        "https://www.alphaxiv.org/abs/2302.06590"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "tools-like-claude-code-brought-the-agentic-loop-into-the-ter",
+      "claim": "Tools like Claude Code brought the agentic loop into the terminal and the editor.",
+      "supporting_sources": [
+        "https://ai.blocksize.hr/blog/en/ai-coding-assistants-developer-productivity-2026.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "agents-are-good-at-exactly-that-surrounding-work",
+      "claim": "Agents are good at exactly that surrounding work.",
+      "supporting_sources": [
+        "https://ai.blocksize.hr/blog/en/ai-coding-assistants-developer-productivity-2026.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "agents-do-boilerplate-scaffolding-and-glue-code-in-seconds-a",
+      "claim": "Agents do boilerplate, scaffolding and glue code in seconds and rarely get it wrong.",
+      "supporting_sources": [
+        "https://ai.blocksize.hr/blog/en/ai-coding-assistants-developer-productivity-2026.html"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "developers-save-an-average-of-3-6-hours-per-week-using-ai-co",
+      "claim": "Developers save an average of ~3.6 hours per week using AI coding tools.",
+      "supporting_sources": [
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics#recommendations-action-checklist",
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 58.0
+    },
+    {
+      "claim_id": "22-of-merged-code-is-now-ai-authored",
+      "claim": "22% of merged code is now AI-authored.",
+      "supporting_sources": [
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics#recommendations-action-checklist",
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 58.0
+    },
+    {
+      "claim_id": "github-copilot-was-developed-in-collaboration-with-openai",
+      "claim": "GitHub Copilot was developed in collaboration with OpenAI.",
+      "supporting_sources": [
+        "https://tech.eslamgaming.com/impact-ai-coding-assistants-developer-productivity-review"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "cursor-offers-a-more-interactive-and-customizable-experience",
+      "claim": "Cursor offers a more interactive and customizable experience.",
+      "supporting_sources": [
+        "https://tech.eslamgaming.com/impact-ai-coding-assistants-developer-productivity-review"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "early-iterations-of-code-completion-tools-such-as-intellisen",
+      "claim": "Early iterations of code completion tools, such as IntelliSense in Visual Studio, laid the groundwork for AI coding assistants.",
+      "supporting_sources": [
+        "https://tech.eslamgaming.com/impact-ai-coding-assistants-developer-productivity-review"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    }
+  ],
+  "conflicts": [
+    {
+      "claim_id": "84-of-developers-now-use-or-plan-to-use-ai-coding-assistants",
+      "claim": "84% of developers now use or plan to use AI coding assistants according to Stack Overflow's 2025 Developer Survey",
+      "supporting_sources": [
+        "https://uvik.net/blog/ai-coding-assistant-statistics",
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics#recommendations-action-checklist",
+        "https://www.kusari.dev/blog/ai-coding-assistants-in-2026-4x-faster-10x-riskier-the-hidden-security-cost",
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics"
+      ],
+      "contradicting_sources": [
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics#recommendations-action-checklist",
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics"
+      ],
+      "support_count": 4,
+      "contradiction_count": 2,
+      "confidence": 15.0
+    },
+    {
+      "claim_id": "github-copilot-has-20-million-all-time-users-as-of-january-2",
+      "claim": "GitHub Copilot has 20 million+ all-time users as of January 2026.",
+      "supporting_sources": [
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics"
+      ],
+      "contradicting_sources": [
+        "https://www.getpanto.ai/blog/ai-coding-assistant-statistics#recommendations-action-checklist"
+      ],
+      "support_count": 1,
+      "contradiction_count": 1,
+      "confidence": 15.0
+    }
+  ],
+  "total_rejected": 0,
+  "duration": 0
+}

@@ -12,7 +12,7 @@ from config import settings
 from utils.parser import safe_parse_json
 from utils.retries import with_retries
 
-llm = get_llm(settings.analyst_model, temperature=0.3)
+llm = get_llm("RESEARCH_SYNTHESIS", temperature=0.3)
 
 async def run_analyst(
     graph: EvidenceGraphOutput,

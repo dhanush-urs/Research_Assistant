@@ -48,17 +48,24 @@ def _extract_first_json_object(text: str) -> Optional[str]:
 def safe_parse_json(content: str, fallback_data=None) -> Any:
     """
     Safely parse JSON from a string, with robust fallbacks:
-    1. Strip markdown fences.
-    2. Extract first valid JSON object using brace counting.
-    3. Remove trailing commas.
-    4. Remove JS-style comments.
-    5. Fallback to json_repair.
+    1. Check for safety/content filter responses
+    2. Strip markdown fences.
+    3. Extract first valid JSON object using brace counting.
+    4. Remove trailing commas.
+    5. Remove JS-style comments.
+    6. Fallback to json_repair.
     If parsing completely fails, returns fallback_data or raises ParseError.
     """
     if not content or not content.strip():
         if fallback_data is not None:
             return fallback_data
         raise ParseError("Empty response received from provider")
+
+    # 0. Check for safety/content filter responses
+    cleaned = content.strip().lower()
+    safety_indicators = ["user safety", "content filter", "safety filter", "blocked", "restricted"]
+    if any(indicator in cleaned for indicator in safety_indicators):
+        raise ParseError(f"Content filter response received: {content[:200]}...")
 
     # 1. Strip markdown formatting
     cleaned = content.strip()
@@ -100,6 +107,15 @@ def safe_parse_json(content: str, fallback_data=None) -> Any:
             except Exception:
                 pass
                 
+        try:
+            import sys
+            import os
+            sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+            from backend.diagnostic_logger import log_event
+            log_event("parser", "parse_error", {"error": str(e), "raw_content": content})
+        except Exception:
+            pass
+            
         if fallback_data is not None:
             return fallback_data
         raise ParseError(f"Failed to parse JSON: {e}. Raw content: {content[:200]}...")

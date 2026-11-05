@@ -1,0 +1,11 @@
+{
+  "research_goal": "To comprehensively analyze the impact of AI on software engineering practices, productivity, roles, and future trends.",
+  "tasks": [
+    "Review current literature on AI applications in software development (code generation, testing, debugging, documentation).",
+    "Analyze empirical studies measuring productivity and quality changes due to AI coding assistants (e.g., GitHub Copilot, Amazon CodeWhisperer).",
+    "Investigate shifts in software engineering roles, required skills, and team dynamics caused by AI integration.",
+    "Examine challenges and risks including code security, technical debt, intellectual property, and over-reliance on AI-generated code.",
+    "Identify emerging trends and future directions such as AI-assisted architecture design, autonomous AI agents, and AI-driven DevOps."
+  ],
+  "is_comparison_query": false
+}

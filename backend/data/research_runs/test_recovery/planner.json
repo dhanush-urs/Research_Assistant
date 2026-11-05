@@ -1,0 +1,10 @@
+{
+  "research_goal": "test query",
+  "tasks": [
+    "Search for relevant sources",
+    "Extract and categorise evidence",
+    "Verify and cross-reference claims",
+    "Generate comprehensive report"
+  ],
+  "is_comparison_query": false
+}

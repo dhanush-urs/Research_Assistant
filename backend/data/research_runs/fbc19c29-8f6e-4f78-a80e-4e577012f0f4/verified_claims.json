@@ -1,0 +1,458 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "generative-artificial-intelligence-genai-large-language-mode",
+      "claim": "Generative Artificial Intelligence (GenAI), Large Language Models (LLMs), and emerging Agentic AI constitute the most disruptive transformation in the history of software engineering.",
+      "supporting_sources": [
+        "https://arxiv.org/pdf/2606.12986"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 72.0
+    },
+    {
+      "claim_id": "the-systematic-review-examined-48-verified-influential-peer",
+      "claim": "The systematic review examined 48 verified, influential peer\u2011reviewed publications from 2016 to 2026.",
+      "supporting_sources": [
+        "https://arxiv.org/pdf/2606.12986"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 72.0
+    },
+    {
+      "claim_id": "annual-llm-for-se-output-grew-roughly-five-fold-after-late-2",
+      "claim": "Annual LLM\u2011for\u2011SE output grew roughly five\u2011fold after late 2022.",
+      "supporting_sources": [
+        "https://arxiv.org/pdf/2606.12986"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 72.0
+    },
+    {
+      "claim_id": "the-authors-propose-a-nine-dimension-competency-model-that-s",
+      "claim": "The authors propose a nine\u2011dimension competency model that spans specification, critical evaluation, agent orchestration, and metacognition.",
+      "supporting_sources": [
+        "https://arxiv.org/pdf/2606.12986"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 72.0
+    },
+    {
+      "claim_id": "cset-is-a-policy-research-organization-within-georgetown-uni",
+      "claim": "CSET is a policy research organization within Georgetown University\u2019s Walsh School of Foreign Service.",
+      "supporting_sources": [
+        "https://cset.georgetown.edu/article/ai-and-the-software-vulnerability-lifecycle"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "cset-provides-decision-makers-with-data-driven-analysis-on-t",
+      "claim": "CSET provides decision-makers with data-driven analysis on the security implications of emerging technologies.",
+      "supporting_sources": [
+        "https://cset.georgetown.edu/article/ai-and-the-software-vulnerability-lifecycle"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "cset-conducts-in-depth-research-on-the-world-s-most-critical",
+      "claim": "CSET conducts in-depth research on the world\u2019s most critical technological developments.",
+      "supporting_sources": [
+        "https://cset.georgetown.edu/article/ai-and-the-software-vulnerability-lifecycle"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "code-completion-systems-offering-suggestions-to-a-developer",
+      "claim": "Code-completion systems offering suggestions to a developer in their IDE have become the most frequently used kind of programmer assistance.",
+      "supporting_sources": [
+        "https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74.0
+    },
+    {
+      "claim_id": "ai-pair-programming-tools-such-as-github-copilot-have-a-big",
+      "claim": "AI pair-programming tools such as GitHub Copilot have a big impact on developer productivity.",
+      "supporting_sources": [
+        "https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 79.0
+    },
+    {
+      "claim_id": "perceived-productivity-gains-are-reflected-in-objective-meas",
+      "claim": "Perceived productivity gains are reflected in objective measurements of developer activity.",
+      "supporting_sources": [
+        "https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74.0
+    },
+    {
+      "claim_id": "while-suggestion-correctness-is-important-the-driving-factor",
+      "claim": "While suggestion correctness is important, the driving factor for improvements is whether suggestions are useful as a starting point for further development.",
+      "supporting_sources": [
+        "https://cacm.acm.org/research/measuring-github-copilots-impact-on-productivity"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 74.0
+    },
+    {
+      "claim_id": "ai-drafts-requirements-and-user-stories-in-2026",
+      "claim": "AI drafts requirements and user stories in 2026.",
+      "supporting_sources": [
+        "https://micropyramid.com/blog/the-role-of-artificial-intelligence-in-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-proposes-architectures-in-2026",
+      "claim": "AI proposes architectures in 2026.",
+      "supporting_sources": [
+        "https://micropyramid.com/blog/the-role-of-artificial-intelligence-in-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-coding-assistants-such-as-claude-code-github-copilot-curs",
+      "claim": "AI coding assistants such as Claude Code, GitHub Copilot, Cursor, and Windsurf are now standard tooling.",
+      "supporting_sources": [
+        "https://micropyramid.com/blog/the-role-of-artificial-intelligence-in-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-can-hallucinate",
+      "claim": "AI can hallucinate.",
+      "supporting_sources": [
+        "https://micropyramid.com/blog/the-role-of-artificial-intelligence-in-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-can-generate-insecure-code",
+      "claim": "AI can generate insecure code.",
+      "supporting_sources": [
+        "https://micropyramid.com/blog/the-role-of-artificial-intelligence-in-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-will-transform-software-testing-not-completely-replace-te",
+      "claim": "AI will transform software testing, not completely replace testers.",
+      "supporting_sources": [
+        "https://nichethyself.com/will-ai-replace-software-testers-the-truth-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-tools-can-analyze-code-and-automatically-generate-test-ca",
+      "claim": "AI tools can analyze code and automatically generate test cases, saving time and reducing manual effort.",
+      "supporting_sources": [
+        "https://nichethyself.com/will-ai-replace-software-testers-the-truth-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "machine-learning-models-can-identify-patterns-in-previous-de",
+      "claim": "Machine learning models can identify patterns in previous defects and predict where bugs are likely to occur.",
+      "supporting_sources": [
+        "https://nichethyself.com/will-ai-replace-software-testers-the-truth-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-can-update-test-scripts-automatically-when-ui-changes-red",
+      "claim": "AI can update test scripts automatically when UI changes, reducing maintenance work for QA teams.",
+      "supporting_sources": [
+        "https://nichethyself.com/will-ai-replace-software-testers-the-truth-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "around-70-of-organizations-expect-qa-professionals-to-learn",
+      "claim": "Around 70% of organizations expect QA professionals to learn AI skills, showing role evolution rather than elimination.",
+      "supporting_sources": [
+        "https://nichethyself.com/will-ai-replace-software-testers-the-truth-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "tools-built-on-natural-language-processing-nlp-machine-learn",
+      "claim": "Tools built on natural language processing (NLP), machine learning (ML), and large language models (LLMs) give engineers immediate feedback on quality, traceability, and risk inside their authoring workflow.",
+      "supporting_sources": [
+        "https://www.jamasoftware.com/blog/ai-requirements-management"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "the-payoff-of-ai-in-requirements-management-is-biggest-in-re",
+      "claim": "The payoff of AI in requirements management is biggest in regulated industries, where a single vague requirement can cause months of rework.",
+      "supporting_sources": [
+        "https://www.jamasoftware.com/blog/ai-requirements-management"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-can-flag-a-requirement-as-unverifiable-when-it-lacks-a-me",
+      "claim": "AI can flag a requirement as unverifiable when it lacks a measurable threshold, avoiding a three\u2011month delay for a test engineer to discover the ambiguity.",
+      "supporting_sources": [
+        "https://www.jamasoftware.com/blog/ai-requirements-management"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "natural-language-processing-nlp-is-the-most-mature-technolog",
+      "claim": "Natural language processing (NLP) is the most mature technology among those powering AI requirements tools.",
+      "supporting_sources": [
+        "https://www.jamasoftware.com/blog/ai-requirements-management"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "software-requirements-are-the-foundation-of-every-successful",
+      "claim": "Software requirements are the foundation of every successful software project",
+      "supporting_sources": [
+        "https://visuresolutions.com/ai-engineering/ai-software-requirements-writing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 56.0
+    },
+    {
+      "claim_id": "poorly-written-requirements-lead-to-rework-project-delays-in",
+      "claim": "Poorly written requirements lead to rework, project delays, increased costs, and defects",
+      "supporting_sources": [
+        "https://visuresolutions.com/ai-engineering/ai-software-requirements-writing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-is-becoming-a-powerful-engineering-assistant-capable-of-a",
+      "claim": "AI is becoming a powerful engineering assistant capable of accelerating documentation, improving requirement quality, detecting inconsistencies, and supporting end-to-end traceability",
+      "supporting_sources": [
+        "https://visuresolutions.com/ai-engineering/ai-software-requirements-writing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "modern-llms-nlp-and-ai-powered-requirements-management-platf",
+      "claim": "Modern LLMs, NLP, and AI-powered Requirements Management platforms can analyze stakeholder conversations, extract requirements from unstructured documents, recommend missing functionality, generate acceptance criteria, and continuously assess requirement quality",
+      "supporting_sources": [
+        "https://visuresolutions.com/ai-engineering/ai-software-requirements-writing"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "the-software-development-industry-is-at-an-inflection-point",
+      "claim": "The software development industry is at an inflection point due to convergence of large language models, autonomous agents, and intelligent tooling.",
+      "supporting_sources": [
+        "https://xcubelabs.com/blog/the-impact-of-ai-in-software-development-on-devops-and-automation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-in-software-development-has-become-a-daily-operational-re",
+      "claim": "AI in software development has become a daily operational reality for engineering teams.",
+      "supporting_sources": [
+        "https://xcubelabs.com/blog/the-impact-of-ai-in-software-development-on-devops-and-automation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "devops-philosophy-championed-automation-continuous-feedback",
+      "claim": "DevOps philosophy championed automation, continuous feedback, and rapid iteration.",
+      "supporting_sources": [
+        "https://xcubelabs.com/blog/the-impact-of-ai-in-software-development-on-devops-and-automation"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 56.0
+    },
+    {
+      "claim_id": "the-most-significant-change-in-ai-is-the-ease-of-access-to-g",
+      "claim": "The most significant change in AI is the ease of access to Gen AI tools to regular users.",
+      "supporting_sources": [
+        "https://www.pace.edu/news/ai-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "everyone-with-internet-access-can-use-ai-tools-to-some-exten",
+      "claim": "Everyone with internet access can use AI tools to some extent.",
+      "supporting_sources": [
+        "https://www.pace.edu/news/ai-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "ai-is-impacting-every-aspect-of-our-lives",
+      "claim": "AI is impacting every aspect of our lives.",
+      "supporting_sources": [
+        "https://www.pace.edu/news/ai-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 63.0
+    },
+    {
+      "claim_id": "ai-has-changed-how-work-is-distributed-across-projects",
+      "claim": "AI has changed how work is distributed across projects.",
+      "supporting_sources": [
+        "https://www.pace.edu/news/ai-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "ai-assisted-systems-often-support-routine-development-work-b",
+      "claim": "AI-assisted systems often support routine development work by generating first drafts of code that can be reviewed and refined.",
+      "supporting_sources": [
+        "https://www.pace.edu/news/ai-software-development"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 60.0
+    },
+    {
+      "claim_id": "ai-use-is-now-the-norm-in-software-development",
+      "claim": "AI use is now the norm in software development",
+      "supporting_sources": [
+        "https://openssf.org/blog/2026/01/05/ai-software-development-security-tips-and-the-future-part-2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 56.0
+    },
+    {
+      "claim_id": "ai-generated-results-have-frequent-errors",
+      "claim": "AI-generated results have frequent errors",
+      "supporting_sources": [
+        "https://openssf.org/blog/2026/01/05/ai-software-development-security-tips-and-the-future-part-2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "productivity-is-the-primary-reason-for-ai-adoption-despite-e",
+      "claim": "Productivity is the primary reason for AI adoption despite errors",
+      "supporting_sources": [
+        "https://openssf.org/blog/2026/01/05/ai-software-development-security-tips-and-the-future-part-2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    },
+    {
+      "claim_id": "ai-is-not-human-or-sentient",
+      "claim": "AI is not human or sentient",
+      "supporting_sources": [
+        "https://openssf.org/blog/2026/01/05/ai-software-development-security-tips-and-the-future-part-2"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 54.0
+    }
+  ],
+  "conflicts": [],
+  "total_rejected": 0,
+  "duration": 0
+}

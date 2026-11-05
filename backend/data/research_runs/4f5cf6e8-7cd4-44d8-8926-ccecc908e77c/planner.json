@@ -1,0 +1,11 @@
+{
+  "research_goal": "Assess the current and projected impact of AI technologies on software engineering practices, productivity, quality, and workforce dynamics.",
+  "tasks": [
+    "Conduct a systematic literature review of peer-reviewed studies (2020-2024) measuring the effect of AI coding assistants (e.g., GitHub Copilot, Amazon CodeWhisperer) on developer productivity and code quality.",
+    "Analyze industry case studies documenting AI integration across the software development lifecycle (requirements engineering, design, testing, deployment, maintenance) to identify adoption patterns and outcomes.",
+    "Synthesize findings from major developer surveys (Stack Overflow, JetBrains, GitHub) and analyst reports (Gartner, Forrester, McKinsey) on AI tool adoption rates, perceived benefits, and challenges in professional software teams.",
+    "Evaluate empirical evidence on AI's impact on software security, technical debt, and maintainability, including studies on AI-generated code vulnerabilities and refactoring effectiveness.",
+    "Investigate implications for software engineering education and labor markets by reviewing curriculum changes, certification trends, and employment data for AI-augmented development roles."
+  ],
+  "is_comparison_query": false
+}

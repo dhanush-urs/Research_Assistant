@@ -6,7 +6,7 @@ from typing import Callable
 from utils.parser import safe_parse_json
 from utils.retries import with_retries
 
-llm = get_llm(settings.planner_model, temperature=0.3)
+llm = get_llm("PLANNER", temperature=0.3)
 
 async def run_mapper(intent: IntentOutput, emit_cb: Callable) -> MapperOutput:
     emit_cb("info", f"Mapping research directions for: {intent.resolved_topic}", "log")
@@ -19,9 +19,10 @@ async def run_mapper(intent: IntentOutput, emit_cb: Callable) -> MapperOutput:
     }
     num_subtopics = scale_map.get(intent.scale, 12)
     
-    prompt = f"""You are a senior research planner. Your task is to decompose a broad topic into EXACTLY {num_subtopics} major subtopics for deep research.
-NEVER exceed 30 subtopics. Prioritize depth over quantity.
-Remove overlap, rank them by importance, and ensure they cover fundamental concepts, recent trends, applications, and challenges.
+    prompt = f"""You are a senior research planner. Your task is to decompose a broad topic into UP TO {num_subtopics} major subtopics for deep research.
+NEVER exceed 30 subtopics. Prioritize depth and relevance over quantity.
+CRITICAL: Discard any subtopic that is not directly and exclusively tied to the core topic. Do not generate filler subtopics just to reach the count.
+Remove overlap, rank them by importance, and ensure they cover fundamental concepts, recent trends, applications, and challenges of the core topic.
 
 Resolved Topic: {intent.resolved_topic}
 Output valid JSON ONLY matching this schema:

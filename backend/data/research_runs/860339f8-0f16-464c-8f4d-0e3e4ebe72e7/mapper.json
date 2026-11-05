@@ -1,0 +1,10 @@
+{
+  "topic": "Impact of AI Coding Agents (LLM-based Code Generators) on Software Engineering Practices and Outcomes",
+  "subtopics": [
+    "Effect on developer productivity and code quality metrics",
+    "Changes in code review and collaboration workflows",
+    "Impact on software testing, debugging, and verification practices",
+    "Influence on software architecture and design decision-making",
+    "Security implications and vulnerability introduction risks"
+  ]
+}

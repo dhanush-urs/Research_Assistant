@@ -1,0 +1,401 @@
+{
+  "verified_claims": [
+    {
+      "claim_id": "lara-is-a-novel-benchmark-with-2326-test-cases-across-four-q",
+      "claim": "LaRA is a novel benchmark with 2326 test cases across four QA tasks and three long context types.",
+      "supporting_sources": [
+        "https://icml.cc/virtual/2025/poster/46069"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "the-optimal-choice-between-rag-and-lc-depends-on-a-complex-i",
+      "claim": "The optimal choice between RAG and LC depends on a complex interplay of model capabilities, context length, task type, and retrieval characteristics.",
+      "supporting_sources": [
+        "https://icml.cc/virtual/2025/poster/46069"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "neither-rag-nor-long-context-llms-are-a-silver-bullet-their",
+      "claim": "Neither RAG nor long-context LLMs are a silver bullet; their relative strengths and weaknesses depend on a wide range of factors.",
+      "supporting_sources": [
+        "https://icml.cc/virtual/2025/poster/46069"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "our-code-and-dataset-is-provided-at-https-github-com-alibaba",
+      "claim": "Our code and dataset is provided at https://github.com/Alibaba-NLP/LaRA.",
+      "supporting_sources": [
+        "https://icml.cc/virtual/2025/poster/46069"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "rag-remains-a-cost-efficient-choice-for-document-analysis-th",
+      "claim": "RAG remains a cost-efficient choice for document analysis, though traceability depends on designed provenance and citation controls for large, growing corpora and narrow queries.",
+      "supporting_sources": [
+        "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "genuinely-long-context-models-retain-a-real-independently-me",
+      "claim": "Genuinely long-context models retain a real, independently measured accuracy edge for tasks requiring synthesis across an entire document, at a real cost premium.",
+      "supporting_sources": [
+        "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "hybrid-adaptive-routing-between-long-context-ai-and-rag-is-c",
+      "claim": "Hybrid, adaptive routing between long-context AI and RAG is currently the most evidence-backed middle path.",
+      "supporting_sources": [
+        "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "long-context-llms-advertise-context-windows-from-google-gemi",
+      "claim": "Long-context LLMs advertise context windows from Google Gemini 2.5 Pro's 1,048,576 tokens to Magic.dev's experimental 100-million-token research model.",
+      "supporting_sources": [
+        "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "independent-benchmarking-shows-advertised-and-effective-cont",
+      "claim": "Independent benchmarking shows advertised and effective context rarely match, as demonstrated by NVIDIA's RULER benchmark.",
+      "supporting_sources": [
+        "https://intuitionlabs.ai/articles/long-context-ai-vs-retrieval-rag"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "retrieval-augmented-generation-rag-is-a-powerful-tool-for-la",
+      "claim": "Retrieval Augmented Generation (RAG) is a powerful tool for Large Language Models (LLMs) to efficiently process overly lengthy contexts.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.16833v1",
+        "https://aclanthology.org/2024.emnlp-industry.66"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 67.0
+    },
+    {
+      "claim_id": "recent-llms-like-gemini-1-5-and-gpt-4-show-exceptional-capab",
+      "claim": "Recent LLMs like Gemini-1.5 and GPT-4 show exceptional capabilities to understand long contexts directly.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.16833v1",
+        "https://www.meilisearch.com/blog/rag-vs-long-context-llms",
+        "https://aclanthology.org/2024.emnlp-industry.66"
+      ],
+      "contradicting_sources": [],
+      "support_count": 3,
+      "contradiction_count": 0,
+      "confidence": 68.0
+    },
+    {
+      "claim_id": "retrieval-augmented-generation-rag-has-significantly-lower-c",
+      "claim": "Retrieval Augmented Generation (RAG) has significantly lower cost, which remains a distinct advantage.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.16833v1"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 61.0
+    },
+    {
+      "claim_id": "self-route-significantly-reduces-computation-cost-while-main",
+      "claim": "Self-Route significantly reduces computation cost while maintaining comparable performance to long-context LLMs.",
+      "supporting_sources": [
+        "https://arxiv.org/html/2407.16833v1",
+        "https://aclanthology.org/2024.emnlp-industry.66"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 64.0
+    },
+    {
+      "claim_id": "rag-connects-information-retrieval-with-llms-to-generate-acc",
+      "claim": "RAG connects information retrieval with LLMs to generate accurate responses by searching external knowledge bases for relevant documents",
+      "supporting_sources": [
+        "https://www.meilisearch.com/blog/rag-vs-long-context-llms",
+        "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 56.0
+    },
+    {
+      "claim_id": "rag-reduces-the-likelihood-of-ai-hallucinations",
+      "claim": "RAG reduces the likelihood of AI hallucinations",
+      "supporting_sources": [
+        "https://www.meilisearch.com/blog/rag-vs-long-context-llms",
+        "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 56.0
+    },
+    {
+      "claim_id": "long-context-llms-are-designed-to-handle-much-larger-context",
+      "claim": "Long-context LLMs are designed to handle much larger context window sizes than standard models, sometimes processing millions of tokens without retrieval",
+      "supporting_sources": [
+        "https://www.meilisearch.com/blog/rag-vs-long-context-llms",
+        "https://www.getmaxim.ai/blog/llm-rag-compare"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "long-context-llms-can-mitigate-the-needle-in-a-haystack-prob",
+      "claim": "Long-context LLMs can mitigate the needle in a haystack problem",
+      "supporting_sources": [
+        "https://www.superannotate.com/blog/rag-vs-long-context-llms",
+        "https://www.getmaxim.ai/blog/llm-rag-compare"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 57.0
+    },
+    {
+      "claim_id": "research-found-mistral-medium-model-performance-scales-only",
+      "claim": "Research found mistral-medium model performance scales only for some tasks but degenerates for majority as context grows",
+      "supporting_sources": [
+        "https://www.getmaxim.ai/blog/llm-rag-compare"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 53.0
+    },
+    {
+      "claim_id": "rag-models-enhance-performance-by-integrating-external-knowl",
+      "claim": "RAG models enhance performance by integrating external knowledge and are effective for closed questions and complex document comprehension",
+      "supporting_sources": [
+        "https://www.getmaxim.ai/blog/llm-rag-compare"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 53.0
+    },
+    {
+      "claim_id": "long-context-llms-excel-at-managing-large-volumes-of-informa",
+      "claim": "Long-context LLMs excel at managing large volumes of information but come with high computational costs",
+      "supporting_sources": [
+        "https://www.getmaxim.ai/blog/llm-rag-compare"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 53.0
+    },
+    {
+      "claim_id": "large-language-models-know-absolutely-nothing-about-events-a",
+      "claim": "Large language models know absolutely nothing about events after their training cutoff, such as what happened five minutes ago, internal company docs, private codebase, proprietary workflows, or PDFs in a database.",
+      "supporting_sources": [
+        "https://commandcode.ai/guides/rag-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "retrieval-augmented-generation-rag-became-the-default-archit",
+      "claim": "Retrieval-Augmented Generation (RAG) became the default architecture for AI search, company chatbots, coding assistants, document Q&A, and enterprise AI systems over the past two years.",
+      "supporting_sources": [
+        "https://commandcode.ai/guides/rag-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "some-language-models-now-support-context-windows-of-1-millio",
+      "claim": "Some language models now support context windows of 1 million tokens, 2 million tokens, or even larger.",
+      "supporting_sources": [
+        "https://www.superannotate.com/blog/rag-vs-long-context-llms",
+        "https://commandcode.ai/guides/rag-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 2,
+      "contradiction_count": 0,
+      "confidence": 55.0
+    },
+    {
+      "claim_id": "a-typical-rag-pipeline-involves-chunking-documents-generatin",
+      "claim": "A typical RAG pipeline involves chunking documents, generating embeddings, storing them in a vector database, performing semantic search, and injecting the retrieved chunks into the LLM's context window alongside the user query.",
+      "supporting_sources": [
+        "https://commandcode.ai/guides/rag-in-2026"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "the-paper-is-titled-towards-understanding-systems-trade-offs",
+      "claim": "The paper is titled 'Towards Understanding Systems Trade-offs in Retrieval-Augmented Generation Model Inference'",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Towards-Understanding-Systems-Trade-offs-in-Model-Shen-Umar/b5271b00029a1b8cb3e421a3537fe64a0a40d80f"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "the-paper-authors-are-michael-shen-muhammad-umar-kiwan-maeng",
+      "claim": "The paper authors are Michael Shen, Muhammad Umar, Kiwan Maeng, G. Edward Suh, and Udit Gupta",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Towards-Understanding-Systems-Trade-offs-in-Model-Shen-Umar/b5271b00029a1b8cb3e421a3537fe64a0a40d80f"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "the-paper-was-published-on-arxiv-in-2024",
+      "claim": "The paper was published on ArXiv in 2024",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Towards-Understanding-Systems-Trade-offs-in-Model-Shen-Umar/b5271b00029a1b8cb3e421a3537fe64a0a40d80f"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 53.0
+    },
+    {
+      "claim_id": "the-paper-has-corpus-id-274776525",
+      "claim": "The paper has Corpus ID 274776525",
+      "supporting_sources": [
+        "https://www.semanticscholar.org/paper/Towards-Understanding-Systems-Trade-offs-in-Model-Shen-Umar/b5271b00029a1b8cb3e421a3537fe64a0a40d80f"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "rag-was-developed-to-process-more-information-than-initial-c",
+      "claim": "RAG was developed to process more information than initial context windows could handle",
+      "supporting_sources": [
+        "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 53.0
+    },
+    {
+      "claim_id": "long-context-models-like-claude-2-can-continuously-take-in-i",
+      "claim": "Long-context models like Claude 2 can continuously take in inputs, reason, and retrieve information on the fly",
+      "supporting_sources": [
+        "https://www.superannotate.com/blog/rag-vs-long-context-llms"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 51.0
+    },
+    {
+      "claim_id": "results-reveal-that-when-resourced-sufficiently-lc-consisten",
+      "claim": "Results reveal that when resourced sufficiently, LC consistently outperforms RAG in terms of average performance.",
+      "supporting_sources": [
+        "https://aclanthology.org/2024.emnlp-industry.66"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 49.0
+    },
+    {
+      "claim_id": "rag-s-significantly-lower-cost-remains-a-distinct-advantage",
+      "claim": "RAG's significantly lower cost remains a distinct advantage.",
+      "supporting_sources": [
+        "https://aclanthology.org/2024.emnlp-industry.66"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 49.0
+    },
+    {
+      "claim_id": "rag-enables-ai-to-answer-questions-about-recent-events-by-pu",
+      "claim": "RAG enables AI to answer questions about recent events by pulling from live data rather than frozen training sets",
+      "supporting_sources": [
+        "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 47.0
+    },
+    {
+      "claim_id": "rag-makes-general-purpose-models-useful-for-specialized-fiel",
+      "claim": "RAG makes general-purpose models useful for specialized fields without the prohibitive costs of fine-tuning",
+      "supporting_sources": [
+        "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 47.0
+    },
+    {
+      "claim_id": "frameworks-like-langchain-llamaindex-and-hugging-face-provid",
+      "claim": "Frameworks like LangChain, LlamaIndex, and Hugging Face provide production-ready tools for RAG",
+      "supporting_sources": [
+        "https://redis.io/blog/rag-vs-large-context-window-ai-apps"
+      ],
+      "contradicting_sources": [],
+      "support_count": 1,
+      "contradiction_count": 0,
+      "confidence": 47.0
+    }
+  ],
+  "conflicts": [],
+  "total_rejected": 0,
+  "duration": 0
+}
