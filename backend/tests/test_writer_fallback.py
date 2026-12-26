@@ -43,7 +43,7 @@ async def test_writer_fallback_preserves_bibliography(monkeypatch):
     # Verify fallback
     report = result.result.get("report", "")
     
-    assert result.status == "completed"
+    assert result.status == "error"
     assert result.metadata.get("fallback") is True
     assert "Research Report: Error" in report
     

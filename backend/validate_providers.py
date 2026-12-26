@@ -8,8 +8,7 @@ from typing import Dict, Any
 from config import settings
 from routing.model_router import model_router, PROFILES
 from providers.errors import ProviderError
-from llm import get_llm
-from graph.builder import build_graph
+import llm  # registers configured providers
 
 # Setup basic logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s [%(levelname)s] %(message)s')

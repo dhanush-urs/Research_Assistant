@@ -1,0 +1,69 @@
+# Research OS — Implementation Plan
+
+## Priority Batches
+
+- [x] **Phase 0 — Discovery & Baseline:** Full repo inspection, dependency & production execution map, live provider model catalog verification, frontend baseline checks, backend baseline `pytest` run.
+- [x] **P0 — Critical Fixes:**
+  - Fix `consensus_node` returning `None` in production (`safe_node` missing `"consensus"`).
+  - Wire `validation_gate` into `workflow_plugin.py`.
+  - Fix `claim_extractor_plugin.py` accepting rejected high-quality documents.
+  - Fix `evidence_graph_plugin.py` storing `netloc` instead of full URL; add deterministic SHA-256 IDs; commit SQLite UPSERTs with `session_id` isolation.
+  - Fix `writer_plugin.py` `safe_node` returning `str` class; stop dumping full appendices into failed sections; restrict body citations to accepted sources; protect appendices from self-healing.
+  - Fix SSRF vulnerability, path traversal, prompt injection delimiters, XSS `javascript:` hrefs, and `parser.py` false `"blocked"` refusal.
+  - Fix `claim_verifier_plugin.py` eager import-time HuggingFace download & event-loop blocking.
+- [x] **P1 — High-Priority Fixes:**
+  - Reconfigure `ModelRouter` & providers with verified live free-tier models, `Retry-After` cooldown failover, sliding-window Groq 8k TPM pacing, circuit breakers, token tracking, and OpenRouter adapter wiring.
+  - Fix `analyst_plugin.py` dropping `consensus_findings` / `conflicting_findings`.
+  - Fix `writer_plugin.py` tautological `coverage_score`, `degraded_sections` tracking, and naive TF-IDF dropping of structural sections.
+  - Fix `workflow_plugin.py` `asyncio.CancelledError` swallowing, non-idempotent `register_agents()`, `report.md` JSON dump, and `AgentOutput` unwrap guards.
+  - Fix frontend `SourceExplorer.tsx` URL crash / reversed merge / diversity case / literal `{rejectedSources.length}`, `FindingsView.tsx` confidence scaling, `ReportViewer.tsx` `filtered_count` bug, `ETAEstimator.tsx` stale refs, `PipelineTimeline.tsx` missing nodes, and `page.tsx` hardcoded `"Healthy"` badge + empty Live Metrics + Stop button.
+- [x] **P2 — Medium Improvements:**
+  - Centralized `CitationEngine` (IEEE, APA, BibTeX).
+  - Export subsystem (`MD`, `JSON`, `CSV`, `BibTeX`, `DOCX`, `PDF` via PyMuPDF with embedded fonts).
+  - SSE `event_id` replay buffer (`/api/research/{id}/events`), explicit cancel endpoint, `/api/health`, `/api/ready`, `/api/providers`.
+  - SQLite additive migrations, atomic writes, session search/rename/import/export.
+  - Fix `test_recovery.py` mocking, `test_source_scoring.py` calendar bug, `test_writer_fallback.py` honest status, `vitest.config.ts` Playwright exclusion, `requirements.txt` / `.gitignore` / `.github/workflows/ci.yml`.
+- [x] **P3 — Incremental Enhancements:**
+  - Free official academic connectors (arXiv, OpenAlex, Crossref, Semantic Scholar, PubMed).
+  - SQLite-backed Research Memory & Knowledge Base (`/api/memory/search`, project isolation).
+  - Evidence-grounded follow-up chat (`/api/sessions/{id}/chat`) and explicitly labeled hypothesis/experiment generator (`/api/sessions/{id}/hypotheses`).
+- [x] **Phase 2 — Hardening, Security, UI Completion & Verification:**
+  - Remediate `npm audit` compatibly (**37 → 2**: `0 critical, 0 high, 2 moderate` via `next@16.5.3`, `eslint-config-next@16.5.3`, `shadcn@4.24.1`, `vitest@4.1.12`, non-forcing `npm audit fix`).
+  - Resolve stale shell `NVIDIA_API_KEY` precedence safely via opt-in `PREFER_DOTENV=1` (`./strt`) + secret-free mismatch warning in `backend/llm.py`.
+  - Add free unauthenticated general web search fallback (`backend/services/free_web_search.py`: Wikipedia, HN Algolia, DDG Instant) alongside optional Tavily + academic connectors, plus Crossref 429 `Retry-After` retry.
+  - Wire frontend `Follow-up Chat` and `Hypotheses` tabs + Next.js proxy routes (`/api/sessions/[id]/chat`, `/api/sessions/[id]/hypotheses`) and `BACKEND_URL` env support on remaining session proxies.
+  - Fix two Playwright-discovered UI bugs: intermediate SSE `state` events overwriting `pipelineState` (`Complete`/`Run` shown mid-run) and `@base-ui/react/tabs` inactive panels remaining visible.
+  - Back up and untrack all 481 generated runtime artifacts (`git rm --cached`, preserving all files on disk & history untouched) and ignore `storage/` & `backend/storage/`.
+  - Validate `.github/workflows/ci.yml` YAML and migrate all 8 legacy tests (`test_source_categorization`, `test_source_scoring`, `test_filtering_audit`, `test_claim_extraction`, `test_architecture_fixes`, `test_final_correctness`, `test_writer_degradation`, `test_recovery`) to production `*_plugin.py` / `workflow_plugin.py` (catching & fixing `huggingface.co/papers/` classification).
+  - Add `test_phase2_verification.py` (9 tests covering env precedence, free web search, Crossref 429, SSE reconnect/cancel/monotonicity, restart recovery, session isolation, and content-level verification of all 6 export formats).
+- [x] **Phase 3 — Performance Optimization, Accuracy & Final Product Completion:**
+  - Profiled every stage across Q1–Q4; parallelized chunk extraction (`claim_extractor_plugin.py`, `Semaphore(4)`), `consensus_engine.py` (`Semaphore(4)`), and `writer_plugin.py` (`Semaphore(4)`).
+  - Replaced arbitrary 80-entity validation cap with full-corpus `find_unmatched_entities()` grounding (0 false warnings on Q1 v3 & Q4 v3).
+  - Fixed Q4 single-cluster collapse (`ValueError: Cosine affinity cannot be used when X contains zero vectors`) with `min_df=1` retry, `-1` uncategorized routing, L2-normalized Euclidean ward linkage, and silhouette-optimal `k` (`1 → 10` clusters, `1 → 8` findings on Q4).
+  - Configured independent per-provider Groq quotas (`groq_fast=10 RPM / 6s`, `groq=20 RPM / 3s`) in `ModelRouter` and `config.py`.
+  - Added query compaction, per-host polite pacing, optional `mailto=` polite-pool support, single `Retry-After` retry, and 15-min TTL caching to `academic_search.py` and `free_web_search.py`.
+  - Implemented interactive `EvidenceGraphCanvas.tsx` (pan/zoom/filter/inspector/traceability) and `SessionHistoryDrawer.tsx` (search/rename/reopen/export/confirm delete).
+  - Cleaned backend warnings (`960 → 129 → 6`, zero Research OS warnings) via `pytest.ini` and timezone-aware UTC timestamps in `core/{event_bus,plugin,agent_registry}.py` & `test_plugin_system.py`.
+  - Archived **20** verified unused legacy files into `backend/archive/legacy_v1/`.
+  - Resolved the last 2 moderate `npm audit` findings via semver-safe override `postcss-selector-parser@6.1.6` (**`37 → 2 → 0 vulnerabilities`**).
+  - Hardened `API_KEY_AUTH` with `hmac.compare_digest` + added `test_phase3_verification.py` (`8/8` pass).
+- [x] **Phase 4 — Final Release Stabilization:**
+  - Batched, checkpointed, provider-aware Analyst (`analyst_is_partial: false` on Q1 v4 & Q4 v4, `2.4×–2.5×` faster).
+  - Writer `finish_reason` detection, targeted continuation, overlap dedup, citation validation, completeness check (`0` truncated sections on Q1 v4 & Q4 v4).
+  - Adaptive provider scheduling (`gemini` 12 RPM + 429 backoff / decay; Q1 429s `15 → 9`, Q4 429s `9 → 2`).
+  - Manual entailment & inline citation audit (`entailment_audit_v4.json`).
+  - Full regression suite (**`162/162` pytest**, `0` npm vulns, `vitest 2/2`, `tsc`, `eslint`, `next build`, Playwright `2/2`, secret scan `0` hits).
+- [x] **Phase 5 — v1.0.0 Citation-Integrity Fix:**
+  - Replaced cluster-level citation bundling and `_compact_evidence_brief(max_sources=15)` with `backend/services/citation_entailment.py` (`ClaimEvidenceRecord`, TF-IDF retrieval + token-aware overflow batching across ALL accepted sources, per-clause/stat/quote/polarity audit & repair, `[C#]` verbatim Evidence Appendix).
+  - Wired `extracted_claims` in `workflow_plugin.py::writer_node` and integrated entailment audit + strict prompt rules into `writer_plugin.py`.
+  - Verified on offline v4 dry-run, 8 new regression tests (`test_citation_integrity.py`), **`170/170` pytest**, frontend `0` vulns / `vitest 2/2` / `tsc` / `eslint` / `next build`, Playwright `2/2`, secret scan `0` real hits, and live **Q1 v5 & Q4 v5** runs.
+- [x] **Phase 5b — v1.0.0 Release-Blocking Fixes:**
+  - Empty `<think>`-only/blank reasoning outputs raise `ProviderError` in `openai_compat.py` & `model_router.py` for bounded retry + alternate provider failover; Writer adds `FAST_EXTRACTION` alternate-profile recovery + deterministic evidence-grounded `_build_deterministic_section()` fallback + post-removal `_ensure_non_empty_sections()`.
+  - Default `remove_unsupported=True` removes unsupported fabricated statistics/quotes/table rows from the published report body (preserving them ONLY in `## Integrity Report` audit log) and runs BEFORE `validate_report_combined()`.
+  - Fixed bare-number token follow-up (`64,000` within `"token"` window) and leading directive verb stripping (`"Choose MiniMax Code"` → `"MiniMax Code"`, preserving detection of fabricated `"Choose FakeLab Turbo"`).
+  - Verified **`177/177` pytest** (`test_v1_release_blockers.py` +7), `0` npm vulns, `vitest 2/2`, `tsc`, `eslint`, `next build`, Playwright `2/2`, secret scan `216` files `0` real hits, and final live **Q1 v6 & Q4 v6** (**`completed`, `0/5` degraded, `0` error stubs, `0` empty sections, `0` validation warnings, `0` unverified published stats, `74/74` & `48/48` verified quotes**).
+  - Updated `RELEASE_NOTES_v1.0.0.md` and all 10 deliverables.
+- [ ] **Remaining / Deferred (External / Optional):**
+  - Supply `OPENROUTER_API_KEY` to live-verify OpenRouter emergency fallback.
+  - Multi-tenant OAuth/JWT & user-scoped DB ownership before exposing publicly as multi-user SaaS.
+  - Execute GitHub Actions CI remotely and deploy to target cloud environment.

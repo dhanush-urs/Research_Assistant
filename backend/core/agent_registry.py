@@ -6,7 +6,7 @@ Manages agent plugins with agent-specific lifecycle and execution.
 
 import asyncio
 from typing import Dict, List, Optional, Any
-from datetime import datetime
+from datetime import datetime, timezone
 import logging
 
 from .plugin_registry import PluginRegistry
@@ -87,7 +87,7 @@ class AgentRegistry(PluginRegistry):
         self.active_executions[execution_id] = {
             "agent_id": agent_id,
             "input_data": input_data.model_dump(),
-            "started_at": datetime.utcnow(),
+            "started_at": datetime.now(timezone.utc),
             "status": "running"
         }
         
@@ -104,14 +104,14 @@ class AgentRegistry(PluginRegistry):
         
         try:
             # Execute agent
-            start_time = datetime.utcnow()
+            start_time = datetime.now(timezone.utc)
             output = await agent.execute(input_data)
-            duration = (datetime.utcnow() - start_time).total_seconds()
+            duration = (datetime.now(timezone.utc) - start_time).total_seconds()
             
             # Update execution tracking
             self.active_executions[execution_id].update({
                 "status": "completed",
-                "completed_at": datetime.utcnow(),
+                "completed_at": datetime.now(timezone.utc),
                 "duration_seconds": duration,
                 "output": output.model_dump()
             })
@@ -138,7 +138,7 @@ class AgentRegistry(PluginRegistry):
             # Update execution tracking
             self.active_executions[execution_id].update({
                 "status": "failed",
-                "failed_at": datetime.utcnow(),
+                "failed_at": datetime.now(timezone.utc),
                 "error": str(e)
             })
             
@@ -189,7 +189,7 @@ class AgentRegistry(PluginRegistry):
         self.active_executions[execution_id] = {
             "agent_id": agent_id,
             "checkpoint": checkpoint.model_dump(),
-            "started_at": datetime.utcnow(),
+            "started_at": datetime.now(timezone.utc),
             "status": "resuming"
         }
         
@@ -206,14 +206,14 @@ class AgentRegistry(PluginRegistry):
         
         try:
             # Resume agent
-            start_time = datetime.utcnow()
+            start_time = datetime.now(timezone.utc)
             output = await agent.resume(checkpoint)
-            duration = (datetime.utcnow() - start_time).total_seconds()
+            duration = (datetime.now(timezone.utc) - start_time).total_seconds()
             
             # Update execution tracking
             self.active_executions[execution_id].update({
                 "status": "completed",
-                "completed_at": datetime.utcnow(),
+                "completed_at": datetime.now(timezone.utc),
                 "duration_seconds": duration,
                 "output": output.model_dump()
             })
@@ -228,7 +228,7 @@ class AgentRegistry(PluginRegistry):
             # Update execution tracking
             self.active_executions[execution_id].update({
                 "status": "failed",
-                "failed_at": datetime.utcnow(),
+                "failed_at": datetime.now(timezone.utc),
                 "error": str(e)
             })
             
@@ -263,7 +263,7 @@ class AgentRegistry(PluginRegistry):
         # Update execution tracking
         execution.update({
             "status": "cancelled",
-            "cancelled_at": datetime.utcnow()
+            "cancelled_at": datetime.now(timezone.utc)
         })
         
         # Emit cancel event

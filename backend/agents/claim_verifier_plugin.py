@@ -1,77 +1,123 @@
 """
 Claim Verifier Agent Plugin for Research OS.
 
-Migrated from the original claim_verifier.py to use the AgentPlugin interface.
+Fixes production defects:
+- Lazy thread-safe embedding model loading (NO import-time HuggingFace download or double-load)
+- Non-blocking encoding via asyncio.to_thread
+- Strictly matches claims against status == "passed" documents (using normalized URLs)
+- Handles single-claim inputs safely (no AgglomerativeClustering crash)
+- Never fabricates verified claims when embeddings fail (explicitly marks "unverified")
+- Counts independent domains (source_domain_count) and assigns explicit verification states:
+  supported | partially_supported | contradicted | insufficient_evidence | unverified
+- Avoids false numeric contradictions from differing publication years
 """
 
-import numpy as np
-from sentence_transformers import SentenceTransformer
-from sklearn.cluster import AgglomerativeClustering
-from typing import Dict, Any, Optional, Callable, List
-from datetime import datetime
-
-from core.agent_plugin import AgentPlugin, AgentInput, AgentOutput, AgentCheckpoint, PluginConfig
-from core.plugin import PluginStatus, PluginMetadata, Permission
-from models.schemas import FactCheckOutput, ClaimExtractionOutput, ClaimVerificationOutput, EvidenceMatch
+import asyncio
+import logging
 import re
+import threading
+from datetime import datetime, timezone
+from typing import Any, Callable, Dict, List, Optional
+from urllib.parse import urlparse
+
+import numpy as np
+from sklearn.cluster import AgglomerativeClustering
+
+from core.agent_plugin import AgentCheckpoint, AgentInput, AgentOutput, AgentPlugin, PluginConfig
+from core.plugin import Permission, PluginMetadata, PluginStatus
+from models.schemas import ClaimExtractionOutput, ClaimVerificationOutput, EvidenceMatch, FactCheckOutput
+from services.academic_search import normalize_url
+
+logger = logging.getLogger(__name__)
+
+# Lazy singleton — never download models at import time!
+_embedder_instance: Optional[Any] = None
+_embedder_lock = threading.Lock()
+SentenceTransformer = None  # Kept patchable for tests that monkeypatch module attribute
 
 
-# Load small, fast local embedding model for semantic verification
-embedder = SentenceTransformer('all-MiniLM-L6-v2')
+def _get_embedder():
+    global _embedder_instance, SentenceTransformer
+    if _embedder_instance is not None:
+        return _embedder_instance
+    with _embedder_lock:
+        if _embedder_instance is not None:
+            return _embedder_instance
+        if SentenceTransformer is None:
+            from sentence_transformers import SentenceTransformer as _ST
+            SentenceTransformer = _ST
+        _embedder_instance = SentenceTransformer("all-MiniLM-L6-v2")
+        return _embedder_instance
+
+
+def _root_domain(url: str) -> str:
+    try:
+        host = urlparse(url or "").netloc.lower()
+        if host.startswith("www."):
+            host = host[4:]
+        parts = host.split(".")
+        if len(parts) >= 2:
+            return ".".join(parts[-2:])
+        return host
+    except Exception:
+        return ""
 
 
 def similarity(c1: str, c2: str) -> float:
-    """Calculate similarity between two claim strings"""
-    s1 = set(c1.lower().split())
-    s2 = set(c2.lower().split())
+    """Calculate lexical overlap between two claim strings."""
+    s1 = set(re.findall(r"[a-z0-9]+", (c1 or "").lower()))
+    s2 = set(re.findall(r"[a-z0-9]+", (c2 or "").lower()))
     if not s1 or not s2:
         return 0.0
-    inter = s1.intersection(s2)
-    return len(inter) / max(len(s1), len(s2))
+    return len(s1 & s2) / max(len(s1), len(s2))
+
+
+def _non_year_numbers(text: str) -> set[str]:
+    nums = set(re.findall(r"\b\d+(?:\.\d+)?%?\b", (text or "").lower()))
+    return {n for n in nums if not re.fullmatch(r"(19|20)\d{2}", n)}
 
 
 def detect_conflict(c1: str, c2: str) -> bool:
-    """Detect if two claims contradict each other"""
-    c1_lower = c1.lower()
-    c2_lower = c2.lower()
-    
-    nums1 = set(re.findall(r'\d+', c1_lower))
-    nums2 = set(re.findall(r'\d+', c2_lower))
-    if nums1 and nums2 and nums1 != nums2:
-        if similarity(c1, c2) > 0.4:
-            return True
-            
-    negations = {'not', 'never', 'cannot', "can't", "won't", 'false', 'none'}
-    n1 = set(c1_lower.split()).intersection(negations)
-    n2 = set(c2_lower.split()).intersection(negations)
-    if (n1 and not n2) or (n2 and not n1):
-        if similarity(c1, c2) > 0.4:
-            return True
-            
+    """Detect likely factual contradiction between two semantically grouped claims."""
+    sim = similarity(c1, c2)
+    if sim <= 0.45:
+        return False
+
+    c1_lower = (c1 or "").lower()
+    c2_lower = (c2 or "").lower()
+
+    # Check non-year quantitative mismatches (e.g., "40% speedup" vs "12% speedup")
+    nums1 = _non_year_numbers(c1_lower)
+    nums2 = _non_year_numbers(c2_lower)
+    if nums1 and nums2 and nums1 != nums2 and sim >= 0.55:
+        return True
+
+    # Check explicit polarity/negation flip
+    negations = {"not", "never", "cannot", "can't", "won't", "false", "none", "no", "failed", "ineffective"}
+    t1 = set(re.findall(r"[a-z']+", c1_lower))
+    t2 = set(re.findall(r"[a-z']+", c2_lower))
+    if bool(t1 & negations) != bool(t2 & negations):
+        return True
+
     return False
 
 
 class ClaimVerifierAgent(AgentPlugin):
-    """
-    Claim verifier agent plugin for Research OS.
-    
-    Verifies claims using semantic clustering and conflict detection.
-    """
-    
+    """Claim verifier plugin using lazy embeddings, clustering, and conflict detection."""
+
     def __init__(self, config: PluginConfig):
         super().__init__(config)
-        self._embedder = None
+        self._embedder_ready = False
         self._fallback_output = None
         self._emit_callback = None
-    
+
     async def metadata(self) -> PluginMetadata:
-        """Return claim verifier agent metadata"""
         return PluginMetadata(
             plugin_id=self.plugin_id,
             plugin_type="agent",
             name="Claim Verifier",
-            version="2.0.0",
-            description="Claim verification agent using semantic clustering and conflict detection",
+            version="2.1.0",
+            description="Claim verifier with lazy embeddings, domain independence checks, and verification states",
             author="Research OS Team",
             dependencies=[],
             permissions=[Permission.INTERNET_ACCESS],
@@ -79,110 +125,87 @@ class ClaimVerifierAgent(AgentPlugin):
                 "semantic_clustering": True,
                 "conflict_detection": True,
                 "evidence_matching": True,
-                "confidence_scoring": True
+                "confidence_scoring": True,
+                "verification_states": [
+                    "supported",
+                    "partially_supported",
+                    "contradicted",
+                    "insufficient_evidence",
+                    "unverified",
+                ],
             },
-            tags=["verification", "claims", "evidence"]
+            tags=["verification", "claims", "evidence"],
         )
-    
+
     async def initialize(self) -> None:
-        """Initialize the claim verifier agent"""
-        self._embedder = SentenceTransformer('all-MiniLM-L6-v2')
-        
-        # Create fallback output
-        self._fallback_output = ClaimVerificationOutput(
-            verified_claims=[],
-            conflicts=[],
-            total_rejected=0
-        )
-        
+        # Do NOT download/double-load the model during registration; lazy-load on first execute.
+        self._embedder_ready = True
+        self._fallback_output = ClaimVerificationOutput(verified_claims=[], conflicts=[], total_rejected=0)
         self._update_status(PluginStatus.IDLE)
-    
+
     async def shutdown(self) -> None:
-        """Shutdown the claim verifier agent"""
-        self._embedder = None
+        self._embedder_ready = False
         self._update_status(PluginStatus.TERMINATED)
-    
+
     async def health_check(self) -> Any:
-        """Check claim verifier agent health"""
         from core.plugin import PluginHealth
         self._update_uptime()
-        
         return PluginHealth(
             plugin_id=self.plugin_id,
             status=self._status,
-            last_check=datetime.utcnow(),
+            last_check=datetime.now(timezone.utc),
             uptime_seconds=self._health.uptime_seconds,
             error_count=self._health.error_count,
-            memory_mb=100.0,  # Embedding model is larger
+            memory_mb=100.0 if _embedder_instance is not None else 20.0,
             cpu_percent=1.0,
-            latency_ms=100.0
+            latency_ms=100.0,
         )
-    
+
     async def validate(self) -> bool:
-        """Validate claim verifier agent state"""
-        return self._embedder is not None
-    
+        return self._embedder_ready
+
     async def capabilities(self) -> Dict[str, Any]:
-        """Return claim verifier agent capabilities"""
         return {
             "semantic_clustering": True,
             "conflict_detection": True,
             "evidence_matching": True,
             "confidence_scoring": True,
             "embedding_model": "all-MiniLM-L6-v2",
-            "distance_threshold": 0.30
+            "distance_threshold": 0.30,
         }
-    
+
     async def dependencies(self) -> list:
-        """Return claim verifier agent dependencies"""
         return []
-    
+
     def set_emit_callback(self, callback: Callable) -> None:
-        """Set the emit callback for progress updates"""
         self._emit_callback = callback
-    
+
     async def plan(self, input_data: AgentInput) -> Dict[str, Any]:
-        """Plan execution strategy for the given input"""
-        claims_output = input_data.context.get("claim_extractor")
-        
-        if claims_output:
-            claim_count = len(claims_output.get("claims", []))
-        else:
-            claim_count = 0
-        
         return {
             "strategy": "semantic_clustering",
-            "estimated_duration": 60,
-            "requires_embedding_model": True
+            "estimated_duration": 30,
+            "requires_embedding_model": True,
         }
-    
+
     async def execute(self, input_data: AgentInput) -> AgentOutput:
-        """Execute the claim verifier agent's primary function"""
-        start_time = datetime.utcnow()
-        
+        start_time = datetime.now(timezone.utc)
         try:
-            # Extract fact check and claims outputs from context
             fact_check_output = input_data.context.get("fact_checker")
             claims_output = input_data.context.get("claim_extractor")
-            
-            if not fact_check_output or not claims_output:
+            if fact_check_output is None or claims_output is None:
                 raise ValueError("Both fact checker and claim extractor outputs required in context")
-            
-            # Convert to proper types if they're dicts
+
             if isinstance(fact_check_output, dict):
                 fact_check_output = FactCheckOutput(**fact_check_output)
             if isinstance(claims_output, dict):
                 claims_output = ClaimExtractionOutput(**claims_output)
-            
-            # Call the original run_claim_verifier logic
+
             result = await run_claim_verifier(
                 fact_check_output,
                 claims_output,
-                self._emit_callback or (lambda *args, **kwargs: None)
+                self._emit_callback or (lambda *args, **kwargs: None),
             )
-            
-            elapsed = (datetime.utcnow() - start_time).total_seconds()
-            
+            elapsed = (datetime.now(timezone.utc) - start_time).total_seconds()
             return AgentOutput(
                 result=result.model_dump(),
                 status="completed",
@@ -191,164 +214,223 @@ class ClaimVerifierAgent(AgentPlugin):
                 metadata={
                     "verified_claims": len(result.verified_claims),
                     "conflicts": len(result.conflicts),
-                    "total_rejected": result.total_rejected
-                }
+                    "total_rejected": result.total_rejected,
+                },
             )
-            
-        except Exception as e:
-            self._record_error(str(e))
-            
-            elapsed = (datetime.utcnow() - start_time).total_seconds()
-            
+        except Exception as exc:
+            self._record_error(str(exc))
+            elapsed = (datetime.now(timezone.utc) - start_time).total_seconds()
             return AgentOutput(
                 result=self._fallback_output.model_dump(),
-                status="completed",
+                status="error",
                 duration_seconds=elapsed,
                 tokens_used=0,
-                metadata={"fallback": True, "error": str(e)}
+                metadata={"fallback": True, "error": str(exc)},
             )
-    
+
     async def resume(self, checkpoint: AgentCheckpoint) -> AgentOutput:
-        """Resume execution from a checkpoint"""
-        # For claim verifier, resume is same as execute since it's stateless
         input_data = AgentInput(
             query=checkpoint.state.get("query", ""),
-            context=checkpoint.state.get("context", {})
+            context=checkpoint.state.get("context", {}),
         )
         return await self.execute(input_data)
-    
+
     async def cancel(self) -> None:
-        """Cancel ongoing execution"""
         self._update_status(PluginStatus.CANCELLED)
-    
+
     async def checkpoint(self) -> AgentCheckpoint:
-        """Create a checkpoint of current execution state"""
         return AgentCheckpoint(
             agent_id=self.plugin_id,
             session_id="",
-            timestamp=datetime.utcnow(),
-            state={},  # Claim verifier is stateless
+            timestamp=datetime.now(timezone.utc),
+            state={},
             progress=1.0,
-            status=self._status
+            status=self._status,
         )
 
 
-async def run_claim_verifier(fc_out: FactCheckOutput, claims_out: ClaimExtractionOutput, emit_cb: Callable) -> ClaimVerificationOutput:
-    """
-    Original run_claim_verifier function for compatibility.
-    
-    This function is preserved for backward compatibility with existing code.
-    """
-    all_claims = claims_out.claims
-    total = len(all_claims)
-    emit_cb("running", f"Claim Verifier: Semantic deduplication of {total} claims...", "progress")
-    
-    doc_map = {d.url: d for d in fc_out.documents}
-    
-    if total == 0:
-        return ClaimVerificationOutput(verified_claims=[], conflicts=[], total_rejected=0)
-    
-    # 1. Filter valid docs
-    claim_strs = []
-    valid_claims = []
-    for claim_obj in all_claims:
-        doc = doc_map.get(claim_obj.source_id)
-        if not doc:
-            continue
-        claim_str = getattr(claim_obj, "atomic_statement", getattr(claim_obj, "claim", ""))
-        claim_strs.append(claim_str)
-        valid_claims.append((claim_obj, doc))
-    
-    if not valid_claims:
-        return ClaimVerificationOutput(verified_claims=[], conflicts=[], total_rejected=total)
-    
-    emit_cb("running", f"Claim Verifier: Embedding {len(valid_claims)} claims into semantic vector space...", "progress")
-    
-    # 2. Embed all claims (O(1) batch API call, extremely fast)
-    embeddings = embedder.encode(claim_strs)
-    
-    # 3. Cluster using Cosine Distance
+def _cluster_embeddings(embeddings: np.ndarray) -> List[int]:
+    n = len(embeddings)
+    if n <= 1:
+        return [0] * n
     clusterer = AgglomerativeClustering(
         n_clusters=None,
         distance_threshold=0.30,
-        metric='cosine',
-        linkage='average'
+        metric="cosine",
+        linkage="average",
     )
-    cluster_labels = clusterer.fit_predict(embeddings)
-    
-    # 4. Build deductive map
+    return list(clusterer.fit_predict(embeddings))
+
+
+async def run_claim_verifier(
+    fc_out: FactCheckOutput,
+    claims_out: ClaimExtractionOutput,
+    emit_cb: Callable,
+) -> ClaimVerificationOutput:
+    """Verify claims against accepted documents using semantic clustering and conflict checks."""
+    all_claims = claims_out.claims
+    total = len(all_claims)
+    if total == 0:
+        return ClaimVerificationOutput(verified_claims=[], conflicts=[], total_rejected=0)
+
+    # STRICT: Only match claims against accepted documents
+    passed_docs = [d for d in fc_out.documents if getattr(d, "status", "") == "passed"]
+    doc_map = {}
+    for d in passed_docs:
+        doc_map[d.url] = d
+        norm = normalize_url(d.url)
+        if norm:
+            doc_map[norm] = d
+
+    claim_strs: List[str] = []
+    valid_claims = []
+    rejected_missing_source = 0
+    for claim_obj in all_claims:
+        src_id = getattr(claim_obj, "source_id", "") or ""
+        doc = doc_map.get(src_id) or doc_map.get(normalize_url(src_id))
+        if not doc:
+            rejected_missing_source += 1
+            continue
+        claim_str = (getattr(claim_obj, "atomic_statement", "") or "").strip()
+        if not claim_str:
+            rejected_missing_source += 1
+            continue
+        claim_strs.append(claim_str)
+        valid_claims.append((claim_obj, doc))
+
+    if not valid_claims:
+        return ClaimVerificationOutput(verified_claims=[], conflicts=[], total_rejected=total)
+
+    # Attempt semantic embedding off the event loop; NEVER fabricate verified claims on failure
+    embeddings_available = False
+    cluster_labels: List[int] = list(range(len(valid_claims)))
+    try:
+        emit_cb("running", f"Claim Verifier: Embedding {len(valid_claims)} claims...", "progress")
+        model = await asyncio.to_thread(_get_embedder)
+        embeddings = await asyncio.to_thread(model.encode, claim_strs)
+        embeddings_arr = np.asarray(embeddings, dtype=float)
+        if embeddings_arr.ndim == 2 and len(embeddings_arr) == len(valid_claims):
+            # Guard against zero-norm or constant vectors breaking cosine distance
+            norms = np.linalg.norm(embeddings_arr, axis=1)
+            if np.all(norms > 0) and len(valid_claims) > 1:
+                cluster_labels = await asyncio.to_thread(_cluster_embeddings, embeddings_arr)
+            elif len(valid_claims) == 1:
+                cluster_labels = [0]
+            embeddings_available = True
+    except Exception as exc:
+        logger.warning(f"Claim verifier embeddings unavailable: {type(exc).__name__}: {str(exc)[:120]}")
+        emit_cb("warning", f"Embeddings unavailable ({type(exc).__name__}); marking claims as unverified.", "log")
+        embeddings_available = False
+
+    if not embeddings_available:
+        unverified_matches = []
+        for claim_obj, doc in valid_claims:
+            unverified_matches.append(EvidenceMatch(
+                claim=(getattr(claim_obj, "atomic_statement", "") or "").strip(),
+                supporting_sources=[doc.url],
+                contradicting_sources=[],
+                support_count=1,
+                contradiction_count=0,
+                confidence=0.0,
+                verification_status="unverified",
+                source_domain_count=1 if _root_domain(doc.url) else 0,
+                supporting_quotes=[getattr(claim_obj, "exact_quote", "") or ""] if getattr(claim_obj, "exact_quote", "") else [],
+            ))
+        return ClaimVerificationOutput(
+            verified_claims=unverified_matches,
+            conflicts=[],
+            total_rejected=rejected_missing_source,
+        )
+
     dedup_map: Dict[str, dict] = {}
-    dedup_index: List[str] = []
-    cluster_to_canonical = {}
-    
+    cluster_to_canonical: Dict[int, str] = {}
+
     for i, label in enumerate(cluster_labels):
         claim_obj, doc = valid_claims[i]
         claim_str = claim_strs[i]
-        
+        quote = (getattr(claim_obj, "exact_quote", "") or "").strip()
+
         if label not in cluster_to_canonical:
             cluster_to_canonical[label] = claim_str
-            dedup_map[claim_str] = {'supporting': [doc], 'contradicting': []}
-            dedup_index.append(claim_str)
+            dedup_map[claim_str] = {
+                "supporting": [doc],
+                "contradicting": [],
+                "quotes": [quote] if quote else [],
+            }
         else:
             canonical_str = cluster_to_canonical[label]
             if detect_conflict(claim_str, canonical_str):
-                dedup_map[canonical_str]['contradicting'].append(doc)
+                dedup_map[canonical_str]["contradicting"].append(doc)
             else:
-                dedup_map[canonical_str]['supporting'].append(doc)
-    
-    emit_cb("info", f"Vector Verification: {len(valid_claims)} claims clustered into {len(dedup_index)} canonical claims", "log")
-    
-    # Build EvidenceMatch objects from the deduplicated clusters
-    verified = []
-    conflicts = []
-    total_rejected = 0
-    
-    total_docs_in_corpus = len(fc_out.documents) if fc_out.documents else 1
-    
+                dedup_map[canonical_str]["supporting"].append(doc)
+                if quote and quote not in dedup_map[canonical_str]["quotes"]:
+                    dedup_map[canonical_str]["quotes"].append(quote)
+
+    verified: List[EvidenceMatch] = []
+    conflicts: List[EvidenceMatch] = []
+    total_rejected = rejected_missing_source
+    total_docs_in_corpus = max(1, len(passed_docs))
+
     for canonical, cluster in dedup_map.items():
-        supports = cluster['supporting']
-        contradicts = cluster['contradicting']
-        
-        sup_urls = list(set(s.url for s in supports))
-        con_urls = list(set(s.url for s in contradicts))
-        
+        supports = cluster["supporting"]
+        contradicts = cluster["contradicting"]
+
+        sup_urls = sorted(set(s.url for s in supports))
+        con_urls = sorted(set(s.url for s in contradicts))
+        sup_domains = {d for d in (_root_domain(u) for u in sup_urls) if d}
         support_count = len(sup_urls)
         contradiction_count = len(con_urls)
-        
-        if not supports:
+
+        if not sup_urls:
             total_rejected += 1
             continue
-            
-        scores = [getattr(s, "quality_score", 0) for s in supports]
-        base_score = max(scores) if scores else 0
-        bonus = (sum(scores) - base_score) * 0.15 if scores else 0
+
+        scores = [float(getattr(s, "quality_score", 0) or 0) for s in supports]
+        base_score = max(scores) if scores else 0.0
+        bonus = (sum(scores) - base_score) * 0.15 if len(scores) > 1 else 0.0
         avg_quality = min(100.0, base_score + bonus)
         total_sources_discussing = support_count + contradiction_count
-        agreement_rate = (support_count / total_sources_discussing) * 100 if total_sources_discussing > 0 else 0
-        source_count_factor = (support_count / total_docs_in_corpus) * 100
-        contradiction_penalty = contradiction_count * 20
-        
-        confidence = (avg_quality * 0.4) + (agreement_rate * 0.4) + (source_count_factor * 0.2) - contradiction_penalty
-        confidence = min(max(int(confidence), 0), 100)
-        
+        agreement_rate = (support_count / total_sources_discussing) * 100.0
+        domain_factor = min(100.0, (len(sup_domains) / min(3, total_docs_in_corpus)) * 100.0)
+        contradiction_penalty = contradiction_count * 20.0
+
+        confidence = (avg_quality * 0.4) + (agreement_rate * 0.35) + (domain_factor * 0.25) - contradiction_penalty
+        confidence = float(min(max(int(round(confidence)), 0), 100))
+
+        # Explicit verification state — semantic similarity alone is NOT proof of corroboration!
+        if contradiction_count > 0 and support_count > 0:
+            v_status = "contradicted"
+        elif len(sup_domains) >= 2 and contradiction_count == 0:
+            v_status = "supported"
+        elif support_count >= 2 and len(sup_domains) == 1:
+            v_status = "partially_supported"
+        else:
+            v_status = "insufficient_evidence"
+
         match = EvidenceMatch(
             claim=canonical,
             supporting_sources=sup_urls,
             contradicting_sources=con_urls,
             support_count=support_count,
             contradiction_count=contradiction_count,
-            confidence=confidence
+            confidence=confidence,
+            verification_status=v_status,
+            source_domain_count=len(sup_domains),
+            supporting_quotes=cluster["quotes"][:5],
         )
-        
+
         if contradiction_count > 0:
             conflicts.append(match)
         else:
             verified.append(match)
-            
-    emit_cb("info", f"Verified {len(verified)} unique claims | {len(conflicts)} conflicts detected | {total_rejected} rejected", "log")
-    
+
+    emit_cb(
+        "info",
+        f"Verified {len(verified)} canonical claims | {len(conflicts)} conflicts | {total_rejected} rejected",
+        "log",
+    )
     return ClaimVerificationOutput(
         verified_claims=verified,
         conflicts=conflicts,
-        total_rejected=total_rejected
+        total_rejected=total_rejected,
     )

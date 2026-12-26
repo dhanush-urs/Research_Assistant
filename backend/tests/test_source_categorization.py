@@ -1,4 +1,4 @@
-from agents.extractor import classify_source_type
+from agents.extractor_plugin import classify_source_type
 
 def test_standards_body_categorization():
     assert classify_source_type("https://www.nist.gov/itl") == "Standards Body"

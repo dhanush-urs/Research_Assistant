@@ -1,8 +1,8 @@
 import pytest
 import asyncio
 from models.schemas import ExtractedDocument, FactCheckOutput, ClaimExtractionOutput
-from agents.fact_checker import run_fact_checker
-from agents.claim_extractor import run_claim_extractor
+from agents.fact_checker_plugin import run_fact_checker
+from agents.claim_extractor_plugin import run_claim_extractor
 from models.schemas import ExtractorOutput
 
 @pytest.fixture
@@ -30,7 +30,7 @@ def mock_documents():
             word_count=100,
             extraction_status="success",
             domain="example.com",
-            quality_score=15, # Below MIN_EXTRACTION_QUALITY (20)
+            quality_score=5,  # Below settings.min_extraction_quality (10)
             quality_tier="Tier 5",
             status="passed"
         )
@@ -93,7 +93,7 @@ async def test_claim_extractor_quality_cutoff(mock_documents):
     
     assert len(rejections) == 1
     assert rejections[0]["Source"] == "https://example.com/blog"
-    assert rejections[0]["Quality Score"] == 15
+    assert rejections[0]["Quality Score"] == 5
 
 @pytest.mark.asyncio
 async def test_claim_extractor_skips_rejected_high_quality(mock_documents):
@@ -137,7 +137,7 @@ async def test_claim_extractor_skips_rejected_high_quality(mock_documents):
     
     # We patch extract_claims_from_document to just record which ones were actually processed
     from unittest.mock import patch, AsyncMock
-    with patch("agents.claim_extractor.extract_claims_from_document", new_callable=AsyncMock) as mock_extract:
+    with patch("agents.claim_extractor_plugin.extract_claims_from_document", new_callable=AsyncMock) as mock_extract:
         mock_extract.return_value = 1
         
         # We need a wrapper that records the url
@@ -192,7 +192,7 @@ async def test_claim_extractor_edge_cases(mock_documents):
     
     processed_urls = []
     from unittest.mock import patch, AsyncMock
-    with patch("agents.claim_extractor.extract_claims_from_document", new_callable=AsyncMock) as mock_extract:
+    with patch("agents.claim_extractor_plugin.extract_claims_from_document", new_callable=AsyncMock) as mock_extract:
         async def side_effect(doc, *args, **kwargs):
             processed_urls.append(doc.url)
             return 1

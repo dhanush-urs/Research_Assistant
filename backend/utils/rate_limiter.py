@@ -76,7 +76,7 @@ class TokenBucket:
             self.tokens = min(self.capacity, self.tokens + new_tokens)
             self.last_refill = now
     
-    def available_tokens(self) -> int:
+    async def available_tokens(self) -> int:
         """Get current available tokens."""
         async with self._lock:
             self._refill()

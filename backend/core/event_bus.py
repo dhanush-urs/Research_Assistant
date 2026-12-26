@@ -8,7 +8,7 @@ import asyncio
 import json
 from typing import Dict, Any, Callable, List, Optional
 from collections import defaultdict, deque
-from datetime import datetime
+from datetime import datetime, timezone
 from pydantic import BaseModel
 import logging
 
@@ -65,7 +65,7 @@ class EventBus:
             event_type=event_type,
             data=data,
             source=source,
-            timestamp=datetime.utcnow(),
+            timestamp=datetime.now(timezone.utc),
             correlation_id=correlation_id,
             metadata=metadata or {}
         )

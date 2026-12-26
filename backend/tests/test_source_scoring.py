@@ -1,6 +1,6 @@
 import pytest
 import datetime
-from agents.fact_checker import score_source
+from agents.fact_checker_plugin import score_source
 from models.schemas import ExtractedDocument
 
 @pytest.fixture
@@ -50,13 +50,13 @@ def test_peer_reviewed_tier1(base_doc):
 
 def test_recency_bonus(base_doc):
     base_doc.url = "https://example.com/blog"
-    current_year = datetime.datetime.now().year
-    base_doc.publication_date = f"{current_year}-05-01"
+    recent = datetime.date.today() - datetime.timedelta(days=30)
+    base_doc.publication_date = recent.isoformat()
     
     score, category, tier = score_source(base_doc)
     
     assert tier == "Tier 5"
-    # Base 5 + Recency 20 = 25
+    # Base 5 + Recency 20 (0-6 months) = 25
     assert score == 25
 
 def test_standards_body_tier3(base_doc):

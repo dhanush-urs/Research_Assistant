@@ -12,7 +12,7 @@ from models.schemas import (
     ConsensusFinding,
     SearchOutput
 )
-from agents.writer import run_writer
+from agents.writer_plugin import run_writer
 
 @pytest.fixture
 def base_planner():
@@ -43,11 +43,8 @@ async def _mock_llm_ainvoke(messages):
     # Return a simple valid section response
     return MockLLMResponse("## Test Section\n\nThis is a test section with [[S1]] citation.\n\n")
 
-async def _mock_validate_report_content(report, goal):
-    return (True, 0.0, [])
-
-async def _mock_detect_entity_hallucinations(report, entities):
-    return (False, [])
+async def _mock_validate_report_combined(report, goal, entities, evidence_corpus=""):
+    return (True, 0.0, [], False, [])
 
 @pytest.fixture
 def mock_llm(monkeypatch):
@@ -59,13 +56,8 @@ def mock_llm(monkeypatch):
     def mock_get_llm(task, temperature=0.1, max_retries=1):
         return mock_adapter
     
-    # Patch at the module where it's actually used
-    monkeypatch.setattr("agents.writer.get_llm", mock_get_llm)
-    monkeypatch.setattr("agents.writer.llm", mock_adapter)  # writer.py has module-level llm = get_llm(...)
     monkeypatch.setattr("agents.writer_plugin.get_llm", mock_get_llm)
-    # Also mock validation functions (in agents.writer module)
-    monkeypatch.setattr("agents.writer.validate_report_content", _mock_validate_report_content)
-    monkeypatch.setattr("agents.writer.detect_entity_hallucinations", _mock_detect_entity_hallucinations)
+    monkeypatch.setattr("agents.writer_plugin.validate_report_combined", _mock_validate_report_combined)
     return mock_adapter
 
 @pytest.mark.asyncio

@@ -37,6 +37,15 @@ next-env.d.ts
 # Backend logs
 backend.log
 backend/server.log
+backend/backend.log
+backend/backend_startup.log
+frontend/dev.log
+frontend/frontend_startup.log
+frontend/test-results/
+storage/
+backend/storage/
+*.db-journal
+*.db-wal
 
 # Data files
 data/

@@ -6,12 +6,17 @@ langchain-ollama
 pydantic>=2.0
 pydantic-settings
 python-dotenv
+python-dateutil
+langchain-text-splitters
 sse-starlette
 httpx
 beautifulsoup4
 lxml
 tavily-python
 trafilatura
+pypdf
+pymupdf
+python-docx
 sentence-transformers
 scikit-learn>=1.3.0
 umap-learn
@@ -20,3 +25,5 @@ aiosqlite
 aiolimiter
 tenacity
 psutil
+websockets>=14.0,<16.0
+json-repair

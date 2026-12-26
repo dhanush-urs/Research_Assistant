@@ -8,7 +8,7 @@ health monitoring, and capability declaration.
 from abc import ABC, abstractmethod
 from enum import Enum
 from typing import Dict, Any, List, Optional, Set
-from datetime import datetime
+from datetime import datetime, timezone
 from pydantic import BaseModel, Field
 import asyncio
 
@@ -106,7 +106,7 @@ class Plugin(ABC):
         self._health = PluginHealth(
             plugin_id=config.plugin_id,
             status=PluginStatus.UNINITIALIZED,
-            last_check=datetime.utcnow()
+            last_check=datetime.now(timezone.utc)
         )
         self._start_time: Optional[datetime] = None
         self._error_count = 0
@@ -205,21 +205,21 @@ class Plugin(ABC):
         """Update plugin status"""
         self._status = status
         self._health.status = status
-        self._health.last_check = datetime.utcnow()
+        self._health.last_check = datetime.now(timezone.utc)
     
     def _record_error(self, error: str) -> None:
         """Record an error"""
         self._error_count += 1
         self._health.error_count = self._error_count
         self._health.last_error = error
-        self._health.last_check = datetime.utcnow()
+        self._health.last_check = datetime.now(timezone.utc)
     
     def _update_uptime(self) -> None:
         """Update uptime calculation"""
         if self._start_time:
-            self._health.uptime_seconds = (
-                datetime.utcnow() - self._start_time
-            ).total_seconds()
+            now = datetime.now(timezone.utc)
+            start = self._start_time if self._start_time.tzinfo else self._start_time.replace(tzinfo=timezone.utc)
+            self._health.uptime_seconds = (now - start).total_seconds()
 
 
 class PluginError(Exception):

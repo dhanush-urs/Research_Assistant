@@ -1,7 +1,7 @@
-import { ScrollArea } from "./ui/scroll-area";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "./ui/accordion";
-import { Lightbulb, ExternalLink, ShieldAlert, Sparkles, TrendingUp, AlertTriangle, Database, WifiOff, ServerCog, FileQuestion, Zap, AlertCircle } from "lucide-react";
+import { Lightbulb, ExternalLink, ShieldAlert, Sparkles, TrendingUp, AlertTriangle, Database, WifiOff, FileQuestion, Zap, AlertCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { safeDomain, safeUrl } from "@/lib/api";
 
 interface FindingsViewProps {
   reportData: any;
@@ -18,8 +18,9 @@ export default function FindingsView({ reportData }: FindingsViewProps) {
   const MIN_FINDING_SOURCES = 1;
 
   const normalizeConfidence = (confRaw: number): number => {
-    // Backend stores 0-100. If somehow 0-1, scale up.
-    return confRaw > 1 ? confRaw : confRaw * 100;
+    const n = Number(confRaw);
+    if (!Number.isFinite(n)) return 0;
+    return Math.max(0, Math.min(100, n));
   };
 
   const validateFinding = (finding: any) => {
@@ -38,7 +39,7 @@ export default function FindingsView({ reportData }: FindingsViewProps) {
 
   const rawFindings = (analysis?.consensus_findings && analysis.consensus_findings.length > 0) ? analysis.consensus_findings : (consensus?.consensus_findings || []);
   const rawDisputed = (analysis?.conflicting_findings && analysis.conflicting_findings.length > 0) ? analysis.conflicting_findings : (consensus?.disputed_findings || []);
-  const rawEmerging = (analysis?.emerging_trends && analysis.emerging_trends.length > 0) ? analysis.emerging_trends : (consensus?.emerging_findings || []);
+  const rawEmerging = (consensus?.emerging_findings && consensus.emerging_findings.length > 0) ? consensus.emerging_findings : (analysis?.emerging_trends || []);
 
   const findings = rawFindings.filter(validateFinding);
   const disputed = rawDisputed.filter(validateFinding);
@@ -116,13 +117,7 @@ export default function FindingsView({ reportData }: FindingsViewProps) {
     return sourceNodes.find((n: any) => n.url === url) || { domain: getDomain(url), title: 'Unknown Title', quality_tier: 'Unknown Tier', publication_date: 'Unknown' };
   };
 
-  const getDomain = (url: string) => {
-    try {
-      return new URL(url).hostname.replace('www.', '');
-    } catch {
-      return url;
-    }
-  };
+  const getDomain = (url: string) => safeDomain(url);
 
   const renderFindingCard = (finding: any, idx: number, type: "consensus" | "disputed" | "emerging") => {
     const confRaw = finding.confidence_score || finding.confidence || 0;
@@ -198,12 +193,16 @@ export default function FindingsView({ reportData }: FindingsViewProps) {
                 Sources ({(finding.supporting_sources?.length || 0) + (finding.contradicting_sources?.length || 0)})
               </span>
               <div className="flex flex-wrap gap-2">
-                {finding.supporting_sources?.slice(0, 4).map((src: string, i: number) => (
-                  <a key={i} href={src} target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-2 py-0.5 rounded bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-white/60 transition-colors">
-                    {getDomain(src)}
-                    <ExternalLink className="w-3 h-3 ml-1.5 opacity-50" />
-                  </a>
-                ))}
+                {finding.supporting_sources?.slice(0, 4).map((src: string, i: number) => {
+                  const href = safeUrl(src);
+                  if (!href) return null;
+                  return (
+                    <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-2 py-0.5 rounded bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-white/60 transition-colors">
+                      {getDomain(src)}
+                      <ExternalLink className="w-3 h-3 ml-1.5 opacity-50" />
+                    </a>
+                  );
+                })}
                 {finding.supporting_sources?.length > 4 && (
                   <span className="inline-flex items-center px-2 py-0.5 rounded bg-white/5 border border-white/10 text-xs text-white/40">
                     +{finding.supporting_sources.length - 4} more
@@ -248,8 +247,10 @@ export default function FindingsView({ reportData }: FindingsViewProps) {
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                         {finding.supporting_sources.map((url: string, sIdx: number) => {
                           const meta = getSourceMetadata(url);
+                          const href = safeUrl(url);
+                          if (!href) return null;
                           return (
-                            <a key={sIdx} href={url} target="_blank" rel="noopener noreferrer" className="block p-3 bg-[#111113] border border-white/5 hover:border-white/20 rounded-lg group transition-all">
+                            <a key={sIdx} href={href} target="_blank" rel="noopener noreferrer" className="block p-3 bg-[#111113] border border-white/5 hover:border-white/20 rounded-lg group transition-all">
                               <div className="flex justify-between items-start mb-2">
                                 <span className="text-xs font-semibold text-white/80 line-clamp-1 group-hover:text-white transition-colors">{meta.title}</span>
                                 <ExternalLink className="w-3 h-3 text-white/30 shrink-0 ml-2 group-hover:text-white/70" />

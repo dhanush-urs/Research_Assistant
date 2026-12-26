@@ -7,115 +7,165 @@ try:
 except ImportError:
     json_repair = None
 
+
 class ParseError(Exception):
     pass
 
+
 def _extract_first_json_object(text: str) -> Optional[str]:
-    """Finds the first valid JSON object boundaries in a string using brace counting."""
-    start_idx = text.find('{')
+    """Find the first balanced JSON object boundaries in text using brace counting."""
+    start_idx = text.find("{")
     if start_idx == -1:
         return None
-        
+
     brace_count = 0
     in_string = False
     escape_char = False
-    
+
     for i in range(start_idx, len(text)):
         char = text[i]
-        
+
         if escape_char:
             escape_char = False
             continue
-            
-        if char == '\\':
+
+        if char == "\\":
             escape_char = True
             continue
-            
+
         if char == '"':
             in_string = not in_string
             continue
-            
+
         if not in_string:
-            if char == '{':
+            if char == "{":
                 brace_count += 1
-            elif char == '}':
+            elif char == "}":
                 brace_count -= 1
                 if brace_count == 0:
-                    return text[start_idx:i+1]
-                    
+                    return text[start_idx : i + 1]
+
     return None
 
-def safe_parse_json(content: str, fallback_data=None) -> Any:
+
+def _extract_first_json_array(text: str) -> Optional[str]:
+    """Find the first balanced JSON array boundaries in text using bracket counting."""
+    start_idx = text.find("[")
+    if start_idx == -1:
+        return None
+
+    bracket_count = 0
+    in_string = False
+    escape_char = False
+
+    for i in range(start_idx, len(text)):
+        char = text[i]
+        if escape_char:
+            escape_char = False
+            continue
+        if char == "\\":
+            escape_char = True
+            continue
+        if char == '"':
+            in_string = not in_string
+            continue
+        if not in_string:
+            if char == "[":
+                bracket_count += 1
+            elif char == "]":
+                bracket_count -= 1
+                if bracket_count == 0:
+                    return text[start_idx : i + 1]
+    return None
+
+
+def _strip_code_fences(content: str) -> str:
+    """Extract content inside markdown fenced blocks if present."""
+    stripped = content.strip()
+    fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)\s*```", stripped, re.IGNORECASE)
+    if fence_match:
+        return fence_match.group(1).strip()
+    return stripped
+
+
+def safe_parse_json(content: str, fallback_data: Any = None) -> Any:
     """
-    Safely parse JSON from a string, with robust fallbacks:
-    1. Check for safety/content filter responses
-    2. Strip markdown fences.
-    3. Extract first valid JSON object using brace counting.
-    4. Remove trailing commas.
-    5. Remove JS-style comments.
-    6. Fallback to json_repair.
-    If parsing completely fails, returns fallback_data or raises ParseError.
+    Safely parse JSON from LLM output with robust fallbacks:
+    1. Handle empty input.
+    2. Strip markdown code fences (including nested JSON).
+    3. Direct json.loads fast path.
+    4. Balanced brace/bracket extraction.
+    5. Trailing comma removal and JS comment stripping (only outside strings where safe).
+    6. Optional json_repair fallback.
+    7. Distinguish genuine safety-refusal text from valid JSON containing words like "blocked".
     """
     if not content or not content.strip():
         if fallback_data is not None:
             return fallback_data
         raise ParseError("Empty response received from provider")
 
-    # 0. Check for safety/content filter responses
-    cleaned = content.strip().lower()
-    safety_indicators = ["user safety", "content filter", "safety filter", "blocked", "restricted"]
-    if any(indicator in cleaned for indicator in safety_indicators):
-        raise ParseError(f"Content filter response received: {content[:200]}...")
+    raw = content.strip()
+    # Strip <think>...</think> reasoning blocks if a reasoning model emits them inline
+    raw = re.sub(r"<think>[\s\S]*?</think>", "", raw, flags=re.IGNORECASE).strip()
 
-    # 1. Strip markdown formatting
-    cleaned = content.strip()
-    if cleaned.startswith("```"):
-        cleaned = re.sub(r"^```[a-zA-Z]*\n?", "", cleaned)
-        cleaned = re.sub(r"\n?```$", "", cleaned)
-    
-    cleaned = cleaned.strip()
+    cleaned = _strip_code_fences(raw)
 
-    # Fast path attempt
+    # Fast path: valid JSON directly (never reject valid JSON containing words like "blocked"!)
     try:
         return json.loads(cleaned)
     except json.JSONDecodeError:
         pass
 
-    # 2. Extract first JSON object
-    extracted = _extract_first_json_object(cleaned)
+    # Balanced object or array extraction
+    extracted = _extract_first_json_object(cleaned) or _extract_first_json_array(cleaned)
+    if not extracted and cleaned != raw:
+        extracted = _extract_first_json_object(raw) or _extract_first_json_array(raw)
+
     if extracted:
         try:
             return json.loads(extracted)
         except json.JSONDecodeError:
-            cleaned = extracted
+            candidate = extracted
+    else:
+        candidate = cleaned
 
-    # 3. Remove trailing commas
-    cleaned = re.sub(r',\s*([\]}])', r'\1', cleaned)
-    
-    # 4. Remove comments (// and /* */)
-    cleaned = re.sub(r'//.*?\n|/\*.*?\*/', '', cleaned, flags=re.DOTALL)
-    
+    # Remove trailing commas before closing braces/brackets
+    candidate = re.sub(r",\s*([\]}])", r"\1", candidate)
+    # Remove full-line // comments and /* */ block comments (avoid breaking https:// URLs!)
+    candidate = re.sub(r"(?m)^\s*//.*$", "", candidate)
+    candidate = re.sub(r"/\*[\s\S]*?\*/", "", candidate)
+    # Remove inline trailing comments only after whitespace outside URLs
+    candidate = re.sub(r'(?<!:)\s+//[^"\n]*$', "", candidate, flags=re.MULTILINE)
+
     try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError as e:
-        # 5. json_repair fallback
-        if json_repair:
+        return json.loads(candidate)
+    except json.JSONDecodeError as exc:
+        if json_repair is not None:
             try:
-                decoded = json_repair.loads(cleaned)
+                decoded = json_repair.loads(candidate)
                 if isinstance(decoded, (dict, list)):
                     return decoded
             except Exception:
                 pass
-                
+
+        # Only flag content filter when JSON parsing failed completely AND message is a clear refusal
+        lowered = raw.lower()
+        refusal_phrases = (
+            "content filter",
+            "safety filter",
+            "user safety",
+            "i cannot fulfill this request",
+            "i'm sorry, i cannot",
+        )
+        if any(phrase in lowered for phrase in refusal_phrases):
+            raise ParseError(f"Content filter response received: {raw[:200]}")
+
         try:
-            import sys
-            import os
-            sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-            from backend.diagnostic_logger import log_event
-            log_event("parser", "parse_error", {"error": str(e), "raw_content": content})
+            from diagnostic_logger import log_event
+            log_event("parser", "parse_error", {"error": str(exc), "raw_content": raw[:500]})
         except Exception:
             pass
-            
+
         if fallback_data is not None:
             return fallback_data
-        raise ParseError(f"Failed to parse JSON: {e}. Raw content: {content[:200]}...")
+        raise ParseError(f"Failed to parse JSON: {exc}. Raw content: {raw[:200]}")

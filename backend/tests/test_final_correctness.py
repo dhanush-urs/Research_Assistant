@@ -18,7 +18,7 @@ from models.schemas import (
     ClaimVerificationOutput,
     EvidenceMatch
 )
-from agents.writer import run_writer, _build_evidence_appendix, _format_findings
+from agents.writer_plugin import run_writer, _build_evidence_appendix, _format_findings
 from graph.workflow_plugin import evidence_graph_builder_node, ResearchState
 
 @pytest.fixture
@@ -101,9 +101,9 @@ def test_format_findings_fallback(mock_graph):
     # 4. topic filtering distinguishes zero from unavailable (mock graph claims and findings)
     url_to_id = {"https://example.com/1": 1}
     
-    # Empty findings should use fallback since claims exist
+    # Empty findings should fall back cleanly to raw graph claims
     fallback_text = _format_findings([], url_to_id, mock_graph)
-    assert "Consensus generation degraded" in fallback_text
+    assert "no grouped findings meeting multi-source thresholds" in fallback_text
     assert "40-60% reduction in latency" in fallback_text
 
 @pytest.mark.asyncio
@@ -125,16 +125,19 @@ async def test_writer_survives_llm_failure(mock_graph):
     )
     consensus = ConsensusOutput(consensus_findings=[], emerging_findings=[], disputed_findings=[], total_findings=0)
     
-    # Mock with_retries to immediately throw (simulate provider failure)
-    with patch("agents.writer.with_retries", side_effect=Exception("Provider degraded")):
-        with patch("agents.writer.validate_report_content", return_value=(True, 0, [])):
-            with patch("agents.writer.detect_entity_hallucinations", return_value=(False, [])):
-                report = await run_writer(planner, search, fc, analyst, consensus, mock_graph)
-    
-    # Check that it generated a degraded section rather than crashing, and appendix is attached
-    assert "Displaying raw verified evidence" in report
+    # Mock LLM to immediately throw (simulate provider failure)
+    failing_llm = MagicMock()
+    async def _boom(*a, **kw):
+        raise RuntimeError("Provider degraded")
+    failing_llm.ainvoke = _boom
+    with patch("agents.writer_plugin.get_llm", return_value=failing_llm):
+        with patch("agents.writer_plugin.validate_report_combined", return_value=(True, 0.0, [], False, [])):
+            report = await run_writer(planner, search, fc, analyst, consensus, mock_graph)
+
+    # Check that it generated a degraded report rather than crashing, and evidence appendix survived
     assert "40-60% reduction in latency" in report
     assert "Evidence Appendix" in report
+    assert "completed_with_degradation" in report
 
 @pytest.mark.asyncio
 async def test_evidence_graph_fallback(dummy_state):
@@ -157,9 +160,9 @@ async def test_evidence_graph_fallback(dummy_state):
 
 def test_quantitative_guardrail():
     # 6. quantitative report claims require verified evidence
-    # We verify the prompt text includes the guardrail
-    from agents.writer import run_writer
+    # We verify the prompt rules actually injected by run_writer include the guardrail
+    from agents import writer_plugin
     import inspect
-    source = inspect.getsource(run_writer)
-    assert "MUST ensure they are directly supported by the Evidence Data" in source
-    assert "Do not invent or estimate numbers" in source
+    source = inspect.getsource(writer_plugin.run_writer)
+    assert "_CITATION_RULES" in source
+    assert "Do NOT fabricate numbers" in writer_plugin._CITATION_RULES

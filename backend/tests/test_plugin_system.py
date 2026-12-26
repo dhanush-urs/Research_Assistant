@@ -4,7 +4,7 @@ Tests for the core plugin system.
 
 import pytest
 import asyncio
-from datetime import datetime
+from datetime import datetime, timezone
 from unittest.mock import Mock, AsyncMock
 
 from core.plugin import (
@@ -57,7 +57,7 @@ class MockPlugin(Plugin):
         return PluginHealth(
             plugin_id=self.plugin_id,
             status=self._status,
-            last_check=datetime.utcnow(),
+            last_check=datetime.now(timezone.utc),
             uptime_seconds=self._health.uptime_seconds,
             error_count=self._health.error_count,
             memory_mb=10.0,
@@ -233,7 +233,7 @@ class TestPluginHealth:
         health = PluginHealth(
             plugin_id="test",
             status=PluginStatus.IDLE,
-            last_check=datetime.utcnow(),
+            last_check=datetime.now(timezone.utc),
             uptime_seconds=100.0,
             error_count=0,
             memory_mb=50.0,

@@ -3,7 +3,7 @@ import { NextRequest } from "next/server";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const BACKEND_URL = "http://127.0.0.1:8000";
+const BACKEND_URL = process.env.BACKEND_URL || "http://127.0.0.1:8000";
 
 export async function POST(req: NextRequest) {
   try {
@@ -16,6 +16,7 @@ export async function POST(req: NextRequest) {
         Accept: "text/event-stream",
       },
       body: JSON.stringify(body),
+      signal: req.signal,
       // @ts-expect-error - Node.js fetch supports duplex
       duplex: "half",
     });
@@ -27,7 +28,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Stream the backend SSE response directly to the client
+    const sessionId = backendRes.headers.get("X-Session-ID") || "";
     return new Response(backendRes.body, {
       status: 200,
       headers: {
@@ -35,6 +36,7 @@ export async function POST(req: NextRequest) {
         "Cache-Control": "no-cache, no-transform",
         Connection: "keep-alive",
         "X-Accel-Buffering": "no",
+        ...(sessionId ? { "X-Session-ID": sessionId } : {}),
       },
     });
   } catch (err: unknown) {

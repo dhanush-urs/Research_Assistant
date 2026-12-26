@@ -1,8 +1,9 @@
 import { useState, useMemo } from "react";
-import { ExternalLink, Database, SearchCode, FileText, Download, ShieldCheck, Bookmark, Link as LinkIcon, AlertCircle, CheckCircle } from "lucide-react";
+import { ExternalLink, Database, SearchCode, FileText, Download, ShieldCheck, Bookmark, AlertCircle, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "./ui/sheet";
+import { Sheet, SheetContent, SheetTitle } from "./ui/sheet";
 import { Badge } from "./ui/badge";
+import { safeDomain, safeUrl } from "@/lib/api";
 
 interface SourceExplorerProps {
   reportData: any;
@@ -42,11 +43,12 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
     // Priority 1: Evidence Graph (most enriched - has graph relationships, quality tiers)
     const evidenceSources = reportData?.evidence?.source_nodes || [];
     evidenceSources.forEach((s: any) => {
+      if (!s?.url) return;
       const normalized: NormalizedSource = {
         id: s.id || s.url,
         url: s.url,
-        title: s.title || new URL(s.url).hostname,
-        domain: s.domain || new URL(s.url).hostname.replace("www.", ""),
+        title: s.title || safeDomain(s.url),
+        domain: s.domain || safeDomain(s.url),
         source_type: s.source_type || "unknown",
         quality_score: s.quality_score || 0,
         quality_tier: s.quality_tier || "Tier 4",
@@ -61,17 +63,17 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
       sourceMap.set(normalized.url, normalized);
     });
 
-    // Priority 2: Fact Checker Output (VALIDATED sources with quality scores and status)
-    // CRITICAL: This preserves sources even when evidence_graph fails!
+    // Priority 2: Fact Checker Output (fill gaps WITHOUT overwriting enriched evidence_graph fields)
     const factCheckDocs = reportData?.factCheck?.documents || [];
     factCheckDocs.forEach((d: any) => {
-      const url = d.url;
+      const url = d?.url;
+      if (!url) return;
       const existing = sourceMap.get(url);
       const normalized: NormalizedSource = {
         id: d.id || url,
         url: url,
-        title: d.title || new URL(url).hostname,
-        domain: d.domain || new URL(url).hostname.replace("www.", ""),
+        title: d.title || safeDomain(url),
+        domain: d.domain || safeDomain(url),
         source_type: d.source_type || "unknown",
         quality_score: d.quality_score || 0,
         quality_tier: d.quality_tier || "Tier 4",
@@ -83,24 +85,24 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
         publication_date: d.publication_date,
         category: d.category,
       };
-      // Merge: prefer evidence graph data, but fill gaps from fact_check
       if (existing) {
-        sourceMap.set(url, { ...existing, ...normalized });
+        sourceMap.set(url, { ...normalized, ...existing });
       } else {
         sourceMap.set(url, normalized);
       }
     });
 
-    // Priority 3: Extraction Documents (has content, word count, extraction status)
+    // Priority 3: Extraction Documents (fill gaps only)
     const extractedDocs = reportData?.extraction?.documents || [];
     extractedDocs.forEach((d: any) => {
-      const url = d.url;
+      const url = d?.url;
+      if (!url) return;
       const existing = sourceMap.get(url);
       const normalized: NormalizedSource = {
         id: d.id || url,
         url: url,
-        title: d.title || new URL(url).hostname,
-        domain: d.domain || new URL(url).hostname.replace("www.", ""),
+        title: d.title || safeDomain(url),
+        domain: d.domain || safeDomain(url),
         source_type: d.source_type || "unknown",
         quality_score: d.quality_score || 0,
         quality_tier: d.quality_tier || "Tier 4",
@@ -112,9 +114,8 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
         publication_date: d.publication_date,
         category: d.category,
       };
-      // Merge: prefer higher priority data, but fill gaps from extraction
       if (existing) {
-        sourceMap.set(url, { ...existing, ...normalized });
+        sourceMap.set(url, { ...normalized, ...existing });
       } else {
         sourceMap.set(url, normalized);
       }
@@ -123,22 +124,22 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
     // Priority 4: Search Sources (raw - minimal metadata)
     const searchSources = reportData?.sources?.sources || [];
     searchSources.forEach((s: any) => {
-      const url = s.url;
-      if (!sourceMap.has(url)) {
+      const url = s?.url;
+      if (url && !sourceMap.has(url)) {
         const normalized: NormalizedSource = {
           id: s.id || url,
           url: url,
-          title: s.title || new URL(url).hostname,
-          domain: s.domain || new URL(url).hostname.replace("www.", ""),
+          title: s.title || safeDomain(url),
+          domain: s.domain || safeDomain(url),
           source_type: s.source_type || "unknown",
-          quality_score: s.credibility_score || 0,
+          quality_score: (s.credibility_score || 0) <= 1 ? Math.round((s.credibility_score || 0) * 100) : (s.credibility_score || 0),
           quality_tier: "Tier 4",
           status: "pending",
           extraction_status: "unknown",
           reject_reason: undefined,
           freshness_label: "Unknown",
           credibility_score: s.credibility_score,
-          publication_date: undefined,
+          publication_date: s.publication_date,
           category: undefined,
         };
         sourceMap.set(url, normalized);
@@ -185,24 +186,31 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
     }
   });
 
-  // Source type breakdown for verified sources only
+  // Source type breakdown for verified sources only (case-insensitive normalization)
   const typeBreakdown = useMemo(() => {
     const typeCounts: Record<string, number> = {};
     verifiedSources.forEach((d: NormalizedSource) => {
-      const t = d.source_type || "other";
-      typeCounts[t] = (typeCounts[t] || 0) + 1;
+      const raw = (d.source_type || "other").toLowerCase();
+      let bucket = "other";
+      if (raw.includes("academic") || raw.includes("journal") || raw.includes("peer")) bucket = "academic";
+      else if (raw.includes("industry") || raw.includes("corporate")) bucket = "industry";
+      else if (raw.includes("benchmark")) bucket = "benchmark";
+      else if (raw.includes("news")) bucket = "news";
+      else if (raw.includes("gov") || raw.includes("think tank")) bucket = "government";
+      else if (raw.includes("standard")) bucket = "standards";
+      typeCounts[bucket] = (typeCounts[bucket] || 0) + 1;
     });
-    const breakdown = [
+    return [
       { type: "academic", color: "bg-blue-500", label: "Academic" },
       { type: "industry", color: "bg-purple-500", label: "Industry" },
       { type: "benchmark", color: "bg-green-500", label: "Benchmarks" },
       { type: "news", color: "bg-yellow-500", label: "News" },
-      { type: "government", color: "bg-orange-500", label: "Gov" },
+      { type: "government", color: "bg-orange-500", label: "Gov / Policy" },
       { type: "standards", color: "bg-red-500", label: "Standards" },
-      { type: "other", color: "bg-slate-500", label: "Other" }
-    ].map(item => ({ ...item, count: typeCounts[item.type] || 0 }))
-     .filter(item => item.count > 0);
-    return breakdown;
+      { type: "other", color: "bg-slate-500", label: "Other" },
+    ]
+      .map((item) => ({ ...item, count: typeCounts[item.type] || 0 }))
+      .filter((item) => item.count > 0);
   }, [verifiedSources]);
 
   // Determine empty state
@@ -306,7 +314,7 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
                 onClick={() => setShowRejected(!showRejected)}
                 className="px-3 py-1.5 text-xs font-medium rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 transition-colors text-white/60 hover:text-white"
               >
-                {showRejected ? "Hide Rejected" : `Show Rejected ({rejectedSources.length})`}
+                {showRejected ? "Hide Rejected" : `Show Rejected (${rejectedSources.length})`}
               </button>
             )}
           </div>
@@ -346,7 +354,7 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
                         )}
                       </div>
                       <h4 className="font-medium text-sm leading-snug text-white/90 group-hover:text-red-600 transition-colors line-clamp-2 mt-2" title={typeof doc.title === 'string' ? doc.title : 'Source'}>
-                        {typeof doc.title === 'object' ? <pre className="text-[10px]">{JSON.stringify(doc.title)}</pre> : (doc.title || new URL(doc.url).hostname)}
+                        {typeof doc.title === 'object' ? <pre className="text-[10px]">{JSON.stringify(doc.title)}</pre> : (doc.title || safeDomain(doc.url))}
                       </h4>
                     </div>
                     <ExternalLink className="w-4 h-4 text-white/20 group-hover:text-white/60 shrink-0 mt-1 transition-colors" />
@@ -402,18 +410,20 @@ export default function SourceExplorer({ reportData, extractionStats }: SourceEx
                   {typeof selectedDoc.title === 'object' ? <pre className="text-xs">{JSON.stringify(selectedDoc.title)}</pre> : selectedDoc.title}
                 </SheetTitle>
                 <div className="flex items-center space-x-4">
-                  <a 
-                    href={selectedDoc.url} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="flex items-center px-4 py-2 bg-white text-black text-xs font-semibold rounded-lg hover:bg-white/90 transition-colors"
-                  >
-                    <ExternalLink className="w-3.5 h-3.5 mr-2" />
-                    Read Original
-                  </a>
-                  {selectedDoc.url.toLowerCase().endsWith(".pdf") && (
+                  {safeUrl(selectedDoc.url) && (
                     <a 
-                      href={selectedDoc.url} 
+                      href={safeUrl(selectedDoc.url)} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="flex items-center px-4 py-2 bg-white text-black text-xs font-semibold rounded-lg hover:bg-white/90 transition-colors"
+                    >
+                      <ExternalLink className="w-3.5 h-3.5 mr-2" />
+                      Read Original
+                    </a>
+                  )}
+                  {safeUrl(selectedDoc.url) && selectedDoc.url.toLowerCase().endsWith(".pdf") && (
+                    <a 
+                      href={safeUrl(selectedDoc.url)} 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="flex items-center px-4 py-2 bg-red-600/10 text-red-500 border border-red-600/20 text-xs font-semibold rounded-lg hover:bg-red-600/20 transition-colors"
